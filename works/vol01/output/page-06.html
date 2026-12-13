@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 06 - 資治通鑑 第一巻 周紀一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:640px;top:64px;width:710px;height:580px;"><img class="panel-art" src="../panels/p06_k01.png" alt="Page 6 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:614px;top:12px;width:84px;height:250px;font-size:19px;"><div class="vtext"><span class="vcol">その魏に一人の異才が</span><span class="vcol">仕えた――衛人・呉起。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:148px;height:260px;font-size:21px;"><div class="vtext"><span class="vcol">将となるためなら、</span><span class="vcol">斉の妻の首すら捧げ</span><span class="vcol">よう。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:64px;width:558px;height:580px;"><img class="panel-art" src="../panels/p06_k02.png" alt="Page 6 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:435px;top:12px;width:111px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">大勝しながら冷酷さを</span><span class="vcol">恐れられた呉起は魏へ</span><span class="vcol">亡命する。</span></div></div></div><div class="panel" style="left:920px;top:672px;width:430px;height:614px;"><img class="panel-art" src="../panels/p06_k03.png" alt="Page 6 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:300px;top:12px;width:118px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">貪欲なれど用兵は天</span><span class="vcol">下無双にございます。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:492px;top:672px;width:410px;height:614px;"><img class="panel-art" src="../panels/p06_k04.png" alt="Page 6 Panel 4" style="object-position:center 25%;"><div class="narration-box" style="left:287px;top:12px;width:111px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">将となった呉起は、最</span><span class="vcol">下級の兵卒と衣食を共</span><span class="vcol">にした。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:410px;height:614px;"><img class="panel-art" src="../panels/p06_k05.png" alt="Page 6 Panel 5" style="object-position:center 25%;"><div class="balloon speech" style="left:280px;top:12px;width:118px;height:260px;font-size:21px;"><div class="vtext"><span class="vcol">動くな、今すぐ膿を</span><span class="vcol">吸い出してやる。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:762px;top:1314px;width:588px;height:610px;"><img class="panel-art" src="../panels/p06_k06.png" alt="Page 6 Panel 6" style="object-position:center 20%;"><div class="balloon speech" style="left:428px;top:12px;width:148px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">昔、父も呉公に膿を吸</span><span class="vcol">われ、感激して戦死し</span><span class="vcol">たのです！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1314px;width:680px;height:610px;"><img class="panel-art" src="../panels/p06_k07.png" alt="Page 6 Panel 7" style="object-position:center 20%;"><div class="balloon speech" style="left:520px;top:12px;width:148px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">……この子もどこで死</span><span class="vcol">ぬか分からぬから泣く</span><span class="vcol">のです。</span></div></div><div class="narration-box" style="left:12px;top:368px;width:111px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">呉起の軍は五城を落と</span><span class="vcol">し、秦をも震え上がら</span><span class="vcol">せた。</span></div></div></div><div class="folio right">6</div><div class="folio-title">資治通鑑 第一巻 周紀一 — 名将・呉起の登場と「母親の涙」</div></div></body></html>

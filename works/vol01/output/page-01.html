@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 01 - 資治通鑑 第一巻 周紀一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p01_k01.png" alt="Page 1 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:1190px;top:12px;width:84px;height:250px;font-size:19px;"><div class="vtext"><span class="vcol">紀元前四〇三年・周の威</span><span class="vcol">烈王二十三年――</span></div></div><div class="narration-box" style="left:12px;top:12px;width:84px;height:250px;font-size:19px;"><div class="vtext"><span class="vcol">王権の象徴「九鼎」が不</span><span class="vcol">吉に鳴り響いた。</span></div></div><div class="sfx-box" style="left:1032px;top:278px;font-size:34px;transform:rotate(-6deg);"><span class="vcol">ゴオオオ…</span></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p01_k02.png" alt="Page 1 Panel 2" style="object-position:center 20%;"><div class="balloon speech" style="left:508px;top:12px;width:148px;height:304px;font-size:21px;"><div class="vtext"><span class="vcol">晋の大夫・魏斯、趙籍、</span><span class="vcol">韓虔を正式に諸侯に封</span><span class="vcol">ずる！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:358px;width:138px;height:250px;font-size:19px;"><div class="vtext"><span class="vcol">かつての主家「晋」を</span><span class="vcol">分割した三人の家臣が、</span><span class="vcol">天子の名で認められた</span><span class="vcol">のだ。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p01_k03.png" alt="Page 1 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:504px;top:12px;width:84px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">これぞ歴史の転換点―</span><span class="vcol">―「三家分晋」。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:118px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">力ある者が天の下を</span><span class="vcol">取る時代の始まりよ！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p01_k04.png" alt="Page 1 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:297px;top:12px;width:111px;height:250px;font-size:19px;"><div class="vtext"><span class="vcol">名門「晋」は事実上崩壊</span><span class="vcol">し、弱肉強食の戦国時代</span><span class="vcol">が幕を開けた。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p01_k05.png" alt="Page 1 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:319px;top:12px;width:84px;height:250px;font-size:19px;"><div class="vtext"><span class="vcol">九百余年後、北宋の司馬</span><span class="vcol">光は筆を執り論じた。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:118px;height:260px;font-size:21px;"><div class="vtext"><span class="vcol">天子の職は「礼」よ</span><span class="vcol">り大なるはない。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p01_k06.png" alt="Page 1 Panel 6" style="object-position:center 20%;"><div class="shout-box" style="left:238px;top:12px;width:165px;height:288px;font-size:19px;"><svg class="shout-svg" viewBox="0 0 165 288" width="165" height="288" preserveAspectRatio="none" aria-hidden="true"><polygon points="163.0,144.0 149.9,165.2 158.1,192.6 141.8,205.1 144.2,235.3 126.5,237.5 122.8,267.0 105.9,258.8 96.5,283.8 82.5,266.1 68.5,283.8 59.1,258.8 42.3,267.0 38.5,237.5 20.8,235.3 23.2,205.1 6.9,192.6 15.1,165.2 2.0,144.0 15.1,122.8 6.9,95.4 23.2,82.9 20.8,52.7 38.5,50.5 42.2,21.0 59.1,29.2 68.5,4.2 82.5,21.9 96.5,4.2 105.9,29.2 122.7,21.0 126.5,50.5 144.2,52.7 141.8,82.9 158.1,95.4 149.9,122.8" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">王自ら名分を捨てたか</span><span class="vcol">らこそ、乱世は極まっ</span><span class="vcol">たのだ！</span></div></div><div class="narration-box" style="left:12px;top:422px;width:111px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">こうして『資治通鑑』</span><span class="vcol">の壮大な歴史絵巻はこ</span><span class="vcol">こから始まる――。</span></div></div></div><div class="folio left">1</div><div class="folio-title">資治通鑑 第一巻 周紀一 — 戦国時代の幕開け・三家分晋と司馬光の名分論</div></div></body></html>

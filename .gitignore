@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.raw.png
+works/*/panels/backup/
+works/*/panels_backup*/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini

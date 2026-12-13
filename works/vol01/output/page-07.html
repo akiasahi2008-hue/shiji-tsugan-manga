@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 07 - 資治通鑑 第一巻 周紀一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p07_k01.png" alt="Page 7 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:624px;top:12px;width:84px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">前三九七年、韓で烈烈</span><span class="vcol">たる事件が起きる。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:148px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">老母が存命のうちは、</span><span class="vcol">この身をお預けできま</span><span class="vcol">せん。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p07_k02.png" alt="Page 7 Panel 2" style="object-position:center 20%;"><div class="sfx-box" style="left:471px;top:12px;font-size:36px;transform:rotate(-15deg);"><span class="vcol">ズバッ！</span></div><div class="shout-box" style="left:12px;top:12px;width:117px;height:256px;font-size:23px;"><svg class="shout-svg" viewBox="0 0 117 256" width="117" height="256" preserveAspectRatio="none" aria-hidden="true"><polygon points="115.0,128.0 105.8,146.8 111.6,171.1 100.1,182.2 101.8,209.0 89.4,211.0 86.8,237.1 74.9,229.8 68.3,252.1 58.5,236.4 48.7,252.1 42.1,229.8 30.3,237.1 27.6,211.0 15.2,209.0 16.9,182.2 5.4,171.1 11.2,146.8 2.0,128.0 11.2,109.2 5.4,84.9 16.9,73.8 15.2,47.0 27.6,45.0 30.2,18.9 42.1,26.2 48.7,3.9 58.5,19.6 68.3,3.9 74.9,26.2 86.7,18.9 89.4,45.0 101.8,47.0 100.1,73.8 111.6,84.9 105.8,109.2" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">俠累、覚悟<span class="tcy">！！</span></span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p07_k03.png" alt="Page 7 Panel 3" style="object-position:center 20%;"><div class="balloon thought" style="left:388px;top:12px;width:148px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">（姉上を巻き込むわけ</span><span class="vcol">にはいかぬ……我が素</span><span class="vcol">性を消す！）</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p07_k04.png" alt="Page 7 Panel 4" style="object-position:center 20%;"><div class="shout-box" style="left:558px;top:12px;width:150px;height:328px;font-size:23px;"><svg class="shout-svg" viewBox="0 0 150 328" width="150" height="328" preserveAspectRatio="none" aria-hidden="true"><polygon points="148.0,164.0 136.1,188.2 143.6,219.4 128.7,233.7 130.9,268.1 114.9,270.7 111.5,304.3 96.2,294.9 87.7,323.5 75.0,303.3 62.3,323.5 53.8,294.9 38.5,304.3 35.1,270.7 19.1,268.1 21.3,233.7 6.4,219.4 13.9,188.2 2.0,164.0 13.9,139.8 6.4,108.6 21.3,94.3 19.1,59.9 35.1,57.3 38.5,23.7 53.8,33.1 62.3,4.5 75.0,24.7 87.7,4.5 96.2,33.1 111.5,23.7 114.9,57.3 130.9,59.9 128.7,94.3 143.6,108.6 136.1,139.8" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">このお方こそ、我が</span><span class="vcol">弟・軹の聶政です<span class="tcy">！！</span></span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p07_k05.png" alt="Page 7 Panel 5" style="object-position:center 20%;"><div class="balloon speech" style="left:508px;top:12px;width:148px;height:260px;font-size:21px;"><div class="vtext"><span class="vcol">身を惜しんで弟の名</span><span class="vcol">を埋もれさせてなる</span><span class="vcol">ものか！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:342px;width:84px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">姉弟の壮烈な義は、天</span><span class="vcol">下の人々を涙させた。</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p07_k06.png" alt="Page 7 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:477px;top:12px;width:111px;height:270px;font-size:19px;"><div class="vtext"><span class="vcol">同時期、東の斉でも重臣・</span><span class="vcol">田和が主君を追放し、諸</span><span class="vcol">侯の座を奪い取った。</span></div></div></div><div class="folio left">7</div><div class="folio-title">資治通鑑 第一巻 周紀一 — 刺客・聶政と姉の悲劇／田氏代斉</div></div></body></html>

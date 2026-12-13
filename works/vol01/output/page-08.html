@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 08 - 資治通鑑 第一巻 周紀一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p08_k01.png" alt="Page 8 Panel 1" style="object-position:center 20%;"><div class="balloon speech" style="left:550px;top:12px;width:118px;height:260px;font-size:21px;"><div class="vtext"><span class="vcol">見よ、この山河の険</span><span class="vcol">しさこそ魏の宝よ！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="balloon speech" style="left:12px;top:12px;width:148px;height:260px;font-size:21px;"><div class="vtext"><span class="vcol">国の宝は「徳」にあ</span><span class="vcol">り、「険」にはあり</span><span class="vcol">ません。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p08_k02.png" alt="Page 8 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:465px;top:12px;width:111px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">だが宰相・公叔の罠で</span><span class="vcol">疎まれた呉起は、楚へ</span><span class="vcol">亡命した。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p08_k03.png" alt="Page 8 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:260px;top:12px;width:148px;height:260px;font-size:21px;"><div class="vtext"><span class="vcol">不要な官職と貴族の</span><span class="vcol">特権を削り、精強な</span><span class="vcol">兵を養う！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p08_k04.png" alt="Page 8 Panel 4" style="object-position:center 20%;"><div class="shout-box" style="left:253px;top:12px;width:150px;height:304px;font-size:23px;"><svg class="shout-svg" viewBox="0 0 150 304" width="150" height="304" preserveAspectRatio="none" aria-hidden="true"><polygon points="148.0,152.0 136.1,174.4 143.6,203.3 128.7,216.5 130.9,248.4 114.9,250.8 111.5,281.9 96.2,273.2 87.7,299.7 75.0,281.0 62.3,299.7 53.8,273.2 38.5,281.9 35.1,250.8 19.1,248.4 21.3,216.5 6.4,203.3 13.9,174.4 2.0,152.0 13.9,129.6 6.4,100.7 21.3,87.5 19.1,55.6 35.1,53.2 38.5,22.1 53.8,30.8 62.3,4.3 75.0,23.0 87.7,4.3 96.2,30.8 111.5,22.1 114.9,53.2 130.9,55.6 128.7,87.5 143.6,100.7 136.1,129.6" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">悼王は亡くなった！</span><span class="vcol">呉起を殺せ<span class="tcy">！！</span></span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p08_k05.png" alt="Page 8 Panel 5" style="object-position:center 25%;"><div class="balloon thought" style="left:285px;top:12px;width:118px;height:260px;font-size:21px;"><div class="vtext"><span class="vcol">（貴族どもめ……道</span><span class="vcol">連れにしてやる！）</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p08_k06.png" alt="Page 8 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:1136px;top:12px;width:138px;height:250px;font-size:19px;"><div class="vtext"><span class="vcol">王の遺体に矢を当てた罪</span><span class="vcol">で、反乱貴族七十余家は</span><span class="vcol">一族ことごとく滅ぼされ</span><span class="vcol">た。</span></div></div><div class="narration-box" style="left:12px;top:12px;width:111px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">呉起――死してなお己</span><span class="vcol">を殺した敵を滅ぼした</span><span class="vcol">男であった。</span></div></div></div><div class="folio right">8</div><div class="folio-title">資治通鑑 第一巻 周紀一 — 「徳に在りて険に在らず」と呉起の壮絶な最期</div></div></body></html>

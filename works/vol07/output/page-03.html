@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 03 - 資治通鑑 第七巻 秦紀二</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p03_k01.png" alt="Page 3 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:563px;top:12px;width:145px;height:183px;font-size:16px;"><div class="vtext"><span class="vcol">王翦は砦を閉じ兵に</span><span class="vcol">美食と湯浴みを与え</span><span class="vcol">て同食し、士卒が石</span><span class="vcol">投げや跳躍で遊ぶ姿</span><span class="vcol">を見て確信した。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p03_k02.png" alt="Page 3 Panel 2" style="object-position:center 20%;"><div class="shout-box" style="left:380px;top:12px;width:156px;height:250px;font-size:17px;"><svg class="shout-svg" viewBox="0 0 156 250" width="156" height="250" preserveAspectRatio="none" aria-hidden="true"><polygon points="154.0,125.0 141.6,143.4 149.4,167.1 133.9,177.9 136.2,204.1 119.5,206.0 116.0,231.5 100.1,224.4 91.2,246.1 78.0,230.8 64.8,246.1 55.9,224.4 40.0,231.5 36.5,206.0 19.8,204.1 22.1,177.9 6.6,167.1 14.4,143.4 2.0,125.0 14.4,106.6 6.6,82.9 22.1,72.1 19.8,45.9 36.5,44.0 40.0,18.5 55.9,25.6 64.8,3.9 78.0,19.2 91.2,3.9 100.1,25.6 116.0,18.5 119.5,44.0 136.2,45.9 133.9,72.1 149.4,82.9 141.6,106.6" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">楚軍が動いたぞ！全</span><span class="vcol">軍、急襲して項燕を</span><span class="vcol">討ち取れ<span class="tcy">！！</span></span></div></div><div class="sfx-box" style="left:12px;top:436px;font-size:22px;transform:rotate(-10deg);"><span class="vcol">ドドドッ<span class="tcy">！！</span></span></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p03_k03.png" alt="Page 3 Panel 3" style="object-position:center 25%;"><div class="narration-box" style="left:401px;top:12px;width:135px;height:206px;font-size:15px;"><div class="vtext"><span class="vcol">前二二三年、楚滅亡。</span><span class="vcol">翌年、燕・代も滅び</span><span class="vcol">百越も降る（司馬光</span><span class="vcol">：荊軻の挙は宗廟を</span><span class="vcol">絶やす愚謀であった）。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p03_k04.png" alt="Page 3 Panel 4" style="object-position:center 25%;"><div class="narration-box" style="left:552px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">賢母・君王后が世を</span><span class="vcol">去ると、秦の賄賂を</span><span class="vcol">受けた宰相・後勝が</span><span class="vcol">斉王建に「秦と結び</span><span class="vcol">戦うな」と吹き込ん</span><span class="vcol">だ。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p03_k05.png" alt="Page 3 Panel 5" style="object-position:center 20%;"><div class="balloon speech" style="left:514px;top:12px;width:142px;height:206px;font-size:15px;"><div class="vtext"><span class="vcol">社稷のため王を立て</span><span class="vcol">たというのに、なぜ</span><span class="vcol">社稷を捨てて秦へ下</span><span class="vcol">られるのですか！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p03_k06.png" alt="Page 3 Panel 6" style="object-position:center 25%;"><div class="narration-box" style="left:432px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">前二二一年、戦わず</span><span class="vcol">降伏した斉王建は共</span><span class="vcol">の松林で餓死——こ</span><span class="vcol">こに六国は滅び、史</span><span class="vcol">上初の中国統一が成</span><span class="vcol">った！</span></div></div></div><div class="folio left">3</div><div class="folio-title">資治通鑑 第七巻 秦紀二 — 楚・燕・代・斉の連続滅亡と、統一達成（前224〜前221年）</div></div></body></html>

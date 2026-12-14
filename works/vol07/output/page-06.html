@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 06 - 資治通鑑 第七巻 秦紀二</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p06_k01.png" alt="Page 6 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:552px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">前二一五年、予言書</span><span class="vcol">『録図書』の「秦を</span><span class="vcol">滅ぼす者は胡」に怒</span><span class="vcol">り、蒙恬が三十万を</span><span class="vcol">率い匈奴を北へ追っ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p06_k02.png" alt="Page 6 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:380px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">翌前二一四年、臨洮</span><span class="vcol">より遼東に至る一万</span><span class="vcol">余里「万里の長城」</span><span class="vcol">を築き、同時に五十</span><span class="vcol">万人を五嶺へ派兵し</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p06_k03.png" alt="Page 6 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:386px;top:12px;width:150px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">古を讃え現代を誹る</span><span class="vcol">諸書——医薬・卜筮・</span><span class="vcol">農書以外はすべて焼</span><span class="vcol">き捨てよ！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p06_k04.png" alt="Page 6 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:206px;font-size:15px;"><div class="vtext"><span class="vcol">始皇はこれを裁可！</span><span class="vcol">三十日以内に差し出</span><span class="vcol">さぬ者は入墨と長城</span><span class="vcol">の労役、語り合う者</span><span class="vcol">は斬首とした（焚書）。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p06_k05.png" alt="Page 6 Panel 5" style="object-position:center 20%;"><div class="balloon speech" style="left:529px;top:12px;width:127px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">私は書物を隠し、彼</span><span class="vcol">らが再びこれを求め</span><span class="vcol">る時を待つとしよう。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p06_k06.png" alt="Page 6 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:432px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">前二一二年、千八百</span><span class="vcol">里の「直道」に加え、</span><span class="vcol">七十余万の刑徒を動</span><span class="vcol">員した阿房宮と驪山</span><span class="vcol">陵の大工事が始まっ</span><span class="vcol">た。</span></div></div></div><div class="folio right">6</div><div class="folio-title">資治通鑑 第七巻 秦紀二 — 万里の長城と阿房宮・李斯の「焚書」（前215〜前213年）</div></div></body></html>

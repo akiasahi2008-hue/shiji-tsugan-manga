@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 11 - 資治通鑑 第三巻 周紀三</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p11_k01.png" alt="Page 11 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:542px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">趙では新王の弟・平原</span><span class="vcol">君が士を好み、数千人</span><span class="vcol">もの食客が屋敷に集っ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p11_k02.png" alt="Page 11 Panel 2" style="object-position:center 20%;"><div class="balloon speech" style="left:446px;top:12px;width:130px;height:224px;font-size:17px;"><div class="vtext"><span class="vcol">聞く働きと両耳で、</span><span class="vcol">臧の耳は『三つ』―</span><span class="vcol">―いかがですか！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p11_k03.png" alt="Page 11 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:258px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">孔穿は道理が言葉に</span><span class="vcol">勝ち、君は言葉が道</span><span class="vcol">理に勝つ。必ずやり</span><span class="vcol">込められるぞ！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p11_k04.png" alt="Page 11 Panel 4" style="object-position:center 20%;"><div class="balloon speech" style="left:253px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">譬えをすり替え人を</span><span class="vcol">惑わす議論は大道を</span><span class="vcol">害する――衍はいた</span><span class="vcol">しません！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p11_k05.png" alt="Page 11 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:301px;top:12px;width:102px;height:192px;font-size:17px;"><div class="vtext"><span class="vcol">座中みな称賛し、公</span><span class="vcol">孫龍はついに退けら</span><span class="vcol">れた。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p11_k06.png" alt="Page 11 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1148px;top:12px;width:126px;height:246px;font-size:17px;"><div class="vtext"><span class="vcol">巴蜀を得て強大化した秦、</span><span class="vcol">胡服騎射で蘇った趙――時</span><span class="vcol">代はいよいよ大統一戦争へ</span><span class="vcol">突き進む。</span></div></div><div class="narration-box" style="left:12px;top:387px;width:55px;height:201px;font-size:18px;"><div class="vtext"><span class="vcol">――第三巻・了――</span></div></div></div><div class="folio left">11</div><div class="folio-title">資治通鑑 第三巻 周紀三 — 平原君と公孫龍「白馬非馬」・巻3の結び</div></div></body></html>

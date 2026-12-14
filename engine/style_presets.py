@@ -49,8 +49,11 @@ STYLE_NEGATIVE_BASE = (
     "big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, "
     "comical face, dot eyes, bishounen, pretty boy, flat color, "
     "same face, identical faces, clones, twins, lookalikes, repetitive faces, "
-    "smudge, noise, grain, (speech bubble, dialogue box, text, kanji, japanese text)1.4, "
+    "smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, "
     "watermark, panel border, comic page, inset panel, "
+    "(comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, "
+    "(split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, "
+    "earring, beret, military salute, robot, mecha, spider, signature, stamp box, "
     "modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, "
     "angel wings, feathered hat, blurry, bad hands"
 )
@@ -64,7 +67,7 @@ NEG_EXTRA_FEMALE = (
 )
 
 NEG_EXTRA_SOLO = (
-    "2boys, 3boys, 4boys, 6+boys, multiple boys, duo, trio, crowd, "
+    "2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, "
     "extra people, extra person, 2 people, second rider"
 )
 NEG_EXTRA_DUO = "3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people"
@@ -132,6 +135,12 @@ def build_panel_prompt(script: Dict[str, Any], panel: Dict[str, Any]) -> Dict[st
             neg_parts.append(NEG_EXTRA_DUO)
         elif is_solo:
             neg_parts.append(NEG_EXTRA_SOLO)
+    era_neg = str(script.get("era_negative", "")).strip()
+    if era_neg:
+        neg_parts.append(era_neg)
+    panel_neg = str(panel.get("neg_extra", "")).strip()
+    if panel_neg:
+        neg_parts.append(panel_neg)
     negative = ", ".join(neg_parts)
 
     if sdxl_tags:
@@ -149,7 +158,13 @@ def build_panel_prompt(script: Dict[str, Any], panel: Dict[str, Any]) -> Dict[st
 
         pass2_head = f"{count_head}, " if count_head else ""
         if has_humans:
-            face_block = STYLE_COMPEL_FEMALE_TAGS if is_female_only else STYLE_COMPEL_FACE_TAGS
+            if is_female_only:
+                if "old woman" in sdxl_tags or "elderly" in sdxl_tags:
+                    face_block = "deeply wrinkled aged face, weathered lines, sunken stern eyes, gray white hair"
+                else:
+                    face_block = STYLE_COMPEL_FEMALE_TAGS
+            else:
+                face_block = STYLE_COMPEL_FACE_TAGS
             full_prompt = (
                 f"{lead_block}, "
                 f"{face_block}, {detail_tag}, {STYLE_COMPEL_SUFFIX_BASE}"

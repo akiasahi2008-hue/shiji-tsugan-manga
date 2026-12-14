@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 09 - 資治通鑑 第五巻 周紀五</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p09_k01.png" alt="Page 9 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:1148px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">鄴にて兵符を照合して</span><span class="vcol">も疑う晋鄙――その瞬</span><span class="vcol">間、随行した朱亥の四</span><span class="vcol">十斤の鉄槌が唸った！</span></div></div><div class="shout-box" style="left:12px;top:12px;width:156px;height:286px;font-size:17px;"><svg class="shout-svg" viewBox="0 0 156 286" width="156" height="286" preserveAspectRatio="none" aria-hidden="true"><polygon points="154.0,143.0 141.6,164.1 149.4,191.2 133.9,203.6 136.2,233.6 119.5,235.9 116.0,265.1 100.1,256.9 91.2,281.9 78.0,264.3 64.8,281.9 55.9,256.9 40.0,265.1 36.5,235.9 19.8,233.6 22.1,203.6 6.6,191.2 14.4,164.1 2.0,143.0 14.4,121.9 6.6,94.8 22.1,82.4 19.8,52.4 36.5,50.1 40.0,20.9 55.9,29.1 64.8,4.1 78.0,21.7 91.2,4.1 100.1,29.1 116.0,20.9 119.5,50.1 136.2,52.4 133.9,82.4 149.4,94.8 141.6,121.9" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">私が十万を預かる大任！</span><span class="vcol">単車で交代とは何事―</span><span class="vcol">―ぐあっ<span class="tcy">!!</span></span></div></div><div class="sfx-box" style="left:26px;top:332px;font-size:24px;transform:rotate(-6deg);"><span class="vcol">ドゴォッ<span class="tcy">!!</span></span></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p09_k02.png" alt="Page 9 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:482px;top:12px;width:174px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">『独り子は帰り親を養</span><span class="vcol">え』と精鋭八万を選ん</span><span class="vcol">だ信陵君は、楚軍と共</span><span class="vcol">に邯鄲の秦軍を粉砕！</span><span class="vcol">王齕は敗走し、鄭安平</span><span class="vcol">も二万で降伏した。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p09_k03.png" alt="Page 9 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:462px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">一方、無謀な邯鄲攻め</span><span class="vcol">を拒んだ白起は一兵卒</span><span class="vcol">に落とされ咸陽から追</span><span class="vcol">放された。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p09_k04.png" alt="Page 9 Panel 4" style="object-position:center 20%;"><div class="balloon speech" style="left:302px;top:12px;width:106px;height:242px;font-size:17px;"><div class="vtext"><span class="vcol">王が我が計を聴かな</span><span class="vcol">かったばかりに……！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:452px;width:99px;height:200px;font-size:16px;"><div class="vtext"><span class="vcol">杜郵にて王より死の</span><span class="vcol">剣を賜った不敗の名</span><span class="vcol">将・白起は自害した。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p09_k05.png" alt="Page 9 Panel 5" style="object-position:center 20%;"><div class="balloon speech" style="left:273px;top:12px;width:130px;height:242px;font-size:17px;"><div class="vtext"><span class="vcol">魏に背いた罪人ゆえ趙</span><span class="vcol">への功などございませ</span><span class="vcol">ぬ！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:452px;width:99px;height:200px;font-size:16px;"><div class="vtext"><span class="vcol">市井の賢者・毛公と薛</span><span class="vcol">公をも敬う姿に、平原</span><span class="vcol">君も恥じて謝罪した。</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p09_k06.png" alt="Page 9 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:277px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">その日——大梁の侯嬴</span><span class="vcol">は誓い通り北を向き自</span><span class="vcol">害して信義を貫いてい</span><span class="vcol">た。</span></div></div></div><div class="folio left">9</div><div class="folio-title">資治通鑑 第五巻 周紀五 — 「窃符救趙」晋鄙撲殺と、白起・杜郵の自害（前257年）</div></div></body></html>

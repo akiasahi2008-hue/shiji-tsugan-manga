@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 11 - 資治通鑑 第五巻 周紀五</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p11_k01.png" alt="Page 11 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:542px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">前二五六年、秦将・摎</span><span class="vcol">が韓と趙を破り十余万</span><span class="vcol">を斬虜！ついに周の王</span><span class="vcol">都へ迫った。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p11_k02.png" alt="Page 11 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:450px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">西周君（赧王）は最後</span><span class="vcol">の合従で伊闕を出撃す</span><span class="vcol">るも、秦の大軍にたち</span><span class="vcol">まち打ち砕かれた。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p11_k03.png" alt="Page 11 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:282px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">秦に平伏し三十六邑・</span><span class="vcol">三万の民をすべて献上</span><span class="vcol">した赧王は、同年崩御</span><span class="vcol">した……。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p11_k04.png" alt="Page 11 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:277px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">こうして八百年続いた</span><span class="vcol">周の祭祀は途絶え、同</span><span class="vcol">年楚が魯も滅ぼして旧</span><span class="vcol">き秩序は消滅した。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p11_k05.png" alt="Page 11 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:277px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">礼を失い力のみを競っ</span><span class="vcol">た戦国の果て――五巻</span><span class="vcol">にわたる『周紀』はこ</span><span class="vcol">こに終わりを告げる。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p11_k06.png" alt="Page 11 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1124px;top:12px;width:150px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">八百年の王統消えし大地</span><span class="vcol">にそびえ立つ強秦――歴</span><span class="vcol">史はついに、始皇帝を産</span><span class="vcol">み出す『秦紀』へと突入</span><span class="vcol">する！</span></div></div><div class="narration-box" style="left:12px;top:320px;width:53px;height:268px;font-size:16px;"><div class="vtext"><span class="vcol">――第五巻・完（周紀了）――</span></div></div></div><div class="folio left">11</div><div class="folio-title">資治通鑑 第五巻 周紀五 — 800年の周王室滅亡と、大河「周紀」の終焉（前256年）</div></div></body></html>

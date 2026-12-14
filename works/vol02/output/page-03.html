@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 03 - 資治通鑑 第二巻 周紀二</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p03_k01.png" alt="Page 3 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:597px;top:12px;width:111px;height:250px;font-size:19px;"><div class="vtext"><span class="vcol">新法に不満を訴える者</span><span class="vcol">千人――その最中、な</span><span class="vcol">んと太子が法を犯した。</span></div></div><div class="shout-box" style="left:12px;top:329px;width:159px;height:259px;font-size:18px;"><svg class="shout-svg" viewBox="0 0 159 259" width="159" height="259" preserveAspectRatio="none" aria-hidden="true"><polygon points="157.0,129.5 144.4,148.5 152.3,173.1 136.5,184.3 138.9,211.5 121.8,213.5 118.2,239.9 102.0,232.5 93.0,255.1 79.5,239.1 66.0,255.1 57.0,232.5 40.8,239.9 37.2,213.5 20.1,211.5 22.5,184.3 6.7,173.1 14.6,148.5 2.0,129.5 14.6,110.5 6.7,85.9 22.5,74.7 20.1,47.5 37.2,45.5 40.7,19.1 57.0,26.5 66.0,3.9 79.5,19.9 93.0,3.9 102.0,26.5 118.2,19.1 121.8,45.5 138.9,47.5 136.5,74.7 152.3,85.9 144.4,110.5" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">法が行われぬは、上</span><span class="vcol">の者が犯すからであ</span><span class="vcol">る！</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p03_k02.png" alt="Page 3 Panel 2" style="object-position:center 25%;"><div class="narration-box" style="left:398px;top:12px;width:138px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">太子に代え、傅の公子</span><span class="vcol">虔を罰し、師・公孫賈</span><span class="vcol">に顔面入墨の刑を下し</span><span class="vcol">た。</span></div></div><div class="narration-box" style="left:12px;top:378px;width:111px;height:210px;font-size:19px;"><div class="vtext"><span class="vcol">翌日、秦の人々はこ</span><span class="vcol">とごとく新法に従っ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p03_k03.png" alt="Page 3 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:398px;top:12px;width:138px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">十年後――秦では道に</span><span class="vcol">落ち物を拾う者も盗賊</span><span class="vcol">もなく、郷邑は大いに</span><span class="vcol">治まった。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p03_k04.png" alt="Page 3 Panel 4" style="object-position:center 20%;"><div class="balloon speech" style="left:530px;top:12px;width:178px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">前には不便と言い、今</span><span class="vcol">は便利と言う。皆、法</span><span class="vcol">を乱す民だ――辺境へ</span><span class="vcol">移せ。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p03_k05.png" alt="Page 3 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:599px;top:12px;width:57px;height:230px;font-size:19px;"><div class="vtext"><span class="vcol">後に司馬光は論じた。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:148px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">そもそも「信」とは、</span><span class="vcol">人君の大いなる宝で</span><span class="vcol">ある！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p03_k06.png" alt="Page 3 Panel 6" style="object-position:center 20%;"><div class="balloon speech" style="left:440px;top:12px;width:148px;height:282px;font-size:21px;"><div class="vtext"><span class="vcol">国は民により保たれ、</span><span class="vcol">民は「信」により保た</span><span class="vcol">れるのだ。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="folio left">3</div><div class="folio-title">資治通鑑 第二巻 周紀二 — 太子傅の処罰・秦の大治と司馬光の「信」論評</div></div></body></html>

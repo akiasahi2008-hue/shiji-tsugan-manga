@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>資治通鑑 第五巻 周紀五 — R2L 漫画リーダー</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #1d1c1a;
+    color: #efeae0;
+    font-family: "BIZ UDGothic", "Yu Gothic", Meiryo, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  header {
+    background: #282520;
+    border-bottom: 1px solid #443e34;
+    padding: 10px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .title-wrap h1 { margin: 0; font-size: 17px; color: #f5e6c4; }
+  .title-wrap p { margin: 2px 0 0; font-size: 12px; color: #b8ae9c; }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  button, select, a.btn {
+    background: #3a352d;
+    color: #f5efe3;
+    border: 1px solid #6b5d47;
+    border-radius: 5px;
+    padding: 7px 13px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  button:hover:not(:disabled), a.btn:hover { background: #52493b; }
+  button:disabled { opacity: 0.4; cursor: default; }
+  button.active { background: #9d7b36; border-color: #c9a24e; color: #fff; font-weight: bold; }
+  .status-pill {
+    font-size: 12px;
+    background: #2f2c26;
+    border: 1px solid #554c3c;
+    padding: 5px 10px;
+    border-radius: 999px;
+    color: #d8cdb8;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    max-width: 100%;
+  }
+  /* 日本の漫画と同じ右→左の見開き配置（左要素=次ページ、右要素=前ページ） */
+  .stage img {
+    max-height: calc(100vh - 150px);
+    width: auto;
+    max-width: 100%;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.55);
+    cursor: pointer;
+  }
+  .stage.spread img {
+    max-width: calc(50vw - 24px);
+  }
+  .caption-bar {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #cfc5b4;
+    text-align: center;
+  }
+  footer {
+    text-align: center;
+    padding: 8px 14px 14px;
+    font-size: 12px;
+    color: #9e9585;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="title-wrap">
+    <h1>資治通鑑 第五巻 周紀五 <small style="font-weight:normal;color:#cfc5b4;">遠交近攻・長平40万の悲劇・毛遂と信陵君・周王室滅亡（前272〜前256年）</small></h1>
+    <p>右綴じ・右から左へ読む（←キーで次のページ / →キーで前のページ）</p>
+  </div>
+  <div class="controls">
+    <button id="nextBtn">← 次のページ</button>
+    <span class="status-pill" id="posLabel">1 / 11</span>
+    <button id="prevBtn">前のページ →</button>
+    <select id="pageSelect" aria-label="ページ選択"></select>
+    <button id="modeSingle" class="active">単ページ</button>
+    <button id="modeSpread">見開き（R2L）</button>
+    <a class="btn" href="print.html" target="_blank">全ページ印刷</a>
+    <a class="btn" href="manga.pdf" target="_blank">A4 PDF</a>
+  </div>
+</header>
+<main>
+  <div id="stage" class="stage"></div>
+  <div id="captionBar" class="caption-bar"></div>
+</main>
+<footer>画像左側クリックまたは「←」キーで次へ進みます ／ コマ画像未生成のページはネーム枠で表示されます</footer>
+<script>
+const PAGES = [{"page": 1, "subtitle": "趙奢の公正な徴税と「閼与の戦い」（前272〜前270年）", "png": "page-01.png", "html": "page-01.html", "panelCount": 6, "artCount": 6}, {"page": 2, "subtitle": "閼与の勝利と、地獄から生還した魏人・范雎（前270年）", "png": "page-02.png", "html": "page-02.html", "panelCount": 6, "artCount": 6}, {"page": 3, "subtitle": "范雎「遠交近攻」の献策と四貴追放・綈袍の恋（前266年）", "png": "page-03.png", "html": "page-03.html", "panelCount": 6, "artCount": 6}, {"page": 4, "subtitle": "触龍の太后説得と黄歇の太子脱出（前265〜前263年）", "png": "page-04.png", "html": "page-04.html", "panelCount": 6, "artCount": 6}, {"page": 5, "subtitle": "上党の罠と長平開戦・趙括起用（前262〜前260年）", "png": "page-05.png", "html": "page-05.html", "panelCount": 6, "artCount": 6}, {"page": 6, "subtitle": "長平「40万人坑殺」と戦慄の六国（前260〜前258年）", "png": "page-06.png", "html": "page-06.html", "panelCount": 6, "artCount": 6}, {"page": 7, "subtitle": "邯鄲の危機と、名もなき食客「毛遂自薦」（前258年）", "png": "page-07.png", "html": "page-07.html", "panelCount": 6, "artCount": 6}, {"page": 8, "subtitle": "魯仲連の義と信陵君・侯嬴の策（前258年）", "png": "page-08.png", "html": "page-08.html", "panelCount": 6, "artCount": 6}, {"page": 9, "subtitle": "「窃符救趙」晋鄙撲殺と、白起・杜郵の自害（前257年）", "png": "page-09.png", "html": "page-09.html", "panelCount": 6, "artCount": 6}, {"page": 10, "subtitle": "大商人・呂不韋の賭け「奇貨居くべし」（前257年）", "png": "page-10.png", "html": "page-10.html", "panelCount": 6, "artCount": 6}, {"page": 11, "subtitle": "800年の周王室滅亡と、大河「周紀」の終焉（前256年）", "png": "page-11.png", "html": "page-11.html", "panelCount": 6, "artCount": 6}];
+let idx = 0;
+let spread = false;
+
+const stage = document.getElementById('stage');
+const posLabel = document.getElementById('posLabel');
+const captionBar = document.getElementById('captionBar');
+const pageSelect = document.getElementById('pageSelect');
+const nextBtn = document.getElementById('nextBtn');
+const prevBtn = document.getElementById('prevBtn');
+const modeSingle = document.getElementById('modeSingle');
+const modeSpread = document.getElementById('modeSpread');
+
+PAGES.forEach((p, i) => {
+  const opt = document.createElement('option');
+  opt.value = i;
+  opt.textContent = `P${p.page}: ${p.subtitle} (${p.artCount}/${p.panelCount}画)`;
+  pageSelect.appendChild(opt);
+});
+
+function render() {
+  stage.innerHTML = '';
+  stage.className = spread ? 'stage spread' : 'stage';
+  if (!spread) {
+    const p = PAGES[idx];
+    const img = document.createElement('img');
+    img.src = p.png;
+    img.alt = `Page ${p.page}`;
+    img.title = '左半分をクリックで次のページ / 右半分をクリックで前のページ';
+    img.onclick = (e) => {
+      const r = img.getBoundingClientRect();
+      if (e.clientX - r.left < r.width / 2) move(1);
+      else move(-1);
+    };
+    stage.appendChild(img);
+    posLabel.textContent = `${p.page} / ${PAGES.length}`;
+    captionBar.textContent = `第${p.page}ページ「${p.subtitle}」（${p.panelCount}コマ / 画像生成済: ${p.artCount}/${p.panelCount}）`;
+    pageSelect.value = String(idx);
+    prevBtn.disabled = idx === 0;
+    nextBtn.disabled = idx >= PAGES.length - 1;
+  } else {
+    // R2L見開き: 右側に若いページ(rightIdx)、左側に次のページ(leftIdx)
+    const rightIdx = idx % 2 === 0 ? idx : idx - 1;
+    const leftIdx = rightIdx + 1;
+    if (leftIdx < PAGES.length) {
+      const pL = PAGES[leftIdx];
+      const imgL = document.createElement('img');
+      imgL.src = pL.png;
+      imgL.alt = `Page ${pL.page}`;
+      imgL.onclick = () => move(2);
+      stage.appendChild(imgL);
+    }
+    const pR = PAGES[rightIdx];
+    const imgR = document.createElement('img');
+    imgR.src = pR.png;
+    imgR.alt = `Page ${pR.page}`;
+    imgR.onclick = () => move(-2);
+    stage.appendChild(imgR);
+
+    const shown = leftIdx < PAGES.length ? `P${pR.page}〜P${PAGES[leftIdx].page}` : `P${pR.page}`;
+    posLabel.textContent = `${shown} / ${PAGES.length}`;
+    captionBar.textContent = leftIdx < PAGES.length
+      ? `見開き（右→左）：P${pR.page}「${pR.subtitle}」 ／ P${PAGES[leftIdx].page}「${PAGES[leftIdx].subtitle}」`
+      : `P${pR.page}「${pR.subtitle}」`;
+    pageSelect.value = String(rightIdx);
+    prevBtn.disabled = rightIdx === 0;
+    nextBtn.disabled = leftIdx >= PAGES.length - 1;
+  }
+}
+
+function move(delta) {
+  if (spread) {
+    const base = idx % 2 === 0 ? idx : idx - 1;
+    idx = Math.max(0, Math.min(PAGES.length - 1, base + (delta > 0 ? 2 : -2)));
+  } else {
+    idx = Math.max(0, Math.min(PAGES.length - 1, idx + delta));
+  }
+  render();
+  window.scrollTo(0, 0);
+}
+
+nextBtn.onclick = () => move(1);
+prevBtn.onclick = () => move(-1);
+pageSelect.onchange = () => { idx = Number(pageSelect.value); render(); };
+modeSingle.onclick = () => { spread = false; modeSingle.classList.add('active'); modeSpread.classList.remove('active'); render(); };
+modeSpread.onclick = () => { spread = true; modeSpread.classList.add('active'); modeSingle.classList.remove('active'); render(); };
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') { e.preventDefault(); move(1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); move(-1); }
+});
+
+render();
+</script>
+</body>
+</html>

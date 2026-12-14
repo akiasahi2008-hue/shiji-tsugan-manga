@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 02 - 資治通鑑 第六巻 秦紀一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p02_k01.png" alt="Page 2 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:534px;top:12px;width:174px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">前二五一年、昭襄王が</span><span class="vcol">薨去し孝文王が即位。</span><span class="vcol">子楚が太子となり、趙</span><span class="vcol">にいた妻子（趙姫と少</span><span class="vcol">年・政）も秦へ帰還し</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p02_k02.png" alt="Page 2 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:386px;top:12px;width:150px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">同年、『趙の男は長平</span><span class="vcol">で絶えた』と侮り侵攻</span><span class="vcol">した燕将・栗腹を、老</span><span class="vcol">将・廉頗が迎撃して討</span><span class="vcol">ち取り燕都を包囲した！</span></div></div><div class="shout-box" style="left:12px;top:338px;width:132px;height:250px;font-size:17px;"><svg class="shout-svg" viewBox="0 0 132 250" width="132" height="250" preserveAspectRatio="none" aria-hidden="true"><polygon points="130.0,125.0 119.6,143.4 126.1,167.1 113.1,177.9 115.0,204.1 101.0,206.0 98.0,231.5 84.6,224.4 77.1,246.1 66.0,230.8 54.9,246.1 47.4,224.4 34.0,231.5 31.0,206.0 17.0,204.1 18.9,177.9 5.9,167.1 12.4,143.4 2.0,125.0 12.4,106.6 5.9,82.9 18.9,72.1 17.0,45.9 31.0,44.0 34.0,18.5 47.4,25.6 54.9,3.9 66.0,19.2 77.1,3.9 84.6,25.6 98.0,18.5 101.0,44.0 115.0,45.9 113.1,72.1 126.1,82.9 119.6,106.6" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">趙に人なしと侮った</span><span class="vcol">報いを受けよ<span class="tcy">!!</span></span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p02_k03.png" alt="Page 2 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:386px;top:12px;width:150px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">前二五〇年、孝文王は</span><span class="vcol">即位わずか三日で急死！</span><span class="vcol">呂不韋が擁立した子楚</span><span class="vcol">がついに秦王（荘襄王）</span><span class="vcol">となった。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p02_k04.png" alt="Page 2 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:582px;top:12px;width:126px;height:192px;font-size:17px;"><div class="vtext"><span class="vcol">一方、斉の田単が攻</span><span class="vcol">める聊城の燕将へ、</span><span class="vcol">魯仲連が矢文を射込</span><span class="vcol">み説いた。</span></div></div><div class="balloon speech" style="left:12px;top:366px;width:154px;height:242px;font-size:17px;"><div class="vtext"><span class="vcol">燕へ帰れば疑われ、留</span><span class="vcol">まれば滅ぶ――城を捨</span><span class="vcol">て去れば一身を全うで</span><span class="vcol">きますぞ！</span></div><svg class="tail tail-b" viewBox="0 0 24 26"><path d="M6,0 Q10,14 14,24 Q16,14 19,0 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><rect x="5" y="-2" width="15" height="4" fill="#fff"/></svg></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p02_k05.png" alt="Page 2 Panel 5" style="object-position:center 20%;"><div class="balloon speech" style="left:526px;top:12px;width:130px;height:224px;font-size:17px;"><div class="vtext"><span class="vcol">他人の刃にかかるよ</span><span class="vcol">りは……自ら刃に伏</span><span class="vcol">そう！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p02_k06.png" alt="Page 2 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:462px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">魯仲連は田単の爵位も</span><span class="vcol">拒み『富貴に屈するよ</span><span class="vcol">り貧賤に自由を選ぶ』</span><span class="vcol">と海辺へ去った。</span></div></div></div><div class="folio right">2</div><div class="folio-title">資治通鑑 第六巻 秦紀一 — 昭襄王崩御と栗腹の敗戦・聊城の箭書（前251〜250年）</div></div></body></html>

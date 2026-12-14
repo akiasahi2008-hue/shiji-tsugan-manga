@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 10 - 資治通鑑 第五巻 周紀五</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p10_k01.png" alt="Page 10 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:558px;top:12px;width:150px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">その頃、趙で冷遇され</span><span class="vcol">貧しく暮らす秦の王孫・</span><span class="vcol">異人（後の荘襄王）を</span><span class="vcol">見出した陽翟の大商人・</span><span class="vcol">呂不韋がいた。</span></div></div><div class="balloon thought" style="left:12px;top:364px;width:130px;height:224px;font-size:17px;"><div class="vtext"><span class="vcol">（これは『奇貨居く</span><span class="vcol">べし』……大化けす</span><span class="vcol">る宝物だぞ！）</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p10_k02.png" alt="Page 10 Panel 2" style="object-position:center 20%;"><div class="balloon speech" style="left:358px;top:12px;width:178px;height:242px;font-size:17px;"><div class="vtext"><span class="vcol">我が門戸はあなたの門</span><span class="vcol">戸が大きくなってこそ</span><span class="vcol">開く！千金を投じ秦の</span><span class="vcol">世継ぎにしてみせまし</span><span class="vcol">ょう！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p10_k03.png" alt="Page 10 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:414px;top:12px;width:122px;height:217px;font-size:16px;"><div class="vtext"><span class="vcol">呂不韋は五百金の珍宝</span><span class="vcol">を携え西の秦へ！子の</span><span class="vcol">ない太子妃・華陽夫人</span><span class="vcol">に姉を通じて説かせた。</span></div></div><div class="balloon speech" style="left:12px;top:366px;width:154px;height:242px;font-size:17px;"><div class="vtext"><span class="vcol">美色衰えれば寵愛も衰</span><span class="vcol">える——今こそ異人様</span><span class="vcol">を嫡子に立てられるの</span><span class="vcol">です！</span></div><svg class="tail tail-b" viewBox="0 0 24 26"><path d="M6,0 Q10,14 14,24 Q16,14 19,0 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><rect x="5" y="-2" width="15" height="4" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p10_k04.png" alt="Page 10 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:606px;top:12px;width:102px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">夫人の涙に太子も頷き、</span><span class="vcol">玉符を割り刻んで異人</span><span class="vcol">を世継ぎと約束した。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p10_k05.png" alt="Page 10 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:506px;top:12px;width:150px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">さらに呂不韋は、すで</span><span class="vcol">に身籠もっていた絶世</span><span class="vcol">の愛妾を望む異人にわ</span><span class="vcol">ざと怒るふりをして譲</span><span class="vcol">り渡した――。</span></div></div><div class="balloon thought" style="left:12px;top:306px;width:127px;height:266px;font-size:16px;"><div class="vtext"><span class="vcol">（生まれた男児『政』……</span><span class="vcol">この賭け、勝ちは決ま</span><span class="vcol">った……！）</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p10_k06.png" alt="Page 10 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:438px;top:12px;width:150px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">邯鄲の包囲下、黄金六</span><span class="vcol">百斤で脱出し秦へ帰還</span><span class="vcol">した異人は楚服で華陽</span><span class="vcol">夫人に拝謁し、名を『</span><span class="vcol">子楚』と改めた。</span></div></div></div><div class="folio right">10</div><div class="folio-title">資治通鑑 第五巻 周紀五 — 大商人・呂不韋の賭け「奇貨居くべし」（前257年）</div></div></body></html>

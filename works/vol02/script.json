@@ -1,0 +1,1583 @@
+{
+  "work_id": "vol02",
+  "title": "資治通鑑 第二巻 周紀二",
+  "subtitle": "商鞅の変法・孫臏と龐涓・合従連衡の開幕（前368〜前321年）",
+  "author": "司馬光（編）",
+  "source_file": "和訳/巻2.txt",
+  "cast": {
+    "sima_guang": {
+      "name": "司馬光",
+      "role": "北宋の編纂者・語り部",
+      "appearance_en": "dignified elderly Song dynasty scholar statesman, long neat gray beard, black official cap, wide-sleeved Confucian robe, sharp wise eyes"
+    },
+    "qin_xiaogong": {
+      "name": "秦の孝公",
+      "role": "秦の第25代君主・変法を断行した名君",
+      "appearance_en": "resolute young adult Warring States ruler, neat short beard, bronze crown, dark military court robe, burning ambitious eyes"
+    },
+    "gongshu_cuo": {
+      "name": "公叔痤",
+      "role": "魏の宰相",
+      "appearance_en": "frail dying elderly Chinese prime minister, gray beard, lying on silk bedding, pleading earnest eyes"
+    },
+    "wei_huiwang": {
+      "name": "魏の恵王",
+      "role": "魏の第3代君主",
+      "appearance_en": "proud middle-aged Warring States king, full dark beard, tall royal jade crown, ornate court robe"
+    },
+    "shang_yang": {
+      "name": "商鞅（衛鞅）",
+      "role": "秦の変法を行った法家政治家",
+      "appearance_en": "sharp-eyed cold Warring States legalist statesman, slender angular jaw, high black scholar cap, neat chin beard, dark severe robe"
+    },
+    "gan_long": {
+      "name": "甘龍",
+      "role": "秦の保守派重臣",
+      "appearance_en": "stubborn elderly Qin courtier, long white beard, ceremonial cap, traditional heavy robe, frowning gaze"
+    },
+    "qi_weiwang": {
+      "name": "斉の威王",
+      "role": "斉の初代王・名君",
+      "appearance_en": "dignified imposing middle-aged king, thick trimmed beard, regal royal crown, broad shoulders, calm penetrating gaze"
+    },
+    "sun_bin": {
+      "name": "孫臏",
+      "role": "斉の天才軍師（両足を斬られた兵法家）",
+      "appearance_en": "lean pale sharp-eyed Chinese strategist seated inside covered wooden war carriage, cloth-wrapped legs, calm brilliant gaze, feather fan or bamboo strips"
+    },
+    "tian_ji": {
+      "name": "田忌",
+      "role": "斉の将軍",
+      "appearance_en": "brave middle-aged armored Chinese general, bearded, iron lamellar shoulder armor, battle cloak"
+    },
+    "pang_juan": {
+      "name": "龐涓",
+      "role": "魏の将軍（孫臏の同門・宿敵）",
+      "appearance_en": "fierce arrogant Warring States general, heavy brow, dark beard, bronze helmet or topknot, lamellar armor"
+    },
+    "jiang_yi": {
+      "name": "江乙",
+      "role": "楚の弁論家",
+      "appearance_en": "clever slender Chu courtier, thin mustache, scholar cap, calm knowing expression"
+    },
+    "chu_xuanwang": {
+      "name": "楚の宣王",
+      "role": "楚の君主",
+      "appearance_en": "grand bearded southern Chinese king, tall Chu crown, ornate robe, thoughtful expression"
+    },
+    "han_zhaohou": {
+      "name": "韓の昭侯",
+      "role": "韓の君主",
+      "appearance_en": "sharp watchful middle-aged lord, neat beard, royal cap, plain dark court robe, severe calculating eyes"
+    },
+    "shen_buhai": {
+      "name": "申不害",
+      "role": "韓の宰相（法家「術」の祖）",
+      "appearance_en": "humble keen-minded legalist minister, clean dark robe, tall scholar cap, respectful posture"
+    },
+    "gongzi_ang": {
+      "name": "公子卬",
+      "role": "魏の将軍（商鞅の旧友）",
+      "appearance_en": "trusting middle-aged armored Wei nobleman, neat beard, formal banquet armor"
+    },
+    "zhao_liang": {
+      "name": "趙良",
+      "role": "商鞅を諫めた隠士",
+      "appearance_en": "upright austere elderly Confucian hermit, white beard, plain hemp robe, fearless stern gaze"
+    },
+    "su_qin": {
+      "name": "蘇秦",
+      "role": "合従策を説いた縦横家",
+      "appearance_en": "charismatic eloquent Warring States diplomat, sharp handsome adult features, neat short mustache, flowing silk scholar robe, piercing eyes"
+    },
+    "zhang_yi": {
+      "name": "張儀",
+      "role": "蘇秦の同門・のち秦の宰相",
+      "appearance_en": "proud lean rival strategist, fierce sharp eyebrows, intense eyes, dark travel cloak"
+    },
+    "mengchangjun": {
+      "name": "孟嘗君（田文）",
+      "role": "斉の宰相・戦国四君",
+      "appearance_en": "generous open-minded nobleman, handsome adult face, neat beard, magnificent court robe"
+    },
+    "gongsun_shu": {
+      "name": "公孫戌",
+      "role": "孟嘗君の門人",
+      "appearance_en": "shrewd eager retainer, scholar cap, plain robe, brisk stride"
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "layout": "6_wide_top",
+      "subtitle": "周室の東西分裂・秦の孝公と公叔痤の遺言",
+      "panels": [
+        {
+          "shot_ja": "俯瞰・分裂する周の都",
+          "shot_en": "wide establishing panoramic view of ancient Chinese capital split across river",
+          "scene_ja": "前367年、内紛により趙・韓が周を「西周」「東周」に二分し、天子の権威は地に落ちる",
+          "prompt_en": "ancient Chinese royal palace divided by dark river valley under heavy clouds, rival banners facing each other, solemn desolate atmosphere",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "紀元前三六七年――周室はついに「西周」と「東周」に分裂した。",
+              "pos": "tr",
+              "max_chars": 11
+            },
+            {
+              "type": "narration",
+              "text": "天子は名ばかりとなり、時代は実力本位の戦国中期へ突入する。",
+              "pos": "tl",
+              "max_chars": 11
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, ancient chinese walled royal capital divided by dark misty river, two separate palace gates under stormy clouds, desolate grandeur, wide low angle shot"
+        },
+        {
+          "shot_ja": "秦の若き孝公・決意",
+          "shot_en": "dramatic medium shot of young king standing in western frontier hall",
+          "scene_ja": "夷狄と見下され河西を魏に奪われた秦で、二十一歳の孝公が発憤して人材募集令を出す",
+          "prompt_en": "young resolute Qin ruler gripping bamboo scroll beside frontier map, burning fierce gaze",
+          "characters": [
+            "qin_xiaogong"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "西方の小国・秦は、中原諸国から「夷狄」と蔑まれていた。",
+              "pos": "tr",
+              "max_chars": 10
+            },
+            {
+              "type": "speech",
+              "text": "奇計を以て秦を強くする者あらば、高官と領地を与えよう！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, young adult chinese ruler, short neat beard, bronze crown, dark martial robe, gripping bamboo proclamation scroll in palace hall, fierce determined eyes, medium shot"
+        },
+        {
+          "shot_ja": "魏の病床・公叔痤と恵王",
+          "shot_en": "medium two-shot beside sickbed in魏 palace",
+          "scene_ja": "魏の宰相・公叔痤が病床で恵王へ「衛鞅を用いよ、用いぬなら必ず殺せ」と遺言する",
+          "prompt_en": "frail dying prime minister grabbing sleeve of proud bearded king standing beside sickbed",
+          "characters": [
+            "gongshu_cuo",
+            "wei_huiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "衛鞅は奇才です。国を挙げてお用いを――さもなくば殺しなさい！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient chinese palace bedroom, left man frail elderly bearded minister lying on low wooden sickbed looking up urgently, right man tall proud bearded king in royal crown looking down coldly"
+        },
+        {
+          "shot_ja": "恵王の嘲笑・退室",
+          "shot_en": "medium close-up of dismissing king turning away",
+          "scene_ja": "恵王は公叔痤の言葉が前後矛盾していると思い込み、取り合わずに立ち去る",
+          "prompt_en": "king waving hand dismissively walking out through palace curtain with disdainful smirk",
+          "characters": [
+            "wei_huiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "用いよと言い、殺せと言う。老いて気が触れたか、哀れなことよ。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, proud middle-aged bearded chinese king in tall royal crown and ornate court robe turning away with disdainful dismissive smirk, palace curtain behind, medium close-up"
+        },
+        {
+          "shot_ja": "公叔痤と衛鞅の別れ",
+          "shot_en": "tense close two-shot by sickbed",
+          "scene_ja": "公叔痤は衛鞅に「早く逃げよ」と告げるが、衛鞅は「王は私を殺せません」と見抜く",
+          "prompt_en": "composed cold young legalist standing calmly beside sickbed of old minister",
+          "characters": [
+            "shang_yang",
+            "gongshu_cuo"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "主君は御言葉で私を用いぬのに、どうして殺せましょうか。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, single unified wooden bedchamber, left man calm sharp-eyed young adult scholar in black topknot and dark robe standing beside sickbed, right man frail gray-bearded dying elder lying under quilt raising weak hand, solemn farewell"
+        },
+        {
+          "shot_ja": "西へ旅立つ商鞅・遠景",
+          "shot_en": "dramatic medium shot riding west toward mountain pass",
+          "scene_ja": "衛鞅（後の商鞅）は求賢令を聞き、ついに西へ向かい秦に入る",
+          "prompt_en": "lone strategist in dark cloak traveling west toward rugged Qin mountain pass under vast dramatic sky",
+          "characters": [
+            "shang_yang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "こうして衛鞅は西へ向かい、秦の孝公のもとへ入った――。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, sharp-featured chinese scholar in black cap and flowing dark travel cloak walking toward towering rugged mountain pass at dusk, back three-quarter view looking ahead, dramatic sky"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "6_classic",
+      "subtitle": "変法論争と「三丈の木」（徙木立信）",
+      "panels": [
+        {
+          "shot_ja": "朝廷・変法大論争",
+          "shot_en": "tense three-shot inside Qin court hall",
+          "scene_ja": "商鞅の変法に保守派・甘龍が異議を唱え、商鞅は「智者は法を作る」と論破する",
+          "prompt_en": "three men debating fiercely in wooden palace throne hall, young king watching from high seat, cold legalist pointing sharply at protesting white-bearded elder",
+          "characters": [
+            "shang_yang",
+            "gan_long",
+            "qin_xiaogong"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "法に拠りて治むれば、吏は習れ民は安んずるのです！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9
+            },
+            {
+              "type": "shout",
+              "text": "智者は法を作り、愚者は法に制せらるのだ！",
+              "pos": "tl",
+              "max_chars": 9,
+              "font_size": 18
+            }
+          ],
+          "sdxl_tags": "3boys, trio, ancient chinese palace court, left man sharp-eyed legalist in black cap gesturing boldly, center man young bearded king on elevated seat listening intently, right man angry white-bearded elderly minister objecting"
+        },
+        {
+          "shot_ja": "変法断行・軍功爵と什伍",
+          "shot_en": "dramatic montage composition of armor, farm fields, and bronze decree",
+          "scene_ja": "孝公は商鞅を左庶長とし、什伍連坐・耕織奨励・軍功爵制（王族でも無功なら庶民落ち）を発布",
+          "prompt_en": "armored Qin soldiers marching beside orderly farm fields and carved legal decree tablet, stark dramatic lines",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "什伍の連坐、耕織の免税、王族さえ戦功なき者を落とす徹底的な実力主義――新法は成った。",
+              "pos": "tr",
+              "max_chars": 11
+            }
+          ],
+          "sdxl_tags": "multiple boys, ancient chinese soldiers in lamellar armor marching in strict formation past neatly plowed farmland fields, dramatic diagonal composition, high contrast ink"
+        },
+        {
+          "shot_ja": "市場の南門・三丈の木",
+          "shot_en": "wide street shot in bustling Qin capital market",
+          "scene_ja": "民の信用を得るため、商鞅は都の南門に三丈の木を立て「北門へ移せば十金」と触れを出す",
+          "prompt_en": "tall heavy wooden timber pillar standing upright at crowded ancient Chinese market gate with suspicious citizens murmuring",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "だが発布の前、商鞅は市場の南門に三丈の木を立てさせた。",
+              "pos": "tr",
+              "max_chars": 10
+            },
+            {
+              "type": "speech",
+              "text": "北門へ移した者には十金……いや「五十金」を与える！",
+              "pos": "tl",
+              "tail": "br",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "multiple boys, ancient chinese wooden city market gate square, tall thick wooden log post standing upright in foreground, suspicious townsfolk in plain robes watching from afar whispering"
+        },
+        {
+          "shot_ja": "五十金・即座の授与",
+          "shot_en": "medium two-shot of soldier official handing gold to stunned laborer",
+          "scene_ja": "一人の男が木を北門へ運び、即座に五十金を与えられて民衆が息を呑む",
+          "prompt_en": "common laborer carrying heavy log receiving gleaming gold ingots directly from stern Qin official",
+          "characters": [
+            "shang_yang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "sfx",
+              "text": "ザワッ…",
+              "pos": "tr",
+              "dx": -14,
+              "dy": 16,
+              "font_size": 28,
+              "angle": -6
+            },
+            {
+              "type": "narration",
+              "text": "約束通り即座に五十金を与え、「法に偽りなし」を示した。",
+              "pos": "tl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient chinese city gate street, left man stern Qin official in scholar cap handing heavy gold ingots, right man startled muscular peasant worker holding wooden beam"
+        },
+        {
+          "shot_ja": "商鞅・顔アップ",
+          "shot_en": "cold close-up portrait of Shang Yang",
+          "scene_ja": "民の心に「お上は嘘をつかない」という鉄の信頼が刻まれた瞬間",
+          "prompt_en": "sharp intense close-up of cold legalist eyes narrowing with grim satisfaction",
+          "characters": [
+            "shang_yang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "thought",
+              "text": "（これで民は法の重みを知った――いざ、新令を下す！）",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, cold sharp-eyed chinese legalist statesman in black scholar cap, neat chin beard, intense narrow unblinking gaze, dramatic close-up face portrait"
+        },
+        {
+          "shot_ja": "法を仰ぐ民衆",
+          "shot_en": "medium shot of citizens gathering before wooden proclamation board",
+          "scene_ja": "ついに新法が公布され、秦の大改造が始まる",
+          "prompt_en": "ancient Chinese townsfolk reading official wooden law board silently under stark sky",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "いわゆる「徙木立信」――秦を最強国家へ変える歯車が回り始めた。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "multiple boys, crowd of ancient chinese villagers in hemp robes standing solemnly reading large wooden official law plaque at city wall gate, dramatic contrast"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "6_classic",
+      "subtitle": "太子傅の処罰・秦の大治と司馬光の「信」論評",
+      "panels": [
+        {
+          "shot_ja": "法を犯した太子・商鞅の決断",
+          "shot_en": "dramatic medium shot inside severe courtroom",
+          "scene_ja": "施行一年、新法を不満とする声千人、さらに太子が法を犯す",
+          "prompt_en": "cold legalist standing rigidly before bamboo law scrolls condemning royal tutors",
+          "characters": [
+            "shang_yang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "新法に不満を訴える者千人――その最中、なんと太子が法を犯した。",
+              "pos": "tr",
+              "max_chars": 10
+            },
+            {
+              "type": "shout",
+              "text": "法が行われぬは、上の者が犯すからである！",
+              "pos": "bl",
+              "max_chars": 9,
+              "font_size": 18
+            }
+          ],
+          "sdxl_tags": "1boy, single scene, severe chinese legalist minister with sharp eyes and dark scholar cap slamming clenched fist down onto dark wooden desk, cold unyielding fury, clean wooden hall wall behind, medium shot"
+        },
+        {
+          "shot_ja": "公子虔・公孫賈の処罰",
+          "shot_en": "tense medium shot of royal tutors kneeling in chains",
+          "scene_ja": "後継ぎの太子に代わり、傅の公子虔を罰し、師の公孫賈に入墨の刑を科す",
+          "prompt_en": "two disgraced noble court tutors kneeling rigidly in front of stern guards as sentence is carried out",
+          "characters": [],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "太子に代え、傅の公子虔を罰し、師・公孫賈に顔面入墨の刑を下した。",
+              "pos": "tr",
+              "max_chars": 10
+            },
+            {
+              "type": "narration",
+              "text": "翌日、秦の人々はことごとく新法に従った。",
+              "pos": "bl",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "2boys, duo, stern chinese palace courtyard, two older court nobles in stripped robes kneeling grimly with bound wrists while armored guards stand shadowily behind"
+        },
+        {
+          "shot_ja": "十年後の秦・道に落ち物なし",
+          "shot_en": "peaceful wide shot of safe road and orderly fields",
+          "scene_ja": "十年後、秦では道に落ち物を拾う者もなく、山賊は消え、公の戦に勇み私闘を避ける国となる",
+          "prompt_en": "travelers walking peacefully past dropped purse on clean road beside lush terraced hills",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "十年後――秦では道に落ち物を拾う者も盗賊もなく、郷邑は大いに治まった。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, tranquil ancient chinese dirt highway winding past lush terraced fields and distant mountain pass, single leather coin pouch lying untouched on stone roadside, peaceful daylight"
+        },
+        {
+          "shot_ja": "迎合する民を辺境へ追放",
+          "shot_en": "cold side-profile medium shot of Shang Yang pointing toward exile",
+          "scene_ja": "かつて不便と言った者が今度は「便利だ」と媚びると「法を論ずる不届きな民」と辺境へ移す",
+          "prompt_en": "ruthless legalist turning cold gaze away as flatterers are marched out to border",
+          "characters": [
+            "shang_yang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "前には不便と言い、今は便利と言う。皆、法を乱す民だ――辺境へ移せ。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, stern cold-faced chinese statesman in black cap pointing firmly off-frame without emotion, icy expression, dramatic side lighting"
+        },
+        {
+          "shot_ja": "司馬光・筆を執り論ず",
+          "shot_en": "medium shot of Sima Guang at wooden desk with scroll",
+          "scene_ja": "後世の司馬光が「信とは人君の大いなる宝である」と論評する",
+          "prompt_en": "elderly Song historian sitting solemnly at writing desk gesturing calmly over open scroll",
+          "characters": [
+            "sima_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "後に司馬光は論じた。",
+              "pos": "tr",
+              "max_chars": 10
+            },
+            {
+              "type": "speech",
+              "text": "そもそも「信」とは、人君の大いなる宝である！",
+              "pos": "tl",
+              "tail": "br",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "1boy, old chinese scholar statesman, long neat gray beard, black Song scholar cap, wide-sleeved Confucian robe, sitting at wooden desk holding calligraphy brush over scrolls, solemn gaze"
+        },
+        {
+          "shot_ja": "司馬光・顔アップ",
+          "shot_en": "close-up portrait of Sima Guang",
+          "scene_ja": "商君は刻薄と称されながらも、なお信を忘れず民を養った意義を説く",
+          "prompt_en": "dramatic close-up of wise elder scholar looking directly at reader with stern gravity",
+          "characters": [
+            "sima_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "国は民により保たれ、民は「信」により保たれるのだ。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, elderly chinese scholar historian, long gray beard, black Song official cap with side wings, wide dark Confucian robe, piercing wise stern eyes, upper body medium close-up inside wooden study"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "6_classic",
+      "subtitle": "斉の威王の名政と「国の宝」問答",
+      "panels": [
+        {
+          "shot_ja": "斉の威王・即墨大夫を賞す",
+          "shot_en": "medium two-shot in Qi palace court",
+          "scene_ja": "威王は「悪口ばかり届く即墨」を視察して善政と知り、即墨大夫を万家に封ずる",
+          "prompt_en": "imposing king smiling approvingly granting official seal to humble honest local governor bowing deeply",
+          "characters": [
+            "qi_weiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "誹謗が絶えぬのは、そなたが側近に賄賂を送らぬからよ。万家に封ずる！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, grand ancient chinese palace hall, left man dignified middle-aged bearded king in royal crown standing approvingly holding jade seal, right man humble honest local official bowing deeply in plain robe"
+        },
+        {
+          "shot_ja": "阿大夫と側近・釜茹での刑",
+          "shot_en": "terrifying dramatic high-contrast palace execution scene",
+          "scene_ja": "一方「称賛ばかり届く阿」は飢饉と領土喪失が判明。威王は阿大夫と媚びた側近を釜茹でに処す",
+          "prompt_en": "furious king pointing toward steaming iron cauldron in courtyard while terrified corrupt officials tremble",
+          "characters": [
+            "qi_weiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "称賛を買い民を飢えさせた阿大夫と側近どもを釜茹でにせよ！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 18
+            },
+            {
+              "type": "narration",
+              "text": "群臣は震え上がり、斉は大いに強盛となった。",
+              "pos": "bl",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "multiple boys, ancient chinese stone courtyard, furious bearded king in royal crown pointing sternly toward large steaming bronze cauldron over flames, terrified trembling corrupt court officials kneeling in horror"
+        },
+        {
+          "shot_ja": "郊外狩猟・魏の恵王の自慢",
+          "shot_en": "medium two-shot beside royal hunting chariot",
+          "scene_ja": "前355年、郊外で狩りをした魏の恵王が「我が国には直径一寸の宝珠が十枚ある」と誇る",
+          "prompt_en": "proud king holding glowing pearl gem showing off smugly to calm composed rival king",
+          "characters": [
+            "wei_huiwang",
+            "qi_weiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "斉にも宝はあるか？我が魏には車の前後十二乗を照らす宝珠が十個あるぞ。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, outdoor ancient chinese hunting field near royal wooden chariots, left man proud bearded king holding up luminous round pearl smugly, right man dignified rival king listening calmly"
+        },
+        {
+          "shot_ja": "斉の威王・堂々の返答",
+          "shot_en": "confident close-up portrait of King Wei of Qi",
+          "scene_ja": "威王は「我が宝とするものは王と異なります」と微笑みもせず切り返す",
+          "prompt_en": "imposing king standing tall with piercing dignified gaze speaking proudly",
+          "characters": [
+            "qi_weiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "寡人が宝とするものは、王とは異なりますな。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "1boy, imposing middle-aged bearded chinese king in royal crown and court hunting cloak, calm proud upright posture, piercing noble gaze, medium close-up"
+        },
+        {
+          "shot_ja": "四人の名臣・威王の言葉",
+          "shot_en": "heroic composition showing four loyal Qi generals and officials",
+          "scene_ja": "檀子・盻子・黔夫・種首の四賢臣が国境と治安を守り、千里を照らすと語る",
+          "prompt_en": "four stalwart ancient Chinese generals and magistrates standing guard along frontier walls and gates",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "檀子・盻子・黔夫・種首――この四人の臣こそ、千里を照らす斉の宝にございます！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "multiple boys, four stalwart ancient chinese generals and officials in armor and scholar robes standing steadfast along fortified city walls and watchtowers, heroic dignity"
+        },
+        {
+          "shot_ja": "恥じ入る魏の恵王",
+          "shot_en": "close-up reaction of humbled King Hui of Wei",
+          "scene_ja": "「ただ十二乗を照らす宝珠とは比べものにならぬ」と言われ、魏の恵王は言葉を失い恥じ入る",
+          "prompt_en": "humbled bearded king averting eyes in silent embarrassment clutching pearl box",
+          "characters": [
+            "wei_huiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "十二乗を照らすのみの真珠を誇った恵王は、深く恥じ入ったという。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, humbled middle-aged bearded chinese king in royal crown averting his eyes awkwardly with clenched jaw and embarrassed expression, close-up"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "7_dramatic",
+      "subtitle": "孫臏の奇策「囲魏救趙」＆「虎の威を借る狐」",
+      "panels": [
+        {
+          "shot_ja": "輜車の中の軍師・孫臏",
+          "shot_en": "dramatic moody medium shot inside covered wooden carriage",
+          "scene_ja": "龐涓の嫉妬で両足を斬られ斉へ脱出した孫臏は、田忌の軍師として輜車から指揮を執る",
+          "prompt_en": "pale scarred brilliant strategist seated inside curtained war carriage with legs wrapped in cloth, holding bamboo military slips",
+          "characters": [
+            "sun_bin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前三五三年。龐涓の罠で両足を斬られた天才・孫臏は、斉へ脱出し軍師となった。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, pale lean sharp-eyed chinese strategist with cloth-wrapped lower legs seated inside curtained wooden carriage, holding bamboo tactical scrolls, calm intense eyes, dramatic shadows"
+        },
+        {
+          "shot_ja": "孫臏・田忌への助言",
+          "shot_en": "tense two-shot beside wooden map inside carriage",
+          "scene_ja": "魏が趙の邯鄲を囲むと、孫臏は「趙へ向かわず手薄な魏の都を突け」と囲魏救趙を説く",
+          "prompt_en": "seated legless strategist pointing directly at enemy capital on map while armored general leans in",
+          "characters": [
+            "sun_bin",
+            "tian_ji"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "もつれを解く者は殴り合わぬ！手薄な魏の都を突きなさい！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim military tent, left man seated sharp-eyed strategist pointing sharply at war map on low table, right man bearded armored chinese general leaning forward attentively"
+        },
+        {
+          "shot_ja": "桂陵の戦い・魏軍大敗",
+          "shot_en": "dynamic wide battle action shot at Guiling",
+          "scene_ja": "慌てて引き返した魏軍を桂陵で待ち伏せし、斉軍が大勝する",
+          "prompt_en": "Qi cavalry and spearmen ambushing exhausted retreating Wei army amid chaos and dust",
+          "characters": [
+            "tian_ji"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "sfx",
+              "text": "ドドドッ",
+              "pos": "tr",
+              "dx": -12,
+              "dy": 14,
+              "font_size": 30,
+              "angle": -8
+            },
+            {
+              "type": "narration",
+              "text": "趙を救うため魏の急所を突く――名戦術「囲魏救趙」により桂陵で魏軍を破った。",
+              "pos": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "multiple boys, ancient chinese armored spearmen and cavalry ambushing panicked exhausted enemy soldiers on narrow dusty road, flying battle banners, dramatic action speedlines"
+        },
+        {
+          "shot_ja": "楚の宣王・江乙への下問",
+          "shot_en": "medium two-shot in ornate Chu throne hall",
+          "scene_ja": "同年、楚の宣王が「北方は皆、我が宰相・昭奚恤を恐れているというが本当か」と問う",
+          "prompt_en": "bearded Chu king asking question from throne to clever slim minister bowing politely",
+          "characters": [
+            "chu_xuanwang",
+            "jiang_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "北方が宰相の昭奚恤を畏れていると聞くが、まことか？",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient southern chinese palace hall, left man bearded king on carved throne leaning slightly forward, right man slim clever official in scholar cap bowing politely answering"
+        },
+        {
+          "shot_ja": "寓話・虎の威を借る狐",
+          "shot_en": "dramatic wildlife ink illustration inside dark forest",
+          "scene_ja": "江乙は「虎の後ろに従う狐を見て獣たちが逃げたのだ」という寓話を語る",
+          "prompt_en": "small cunning red fox walking proudly ahead of giant fierce striped tiger through dark forest while deer flee",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "百獣は狐を畏れたのではなく、後ろの「虎」を畏れて逃げたのです！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, (small cunning red fox walking ahead in lower foreground)1.3, (massive fierce striped tiger stalking closely right behind the fox)1.2, quadruped animals in shadowy ancient pine forest trail, panicked small deer fleeing in background"
+        },
+        {
+          "shot_ja": "江乙の鋭い指摘",
+          "shot_en": "medium close-up of clever envoy Jiang Yi",
+          "scene_ja": "「諸侯が恐れているのは昭奚恤ではなく、王の百万の兵力なのです」と核心を突く",
+          "prompt_en": "observant minister gesturing toward imaginary armies with sharp knowing eyes",
+          "characters": [
+            "jiang_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "北方諸侯が畏れるのも、王の百万の甲兵にございます。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "1boy, clever slim chinese courtier in scholar cap and wide robe speaking persuasively with raised index finger, calm perceptive eyes, medium close-up"
+        },
+        {
+          "shot_ja": "納得する楚の宣王",
+          "shot_en": "medium portrait of Chu King nodding thoughtfully",
+          "scene_ja": "「虎の威を借る狐」の故事が生まれた瞬間、宣王は深く頷く",
+          "prompt_en": "bearded Chu king nodding slowly with sudden realization",
+          "characters": [
+            "chu_xuanwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "世に名高い「虎の威を借る狐」――王と臣下の権力構造を見抜いた喩えであった。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, bearded ancient chinese king in tall crown nodding slowly with eyes narrowed in deep realization, palace pillars behind, medium close-up"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "6_classic",
+      "subtitle": "韓・申不害の「術」と秦・咸陽遷都",
+      "panels": [
+        {
+          "shot_ja": "韓の昭侯と申不害・請託拒否",
+          "shot_en": "stern two-shot in Han palace study",
+          "scene_ja": "韓の宰相・申不害が従兄の仕官を請うも、昭侯は「そなたの法術に反する」と撥ねつける",
+          "prompt_en": "stern ruler rebuking bowing minister over private petition scroll",
+          "characters": [
+            "han_zhaohou",
+            "shen_buhai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "私的な請託を聴けば、そなたが説いた「術」を捨てることになるぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient chinese study room, left man severe bearded lord in royal cap holding bamboo petition angrily, right man humbled minister in scholar cap bowing head deeply in apology"
+        },
+        {
+          "shot_ja": "破れた袴をしまう昭侯",
+          "shot_en": "medium shot of ruler storing worn trousers box",
+          "scene_ja": "昭侯は「破れた袴すら功績ある者を待って与える。君主の一顰一笑も惜しむべきだ」と説く",
+          "prompt_en": "careful ruler placing folded worn garment inside wooden chest while puzzled attendant watches",
+          "characters": [
+            "han_zhaohou"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "明君は一つのしかめ面・一つの笑いすら惜しむ。袴も功ある者に与えるのだ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, chinese palace storage chamber, left man watchful bearded lord carefully placing folded plain cloth trousers into wooden chest, right man puzzled young palace attendant watching"
+        },
+        {
+          "shot_ja": "秦の咸陽遷都・大建設",
+          "shot_en": "grand panoramic architectural view of Xianyang palace gates",
+          "scene_ja": "前350年、商鞅は咸陽に宮廷・冀闕を築き遷都。31県制・井田廃止・度量衡統一を断行",
+          "prompt_en": "towering new capital palace towers of Xianyang rising above straight walled roads and measured fields",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "同年、秦は咸陽へ遷都し、三十一県の中央集権・土地改革・度量衡統一を断行した。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, imposing grand ancient chinese palace towers and watchtowers of Xianyang rising along broad straight avenue beside neatly divided farmland grids, monumental scale"
+        },
+        {
+          "shot_ja": "度量衡の器・象徴カット",
+          "shot_en": "detailed still life of standardized bronze weights and measures",
+          "scene_ja": "斗・桶・権・衡・丈・尺の統一と父子兄弟同室禁止による核家族・生産力強化",
+          "prompt_en": "standardized bronze measuring vessels, balance weights, and ruler rods arranged sharply on stone table",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "升・秤・物差しを全国で統一し、秦の国力は他国を圧倒し始める。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, close-up still life of ancient chinese carved bronze measuring cup, iron balance scale weights, and bamboo measuring ruler resting on dark wooden table, dramatic studio shadows"
+        },
+        {
+          "shot_ja": "周王より秦へ覇者の称号",
+          "shot_en": "solemn imperial ceremony shot",
+          "scene_ja": "前343年、周王はついに秦に覇者の称号を授け、諸侯はことごとく祝賀する",
+          "prompt_en": "Zhou royal envoy presenting ceremonial badge to Qin representatives before bowing lords",
+          "characters": [
+            "qin_xiaogong"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前三四三年、かつて「夷狄」と侮られた秦は、周王から正式に「覇者」と認められた。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, solemn ancient chinese courtyard altar, left man young proud Qin ruler receiving imperial jade scepter calmly, right man elderly Zhou royal envoy bowing politely presenting silk box"
+        },
+        {
+          "shot_ja": "不敵に笑う秦の孝公と商鞅",
+          "shot_en": "dramatic medium two-shot looking east",
+          "scene_ja": "虎視眈々と東の中原制覇を見据える秦の君臣",
+          "prompt_en": "young Qin king and cold legalist minister gazing eastward together from high palace terrace",
+          "characters": [
+            "qin_xiaogong",
+            "shang_yang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "次は――宿敵・魏を討ち、河西の旧地を取り戻す時だ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, high palace balcony overlooking misty mountains, left man resolute young bearded Qin king looking eastward firmly, right man slender cold legalist minister in black cap standing beside him"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "6_wide_bottom",
+      "subtitle": "馬陵の戦い — 孫臏「減竈の計」",
+      "panels": [
+        {
+          "shot_ja": "龐涓の韓侵攻・斉の待機",
+          "shot_en": "medium shot of Sun Bin counseling waiting strategy",
+          "scene_ja": "前341年、魏の龐涓が韓を攻める。孫臏は「両軍が疲弊するのを待ち魏を討て」と献策",
+          "prompt_en": "calm strategist raising hand patiently inside carriage advising Qi king and general",
+          "characters": [
+            "sun_bin",
+            "qi_weiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前三四一年、魏の龐涓が韓を攻めた。韓は斉に援軍を求める。",
+              "pos": "tr",
+              "max_chars": 10
+            },
+            {
+              "type": "speech",
+              "text": "遅れて魏の疲弊を突けば、韓を救い重利も得られます。",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient chinese palace hall, left man pale calm seated strategist raising hand thoughtfully, right man imposing bearded Qi king listening intently from seat"
+        },
+        {
+          "shot_ja": "減竈の計・十万→五万→二万",
+          "shot_en": "wide shot of receding rows of clay cooking stoves in military camp",
+          "scene_ja": "斉軍は魏領に入り、一日目に十万、二日目に五万、三日目に二万と竈を減らして撤退を装う",
+          "prompt_en": "rows of earthen clay camp cooking stoves shrinking day by day across abandoned plain",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "孫臏は進軍するごとにかまどの数を「十万→五万→二万」へと減らさせた。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, abandoned ancient chinese military camp field with smoking earthen clay cooking stoves scattered across ground at twilight, ominous quiet"
+        },
+        {
+          "shot_ja": "勝ち誇る龐涓・軽装急追",
+          "shot_en": "close-up of arrogant laughing Pang Juan on horseback",
+          "scene_ja": "龐涓は「やはり斉軍は臆病で半数以上が逃亡した！」と歩兵を残し軽装騎兵で夜通し追撃",
+          "prompt_en": "arrogant grinning bearded general spurring horse forward recklessly into dusk",
+          "characters": [
+            "pang_juan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "臆病な斉兵め、過半が逃亡したぞ！軽装騎兵で一気に追え！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 18
+            }
+          ],
+          "sdxl_tags": "1boy, arrogant fierce bearded chinese general in lamellar iron armor riding galloping warhorse across dusty rocky mountain road at dusk, sword raised high, dynamic wide action shot"
+        },
+        {
+          "shot_ja": "馬陵の狭谷・白木の文字",
+          "shot_en": "tense vertical night shot of scraped tree trunk in narrow gorge",
+          "scene_ja": "馬陵の隘路で大木の皮を剥ぎ「龐涓此の樹の下に死す」と記し一万の弩兵を伏せる",
+          "prompt_en": "huge ancient tree with freshly peeled white bark in dark rocky narrow ravine surrounded by hidden bowmen",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "日暮れを計り、馬陵の狭路の大木に文字を刻み、一万の弩を伏せた。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, dark narrow rocky mountain ravine at night, towering ancient tree trunk with pale stripped bark glowing faintly in moonlight, eerie ominous shadows"
+        },
+        {
+          "shot_ja": "火を灯す龐涓・一万の弩",
+          "shot_en": "shocked close-up of Pang Juan holding torch reading carved tree",
+          "scene_ja": "夜に到着し松明を灯して木肌を読む龐涓――その瞬間に一万の弩が一斉射撃！",
+          "prompt_en": "horrified general holding flickering torch illuminating carved tree as black shadow of arrows closes in",
+          "characters": [
+            "pang_juan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "な……「龐涓、この樹の下に死す」だと――！？",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9
+            },
+            {
+              "type": "sfx",
+              "text": "ヒュオォォッ！",
+              "pos": "bl",
+              "dx": 8,
+              "dy": -12,
+              "font_size": 26,
+              "angle": -10
+            }
+          ],
+          "sdxl_tags": "1boy, horrified wide-eyed bearded chinese armored general holding burning torch illuminating rough tree trunk in dark gorge at night, dramatic stark torchlight contrast, close-up"
+        },
+        {
+          "shot_ja": "一万の弩の雨と龐涓の最期",
+          "shot_en": "wide panoramic night ambush with rain of crossbow bolts",
+          "scene_ja": "万の弩に射られ魏軍大混乱、龐涓は「小僧の名を成さしめたか」と叫び自頸する",
+          "prompt_en": "thousands of crossbow arrows raining into narrow gorge on panicked Wei horsemen as defeated general collapses by tree",
+          "characters": [
+            "pang_juan"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "ついに小僧（孫臏）の名を成さしめてしまったか……！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 19
+            },
+            {
+              "type": "narration",
+              "text": "龐涓は自頸し、太子申は捕虜となった。魏はこの敗戦を機に転落を始める。",
+              "pos": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide dark ravine battle ambush at night, dense rain of flying crossbow arrows striking chaotic falling Wei soldiers and warhorses below cliffs, dramatic speedlines"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "6_classic",
+      "subtitle": "商鞅の詐術と非業の最期・司馬光「徳と残暴」",
+      "panels": [
+        {
+          "shot_ja": "宴席での騙し討ち・公子卬捕縛",
+          "shot_en": "dramatic betrayal shot at military banquet table",
+          "scene_ja": "前340年、商鞅は旧友の魏将・公子卬を和睦の宴に呼び出し伏兵で捕縛、河西を奪還する",
+          "prompt_en": "cold legalist standing unmoved as hidden armed guards leap from behind curtains to seize shocked Wei friend over wine cups",
+          "characters": [
+            "shang_yang",
+            "gongzi_ang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "旧友ゆえ酒を酌み交わそう――伏兵よ、今だ！捕らえよ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "3boys, trio, inside military tent banquet, left man cold legalist commander in black cap rising calmly, center man shocked bearded Wei general dropping wine cup as right man armed Qin guard rushes forward with blade"
+        },
+        {
+          "shot_ja": "趙良の直言・商鞅の拒絶",
+          "shot_en": "solemn two-shot in luxurious mansion",
+          "scene_ja": "隠士・趙良が「百里奚は死んで泣かれたが、君の危うさは朝露のごとし」と引退を勧めるも商鞅は聴かず",
+          "prompt_en": "austere white-bearded hermit warning heavily guarded arrogant prime minister inside opulent hall",
+          "characters": [
+            "zhao_liang",
+            "shang_yang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "徳に頼る者は昌え、力に頼る者は亡ぶ。十五県を返上し隠居なされ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ornate mansion hall, left man upright white-bearded Confucian hermit in plain hemp robe speaking earnestly, right man proud cold bearded prime minister in rich silk robe looking away stubbornly"
+        },
+        {
+          "shot_ja": "孝公崩御と商鞅の逃亡",
+          "shot_en": "night chase shot along shadowed fortress road",
+          "scene_ja": "前338年、孝公が崩御し恵文王（元太子）が即位。反逆罪に問われた商鞅は魏へ逃れるも拒絶される",
+          "prompt_en": "desperate hunted minister fleeing through rain at night while armed horsemen pursue with torches",
+          "characters": [
+            "shang_yang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "五ヶ月後、孝公が没すると公子虔らが反乱を告発。魏へ逃れるも送り返された。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, desperate exhausted chinese statesman in torn dark cloak running along muddy night road in pouring rain, distant pursuing horsemen with glowing torches behind"
+        },
+        {
+          "shot_ja": "商鞅・車裂きの悲劇（象徴）",
+          "shot_en": "stark grim symbolic shot of chariot wheels and execution ground",
+          "scene_ja": "商於へ戻り兵を挙げるも敗れ、商鞅は車裂きの刑に処され一族皆殺しとなる",
+          "prompt_en": "dark silhouette of wooden execution chariots and snapped chains against bloodless stark sky, no gore",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "商鞅は討たれ、車裂きの刑に処され一族は滅ぼされた。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, stark desolate dusty plain at stormy dusk, four broken wooden spoked carriage wheels and thick twisted hemp ropes lying abandoned on bare dirt beneath dark storm clouds"
+        },
+        {
+          "shot_ja": "司馬光・比較の論評",
+          "shot_en": "medium close-up of Sima Guang holding bamboo slips",
+          "scene_ja": "司馬光は「百里奚が死んだとき民は泣き、商鞅が死んだとき民は肉を屠った」と対比する",
+          "prompt_en": "elderly scholar statesman shaking head solemnly over open historical records",
+          "characters": [
+            "sima_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "五羖大夫の死に秦人は親を失うごとく泣き、商君の死には争って肉を屠った。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, old chinese scholar statesman, neat gray beard, small black Song scholar cap, wide Confucian robe, gazing down sadly over bamboo scroll at desk, medium close-up"
+        },
+        {
+          "shot_ja": "司馬光・徳と残暴の結び",
+          "shot_en": "stern dramatic portrait of Sima Guang",
+          "scene_ja": "法は成功しても、残暴の甚だしさと公子卬への背信ゆえの破滅であったと断じる",
+          "prompt_en": "grave elderly scholar portrait with sharp contrast shadows",
+          "characters": [
+            "sima_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "徳と残暴の及ぶ結果、なんと遠くかけ離れているではないか！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, elderly chinese scholar historian, long gray beard, black Song official gauze cap with side wings, wide dark Confucian sleeve robe, solemn sorrowful gaze clasping hands politely, upper body portrait inside quiet wooden hall"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "6_classic",
+      "subtitle": "王号の乱立と蘇秦の「合従策」（鶏口牛後）",
+      "panels": [
+        {
+          "shot_ja": "徐州相王・斉と魏の王号宣言",
+          "shot_en": "grand diplomatic meeting shot in Xuzhou",
+          "scene_ja": "前334年、斉王と魏王が徐州で会合し互いに王号を認め合う。もはや周王の権威は形骸化",
+          "prompt_en": "two proud rival kings wearing matching tall royal crowns raising wine goblets face to face",
+          "characters": [
+            "qi_weiwang",
+            "wei_huiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前三三四年、斉と魏が徐州で会し互いに「王」を名乗った（徐州相王）。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, grand outdoor stone palace terrace, left man bearded chinese king in black official crown cap raising bronze goblet, right man proud bearded chinese king in dark silk court robe raising matching bronze goblet in mutual toast"
+        },
+        {
+          "shot_ja": "蘇秦・趙の粛侯に合従を説く",
+          "shot_en": "intense two-shot beside vast map of Seven States",
+          "scene_ja": "縦横家・蘇秦が趙の粛侯に「六国が縦に団結すれば秦は函谷関を出られぬ」と合従策を説く",
+          "prompt_en": "charismatic diplomat sweeping arm across large silk map of China before attentive bearded king",
+          "characters": [
+            "su_qin",
+            "wei_huiwang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "諸侯の地は秦の五倍、兵は十倍！六国が「合従」すれば秦は必ず敗れます！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient chinese map hall, left man eloquent handsome diplomat in scholar robe gesturing boldly over large wall map, right man attentive bearded Zhao king leaning forward listening intently"
+        },
+        {
+          "shot_ja": "六国合従の図・象徴カット",
+          "shot_en": "dramatic symbolic view of six mountain fortresses and Hangu Pass",
+          "scene_ja": "韓・魏・斉・楚・燕・趙の六国が縦に連なり、西の秦を函谷関の内へ封じ込める構図",
+          "prompt_en": "massive closed stone mountain gate of Hangu Pass blocking western armies while six allied banners fly along eastern ridge",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "秦が一国を攻めれば五国が救う――南北「縦」の同盟、すなわち「合従」である。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, imposing stone fortress wall of Hangu mountain pass sealing narrow canyon while six distinct war banners flutter on eastern ridge beneath dramatic clouds"
+        },
+        {
+          "shot_ja": "蘇秦・韓王への激語",
+          "shot_en": "dramatic leaning-in medium close-up of Su Qin",
+          "scene_ja": "蘇秦は韓の宣恵王を説き、「寧ろ鶏口と為るも、牛後と為る無かれ」と決断を迫る",
+          "prompt_en": "fiery persuasive orator leaning forward pointing fiercely with blazing eyes",
+          "characters": [
+            "su_qin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "寧ろ鶏口と為るも、牛後と為る無かれ！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 19
+            }
+          ],
+          "sdxl_tags": "1boy, eloquent fiery chinese diplomat in silk scholar robe, neat short mustache, intense blazing eyes, leaning forward pointing sharply in fierce persuasion, dramatic speedlines"
+        },
+        {
+          "shot_ja": "強韓の誇りと決断",
+          "shot_en": "medium shot of Han King gripping sword hilt firmly",
+          "scene_ja": "強弓・強弩を誇る韓王も恥を捨てて秦への臣従を拒み、合従に加わる",
+          "prompt_en": "bearded Han king rising from throne gripping sword hilt in sudden proud resolve",
+          "characters": [
+            "han_zhaohou"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓王は発憤して同意し、魏・斉・楚も次々と合従の約に連なった。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, bearded ancient chinese king in royal crown rising decisively from palace seat gripping bronze sword hilt, dignified fierce resolve, medium shot"
+        },
+        {
+          "shot_ja": "蘇秦の遊説・魏斉楚を歴訪",
+          "shot_en": "dynamic montage of eloquent Su Qin speaking before royal court",
+          "scene_ja": "弁舌一つで六国の王を次々と納得させる蘇秦の圧巻の説得劇",
+          "prompt_en": "charismatic diplomat standing confidently in grand sunlit throne hall speaking to listening nobles",
+          "characters": [
+            "su_qin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "合従成れば楚は王者となり、連衡せば地を割くのみ！いずれを選ばれますか！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, charismatic chinese diplomat in flowing embroidered court robe standing upright speaking eloquently with open hand gesture inside grand pillared throne hall, medium shot"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "6_classic",
+      "subtitle": "六国の宰相兼任と、ライバル張儀への密計",
+      "panels": [
+        {
+          "shot_ja": "六国の相印・蘇秦の栄華",
+          "shot_en": "wide triumphant procession shot on grand highway",
+          "scene_ja": "蘇秦は六国の宰相を兼ね、王者に比肩する車馬と輜重を連ねて趙へ凱旋する",
+          "prompt_en": "magnificent royal-style chariot procession carrying Su Qin with six seal banners along crowded highway",
+          "characters": [
+            "su_qin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "蘇秦は合従の約長となり六国の宰相を兼ね、その車馬は王者に比肩した。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "multiple boys, grand triumphant ancient chinese royal chariot procession along dusty highway, proud diplomat standing on decorated wooden carriage beneath ornate canopy with six banners and guards"
+        },
+        {
+          "shot_ja": "張儀の来訪・蘇秦の冷遇",
+          "shot_en": "tense two-shot in banquet courtyard",
+          "scene_ja": "秦の東進を抑えるため、蘇秦はあえて旧友・張儀を呼び寄せ冷たく辱めて怒らせる",
+          "prompt_en": "arrogant grand chancellor looking away coldly while furious proud rival Zhang Yi glares clenching fists",
+          "characters": [
+            "su_qin",
+            "zhang_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "この程度の材で仕官とは笑止。門前で飯でも食わせて追い返せ。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            },
+            {
+              "type": "thought",
+              "text": "（己れ蘇秦……必ず秦に入り、貴様を見返してやる！）",
+              "pos": "bl",
+              "max_chars": 9
+            }
+          ],
+          "sdxl_tags": "2boys, duo, grand stone palace courtyard steps, left man proud bearded grand chancellor in rich silk robe looking away coldly with arms folded, right man ragged lean fierce young strategist clenching empty fists glaring furiously"
+        },
+        {
+          "shot_ja": "張儀・秦へ入り客卿となる",
+          "shot_en": "medium two-shot in Qin throne chamber",
+          "scene_ja": "怒りに燃えた張儀は秦へ入り、陰で蘇秦の舎人から旅費援助を受けて秦王の客卿に抜擢される",
+          "prompt_en": "lean brilliant strategist kneeling respectfully before young Qin king accepting客卿 jade seal",
+          "characters": [
+            "zhang_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "張儀は秦王に気に入られて客卿となった。――すべては蘇秦の密かな後押しであった。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dark imposing Qin throne hall, left man dark-haired bearded adult male strategist in dark court robe kneeling on stone floor holding jade seal, right man bearded adult Qin king seated high on wooden throne nodding approvingly"
+        },
+        {
+          "shot_ja": "舎人の種明かし",
+          "shot_en": "calm two-shot in Qin guest house",
+          "scene_ja": "別れ際、同行していた舎人が「旅費も出世の道もすべて蘇君の計謀でした」と打ち明ける",
+          "prompt_en": "humble retainer bowing farewell revealing the secret truth to stunned Zhang Yi",
+          "characters": [
+            "zhang_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "秦で実権を握れるのはあなただけ――ゆえに蘇君が怒らせ資金を送られたのです。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, simple chinese guest chamber, left man stunned lean strategist in court robe staring wide-eyed in disbelief, right man plain-robed faithful retainer bowing politely before departing"
+        },
+        {
+          "shot_ja": "張儀・深い感嘆",
+          "shot_en": "dramatic close-up of stunned Zhang Yi gazing skyward",
+          "scene_ja": "張儀は「蘇君の術中にあると気づかなかった。蘇君の世にある限り手出しせぬ」と誓う",
+          "prompt_en": "proud rival strategist sighing in deep awe and respect",
+          "characters": [
+            "zhang_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "蘇君には到底及ばぬ！蘇君が世にある間は、決して手出しせぬと伝えよ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, lean bearded chinese strategist with sharp eyebrows sighing in profound awe and respect, humbled grim smile, upper body medium close-up inside quiet palace veranda with clean lattice screen behind"
+        },
+        {
+          "shot_ja": "対峙する縦横二大巨頭（イメージ）",
+          "shot_en": "dramatic split-tension silhouette of two rivals across China",
+          "scene_ja": "蘇秦の合従と張儀の連衡――戦国時代を揺るがす二大天才の時代が始まる",
+          "prompt_en": "two strategists standing on opposite mountain cliffs overlooking misty Chinese rivers",
+          "characters": [
+            "su_qin",
+            "zhang_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "合従を率いる蘇秦と、秦を動かす張儀――こうして十五年間、秦の東侵は抑えられた。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dramatic cliffside overlooking misty mountains and river valley, left man silk-robed eloquent diplomat facing right, right man dark-cloaked sharp-eyed rival strategist standing opposite across clouds"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout": "6_wide_bottom",
+      "subtitle": "王号の波と孟嘗君の登場・巻2の結び",
+      "panels": [
+        {
+          "shot_ja": "秦・韓・燕も王を称す（武霊王は拒絶）",
+          "shot_en": "regal portrait of young King Wuling of Zhao standing calmly",
+          "scene_ja": "秦・韓・燕も次々「王」を名乗る中、趙の武霊王だけは「実なくして名に甘んじぬ」と拒む",
+          "prompt_en": "young resolute Zhao ruler shaking head refusing royal crown while other kingdoms proclaim king",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "秦・韓・燕も「王」を称する中、趙の武霊王だけは「実なくして名を受けぬ」と拒んだ。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, resolute bearded chinese warrior lord wearing plain black cloth headband, extending bare open hand calmly declining an ornate ceremonial jade ornament resting on a wooden lacquer tray, dignified serious eyes, medium shot"
+        },
+        {
+          "shot_ja": "靖郭君への諫言・大海の大魚",
+          "shot_en": "dramatic symbolic view of giant fish in deep sea waves",
+          "scene_ja": "斉の靖郭君が薛に城を築こうとした際、食客が「斉こそあなたの海、海を失えば蟻にも食われる」と諫める",
+          "prompt_en": "massive whale-like giant sea fish leaping amid crashing ocean waves",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "大海の大魚も水を失えば蟻に制せられる――「斉」こそ君の海ですぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, (colossal mythical giant whale-like ocean fish breaching above surface)1.3, soaring halfway out of huge crashing stormy ocean waves, dramatic foam and woodblock ink linework"
+        },
+        {
+          "shot_ja": "孟嘗君・食客数千人を養う",
+          "shot_en": "wide bustling banquet hall at Mengchangjun estate",
+          "scene_ja": "靖郭君の子・孟嘗君（田文）が家業を継いで数千人の食客を分け隔てなく養い名を馳せる",
+          "prompt_en": "generous nobleman welcoming diverse scholars, swordsmen, and wanderers at long banquet hall",
+          "characters": [
+            "mengchangjun"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "その子・孟嘗君は数千の食客を厚遇し、名を天下に轟かせた。",
+              "pos": "tr",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "multiple boys, bustling grand chinese noble estate banquet hall, generous smiling bearded lord in ornate robe welcoming crowded rows of scholars and swordsmen sitting at wooden tables"
+        },
+        {
+          "shot_ja": "象床の諫言・公孫戌と孟嘗君",
+          "shot_en": "medium two-shot near palace gate",
+          "scene_ja": "楚の豪華な象牙ベッドを断るよう諫めた門人・公孫戌。宝剣目当てと知りつつ孟嘗君は称賛する",
+          "prompt_en": "amused insightful Mengchangjun calling back briskly walking retainer Gongsun Shu by carved gate",
+          "characters": [
+            "mengchangjun",
+            "gongsun_shu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "宝剣目当てでもよい！我が過ちを止めた者は皆、入って諫めよ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "2boys, duo, chinese noble courtyard doorway, left man generous smiling bearded lord calling out approvingly, right man briskly walking young retainer in scholar cap turning back startled"
+        },
+        {
+          "shot_ja": "司馬光・孟嘗君への賛否",
+          "shot_en": "solemn close-up of Sima Guang",
+          "scene_ja": "司馬光は「善悪択ばぬ私党は奸人の首魁だが、下心ある諫言すら容れた度量は美点」と評す",
+          "prompt_en": "elderly scholar writing carefully with balanced grave expression",
+          "characters": [
+            "sima_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "私党を立てた罪は重いが、よく諫言を用いた点だけは美とすべきである。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "1boy, elderly chinese scholar historian, long gray beard, black Song official gauze cap with side wings, sitting thoughtfully behind wooden desk with blank silk roll and inkstone, calm solemn expression, upper body portrait"
+        },
+        {
+          "shot_ja": "戦国大動乱の夜明け・巻2の結び",
+          "shot_en": "sweeping wide shot of Xianyang and eastern kingdoms facing storm",
+          "scene_ja": "顕王が崩御し慎靚王が即位。秦の台頭と六国の権謀が渦巻く中、第二巻は幕を閉じる",
+          "prompt_en": "vast dramatic panorama of Warring States fortresses, marching armies, and storm clouds gathering across China",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "紀元前三二一年、周の顕王が崩御。強秦と合従連衡の激突は、いよいよ本番へ――。",
+              "pos": "tr",
+              "max_chars": 10
+            },
+            {
+              "type": "narration",
+              "text": "――第二巻・了――",
+              "pos": "bl",
+              "max_chars": 10
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, sweeping panoramic view of ancient chinese mountain fortresses and distant winding roads across vast valley beneath dramatic towering storm clouds at sunset, epic manga finale"
+        }
+      ]
+    }
+  ]
+}

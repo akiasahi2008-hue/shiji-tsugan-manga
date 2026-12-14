@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 10 - 資治通鑑 第六巻 秦紀一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p10_k01.png" alt="Page 10 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:1100px;top:12px;width:174px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">前二二八年、邯鄲陥落し</span><span class="vcol">『趙』滅亡！入城した秦</span><span class="vcol">王・政は、幼少期に母の</span><span class="vcol">実家を辱めた仇敵を生き</span><span class="vcol">埋めにし六国を震え上が</span><span class="vcol">らせた。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p10_k02.png" alt="Page 10 Panel 2" style="object-position:center 20%;"><div class="balloon speech" style="left:502px;top:12px;width:154px;height:242px;font-size:17px;"><div class="vtext"><span class="vcol">荊卿よ、秦王を脅して</span><span class="vcol">諸侯の地を返させ、叶</span><span class="vcol">わねばその胸を刺し貫</span><span class="vcol">いてくれ！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p10_k03.png" alt="Page 10 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:458px;top:12px;width:130px;height:224px;font-size:17px;"><div class="vtext"><span class="vcol">信を得るため樊於期</span><span class="vcol">の首と督亢の地図を</span><span class="vcol">――</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="balloon speech" style="left:12px;top:402px;width:106px;height:206px;font-size:17px;"><div class="vtext"><span class="vcol">窮して来た客将の</span><span class="vcol">首など忍びぬ！</span></div><svg class="tail tail-b" viewBox="0 0 24 26"><path d="M6,0 Q10,14 14,24 Q16,14 19,0 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><rect x="5" y="-2" width="15" height="4" fill="#fff"/></svg></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p10_k04.png" alt="Page 10 Panel 4" style="object-position:center 20%;"><div class="shout-box" style="left:276px;top:12px;width:132px;height:286px;font-size:17px;"><svg class="shout-svg" viewBox="0 0 132 286" width="132" height="286" preserveAspectRatio="none" aria-hidden="true"><polygon points="130.0,143.0 119.6,164.1 126.1,191.2 113.1,203.6 115.0,233.6 101.0,235.9 98.0,265.1 84.6,256.9 77.1,281.9 66.0,264.3 54.9,281.9 47.4,256.9 34.0,265.1 31.0,235.9 17.0,233.6 18.9,203.6 5.9,191.2 12.4,164.1 2.0,143.0 12.4,121.9 5.9,94.8 18.9,82.4 17.0,52.4 31.0,50.1 34.0,20.9 47.4,29.1 54.9,4.1 66.0,21.7 77.1,4.1 84.6,29.1 98.0,20.9 101.0,50.1 115.0,52.4 113.1,82.4 126.1,94.8 119.6,121.9" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">それこそ日夜歯ぎし</span><span class="vcol">りして望んだ報いだ<span class="tcy">!!</span></span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p10_k05.png" alt="Page 10 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:258px;top:12px;width:145px;height:200px;font-size:16px;"><div class="vtext"><span class="vcol">太子は泣いて首を木箱</span><span class="vcol">に収め、血が糸ほど滲</span><span class="vcol">めば即死する毒の匕首</span><span class="vcol">（あいくち）を荊軻に</span><span class="vcol">託した。</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p10_k06.png" alt="Page 10 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:253px;top:12px;width:150px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">命を懸けた刺客・荊軻、</span><span class="vcol">いま咸陽へ発つ――歴</span><span class="vcol">史はついに秦による天</span><span class="vcol">下統一の決戦へ！（第</span><span class="vcol">六巻・了）</span></div></div></div><div class="folio right">10</div><div class="folio-title">資治通鑑 第六巻 秦紀一 — 二国目「趙」滅亡と、刺客・荊軻の出陣（前228年）</div></div></body></html>

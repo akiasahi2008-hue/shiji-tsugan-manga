@@ -10,8 +10,9 @@
 
 1. **脚本・コマ割り・SDXLタグ生成（AIモデル）**
    - `和訳/巻X.txt`・`解説/巻X.html` を読み込み、ページ構成・逆Z順のコマ割り・縦書きセリフ・登場人物設定・SDXL向け英語タグを `works/<作品ID>/script.json` として生成します。
-2. **白黒劇画コマ画像生成（Google Colab + Animagine XL 3.1 + IP-Adapter + Compel）**
-   - `colab/generate_panels_sdxl.ipynb` を Google Colab（**T4 High-RAM** 以上）で実行し、Google Drive 上の `script.json` と `style_ref.png` を読み込んで各コマを `panels/pXX_kYY.png` として自動生成・白黒トーン補正します。
+2. **白黒劇画コマ画像生成（Google Colab SDXL ＋ 難関コマのハイブリッド生成）**
+   - `colab/generate_panels_sdxl.ipynb` を Google Colab（**T4 High-RAM** 以上）で実行し、Google Drive 上の `script.json`（時代考証用 `era_negative` / `neg_extra` 含む）と時代準拠の `style_ref.png` を読み込んで各コマを `panels/pXX_kYY.png` として自動生成・白黒トーン補正します。
+   - 皇帝の平天冠（`Mianguan`）や特殊アクション等、SDXL 単体で崩れやすい重要コマは別途 `image-generator` 等で生成し、`apply_manga_monochrome()` でモノクロ画質を同化して組み込むハイブリッド運用に対応しています。
 3. **縦書き組版・Webリーダー・A4右綴じPDF出力（ローカル Python + Edge/Chrome）**
    - `python engine/render_manga.py works/<作品ID>` を実行し、全コマ画像と縦書き吹き出し・擬音を合成した A4 ページ（`1414×2000px` HTML/PNG）、右→左進行の `reader.html`、印刷用 `print.html`、右綴じ（`/Direction /R2L`）の `manga.pdf` を出力します。
 
@@ -34,12 +35,13 @@ manga/
 │   ├── style_presets.py                       # 白黒Gペン劇画プロンプト構築＆モノクロ補正
 │   └── render_manga.py                        # 縦書き組版・PNG化・R2Lリーダー・A4 PDF生成
 └── works/
-    └── vol01/                                 # 巻1サンプル（全9ページ・56コマ完成済み）
+    ├── vol01/ 〜 vol05/                       # 巻1〜巻5 完成済み（周代ベース style_ref.png）
+    └── vol06/ 〜 vol07/                       # 巻6〜巻7 完成済み（秦代時代考証版 style_ref.png・ハイブリッド生成導入）
         ├── style_ref.png                      # 画風統一用スタイル参照画像
-        ├── script.json                        # 巻1の脚本・セリフ・SDXLタグ
+        ├── script.json                        # 各巻の脚本・セリフ・SDXLタグ・era_negative
         ├── resolved_prompts.json              # 展開済みプロンプト一覧
-        ├── panels/                            # 完成コマ画像 (p01_k01.png 〜 p09_k06.png)
-        └── output/                            # 完成物 (page-01..09.png, reader.html, print.html, manga.pdf)
+        ├── panels/                            # 完成コマ画像 (p01_k01.png 〜)
+        └── output/                            # 完成物 (page-01..NN.png, reader.html, print.html, manga.pdf)
 ```
 
 ---

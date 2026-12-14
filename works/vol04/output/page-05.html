@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 05 - 資治通鑑 第四巻 周紀四</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p05_k01.png" alt="Page 5 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:582px;top:12px;width:126px;height:210px;font-size:17px;"><div class="vtext"><span class="vcol">画邑の賢人・王蠋は楽</span><span class="vcol">毅の招きを固辞。燕兵</span><span class="vcol">が『来ねば民を皆殺し</span><span class="vcol">だ』と脅すや――。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p05_k02.png" alt="Page 5 Panel 2" style="object-position:center 20%;"><div class="shout-box" style="left:380px;top:12px;width:156px;height:268px;font-size:17px;"><svg class="shout-svg" viewBox="0 0 156 268" width="156" height="268" preserveAspectRatio="none" aria-hidden="true"><polygon points="154.0,134.0 141.6,153.7 149.4,179.1 133.9,190.8 136.2,218.8 119.5,221.0 116.0,248.3 100.1,240.7 91.2,264.0 78.0,247.5 64.8,264.0 55.9,240.7 40.0,248.3 36.5,221.0 19.8,218.8 22.1,190.8 6.6,179.1 14.4,153.7 2.0,134.0 14.4,114.3 6.6,88.9 22.1,77.2 19.8,49.2 36.5,47.0 40.0,19.7 55.9,27.3 64.8,4.0 78.0,20.5 91.2,4.0 100.1,27.3 116.0,19.7 119.5,47.0 136.2,49.2 133.9,77.2 149.4,88.9 141.6,114.3" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">忠臣は二君に仕えず！</span><span class="vcol">不義をして生きるよ</span><span class="vcol">り死を選ぶ<span class="tcy">！！</span></span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p05_k03.png" alt="Page 5 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:410px;top:12px;width:126px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">一方、莒では使用人に</span><span class="vcol">身をやつした王子・法</span><span class="vcol">章を太史敫の娘が見染</span><span class="vcol">め、密かに支え続けた。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p05_k04.png" alt="Page 5 Panel 4" style="object-position:center 20%;"><div class="balloon speech" style="left:554px;top:12px;width:154px;height:242px;font-size:17px;"><div class="vtext"><span class="vcol">主君を見失いながら、</span><span class="vcol">お前は一体どうして</span><span class="vcol">家に帰ってきたので</span><span class="vcol">すか！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p05_k05.png" alt="Page 5 Panel 5" style="object-position:center 25%;"><div class="shout-box" style="left:500px;top:12px;width:156px;height:250px;font-size:17px;"><svg class="shout-svg" viewBox="0 0 156 250" width="156" height="250" preserveAspectRatio="none" aria-hidden="true"><polygon points="154.0,125.0 141.6,143.4 149.4,167.1 133.9,177.9 136.2,204.1 119.5,206.0 116.0,231.5 100.1,224.4 91.2,246.1 78.0,230.8 64.8,246.1 55.9,224.4 40.0,231.5 36.5,206.0 19.8,204.1 22.1,177.9 6.6,167.1 14.4,143.4 2.0,125.0 14.4,106.6 6.6,82.9 22.1,72.1 19.8,45.9 36.5,44.0 40.0,18.5 55.9,25.6 64.8,3.9 78.0,19.2 91.2,3.9 100.1,25.6 116.0,18.5 119.5,44.0 136.2,45.9 133.9,72.1 149.4,82.9 141.6,106.6" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">淖歯を誅殺せんと思</span><span class="vcol">う者は右の肌脱ぎを</span><span class="vcol">せよ<span class="tcy">！！</span></span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p05_k06.png" alt="Page 5 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:462px;top:12px;width:126px;height:228px;font-size:17px;"><div class="vtext"><span class="vcol">こうして淖歯は討たれ、</span><span class="vcol">王子・法章（襄王）が</span><span class="vcol">即位！斉は莒城で踏み</span><span class="vcol">とどまった。</span></div></div></div><div class="folio left">5</div><div class="folio-title">資治通鑑 第四巻 周紀四 — 王蠋の殉節と、斉の王子法章・王孫賈の再起</div></div></body></html>

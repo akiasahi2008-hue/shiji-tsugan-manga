@@ -8,11 +8,11 @@
 
 ```text
 このリポジトリの `instructions/00_AI_INSTRUCTIONS.md`、`01_SCRIPT_SCHEMA_AND_LAYOUTS.md`、`02_SDXL_STYLE_AND_COLAB_GUIDE.md` をすべて読み、
-`和訳/巻2.txt`（および解説があれば `解説/巻2.html`）を原作として `works/vol02/` に漫画を制作してください。
+`和訳/巻X.txt`（および解説があれば `解説/巻X.html`）を原作として `works/volXX/` に漫画を制作してください。
 設計思想・A4規格・逆Z字進行（5〜8コマ/ページ、右→左ページ進行）・横山光輝ふう白黒Gペン劇画スタイル・
-Animagine XL 3.1 + IP-Adapter + Compel + render_manga.py のパイプラインは `works/vol01` と完全に揃えてください。
-まず `works/vol02/script.json` を作成して `python engine/render_manga.py works/vol02` でネーム確認を行い、
-その後 Colab（または同等のSDXL実行環境）で画像を生成・目視検品してから最終PDFまで出力してください。
+時代考証（深衣・高冠・秦甲冑・`era_negative`）および Animagine XL 3.1 + IP-Adapter + Compel（必要に応じ難関コマは `image-generator` ハイブリッド併用）+ `render_manga.py` のパイプラインは既存巻（`works/vol01`〜`works/vol07`）と完全に揃えてください。
+まず `works/volXX/script.json` を作成して `python engine/render_manga.py works/volXX` でネーム確認を行い、
+その後 Colab（T4 High-RAM）等で画像を生成・全コマ目視検品（必要に応じピンポイントリテイク）してから最終PDFまで出力してください。
 ```
 
 ---
@@ -38,12 +38,13 @@ manga/
 ├── colab/
 │   └── generate_panels_sdxl.ipynb             # Google Colab（T4 High-RAM以上）用一括生成ノートブック
 └── works/
-    └── vol01/                                 # 巻1完成サンプル（全9ページ・56コマ）
+    ├── vol01/ 〜 vol05/                       # 巻1〜巻5 完成済み（周代ベース style_ref.png）
+    └── vol06/ 〜 vol07/                       # 巻6〜巻7 完成済み（秦代時代考証版 style_ref.png・era_negative・ハイブリッド生成導入）
         ├── style_ref.png                      # ★ 画風固定用アンカー画像（上書き禁止）
-        ├── script.json                        # 全ページの脚本・セリフ・SDXLタグ定義
+        ├── script.json                        # 全ページの脚本・セリフ・SDXLタグ・era_negative 定義
         ├── resolved_prompts.json              # render_manga.py が自動出力する展開済みプロンプト一覧
-        ├── panels/                            # 完成コマ画像 (p01_k01.png 〜 p09_k06.png)
-        └── output/                            # 完成出力 (page-01..09.png, page-XX.html, reader.html, print.html, manga.pdf)
+        ├── panels/                            # 完成コマ画像 (p01_k01.png 〜)
+        └── output/                            # 完成出力 (page-01..NN.png, page-XX.html, reader.html, print.html, manga.pdf)
 ```
 
 ---
@@ -64,25 +65,26 @@ manga/
 2. `works/<work_id>/output/page-*.png` と `reader.html` を確認し、**コマ読み順（右上→左上→右下→左下）・セリフの改行・吹き出しサイズ・コマ枠との余白** を確定させる。
    - 画像が存在しないコマは自動的に「セリフのみ配置された薄いクリーム色のネーム枠」としてレンダリングされる。
 
-### Phase 3: スタイル参照画像の配置と SDXL 一括画像生成
-1. `works/vol01/style_ref.png` を `works/<work_id>/style_ref.png` へコピーする（全巻で同じ横山光輝ふうGペン劇画タッチを維持するため。絶対に生成途中の `panels/p02_k01.png` を直接参照先にしないこと）。
-2. Google Colab（**T4 High-RAM** 以上の GPU ランタイム推奨。通常 T4 の 12.67GB RAM では IP-Adapter 併用時にメモリ不足で落ちる場合あり）で `colab/generate_panels_sdxl.ipynb` を開く。
-3. 設定セルの `WORK_REL_DIR = 'works/<work_id>'` を指定し、最初は `TARGET_PAGES = [1]` で1ページ目だけ生成・目視確認したあと、`TARGET_PAGES = None` で全ページを一括生成する（`SKIP_EXISTING = True` により途中再開が可能）。
-4. 重要設定値（実績確認済み）：
+### Phase 3: スタイル参照画像の配置と画像生成（ハイブリッド生成 ＋ Colab SDXL）
+1. 対象巻の時代に応じた `style_ref.png` を `works/<work_id>/style_ref.png` へ配置する（周代ベースは `works/vol01/style_ref.png`、秦代・深衣・高冠・秦甲冑ベースは `works/vol06/style_ref.png` を継承。生成途中の `panels/` 内コマは直接参照先にしないこと）。
+2. 必要に応じ、**冕冠（平天冠 `Mianguan`）を戴く皇帝・王のワイド導入コマ** や **SDXL で崩れやすい特殊アクション・大道具コマ**（例：博浪沙の鉄椎投擲）は、先行して `image-generator` 等でベース画を生成し、対象コマの実寸へフィット＋ `apply_manga_monochrome(black_point=0, white_point=216, gamma=0.80)` でモノクロ同化して `panels/pXX_kYY.png` に保存する（`SKIP_EXISTING = True` により Colab 生成時に自動スキップされる）。
+3. Google Colab（**T4 High-RAM** 以上の GPU ランタイム推奨。通常 T4 の 12.67GB RAM では IP-Adapter 併用時にメモリ不足で落ちる場合あり）で `colab/generate_panels_sdxl.ipynb` を開く。
+4. 設定セルの `WORK_REL_DIR = 'works/<work_id>'` を指定し、最初は `TARGET_PAGES = [1]`（以降は 3 ページ刻み等）で生成・目視確認しながら進める（`SKIP_EXISTING = True` により途中再開やピンポイント再生成が可能）。
+5. 重要設定値（実績確認済み）：
    - モデル：`cagliostrolab/animagine-xl-3.1`（`torch.float16`, `variant` 指定なし, `EulerAncestralDiscreteScheduler`）
    - 推論ステップ / CFG：`NUM_STEPS = 28`, `GUIDANCE_SCALE = 6.5`
    - IP-Adapter：`h94/IP-Adapter` (`sdxl_models/ip-adapter_sdxl.safetensors`) + `style_ref.png`
-     - 男性／複数人／一般コマ：`0.45`
-     - 女性単体（`1girl`）コマ：`0.15`
+     - 男性／複数人／一般コマ：`0.45`（時代考証 `style_ref.png` の衣装・画風定着を強める巻6・巻7方式では `0.55`）
+     - 女性単体（`1girl`）コマ：`0.15`（`old woman` / `elderly` 指定時は老婦向け顔タグへ自動分岐）
      - 無人風景（`no humans`）コマ：`0.0`
    - 後処理：`style_presets.apply_manga_monochrome(..., black_point=0, white_point=216, gamma=0.80)`
 
 ### Phase 4: 全コマ目視検品とピンポイントリテイク
-全コマ生成後、必ず画像を直接確認し、以下の失敗パターンがあれば対象コマの `sdxl_tags` またはシードを修正し、`panels/pXX_kYY.png` を削除して再生成する：
-- **人数ズレ**：`1boy` が2人になる、`3boys` が2人または4人になる
+全コマ生成後、必ず画像を直接確認し、以下の失敗パターンがあれば対象コマの `sdxl_tags`・`neg_extra` または `BASE_SEED` を修正し、**該当する `panels/pXX_kYY.png` のみを削除** して対象ページだけ再生成する（どうしても構造が安定しない難関コマは `image-generator` 等＋ `apply_manga_monochrome` による差し替えを行う）：
+- **人数ズレ**：`1boy` / `1girl` が2人になる、`3boys` が2人または4人になる
 - **擬人化／融合**：`no humans` の動物・物体が人型になる、`2boys, horse` で馬頭人間になる
-- **女性キャラの男性化**：`1girl` コマでは男性向け顔タグ・`anime girl` ネガティブが自動除外され、`ip=0.15` が使われているか確認
-- **画像内フキダシ混入**：絵の中にAIが意味不明な吹き出し・疑似漢字を描いた場合は再生成（またはHTML側吹き出しが完全に覆うか確認）
+- **女性の男性化・年齢ズレ**：`1girl` コマで `ip=0.15` や `old woman`/`elderly` 分岐が効いているか確認
+- **時代考証ズレ・メタ描画混入**：日本刀・現代服・開いた本・2分割枠（`split panel`）・疑似漢字フキダシが出ていないか確認
 
 ### Phase 5: 最終組版・A4右綴じPDF出力・検品
 1. ローカルで再実行する：

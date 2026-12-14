@@ -40,6 +40,7 @@
   "subtitle": "サブタイトル",
   "author": "司馬光（編）",
   "source_file": "和訳/巻1.txt",
+  "era_negative": "(katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, christian cross)1.35",
   "cast": {
     "char_id": {
       "name": "人物名",
@@ -73,7 +74,8 @@
               "angle": 0
             }
           ],
-          "sdxl_tags": "1boy, ...（必須推奨：02_SDXL_STYLE_AND_COLAB_GUIDE.md 参照）"
+          "sdxl_tags": "1boy, ...（必須推奨：02_SDXL_STYLE_AND_COLAB_GUIDE.md 参照）",
+          "neg_extra": "(open book)1.4, (split panel)1.4（任意：個別コマ用の追加ネガティブ）"
         }
       ]
     }
@@ -85,6 +87,8 @@
 - **`crop_pos`**：CSS `object-position` としてコマ枠へ画像を嵌め込む際の基準位置を指定します。
   - 人物の顔が上寄りにある標準コマは **`"center 20%"`** または **`"center 25%"`** 推奨（頭切れ防止）。
   - 風景・引きの構図は **`"center center"`**。
+- **`era_negative`**（トップレベル任意）：対象巻の時代にそぐわない要素（例：秦代であれば `katana, samurai armor, mandarin collar, european crown, christian cross` 等）を文字列で指定すると、`style_presets.build_panel_prompt()` が全コマのネガティブプロンプト末尾へ自動連結します。
+- **`neg_extra`**（コマ単位任意）：特定コマで発生しやすい誤描画（例：`(open book)1.4, (split panel)1.4` 等）をコマ別に追加抑制します。
 - **`dialogue[]` の `"type"` 仕様（5種類）**：
   1. `"speech"`：通常の楕円フキダシ。`"tail"`（`"bl"`, `"br"` 等）でしっぽ向きを指定可能。
   2. `"thought"`：心の声（破線・点線枠の楕円フキダシ）。通常は括弧 `（……）` 付き。

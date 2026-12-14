@@ -1,0 +1,1448 @@
+{
+  "work_id": "vol06",
+  "title": "資治通鑑 第六巻 秦紀一",
+  "subtitle": "13歳の始皇帝即位・呂不韋と李斯・鄭国渠と李牧・韓と趙の滅亡（前255〜前228年）",
+  "author": "司馬光（編）",
+  "source_file": "和訳/巻6.txt",
+  "era_negative": "(katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3",
+  "cast": {
+    "zheng": {
+      "name": "秦王・政（始皇帝）",
+      "role": "秦王",
+      "appearance_en": "imposing sharp-eyed young Qin ruler wearing black wide-sleeved Shenyi robe with overlapping V-neck lapels and wide waist sash"
+    },
+    "lu_buwei": {
+      "name": "呂不韋（文信侯・仲父）",
+      "role": "秦の相国",
+      "appearance_en": "shrewd bearded Qin chancellor in tall black lacquer official cap and dark overlapping V-neck silk Shenyi robe"
+    },
+    "li_si": {
+      "name": "李斯",
+      "role": "秦の客卿・法家官僚",
+      "appearance_en": "keen calculating bearded Qin minister in tall black rectangular lacquer cap and black overlapping silk Shenyi robe"
+    },
+    "fan_ju": {
+      "name": "范雎（応侯）",
+      "role": "秦の前丞相",
+      "appearance_en": "weary anxious bearded Qin minister in dark overlapping V-neck silk court robe and flat black lacquer cap"
+    },
+    "cai_ze": {
+      "name": "蔡澤",
+      "role": "燕の雄弁家・秦丞相",
+      "appearance_en": "bold arrogant sharp-eyed bearded orator in dark travel robe and cloth scholar cap"
+    },
+    "xunzi": {
+      "name": "荀子（荀況）",
+      "role": "蘭陵令・儒家思想家",
+      "appearance_en": "upright white-bearded elderly Confucian master in plain wide-sleeved overlapping scholar robe"
+    },
+    "xinling": {
+      "name": "信陵君（魏無忌）",
+      "role": "魏の上将軍",
+      "appearance_en": "charismatic noble bearded Wei prince in patterned silk robe and lamellar breastplate"
+    },
+    "lian_po": {
+      "name": "廉頗",
+      "role": "趙の歴戦名将",
+      "appearance_en": "brawny white-bearded veteran warrior with scarred brow in battle tunic and lamellar armor"
+    },
+    "li_mu": {
+      "name": "李牧（武安君）",
+      "role": "趙の北辺名将",
+      "appearance_en": "resolute weathered bearded frontier general in tight-sleeved steppe riding coat and leather scale cuirass"
+    },
+    "han_fei": {
+      "name": "韓非",
+      "role": "韓の公子・法家思想家",
+      "appearance_en": "intense brilliant pale bearded legalist thinker in modest overlapping silk scholar robe"
+    },
+    "wang_jian": {
+      "name": "王翦",
+      "role": "秦の統一戦争名将",
+      "appearance_en": "calm stern bearded Qin commander in Terracotta-style square-plated lamellar vest armor and flat folded chin-strapped military cap"
+    },
+    "jing_ke": {
+      "name": "荊軻",
+      "role": "燕の刺客",
+      "appearance_en": "grim fearless swordsman in plain coarse hemp overlapping tunic gripping short bronze dagger"
+    },
+    "dan": {
+      "name": "燕の太子・丹",
+      "role": "燕の太子",
+      "appearance_en": "desperate bitter young adult bearded Yan crown prince in dark silk court robe"
+    },
+    "sima_guang": {
+      "name": "司馬光",
+      "role": "北宋の編纂者・語り部",
+      "appearance_en": "solemn elderly bearded official in plain dark scholar robe and plain black cap"
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "layout": "6_wide_top",
+      "subtitle": "蔡澤の雄弁と范雎の退場・荀子の王道論（前255年）",
+      "panels": [
+        {
+          "shot_ja": "孤立する范雎のもとへ傲慢な弁士・蔡澤が訪れる（前255年）",
+          "shot_en": "Wide austere Qin hall as anxious chancellor Fan Ju faces bold arrogant orator Cai Ze",
+          "scene_ja": "王稽の処刑で昭襄王に不興を買い怯える范雎の前に、燕の弁士・蔡澤が「地位を奪う」と傲然と現れる",
+          "prompt_en": "Cai Ze boldly confronting anxious Qin chancellor Fan Ju after Wang Ji execution",
+          "characters": [
+            "fan_ju",
+            "cai_ze"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二五五年、王稽の処刑により王の信任を失い怯える秦の丞相・范雎のもとへ、燕の雄弁家・蔡澤が『私が代わって相になる』と現れた。",
+              "pos": "tr",
+              "max_chars": 11,
+              "font_size": 17
+            },
+            {
+              "type": "speech",
+              "text": "余に代わって秦の宰相になると公言したそうだな！",
+              "pos": "tl",
+              "tail": "br",
+              "max_chars": 10,
+              "font_size": 18
+            }
+          ],
+          "sdxl_tags": "2boys, duo, wide austere Qin palace chamber with timber pillars, left man anxious bearded minister in tall black lacquer cap and black overlapping V-neck Shenyi robe glaring suspiciously, right man bold defiant bearded visitor in dark travel robe stepping forward calmly"
+        },
+        {
+          "shot_ja": "蔡澤「功成りて退かざるは皆滅ぶ！」",
+          "shot_en": "Forceful close-up as orator Cai Ze warns Fan Ju citing Shang Yang and Wu Qi's grim fates",
+          "scene_ja": "「商鞅の車裂き、呉起の惨死、文種の自害――皆、引き際を誤ったがゆえに滅んだのです！」",
+          "prompt_en": "Cai Ze warning Fan Ju of Shang Yang, Wu Qi, and Wen Zhong who perished by refusing to retire",
+          "characters": [
+            "cai_ze"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "春夏秋冬、功成れば去るもの！商鞅も呉起も文種も、引き際を誤り惨死したのです！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, bold charismatic bearded orator standing straight gesturing forcefully with open palm and piercing intense eyes inside wooden chamber, chest-up portrait"
+        },
+        {
+          "shot_ja": "「今こそ印を返上し、身を引かれよ！」",
+          "shot_en": "Persuasive Cai Ze urging stunned Fan Ju to step down at peak glory to save his family",
+          "scene_ja": "「あなたの栄華はすでに絶頂。今賢者に譲れば伯夷や老子のごとく子孫まで安泰ですぞ」",
+          "prompt_en": "Cai Ze advising Fan Ju to step down at his peak to secure his house and title forever",
+          "characters": [
+            "cai_ze",
+            "fan_ju"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "今こそ印を返上し退けば、応侯の家名は子孫まで安泰となりますぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, equal height two bearded adult men standing face to face inside timber palace hall, medium chest-up shot, left bearded statesman gesturing earnestly in dark overlapping V-neck Shenyi robe, right bearded chancellor listening solemnly",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask"
+        },
+        {
+          "shot_ja": "范雎、蔡澤を推挙して円満隠退！",
+          "shot_en": "Relieved Fan Ju bowing out gracefully as Cai Ze assumes Qin chancellorship",
+          "scene_ja": "悟った范雎は蔡澤を昭王に推挙し、病と称して見事に引退（蔡澤が新丞相に）",
+          "prompt_en": "Fan Ju retiring honorably after recommending Cai Ze as the new Qin chancellor",
+          "characters": [
+            "fan_ju",
+            "cai_ze"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "悟った范雎は蔡澤を王へ推挙し、病と称して無事引退。蔡澤が新たな丞相となった。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, solo, serene elderly bearded retired statesman wearing black wide-sleeved overlapping V-neck Shenyi robe standing calmly beside wooden palace pillar looking peacefully forward, hands clasped cleanly in front, waist-up portrait",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, cropped hand, extra arm"
+        },
+        {
+          "shot_ja": "楚の蘭陵令となった荀子、趙王前で軍事を論ず",
+          "shot_en": "Upright elderly scholar Xunzi lecturing solemnly on royal warfare before Zhao king",
+          "scene_ja": "同年、春申君により蘭陵令となった荀子「詭詐の小細工は恒久の常道にあらず！」",
+          "prompt_en": "Xunzi debating Linwu before Zhao King Xiaocheng that military might rests on benevolence and rites",
+          "characters": [
+            "xunzi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "同年、楚の春申君は荀子を蘭陵令とした。荀子は趙王の御前で『軍事の本質は仁義と礼にあり』と論じた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, dignified stern white-bearded elderly Confucian sage in plain wide-sleeved overlapping V-neck robe standing upright calmly with arms folded inside wooden hall"
+        },
+        {
+          "shot_ja": "「秦の鋭士も王者の軍隊には敵わぬ！」",
+          "shot_en": "Wise Xunzi declaring Qin elite soldiers cannot withstand a truly righteous royal army",
+          "scene_ja": "「斉の技撃、魏の武卒、首級を誇る秦の鋭士も、父母のごとく慕われる王者の軍には勝てぬ」",
+          "prompt_en": "Xunzi declaring Qi fencers, Wei heavy infantry, and Qin elites are inferior to an army of virtue",
+          "characters": [
+            "xunzi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "首級を競う秦の鋭士も、仁義に結ばれた『王者の軍』には立ち向かえぬのだ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, solemn white-bearded elderly philosopher raising steady open hand firmly in grave moral conviction, clean shadowed wooden pillar behind"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "6_classic",
+      "subtitle": "昭襄王崩御と栗腹の敗戦・聊城の箭書（前251〜250年）",
+      "panels": [
+        {
+          "shot_ja": "昭襄王薨去、孝文王即位し子楚が太子へ（前251年）",
+          "shot_en": "Solemn Qin succession as Prince Zichu's wife Zhao Ji and young boy Zheng return from Zhao",
+          "scene_ja": "前251年、昭襄王が死去し孝文王が即位。子楚が太子となり、趙から妻子（趙姫と政）が秦へ帰還",
+          "prompt_en": "Following King Zhaoxiang's death, Zichu becomes heir and young Zheng returns safely to Xianyang",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二五一年、昭襄王が薨去し孝文王が即位。子楚が太子となり、趙にいた妻子（趙姫と少年・政）も秦へ帰還した。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, Xianyang palace courtyard, left tall bearded adult Qin royal father in black wide-sleeved overlapping V-neck Shenyi robe resting hand gently on shoulder of right solemn small child prince wearing ancient topknot and simple dark overlapping silk Shenyi robe",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, modern hair, bob cut, shoujo"
+        },
+        {
+          "shot_ja": "燕の栗腹の誤算と、老将・廉頗の迎撃！",
+          "shot_en": "Furious veteran general Lian Po routing invading Yan general Li Fu outside Zhao city",
+          "scene_ja": "「趙の壮年男子は長平で絶えた」と五倍の兵で攻めた燕の栗腹を、趙の廉頗と楽乗が粉砕し栗腹を斬る！",
+          "prompt_en": "Elderly general Lian Po shattering Yan invasion force and slaying Li Fu at Hao",
+          "characters": [
+            "lian_po"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "同年、『趙の男は長平で絶えた』と侮り侵攻した燕将・栗腹を、老将・廉頗が迎撃して討ち取り燕都を包囲した！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            },
+            {
+              "type": "shout",
+              "text": "趙に人なしと侮った報いを受けよ!!",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "3boys, battle outside ancient brick city gate, white-bearded veteran Yan general in black square-plated lamellar armor vest riding dark warhorse raising straight double-edged bronze jian sword, enemy infantry soldiers in background",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, white quilted vest, diagonal beam, floating head"
+        },
+        {
+          "shot_ja": "孝文王わずか三日で薨去、荘襄王（子楚）即位！（前250年）",
+          "shot_en": "Somber royal hall as newly enthroned King Zhuangxiang assumes throne three days after father dies",
+          "scene_ja": "前250年、孝文王が即位わずか三日で急死！ついに呂不韋が育てた子楚が秦王「荘襄王」となる",
+          "prompt_en": "After King Xiaowen dies three days into his reign, Zichu ascends as King Zhuangxiang",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二五〇年、孝文王は即位わずか三日で急死！呂不韋が擁立した子楚がついに秦王（荘襄王）となった。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, dignified bearded Qin monarch wearing black wide-sleeved overlapping V-neck imperial Shenyi robe and flat black lacquer official headpiece sitting upright on wooden platform inside timber hall"
+        },
+        {
+          "shot_ja": "魯仲連、聊城へ「矢文」を放つ！",
+          "shot_en": "Sharp-eyed scholar Lu Zhonglian watching archer fire sealed arrow letter into besieged Liaocheng",
+          "scene_ja": "讒言を恐れ聊城に籠城する燕将へ、魯仲連が矢文を射込む「今去れば身は全し、灰燼に帰すな！」",
+          "prompt_en": "Lu Zhonglian sending an arrow-letter into Liaocheng advising the besieged Yan general to spare the city",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "一方、斉の田単が攻める聊城の燕将へ、魯仲連が矢文を射込み説いた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 17
+            },
+            {
+              "type": "speech",
+              "text": "燕へ帰れば疑われ、留まれば滅ぶ――城を捨て去れば一身を全うできますぞ！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, calm bearded archer strategist standing on windy grass slope pulling taut wooden recurve bow with feathered arrow aimed steadily toward distant walled brick fortress",
+          "neg_extra": "(open book, book, reading, page, newspaper, comic book, speech bubble, comic panel border)1.4, (watermark, signature, stamp, text, kanji)1.35, chibi, child, miniature person, detached head, faceless, girl, 1girl, standing collar, christian cross, curved sword, scimitar, katana, huge pauldrons, epaulets, kneeling, extra person, bald"
+        },
+        {
+          "shot_ja": "三日哭泣した燕将の自害と、聊城陥落",
+          "shot_en": "Tragic Yan commander weeping bitterly inside besieged tower clutching arrow before self-sacrifice",
+          "scene_ja": "三日間涙を流した末、「他人の刃にかかるより自ら伏さん」と自害した燕将！聊城はついに陥落した",
+          "prompt_en": "Besieged Yan general weeping for three days after reading Lu Zhonglian letter before ending his life",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "他人の刃にかかるよりは……自ら刃に伏そう！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, weary bearded general in dark square-plated lamellar armor vest kneeling beside bare brick wall holding rolled bamboo scroll respectfully in both hands, grim solemn expression, waist-up portrait",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, saw sword, serrated blade"
+        },
+        {
+          "shot_ja": "爵位を拒み、海辺へ去る魯仲連",
+          "shot_en": "Solitary unyielding scholar Lu Zhonglian walking cheerfully along windswept ocean cliffs",
+          "scene_ja": "田単からの爵位も拒絶し海辺へ消えた魯仲連「富貴に屈するより貧賤で志を全うしたい！」",
+          "prompt_en": "Lu Zhonglian refusing Tian Dan honors and vanishing toward the sea to live free",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "魯仲連は田単の爵位も拒み『富貴に屈するより貧賤に自由を選ぶ』と海辺へ去った。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, serene incorruptible bearded sage in fluttering plain coarse robe standing alone on rugged rocky sea cliff gazing toward rolling waves, clean ocean horizon"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "6_classic",
+      "subtitle": "呂不韋の栄華と東周滅亡・信陵君の最後（前249〜前247年）",
+      "panels": [
+        {
+          "shot_ja": "呂不韋、相国「文信侯」となり東周を滅ぼす（前249年）",
+          "shot_en": "Triumphant Prime Minister Lu Buwei in tall lacquer cap commanding armies that end Eastern Zhou",
+          "scene_ja": "前249年、呂不韋が相国・文信侯（十万戸）となり、秦に背いた東周君を討滅して周の祭祀は完全断絶！",
+          "prompt_en": "Lu Buwei appointed Wenxin Marquis destroys remaining Eastern Zhou ruler, terminating Zhou rites",
+          "characters": [
+            "lu_buwei"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二四九年、呂不韋は相国『文信侯』に封じられ、抵抗した東周君を討滅！周の祭祀は完全に絶えた。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, commanding shrewd bearded chancellor Lu Buwei wearing tall flat black lacquer official cap and black wide-sleeved overlapping V-neck Shenyi robe standing straight with resolute gaze, square timber pillars behind"
+        },
+        {
+          "shot_ja": "蒙驁の猛攻と、十年ぶりに帰国する信陵君！（前247年）",
+          "shot_en": "Noble Prince Xinling stepping firmly back onto Wei soil greeted tearfully by Wei ruler",
+          "scene_ja": "蒙驁が三川・太原を切り拓き魏へ迫る中、毛公・薛公に諭された信陵君が帰国し上将軍となる！",
+          "prompt_en": "Urged by Mao and Xue, Prince Xinling returns from Zhao to save Wei from Meng Ao",
+          "characters": [
+            "xinling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二四七年、秦将・蒙驁が三晋を蚕食し魏へ迫る！趙の毛公・薛公に諭された信陵君が十年ぶりに帰国した。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, Wei palace courtyard, left man weeping aging bearded Wei king gripping forearms joyfully, right man noble charismatic bearded prince in dark overlapping tunic and lamellar vest bowing calmly"
+        },
+        {
+          "shot_ja": "五国軍を率い函谷関まで秦軍を撃退！",
+          "shot_en": "Victorious five-state coalition led by Prince Xinling driving Qin forces back inside Hangu Pass",
+          "scene_ja": "信陵君が再び立つと聞いた諸侯が結集！五国軍で蒙驁を撃破し函谷関へ押し込め、威名天下を震わす",
+          "prompt_en": "Prince Xinling commanding five allied armies routing Meng Ao back behind Hangu Pass",
+          "characters": [
+            "xinling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "五国の兵を合わせ秦軍を函谷関へ押し返せ!!",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "multiple boys, sunlit battlefield ridge, heroic bearded commander Xinling atop galloping warhorse raising straight double-edged bronze sword leading charging allied infantry banners"
+        },
+        {
+          "shot_ja": "安陵の人・縮高の節義と信陵君の謝罪",
+          "shot_en": "Humble Prince Xinling wearing plain mourning cloth bowing deeply to honor Suo Gao's loyalty",
+          "scene_ja": "管の守将・縮高が「故国を攻められぬ」と自害すると、信陵君は粗服をまとい安陵君に謝罪した",
+          "prompt_en": "After Suo Gao dies rather than betray Anling, Xinling dons mourning clothes to apologize",
+          "characters": [
+            "xinling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "『故国は攻められぬ』と自害した縮高の義に恥じた信陵君は、粗服で深く謝罪した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, deeply humbled noble bearded prince wearing plain coarse white hemp mourning tunic kneeling penitently bowing head indoors"
+        },
+        {
+          "shot_ja": "秦の万金反間——「天下は信陵君しか知らぬ！」",
+          "shot_en": "Suspicious Wei king listening darkly to bribed Jin Bi retainers slandering Xinling",
+          "scene_ja": "恐れた秦は万金をばらまき離間の計「諸侯は信陵君に服し、魏王の名を聞きませぬぞ！」",
+          "prompt_en": "Qin bribes Wei courtiers to whisper slander making the Wei king fear Xinling's popularity",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "天下は『信陵君』を聞くのみで『魏王』の名を聞きませぬぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, shadowy throne corner, left man sly whispering bearded courtier leaning close behind hand, right man paranoid scowling bearded Wei king narrowing eyes darkly"
+        },
+        {
+          "shot_ja": "失脚した信陵君、長夜の酒に溺れ逝く",
+          "shot_en": "Broken disillusioned Prince Xinling drinking wine late into night as final shield of six states fades",
+          "scene_ja": "軍権を奪われた信陵君は再び陥れられたと悟り、日夜酒色に耽ること四年――病没した",
+          "prompt_en": "Stripped of command by slander, Xinling retreats into endless banquets until he dies after four years",
+          "characters": [
+            "xinling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "再び疑われ兵権を奪われた信陵君は、日夜酒に耽ること四年――志を閉じたまま世を去った。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, gaunt weary bearded noble prince in loose disheveled dark silk robe sitting alone beside bronze wine jar staring dimly at floor in bitter resignation"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "6_wide_top",
+      "subtitle": "13歳・政の即位と「鄭国渠」・廉頗（前247〜245年）",
+      "panels": [
+        {
+          "shot_ja": "十三歳の秦王・政（始皇帝）即位！（前247年）",
+          "shot_en": "Young 13-year-old King Zheng enthroned wearing flat beaded Mianguan crown and black Shenyi robe beside Lu Buwei",
+          "scene_ja": "前247年五月、荘襄王薨去！わずか十三歳の太子・政が即位し、相国・呂不韋を「仲父」と尊ぶ",
+          "prompt_en": "At age thirteen, Zheng becomes King of Qin with Prime Minister Lu Buwei ruling as Zhongfu regent",
+          "characters": [
+            "zheng",
+            "lu_buwei"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二四七年五月、荘襄王が崩御！わずか十三歳の太子『政（のちの始皇帝）』が秦王に即位し、国政は『仲父』呂不韋に委ねられた。",
+              "pos": "tr",
+              "max_chars": 11,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, wide austere Qin throne hall with bare square timber pillars, right boy solemn dignified young teen Qin king seated upright on dais wearing flat rectangular imperial mortarboard Mianguan crown with short beaded jade tassels and black overlapping Shenyi robe, left man shrewd bearded chancellor Lu Buwei standing respectfully in tall black lacquer official cap"
+        },
+        {
+          "shot_ja": "韓の工作員・鄭国による巨大運河計画（前246年）",
+          "shot_en": "Han hydraulic engineer Zheng Guo directing thousands of workers digging vast Qin canal",
+          "scene_ja": "前246年、秦を疲れさせ東侵を阻もうと、韓が水利技師・鄭国をスパイとして送り運河を掘らせる！",
+          "prompt_en": "Han sends engineer Zheng Guo as spy to exhaust Qin's treasury and manpower on a massive irrigation canal",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "翌前二四六年、秦の国力を消耗させようと韓が送り込んだ水利技師・鄭国が、巨大運河の掘削を開始した。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "multiple boys, sweeping dusty construction valley, earnest bearded hydraulic engineer wearing plain cloth cap gesturing along wide excavated earth canal as distant laborers dig embankments"
+        },
+        {
+          "shot_ja": "間諜発覚するも、鄭国堂々の弁明！",
+          "shot_en": "Fearless engineer Zheng Guo kneeling unflinchingly explaining eternal benefit of canal to Qin",
+          "scene_ja": "発覚し処刑寸前の鄭国「韓の数年を稼ぐ策でしたが、完成すれば秦にとって万世の利益となります！」",
+          "prompt_en": "Exposed as a spy, Zheng Guo persuades Qin that completing the canal yields eternal riches for Qin",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "韓を数年延命させる策でしたが、運河が完成すれば秦にとって万世の利益となりますぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, defiant calm bearded artisan kneeling straight in plain hemp tunic glaring boldly upward with clear fearless eyes before shadowed guards"
+        },
+        {
+          "shot_ja": "「鄭国渠」完成——関中は無敵の沃野となる！",
+          "shot_en": "Vast fertile sunlit irrigated Qin valley fields nourished by shimmering Zhengguo canal waters",
+          "scene_ja": "工事続行により塩分の荒地四万頃が豊かな穀倉に一変！皮肉にも秦の統一戦争を支える兵糧基地となった",
+          "prompt_en": "Completed Zhengguo Canal turns barren Guanzhong salt flats into rich grainfields feeding Qin armies",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "完成した『鄭国渠』は四万頃の荒地を沃野に変え、凶年なき関中が秦の覇業を支えた。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, wide gleaming stone irrigation canal winding through vast lush terraced green grainfields under clear open sky in Guanzhong valley"
+        },
+        {
+          "shot_ja": "趙を去り魏へ亡命した老将・廉頗（前245年）",
+          "shot_en": "Aging mighty veteran Lian Po devouring huge bowl of rice and meat before Zhao inspector",
+          "scene_ja": "前245年、悼襄王に更迭され魏へ去った廉頗。趙の復帰視察に「一斗の米・十斤の肉」を平らげ健在を示す！",
+          "prompt_en": "Exiled veteran general Lian Po eats hearty meal and dons armor to prove he can still fight for Zhao",
+          "characters": [
+            "lian_po"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二四五年、趙王と不和になり魏へ亡命した廉頗は、再起の使者の前で一斗の米と十斤の肉を平らげ健在を示した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, muscular white-bearded aging scarred warrior eating heartily from large ceramic bowl beside strapped scale armor vest, chest-up portrait"
+        },
+        {
+          "shot_ja": "郭開の賄賂と「三度の粗相」——廉頗、寿春に没す",
+          "shot_en": "Heartbroken aging general Lian Po staring northward alone at twilight in Chu exile",
+          "scene_ja": "仇敵・郭開に買収された使者が「一度の席で三度糞尿を漏らした」と嘘の報告！廉頗は楚で寂しく没した",
+          "prompt_en": "Sabotaged by Guo Kai's bribe, Lian Po is never recalled and dies in Chu longing for Zhao troops",
+          "characters": [
+            "lian_po"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "私はやはり……趙の兵を率いて戦いたかった！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, gaunt weathered white-bearded old general in plain dark tunic sitting lonely beside wooden balcony railing gazing afar in bitter sorrow"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "6_classic",
+      "subtitle": "北辺の守護神・李牧と戦国最後の合従軍（前244〜前241年）",
+      "panels": [
+        {
+          "shot_ja": "北辺の名将・李牧の徹底守備（前244年）",
+          "shot_en": "Stoic frontier general Li Mu atop stone watchtower calmly refusing battle as nomad horsemen raid below",
+          "scene_ja": "匈奴に備え代・雁門に駐屯する李牧。襲来ごとに「砦へ退避せよ、生け捕りにすれば斬首」と徹底守備し臆病と噂される",
+          "prompt_en": "Li Mu strictly orders troops to shelter inside forts whenever Xiongnu raid, enduring scorn as coward",
+          "characters": [
+            "li_mu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "北辺・雁門を守る趙の名将・李牧は、匈奴が来るたび『城へ退避せよ、戦う者は斬首』と数年守り続け、味方からも臆病と呼ばれた。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, stoic weathered bearded frontier general wearing tight-sleeved steppe riding coat and leather scale chest armor standing motionless on frontier watchtower above swirling dust"
+        },
+        {
+          "shot_ja": "王に罷免されるも再起——兵の闘志は限界まで充満！",
+          "shot_en": "Reinstated general Li Mu inspecting battle-eager armored cavalrymen and bowmen across northern steppe",
+          "scene_ja": "後任が連敗したため李牧を再登用。数年休養させ恩賞で養った騎兵・弓兵十万が「一戦を！」と沸き立つ",
+          "prompt_en": "After his replacement fails, Li Mu resumes command on his own terms drilling 100,000 eager horsemen",
+          "characters": [
+            "li_mu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "後任の大敗により再起した李牧は、同じ守備方針で兵をたっぷり養い、ついに十万の精鋭を整え家畜を野に放ち敵を誘い出した！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, sharp-eyed bearded northern commander in fur-trimmed winter riding cloak holding wooden bow standing before disciplined mounted cavalrymen across wide steppe grass"
+        },
+        {
+          "shot_ja": "李牧の挟撃！匈奴十余万騎を大破！！",
+          "shot_en": "Explosive northern steppe battle as Li Mu flanks encircle and crush massive Xiongnu cavalry force",
+          "scene_ja": "偽の敗走で単于の大軍を誘い込み、左右の翼陣で挟撃して匈奴十余万騎を殲滅！十余年侵入を許さず",
+          "prompt_en": "Li Mu springs double-wing encirclement crushing over 100,000 Xiongnu horsemen for a decade of peace",
+          "characters": [
+            "li_mu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "今だ！左右より挟撃し匈奴を包み潰せ!!",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 17
+            },
+            {
+              "type": "sfx",
+              "text": "ドドドッ！",
+              "pos": "bl",
+              "max_chars": 6,
+              "font_size": 22,
+              "angle": -6,
+              "dx": 14,
+              "dy": -12
+            }
+          ],
+          "sdxl_tags": "1boy, solo, fierce bearded general Li Mu in dark leather lamellar armor galloping atop dark warhorse leaning forward swinging straight double-edged bronze jian sword through swirling northern dust clouds",
+          "neg_extra": "(open book, book, reading, page, newspaper, comic book, speech bubble, comic panel border)1.4, (watermark, signature, stamp, text, kanji)1.35, chibi, child, miniature person, detached head, faceless, girl, 1girl, standing collar, christian cross, curved sword, scimitar, katana, huge pauldrons, epaulets, divided frame, horizontal beam, border line"
+        },
+        {
+          "shot_ja": "戦国最後の「五国合従軍」函谷関へ！（前241年）",
+          "shot_en": "Last five-kingdom allied army marching banners together toward towering Hangu Pass",
+          "scene_ja": "前241年、楚・趙・魏・韓・燕の五国が最後となる合従軍を結成（楚王が盟主、春申君が指揮）し函谷関へ迫る",
+          "prompt_en": "Last five-kingdom Vertical Alliance led by Chu marches on Qin's Hangu Pass in 241 BC",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二四一年、楚・趙・魏・韓・燕が戦国最後の五国合従軍を結成（楚が盟主・春申君が実務）し函谷関へ攻め寄せた！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "multiple boys, dramatic mountain pass approach, rows of allied Warring States infantry carrying tall fluttering war banners marching beneath ominous clouds"
+        },
+        {
+          "shot_ja": "秦軍の出撃に五国合従軍、たちまち敗走！",
+          "shot_en": "Terracotta-armored Qin vanguard charging out of Hangu Pass scattering retreating five-state troops",
+          "scene_ja": "函谷関から秦の精鋭が出撃するや五国軍は脆くも総崩れ！再び秦に挑む統一軍は二度と組まれなかった",
+          "prompt_en": "Qin defenders burst from Hangu Pass routing the disorganized coalition permanently",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "だが函谷関から秦軍が出撃するや五国軍はたちまち総崩れとなった――。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "3boys, equal scale Qin soldiers wearing black Terracotta style square-plated lamellar armor vests and flat chin-strapped military caps marching forward in tight formation past stone fortress wall holding upright wooden spear shafts",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, extra hand, disembodied arm, curved blade"
+        },
+        {
+          "shot_ja": "楚、寿春へ遷都——春申君の落日",
+          "shot_en": "Alienated Chunshen Marquis Huang Xie gazing somberly across Huai river as Chu moves capital",
+          "scene_ja": "敗戦の責任を問われた春申君は疎外され、楚は都を東の寿春へと退いた",
+          "prompt_en": "Blamed for the alliance failure, Chunshen becomes estranged and Chu moves its capital east to Shouchun",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "敗戦の責を負わされた春申君は疎外され、楚は安全を求め寿春へ都を遷した。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, weary bearded Chu nobleman standing alone outdoors beside misty tall riverside reeds gazing calmly out over empty water, arms relaxed empty hands at sides, close-up waist-up portrait",
+          "neg_extra": "(open book)1.5, (book)1.5, (reading)1.5, (paper)1.4, (notebook)1.4, (manga)1.4, (watermark)1.4, (signature)1.4, (kanji)1.4, (extra person)1.4, 2boys, multiple boys, railing, table, bench"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "6_wide_top",
+      "subtitle": "22歳の冠礼「嫪毐の乱」と春申君の暗殺（前238年）",
+      "panels": [
+        {
+          "shot_ja": "二十二歳・秦王・政の「冠礼」と親政開始！（前238年）",
+          "shot_en": "Dignified 22-year-old King Zheng wearing flat beaded Mianguan crown and black Shenyi robe drawing bronze jian sword",
+          "scene_ja": "前238年、旧都・雍にて成人式「冠礼」を行い剣を帯びた秦王・政！いよいよ親政（直接統治）の幕が開く",
+          "prompt_en": "At age twenty-two in Yong, King Zheng completes his coming-of-age ceremony and takes direct royal power",
+          "characters": [
+            "zheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二三八年、二十二歳に達した秦王・政は旧都・雍にて成人の儀『冠礼』を行い剣を帯びた――ついに王の親政が始まる！",
+              "pos": "tr",
+              "max_chars": 11,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, imposing fierce-eyed 22-year-old Chinese Qin king standing majestically inside stone temple hall wearing flat rectangular imperial mortarboard Mianguan crown with hanging jade beads and black wide-sleeved overlapping Shenyi robe, drawing straight double-edged bronze jian sword partway"
+        },
+        {
+          "shot_ja": "偽宦官・嫪毐の増長と謀反の発覚！",
+          "shot_en": "Arrogant decadent fake eunuch Lao Ai boasting drunkenly at banquet while spy reports his plot",
+          "scene_ja": "呂不韋が太后のもとへ送り込んだ偽宦官・嫪毐は二子を儲け専横を極め、ついに御璽を偽造し反乱を起こす！",
+          "prompt_en": "Fake eunuch Lao Ai fathers two sons with the Queen Dowager and launches a coup in Yong",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "だが呂不韋が送り込んだ偽宦官・嫪毐は太后との間に二子を儲け専横を極め、ついに雍で反乱を起こした！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            },
+            {
+              "type": "shout",
+              "text": "余は王の仮父なるぞ！蘄年宮を襲え!!",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, arrogant drunken sneering nobleman in lavish silk robe raising gold wine cup aggressively inside shadowed hall with hand gripping sword hilt"
+        },
+        {
+          "shot_ja": "即座の鎮圧と車裂き・母太后の幽閉",
+          "shot_en": "Ice-cold young King Zheng ordering ruthless purge of Lao Ai traitors and confinement of his mother",
+          "scene_ja": "察知していた政は嫪毐を即鎮圧し車裂き・三族皆殺し！二子を殺し実母・太后をも雍に幽閉した",
+          "prompt_en": "King Zheng crushes Lao Ai revolt swiftly, executes his half-brothers, and confines his mother in Yong",
+          "characters": [
+            "zheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "政はこれを即座に鎮圧！嫪毐を車裂き・三族皆殺しにし、二子を殺し実母・太后をも雍へ幽閉した。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, cold ruthless young adult Qin ruler wearing black wide-sleeved overlapping V-neck Shenyi robe and flat dark ceremonial cap standing straight glaring downward with icy merciless eyes"
+        },
+        {
+          "shot_ja": "楚の春申君への最後の警告――「無妄の禍」",
+          "shot_en": "Urgent retainer Zhu Ying warning complacent Chunshen Marquis Huang Xie of Li Yuan assassins",
+          "scene_ja": "一方楚では、身籠もった妹を楚王に献じ太子を生ませた李園の野心に気づかぬ春申君へ、朱英が警告する",
+          "prompt_en": "Zhu Ying warns Chunshen that Li Yuan hides assassins at Jinmen to silence him once the Chu king dies",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "王が崩御されれば李園は真っ先に君を殺して口封じしますぞ！先に李園を討たれよ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, quiet Chu palace room, left man urgent anxious bearded advisor leaning close whispering earnestly, right man complacent smiling bearded nobleman waving hand dismissively"
+        },
+        {
+          "shot_ja": "棘門の凶刃――春申君、一族とともに暗殺！",
+          "shot_en": "Ambushed Chunshen Marquis struck down in dark stone palace gateway by hidden assassins",
+          "scene_ja": "「李園ごときが」と笑った十七日後、王が崩御——棘門に入った春申君は伏兵に刺殺され一族皆殺しに",
+          "prompt_en": "Entering Jingmen gate after the Chu king dies, Chunshen is slain by Li Yuan's hidden blades",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "警告を聞き流した末――考烈王崩御の直後、棘門で李園の刺客に襲われた春申君は斬殺され一族滅亡した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            },
+            {
+              "type": "sfx",
+              "text": "ザシュッ!!",
+              "pos": "bl",
+              "max_chars": 6,
+              "font_size": 20,
+              "angle": -6,
+              "dx": 10,
+              "dy": -10
+            }
+          ],
+          "sdxl_tags": "3boys, shadowy stone palace gateway, startled bearded older statesman stumbling backward as two dark-clad assassins in simple overlapping tunics lunge forward gripping straight short bronze daggers",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, superhero, armor statue, cape"
+        },
+        {
+          "shot_ja": "揚雄『法言』――「四君は国に益ありや？」",
+          "shot_en": "Somber scholar shaking head judging the four warring lords harshly in shadowed room",
+          "scene_ja": "揚雄の評「上の君主が政治を失い、奸臣が国の命運を盗んだだけだ、何の益があろうか！」",
+          "prompt_en": "Yang Xiong criticizes the Four Lords as ministers who usurped royal authority rather than serving state",
+          "characters": [
+            "sima_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "揚雄曰く『戦国四君は君主が政を失い、奸臣が国命を盗んだのみ。何の益があろうか！』",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, solo, wise elderly bearded statesman wearing plain black cloth cap and black overlapping V-neck silk Shenyi robe sitting calmly by palace wooden railing gazing thoughtfully into empty courtyard, chest-up portrait",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, wooden table, desk, portrait"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "6_classic",
+      "subtitle": "李斯『諫逐客書』と呂不韋の毒死（前237〜前235年）",
+      "panels": [
+        {
+          "shot_ja": "「逐客令」発布——追放される楚人・李斯の決起（前237年）",
+          "shot_en": "Qin aristocrats driving foreign officials out while resolute Li Si drafts his legendary remonstrance",
+          "scene_ja": "前237年、呂不韋の罷免に続き「他国出身の官僚を全員追放せよ（逐客令）」が出され、楚出身の李斯が上書を捧ぐ！",
+          "prompt_en": "Facing the Expulsion of Foreigners Decree, Chu-born strategist Li Si submits his plea to King Zheng",
+          "characters": [
+            "li_si"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二三七年、呂不韋が免職され『他国出身の客臣をすべて追放せよ（逐客令）』が発布！追放対象の李斯が上書した。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, outdoors open courtyard steps, determined sharp-eyed bearded Qin strategist wearing black wide-sleeved overlapping V-neck silk Shenyi robe walking briskly past tall stone palace pillars, blue sky clouds behind",
+          "neg_extra": "(desk)1.5, (table)1.5, (open book)1.5, (book)1.5, (paper)1.5, (reading)1.5, (holding object)1.4, indoors"
+        },
+        {
+          "shot_ja": "李斯『諫逐客書』——「賊に武器を貸す愚策！」",
+          "shot_en": "Passionate Li Si arguing fearlessly before Qin court that foreign talent built Qin power",
+          "scene_ja": "「穆公も孝公も恵王も昭王も他国の人材で覇を唱えた！和氏の璧を愛しながら人だけ拒むは賊に武器を貸す愚策！」",
+          "prompt_en": "Li Si argues Qin kings always relied on outsiders and expelling talent arms Qin's enemies",
+          "characters": [
+            "li_si"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "秦の歴代王は皆、他国の客臣で強大となった！人材だけ拒むは『賊に武器を貸す』愚策ですぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, eloquent fierce-eyed bearded minister in tall black lacquer official cap and black wide-sleeved overlapping V-neck silk Shenyi robe pointing decisively forward while debating before open palace curtain, chest-up portrait",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, table, paper, calligraphy"
+        },
+        {
+          "shot_ja": "「太山は土壌を譲らず、河海は細流を択ばず！」",
+          "shot_en": "Impressed young King Zheng lowering hand to revoke Expulsion Decree listening to Li Si",
+          "scene_ja": "「太山は小さな土も拒まず高くなり、海は細流も拒まず深くなる！」——深く頷き逐客令を撤回した政",
+          "prompt_en": "King Zheng revokes the Expulsion Decree and appoints Li Si to orchestrate Qin unification",
+          "characters": [
+            "zheng",
+            "li_si"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "太山は土壌を譲らず、河海は細流を択ばず――王者は天下の士を拒まぬもの！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            },
+            {
+              "type": "narration",
+              "text": "王は即座に逐客令を撤回し、李斯を客卿に復職させた。",
+              "pos": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, equal height two bearded adult men standing side by side inside austere Qin palace hall, left adult Qin ruler in black wide-sleeved overlapping V-neck Shenyi robe nodding thoughtfully, right adult minister in tall black lacquer cap gesturing",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, short boy, school uniform, height difference"
+        },
+        {
+          "shot_ja": "李斯の冷徹なる統一謀略——黄金と暗殺の離間戦",
+          "shot_en": "Calculating Li Si whispering covert bribery and assassination strategy to Qin monarch",
+          "scene_ja": "李斯「金銀で諸侯の名士を籠絡し、従わぬ者は刺殺して君臣を離間させた上で、名将に討たせましょう！」",
+          "prompt_en": "Li Si advises using gold bribes and secret assassins to fracture rival courts before military strikes",
+          "characters": [
+            "li_si"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "金銀で敵臣を買収し、従わぬ者は刺殺して離間させた上で名将を送りましょう！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, cunning cold-eyed bearded strategist in black overlapping V-neck silk Shenyi robe stepping smoothly out from shadowed wooden doorway holding clenched palm subtly near waist, chest-up portrait",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, floating box, tablet, calligraphy"
+        },
+        {
+          "shot_ja": "「秦に何の功あって仲父と称すや！」——呂不韋追放（前235年）",
+          "shot_en": "Cold stern King Zheng issuing harsh exile letter condemning fallen regent Lu Buwei",
+          "scene_ja": "前235年、諸侯の使者が絶えぬ呂不韋を恐れ「何の功ありて十万戸を食み仲父と号すや、蜀へ移れ！」と迫る政",
+          "prompt_en": "Fearing Lu Buwei's influence, King Zheng strips his honor and orders him banished to Shu",
+          "characters": [
+            "zheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二三五年、呂不韋への諸侯の訪問が絶えぬのを恐れた政は『何の功ありて仲父と称すや、蜀へ移れ』と迫った。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, ice-cold ruthless adult Qin king wearing black wide-sleeved overlapping V-neck silk Shenyi robe sitting upright on wooden throne platform clenching hand decisively atop rolled bamboo scroll on knee, chest-up portrait",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, desk, tablet, brush"
+        },
+        {
+          "shot_ja": "呂不韋、酖毒を仰ぎ自害——「奇貨」の果て",
+          "shot_en": "Fallen magnate Lu Buwei alone in dim room calmly raising poisoned bronze wine cup to lips",
+          "scene_ja": "死を免れぬと悟った呂不韋は自ら毒酒を仰ぎ自害（揚雄「洛陽の都を盗み宗族を滅ぼした大泥棒」）",
+          "prompt_en": "Sensing inevitable execution, Lu Buwei drinks poison wine ending his historic gamble",
+          "characters": [
+            "lu_buwei"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "死を免れぬと悟った呂不韋は自ら酖毒を仰ぎ果てた――『奇貨居くべし』の大勝負の果てであった。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, exhausted gray-bearded former chancellor in plain dark overlapping V-neck Shenyi robe kneeling calmly on bare wooden floor holding simple small dark ceramic drinking bowl in both hands, grim quiet face, waist-up portrait",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, table, food, weird mustache"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "6_classic",
+      "subtitle": "李牧の破秦と、天才法家・韓非の悲劇（前234〜前233年）",
+      "panels": [
+        {
+          "shot_ja": "名将・李牧、肥下・宜安にて秦将桓齮を大破！（前233年）",
+          "shot_en": "Victorious Zhao general Li Mu smashing Qin invasion at Feixia and driving Huan Yi back",
+          "scene_ja": "平陽で十万を斬った秦将・桓齮を迎え撃った李牧！肥下で秦軍を撃破し趙の「武安君」に封じられる",
+          "prompt_en": "Zhao general Li Mu defeats invading Qin commander Huan Yi at Yi'an and Feixia",
+          "characters": [
+            "li_mu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二三三年、平陽で十万を斬り勢いに乗る秦将・桓齮を、趙の大将軍・李牧が肥下で撃破！李牧は『武安君』となった。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "3boys, smoky dusty northern battlefield ridge, fierce bearded commander Li Mu in dark leather lamellar vest riding brown warhorse raising straight double-edged bronze jian sword as enemy troops retreat across distant plains",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, desk, map, sitting reading"
+        },
+        {
+          "shot_ja": "韓の公子・韓非、破滅を救うべく秦へ！（前233年）",
+          "shot_en": "Pale brilliant philosopher Han Fei arriving at Qin palace hoping his legalist writings save Han",
+          "scene_ja": "同年、滅亡寸前の韓から『韓非子』の著者・韓非が使者として入秦！秦王はかねてその書を絶賛していた",
+          "prompt_en": "Legalist genius Han Fei arrives in Qin as envoy of desperate Han hoping to persuade King Zheng",
+          "characters": [
+            "han_fei"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "同年、滅亡の危機に瀕した韓から天才法家・韓非が入秦。秦王はかねてその著書に深く感銘を受けていた。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, keen pale intellectual bearded scholar Han Fei in modest dark overlapping silk robe walking calmly through imposing stone palace corridor holding tied bamboo slip"
+        },
+        {
+          "shot_ja": "同門の俊才・李斯の燃え上がる嫉妬と殺意",
+          "shot_en": "Dark jealous glare from Minister Li Si watching former classmate Han Fei win royal praise",
+          "scene_ja": "同じ荀子の下で学んだ天才・韓非の才を恐れた李斯は、冷酷な讒言で王を動かす",
+          "prompt_en": "Threatened by his brilliant classmate Han Fei, Li Si plots to destroy him before King Zheng",
+          "characters": [
+            "li_si"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "thought",
+              "text": "（韓非の才は私の上……このまま登用されれば我が地位が危うい……！）",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, menacing sharp-eyed bearded Qin minister Li Si wearing tall flat black lacquer official cap and black overlapping V-neck Shenyi robe standing in deep wall shadow glaring intensely ahead, chest-up close-up",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, katakana, kana, letter, speech text"
+        },
+        {
+          "shot_ja": "李斯の冷酷なる讒言――「韓非を殺すべし！」",
+          "shot_en": "Chilling audience as Li Si persuades Qin ruler to imprison and eliminate Han Fei",
+          "scene_ja": "「韓非は韓の公子、秦のためには尽くさぬ！帰せば禍となるゆえ法により処断すべきです！」",
+          "prompt_en": "Li Si convinces King Zheng that Han Fei loyalty lies with Han and must be executed",
+          "characters": [
+            "li_si",
+            "zheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "韓非は韓の公子、最後は韓に尽くしますぞ！法にて処断するに如くはありません！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, shadowed throne room, left man earnest cold bearded minister in tall black lacquer cap gesturing urgently, right man austere young adult Qin king in black overlapping Shenyi robe listening darkly"
+        },
+        {
+          "shot_ja": "『説難』を著した男の獄中毒死",
+          "shot_en": "Tragic imprisoned Han Fei inside dark stone cell raising poison sent by former friend Li Si",
+          "scene_ja": "弁明も叶わぬまま李斯が贈った毒を仰いだ韓非——君主を説く難しさを書いた男が、まさにそれで死んだ！",
+          "prompt_en": "Denied audience, Han Fei swallows poison sent by Li Si just before King Zheng tries to pardon him",
+          "characters": [
+            "han_fei"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "弁明も叶わず李斯の贈った毒を仰いだ韓非――王が後悔し赦免した時にはすでに遅かった。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, pale tragic bearded scholar kneeling inside pitch-dark stone prison cell holding small plain bowl with sorrowful bitter resignation"
+        },
+        {
+          "shot_ja": "司馬光の断罪と、番吾で再び秦を退ける李牧（前232年）",
+          "shot_en": "Steadfast Sima Guang judging Han Fei harshly while Zhao general Li Mu repels Qin again at Fanwu",
+          "scene_ja": "司馬光「祖国を真っ先に滅ぼそうと弁舌を売った罪は死に値する！」／翌年、李牧は番吾でも秦軍を撃退！",
+          "prompt_en": "Sima Guang condemns Han Fei treason against Han while Li Mu defeats Qin once more at Fanwu",
+          "characters": [
+            "sima_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "司馬光曰く『祖国を真っ先に滅ぼそうと弁舌を売った韓非の罪は死に値する！』／前二三二年、李牧は番吾でも秦を破った！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, stern elderly bearded official wearing plain black cloth cap and dark overlapping V-neck Shenyi robe standing with arms folded across chest before empty stone wall, grave sharp gaze, chest-up portrait",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, desk, paper, railing, table"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "6_classic",
+      "subtitle": "韓の滅亡と、名将・李牧の惨殺（前231〜前229年）",
+      "panels": [
+        {
+          "shot_ja": "一国目「韓」滅亡——韓王安を捕虜に（前230年）",
+          "shot_en": "Qin general Teng marching Terracotta-armored troops through fallen Han capital capturing King An",
+          "scene_ja": "前230年、内史・騰が韓を滅ぼし韓王安を捕縛（潁川郡を設置）！戦国七雄のドミノが倒れ始める",
+          "prompt_en": "Qin commander Teng conquers Han and captures King An in 230 BC, turning Han into Yingchuan Commandery",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二三〇年、秦の内史・騰が韓を滅ぼし韓王安を捕虜に！六国最初の滅亡（潁川郡設置）となった。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, conquered smoky brick city gate, left man stern bearded Qin officer in square-plated lamellar armor vest and flat folded military cap gripping straight bronze sword, right man bound defeated bearded Han king bowing head"
+        },
+        {
+          "shot_ja": "恨みを抱き秦から脱走していた燕の太子・丹",
+          "shot_en": "Bitter young Yan Crown Prince Dan slipping westward home plotting vengeance against King Zheng",
+          "scene_ja": "かつて趙で政と親しかった燕の太子・丹は、秦で冷遇された恨みから決死の脱出を果たし復讐を誓っていた",
+          "prompt_en": "Mistreated as Qin hostage by former friend King Zheng, Prince Dan flees back to Yan vowing revenge",
+          "characters": [
+            "dan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "この頃、秦で冷遇され脱走していた燕の太子・丹は、旧友・政への深い怨みを燃やしていた。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, bitter enraged young adult bearded prince in dark overlapping silk cloak gripping stone parapet tightly looking back fiercely under cold wind"
+        },
+        {
+          "shot_ja": "王翦、趙へ総進撃！立ち塞がる李牧と司馬尚（前229年）",
+          "shot_en": "Qin master general Wang Jian advancing out of Jingxing pass facing iron wall defense of Li Mu",
+          "scene_ja": "前229年、秦の名将・王翦が井陘より趙を総攻撃！だが李牧と司馬尚の鉄壁の布陣に阻まれる",
+          "prompt_en": "Qin general Wang Jian attacks Zhao through Jingxing but meets impenetrable defense by Li Mu",
+          "characters": [
+            "wang_jian"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二二九年、秦の名将・王翦が趙へ総進撃！しかし名将・李牧と司馬尚が鉄壁の守りで跳ね返す！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, calm calculating bearded Qin general Wang Jian wearing Terracotta style square-plated lamellar armor vest and flat folded chin-strapped military cap gazing seriously across steep rocky pass"
+        },
+        {
+          "shot_ja": "黄金で買収された趙の奸臣・郭開の讒言！",
+          "shot_en": "Corrupt Zhao favorite Guo Kai clutching Qin gold whispering treasonous lies to foolish King Qian",
+          "scene_ja": "力攻めできぬと見た秦は趙の寵臣・郭開に大金を贈り「李牧が謀反を企む」と噂を流させる！",
+          "prompt_en": "Qin bribes corrupt minister Guo Kai to frame loyal general Li Mu for treason before Zhao King Qian",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "秦の黄金は我が懐へ……『李牧と司馬尚が謀反を企む』と王へ吹き込むのみ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, equal scale two adult bearded men inside shadowy throne room, left bearded corrupt courtier leaning respectfully whispering quietly, right bearded adult king seated upright in wide-sleeved overlapping V-neck silk robe scowling angrily",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, cat ears, horn hair, female face, bishonen"
+        },
+        {
+          "shot_ja": "痛恨――不敗の名将・李牧、自国の王に斬首される！！",
+          "shot_en": "Shocking betrayal as loyal hero Li Mu is ambushed and executed by his own Zhao king's order",
+          "scene_ja": "「今は交代できぬ」と命を拒んだ李牧は、愚かな趙王の刺客に捕らえられ無念の斬首！（司馬尚も罷免）",
+          "prompt_en": "Refusing replacement to protect Zhao, Li Mu is treacherously seized and beheaded by his own king",
+          "characters": [
+            "li_mu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "愚かな趙王・遷の交代命令を拒んだ李牧は、ひそかに放たれた自軍の刺客に捕らわれ斬首された！！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            },
+            {
+              "type": "sfx",
+              "text": "ガクッ……",
+              "pos": "bl",
+              "max_chars": 6,
+              "font_size": 20,
+              "angle": -4,
+              "dx": 10,
+              "dy": -10
+            }
+          ],
+          "sdxl_tags": "1boy, defiant agonized bearded general Li Mu bound on knees inside dark camp glaring skyward in heartbreaking disbelief as iron blade drops beside shadow"
+        },
+        {
+          "shot_ja": "王翦の総攻撃！趙軍大敗し邯鄲包囲！！",
+          "shot_en": "Unstoppable Qin Terracotta infantry led by Wang Jian smashing Zhao army and surrounding Handan",
+          "scene_ja": "李牧を失った趙軍は総崩れ！王翦は趙葱を討ち取り、ついに趙の都・邯鄲を包囲した",
+          "prompt_en": "With Li Mu dead, Wang Jian crushes Zhao forces and lays final siege to capital Handan",
+          "characters": [
+            "wang_jian"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "柱石を失った趙軍を王翦が一気に粉砕し、ついに趙都・邯鄲を包囲した！",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "3boys, battle line of Qin soldiers in Terracotta square-plated lamellar armor vests and flat chin-strapped military caps standing firmly outside tall walled city gate holding upright wooden spear shafts",
+          "neg_extra": "(open book, book, reading, page, newspaper, comic book, speech bubble, comic panel border)1.4, (watermark, signature, stamp, text, kanji)1.35, chibi, child, miniature person, detached head, faceless, girl, 1girl, standing collar, christian cross, curved sword, scimitar, katana, huge pauldrons, epaulets, sitting, bowing, skirt kanji, stray claw"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "6_wide_top",
+      "subtitle": "二国目「趙」滅亡と、刺客・荊軻の出陣（前228年）",
+      "panels": [
+        {
+          "shot_ja": "二国目「趙」滅亡——邯鄲へ入城する秦王・政（前228年）",
+          "shot_en": "Cold victorious King Zheng wearing flat beaded Mianguan crown and black Shenyi robe entering fallen Handan",
+          "scene_ja": "前228年、邯鄲陥落し趙王遷を捕虜に！政はかつて母の家と怨恨ある者を生き埋めにして冷徹な覇権を示す",
+          "prompt_en": "Handan falls in 228 BC; King Zheng enters the captured Zhao capital exacting ruthless revenge on old foes",
+          "characters": [
+            "zheng",
+            "wang_jian"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二二八年、邯鄲陥落し『趙』滅亡！入城した秦王・政は、幼少期に母の実家を辱めた仇敵を生き埋めにし六国を震え上がらせた。",
+              "pos": "tr",
+              "max_chars": 11,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide conquered Handan stone plaza under heavy clouds, imposing young adult Qin emperor King Zheng standing tall wearing flat rectangular imperial mortarboard Mianguan crown with hanging jade beads and black wide-sleeved overlapping Shenyi robe flanked by disciplined Qin generals in Terracotta square-plated lamellar armor vests"
+        },
+        {
+          "shot_ja": "迫る秦軍に、燕太子・丹は衛の刺客「荊軻」へ託す！",
+          "shot_en": "Desperate Prince Dan pleading earnestly with calm fearless swordsman Jing Ke inside Yan chamber",
+          "scene_ja": "中山に迫る王翦に怯える太子丹「秦王を脅し領土を返させ、叶わねば刺し殺してくれ！」――荊軻承諾",
+          "prompt_en": "Terrified by Wang Jian near Yan borders, Prince Dan begs assassin Jing Ke to strike King Zheng",
+          "characters": [
+            "dan",
+            "jing_ke"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "荊卿よ、秦王を脅して諸侯の地を返させ、叶わねばその胸を刺し貫いてくれ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, equal height two bearded adult men inside dim wooden hall, left anxious bearded noble bowing respectfully with clasped hands, right steely-eyed bearded swordsman in plain coarse overlapping V-neck hemp robe standing calmly, no jewelry on chest",
+          "neg_extra": "open book, comic book, newspaper, magazine, framed picture, watermark, signature, stamp, text, kanji, sound effects, chibi, child, miniature person, detached head, girl, 1girl, standing collar, mandarin collar, christian cross, curved sword, scimitar, katana, mask, wrestling mask, pendant, necklace, cross emblem, desk"
+        },
+        {
+          "shot_ja": "「秦王に近づくため、樊於期の首と督亢の地図を！」",
+          "shot_en": "Resolute Jing Ke explaining he needs General Fan Yuqi's head and Dukang map to approach King Zheng",
+          "scene_ja": "「ただ行っても近づけぬ。亡命将軍・樊於期の首級と督亢の地図があれば！」――太子「それは忍びぬ」と拒む",
+          "prompt_en": "Jing Ke requests Fan Yuqi head and Dukang map to gain close audience; Prince Dan refuses out of loyalty",
+          "characters": [
+            "jing_ke",
+            "dan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "信を得るため樊於期の首と督亢の地図を――",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 17
+            },
+            {
+              "type": "speech",
+              "text": "窮して来た客将の首など忍びぬ！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 8,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, quiet wooden pavilion standing chest-up shot, left man earnest grim bearded swordsman holding folded cloth map case, right man agonized young bearded prince raising hand refusing firmly"
+        },
+        {
+          "shot_ja": "樊於期、復讐を託し自ら首を刎ねる！！",
+          "shot_en": "Fierce exiled Qin general Fan Yuqi weeping in gratitude drawing blade for his own sacrifice",
+          "scene_ja": "密かに荊軻から「左で袖を掴み右で胸を刺す」と聞いた樊於期、「日夜待ち望んだ！」と自ら首を刎ねた！",
+          "prompt_en": "Learning Jing Ke will avenge his slain family, exiled Qin general Fan Yuqi joyfully ends his own life",
+          "characters": [
+            "jing_ke"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "それこそ日夜歯ぎしりして望んだ報いだ!!",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, equal height two bearded adult men standing face to face inside dim timber room, left grim resolute bearded exile wearing simple dark overlapping Shenyi robe handing over closed rectangular wooden box cleanly, right solemn bearded assassin nodding",
+          "neg_extra": "(open book, book, reading, page, newspaper, comic book, speech bubble, comic panel border)1.4, (watermark, signature, stamp, text, kanji)1.35, chibi, child, miniature person, detached head, faceless, girl, 1girl, standing collar, christian cross, curved sword, scimitar, katana, huge pauldrons, epaulets, sitting, lap, chair"
+        },
+        {
+          "shot_ja": "劇薬の毒を仕込んだ鋭利な匕首を握る荊軻",
+          "shot_en": "Close-up of Jing Ke testing razor-sharp poisoned bronze dagger gleaming coldly beside wooden head box",
+          "scene_ja": "泣いて樊於期の首を木箱に収めた太子丹！血が糸ほど滲めば即死する劇薬の匕首と副使・秦舞陽を整えた",
+          "prompt_en": "Jing Ke receives the wooden box and deadliest poison-tempered dagger forged by Prince Dan",
+          "characters": [
+            "jing_ke"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "太子は泣いて首を木箱に収め、血が糸ほど滲めば即死する毒の匕首（あいくち）を荊軻に託した。",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, solo, fearless stern bearded swordsman Jing Ke wearing plain coarse overlapping V-neck hemp robe sitting alone beside bare stone wall gripping straight double-edged short bronze dagger firmly in right hand, chest-up close-up",
+          "neg_extra": "(open book, book, reading, page, newspaper, comic book, speech bubble, comic panel border)1.4, (watermark, signature, stamp, text, kanji)1.35, chibi, child, miniature person, detached head, faceless, girl, 1girl, standing collar, christian cross, curved sword, scimitar, katana, huge pauldrons, epaulets, background person, second person, ghost, statue, table, tray"
+        },
+        {
+          "shot_ja": "荊軻、決死の刺客として西の咸陽へ旅立つ！（次巻へ）",
+          "shot_en": "Lone resolute Jing Ke and young Qin Wuyang striding into wind westward toward Qin capital",
+          "scene_ja": "命懸けの刺客・荊軻、ついに秦王・政を討つべく咸陽へ出立――怒涛の秦統一戦「秦紀二」へ！",
+          "prompt_en": "Jing Ke departs toward Xianyang on his legendary assassination mission heading into Vol 7",
+          "characters": [
+            "jing_ke"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "命を懸けた刺客・荊軻、いま咸陽へ発つ――歴史はついに秦による天下統一の決戦へ！（第六巻・了）",
+              "pos": "tr",
+              "max_chars": 10,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "2boys, duo, wide windswept dusty frontier road under dramatic clouds, foreground determined bearded assassin Jing Ke in plain overlapping hemp cloak striding westward carrying tied wooden box, young fierce companion beside him"
+        }
+      ]
+    }
+  ]
+}

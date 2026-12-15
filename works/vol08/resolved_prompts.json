@@ -1,0 +1,794 @@
+[
+  {
+    "id": "p01_k01",
+    "page": 1,
+    "panel": 1,
+    "sdxl_size": [
+      1344,
+      768
+    ],
+    "positive": "multiple boys, wide sweeping ancient Chinese battlefield, armored Qin commander in black Terracotta style square-plated lamellar armor raising long bronze halberd leading charging Qin cavalry and war chariots pursuing fleeing ragged rebel soldiers across dusty yellow plain, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p01_k02",
+    "page": 1,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "no humans, scenery, desolate rocky hilltop battlefield under pale overcast sky, a straight double-edged bronze jian sword stabbed upright into cracked dry ground at center, a torn dark battle banner fluttering beside it, scattered broken wooden spears and rocks, distant thin smoke, tragic silent aftermath, vertical composition, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p01_k03",
+    "page": 1,
+    "panel": 3,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "1boy, solo, chest-up portrait of a burly bearded rebel commander Wu Guang wearing dark square-plated lamellar vest and cloth headcloth, fierce defiant glare looking upward, right hand gripping a long wooden spear shaft, pale sky and faint distant crenellated ancient Chinese brick city wall silhouette behind, bold black ink shading, vertical dramatic portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (picture frame)1.5, (border)1.5, (kanji)1.5, (text)1.5, 2boys, extra people, background characters, crowd, soldier, spearman, old man, reading"
+  },
+  {
+    "id": "p01_k04",
+    "page": 1,
+    "panel": 4,
+    "sdxl_size": [
+      832,
+      1216
+    ],
+    "positive": "3boys, trio, three bearded ancient Chinese generals standing close together inside a dark canvas military tent, center fierce burly bearded general Tian Zang in dark square-plated lamellar vest pointing his finger accusingly at the others while speaking intensely, left bearded general in dark overlapping robe listening with folded arms, right bearded general in dark lamellar armor frowning with hand on sword hilt, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 4boys, 5boys, 6+boys, multiple boys, crowd, extra people, extra person, 4 people, group of four, background characters, servant, comical face, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (kanji)1.6, (japanese text)1.6, (text)1.5, (calligraphy)1.5, (emblem)1.5, (symbol)1.4, (print)1.4, (split panel)1.5, (inset panel)1.5, (comic panels)1.5, (framed portrait)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.6, (teapot)1.5, (teacup)1.4, 1girl, woman, girl, kimono, japanese clothes, samurai"
+  },
+  {
+    "id": "p01_k05",
+    "page": 1,
+    "panel": 5,
+    "sdxl_size": [
+      768,
+      1344
+    ],
+    "positive": "1boy, solo, chest-up portrait of fierce bearded rebel general Tian Zang wearing dark lamellar vest and cloth headcloth, gripping a bloodied straight double-edged bronze jian sword upright in right hand, cold ruthless glare, draped cloth wall of a dim military tent behind, bold black ink shading, vertical dramatic portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (caption)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (manga)1.5, (comic book)1.5, (manga page)1.5, (comic page)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.5, (signature)1.5, 2boys, extra people, background characters, 1girl, girl, katana, curved sword, dual wielding, kimono"
+  },
+  {
+    "id": "p01_k06",
+    "page": 1,
+    "panel": 6,
+    "sdxl_size": [
+      768,
+      1344
+    ],
+    "positive": "1boy, solo, chest-up portrait of a victorious bearded Qin general Zhang Han wearing black Terracotta style square-plated lamellar armor and tall military cap, gripping a long bronze halberd upright, stern fierce gaze, burning wooden granary storehouses and rising smoke blurred behind, bold black ink shading, vertical dramatic portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (caption)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (manga)1.5, (comic book)1.5, (manga page)1.5, (comic page)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.5, (signature)1.5, 2boys, extra people, background characters, 1girl, girl, katana, curved sword"
+  },
+  {
+    "id": "p02_k01",
+    "page": 2,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "2boys, duo, grand ancient Chinese palace audience hall, right arrogant young adult emperor in black wide-sleeved overlapping V-neck Shenyi pointing angrily forward, left sweating bearded chancellor Li Si in tall flat black lacquer official cap bowing low with clenched hands, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p02_k02",
+    "page": 2,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "1boy, solo, chest-up portrait of a sweating terrified bearded Qin chancellor Li Si wearing tall flat black lacquer official cap and black wide-sleeved overlapping V-neck Shenyi robe, raising one trembling open hand in desperate plea, strained anxious eyes, dim plain palace hall wall behind, bold black ink shading, dramatic vertical portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (brush)1.5, writing, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (border)1.5, (kanji)1.5, (text)1.5, 2boys, extra people, background characters, old woman, old man, woman, girl"
+  },
+  {
+    "id": "p02_k03",
+    "page": 2,
+    "panel": 3,
+    "sdxl_size": [
+      896,
+      1152
+    ],
+    "positive": "multiple boys, bleak ancient Chinese street outside Xianyang market, chained ragged convicts and prisoners shuffling under guard past piled cloth-covered corpses, stern Qin soldiers with long spears watching, gloomy overcast sky, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p02_k04",
+    "page": 2,
+    "panel": 4,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "1boy, solo, chest-up portrait of a proud bearded Zhao general Li Liang wearing dark square-plated lamellar armor and tall helmet with plume, stern resolute expression, one fist clasped in salute before his chest, pale sky and faint fluttering war banner silhouette behind, bold black ink shading, dramatic vertical portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (border)1.5, (kanji)1.5, (text)1.5, reading, writing, 2boys, extra people, background characters, crowd, 1girl, girl, woman, old man"
+  },
+  {
+    "id": "p02_k05",
+    "page": 2,
+    "panel": 5,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "1boy, solo, chest-up portrait of a proud bearded Zhao general Li Liang wearing dark square-plated lamellar armor and tall helmet, gritting his teeth in furious humiliation with clenched fist, veins bulging on forehead, dusty ancient Chinese road and ornate wooden carriage silhouette blurred behind, bold black ink shading, dramatic portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (border)1.5, (kanji)1.5, (text)1.5, 2boys, extra people, background characters, crowd, woman, girl, old man"
+  },
+  {
+    "id": "p02_k06",
+    "page": 2,
+    "panel": 6,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "1boy, solo, chest-up portrait of fierce bearded Zhao general Li Liang wearing dark square-plated lamellar armor and tall helmet, holding up a bloodied straight double-edged bronze jian sword, ruthless triumphant glare, dark ancient Chinese palace hall with burning torches blurred behind, bold black ink shading, dramatic vertical portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (border)1.5, (kanji)1.5, (text)1.5, 2boys, extra people, background characters, crowd, woman, girl, old man"
+  },
+  {
+    "id": "p03_k01",
+    "page": 3,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, rowdy wine banquet inside ancient Chinese timber hall, center brawny bearded self-made king Chen Sheng in black Shenyi seated at low table laughing awkwardly holding wine cup, left rough toothy peasant friend in ragged hemp tunic gesturing loudly, right another peasant laughing, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p03_k02",
+    "page": 3,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "1boy, solo, chest-up portrait of a furious bearded king Chen Sheng wearing black wide-sleeved overlapping V-neck Shenyi robe and flat crown, roaring with rage and thrusting his arm forward pointing downward, veins bulging on forehead, dark ancient Chinese palace hall with wooden pillars behind, bold black ink shading, dramatic vertical portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (caption)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (desk)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 3boys, 4boys, extra people, background characters, crowd, 1girl, girl, katana, curved sword, old man, old woman, woman, elderly"
+  },
+  {
+    "id": "p03_k03",
+    "page": 3,
+    "panel": 3,
+    "sdxl_size": [
+      896,
+      1152
+    ],
+    "positive": "1boy, solo, chest-up portrait of a lean sly-eyed bearded charioteer Zhuang Jia wearing a soaked coarse hemp tunic and cloth headcloth, gripping a bloodied short bronze dagger upright in his right hand, cold cruel smirk, heavy rain streaks and dim wooden chariot silhouette behind, bold black ink shading, dramatic vertical portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, (wooden tub)1.6, (bathtub)1.5, (bucket)1.5, 2boys, 3boys, extra people, background characters, crowd, 1girl, girl, old man, old woman, woman, katana, curved sword, smiling"
+  },
+  {
+    "id": "p03_k04",
+    "page": 3,
+    "panel": 4,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, recaptured ancient Chinese city gate, fierce bearded general Lu Chen wearing a bright blue headcloth and dark lamellar armor raising straight bronze sword triumphantly, blue-turbaned rebel soldiers cheering, defeated traitor kneeling below, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p03_k05",
+    "page": 3,
+    "panel": 5,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, solemn burial ceremony atop a barren hill in Dang, ancient Chinese wooden coffin lowered by soldiers into a grave, mourning ragged rebel troops bowing their heads with black banners under heavy gray clouds, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p03_k06",
+    "page": 3,
+    "panel": 6,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "multiple boys, fierce battle at Qingpo riverbank, bearded general Lu Chen wearing a bright blue headcloth raising a bronze sword in the foreground, tattoo-faced fierce warrior Ying Bu thrusting a long wooden spear, charging ragged rebel soldiers routing armored Qin soldiers, dust and splashing river water, bold ink shading, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (signature)1.6, (seal)1.5, (watermark)1.5, (lettering)1.5, (caption)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (manga)1.5, (comic book)1.5, (manga page)1.5, (comic page)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (panel border)1.5, 1girl, girl, katana, curved sword"
+  },
+  {
+    "id": "p04_k01",
+    "page": 4,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "1boy, solo, chest-up portrait of a refined slender clean-shaven young strategist Zhang Liang wearing a plain dark crossing-collar scholar robe and cloth headband, wide-eyed amazed expression with raised eyebrows, one hand raised near his chin in sudden realization, pale sunlit sky and faint distant hills behind, bold black ink shading, dramatic portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (bamboo scroll)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (border)1.5, (kanji)1.5, (text)1.5, reading, writing, 2boys, extra people, background characters, crowd, 1girl, girl, woman, old man, elderly"
+  },
+  {
+    "id": "p04_k02",
+    "page": 4,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "no humans, scenery, ancient Chinese brick city wall and wooden gate breached after a fierce siege, blank black rebel banners waving on the battlements, thin smoke rising into bright sky, abandoned wooden scaling ladders leaning against the wall, scattered arrows and broken shields on the ground, dramatic historical scene, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p04_k03",
+    "page": 4,
+    "panel": 3,
+    "sdxl_size": [
+      896,
+      1152
+    ],
+    "positive": "multiple boys, wide grand Yangtze River crossing, ancient Chinese wooden troop boats with square sails crowded with loyal warriors in dark armor holding blank banners, stern bearded noble general Xiang Liang in black overlapping V-neck robe standing at the bow raising a square bronze seal, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p04_k04",
+    "page": 4,
+    "panel": 4,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "no humans, scenery, quiet dusk over humble ancient Chinese farmland, an empty dirt path winding past a low earthen wall and a single bare old tree on a low hill, distant misty hills under fading light, lonely mood, no buildings, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (magazine)1.6, (paper)1.6, (scroll)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, (glasses)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p04_k05",
+    "page": 4,
+    "panel": 5,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, open dirt military camp, center dignified middle-aged bearded man Chen Ying in plain dark scholar robe and tall cap speaking firmly with raised open hand to assembled peasant soldiers, elders nodding in agreement behind, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p04_k06",
+    "page": 4,
+    "panel": 6,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "multiple boys, massive ancient Chinese rebel army advancing across the Huling plain, stern bearded commander Xiang Liang in dark armor raising a long bronze halberd on warhorse, dense ranks of spearmen and banners defeating routed rebel soldiers, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p05_k01",
+    "page": 5,
+    "panel": 1,
+    "sdxl_size": [
+      1344,
+      768
+    ],
+    "positive": "multiple boys, wide grand ancient Chinese military council hall at Xue, white-haired white-bearded elderly strategist Fan Zeng in tall scholar cap and plain dark wide-sleeved robe standing center gesturing solemnly, stern bearded Xiang Liang and towering young warrior Xiang Yu seated left, high-nosed bearded Liu Bang seated right, other generals gathered, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p05_k02",
+    "page": 5,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "1boy, solo, elderly white-haired white-bearded strategist Fan Zeng around seventy wearing tall scholar cap and plain dark wide-sleeved overlapping V-neck robe, sharp piercing eyes, raising one finger wisely while speaking, waist-up portrait inside timber hall, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p05_k03",
+    "page": 5,
+    "panel": 3,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "no humans, scenery, dramatic storm clouds parting over rugged ancient Chinese mountains, faint sunlight breaking through, vast wilderness and wind-bent grass, epic prophetic atmosphere, vertical composition, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p05_k04",
+    "page": 5,
+    "panel": 4,
+    "sdxl_size": [
+      832,
+      1216
+    ],
+    "positive": "1boy, solo, young thin gentle shepherd Xiong Xin in plain coarse hemp robe and headcloth sitting on a grassy hillside holding wooden shepherd staff, flock of white sheep grazing around, distant soldiers approaching, bright sky, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p05_k05",
+    "page": 5,
+    "panel": 5,
+    "sdxl_size": [
+      768,
+      1344
+    ],
+    "positive": "multiple boys, grand ancient Chinese enthronement ceremony at Xuyi, young king Xiong Xin in black wide-sleeved overlapping V-neck Shenyi and flat crown seated on a wooden dais, bearded Xiang Liang and dignified Chen Ying in tall caps bowing to present a carved jade seal, rows of generals kneeling below, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p05_k06",
+    "page": 5,
+    "panel": 6,
+    "sdxl_size": [
+      768,
+      1344
+    ],
+    "positive": "2boys, duo, ancient Chinese hillside military camp, left refined bearded young strategist Zhang Liang in plain dark scholar robe and tall cap pointing toward distant hills, right gentle young bearded King Han Cheng in dark overlapping V-neck Shenyi with flat crown, small infantry behind, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p06_k01",
+    "page": 6,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "1boy, solo, chest-up portrait of a fierce bearded Qin general Zhang Han wearing black Terracotta style square-plated lamellar armor and tall military cap, arms crossed firmly over his chest, stern ruthless glare, dark night sky and faint distant orange fire glow behind, bold black ink shading, dramatic vertical portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (seal)1.5, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, extra people, background characters, crowd, old man, woman, girl, horse"
+  },
+  {
+    "id": "p06_k02",
+    "page": 6,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "2boys, duo, fierce close combat on a dusty ancient battlefield, left towering fierce muscular young warrior Xiang Yu with wild black hair in dark sleeveless lamellar armor swinging a long bronze halberd overhead, right bearded Qin officer in black lamellar armor recoiling backward, dust clouds and broken banners behind, dynamic diagonal action, bold black ink shading, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (seal)1.5, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 3boys, 4boys, extra people, background characters, crowd, old man, woman, girl"
+  },
+  {
+    "id": "p06_k03",
+    "page": 6,
+    "panel": 3,
+    "sdxl_size": [
+      896,
+      1152
+    ],
+    "positive": "2boys, duo, inside a dim ancient Chinese military tent, left serious bearded general Song Yi in dark lamellar armor raising his open palm in earnest warning, right proud stern bearded lord Xiang Liang in black overlapping V-neck Shenyi listening with displeasure, bold black ink shading, dramatic composition, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (seal)1.5, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (desk)1.5, (board)1.6, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 3boys, extra people, background characters, crowd, old man, woman, girl"
+  },
+  {
+    "id": "p06_k04",
+    "page": 6,
+    "panel": 4,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "no humans, scenery, dark storm clouds gathering over a barren ancient Chinese plain and distant low hills, wind blowing dust across withered grass, ominous gathering storm, vast empty landscape, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p06_k05",
+    "page": 6,
+    "panel": 5,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, dark night fierce battle at Dingtao, Qin general Zhang Han in black lamellar armor leading a massive torchlit charge of Qin cavalry and spearmen overrunning the Chu camp, bearded Xiang Liang in black Shenyi falling backward from a rearing horse pierced by arrows, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p06_k06",
+    "page": 6,
+    "panel": 6,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "multiple boys, torrential rain over an ancient Chinese road and the fortress city Pengcheng, towering fierce young warrior Xiang Yu and high-nosed bearded Liu Bang in armor riding horses escorting a closed wooden royal carriage, bearded general Lu Chen leading soldiers, rain-soaked banners, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p07_k01",
+    "page": 7,
+    "panel": 1,
+    "sdxl_size": [
+      1344,
+      768
+    ],
+    "positive": "no humans, scenery, wide dim ancient Chinese palace throne hall at midnight, empty imperial throne in shadows behind long flowing silk curtains, tall bronze incense burners, cold moonlight slanting across the stone floor, deep stillness, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.7, (book)1.7, (paper)1.6, (scroll)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p07_k02",
+    "page": 7,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "1boy, solo, chest-up portrait of a sinister clean-shaven slender Chinese court eunuch Zhao Gao wearing a tall black court cap and dark overlapping robe, narrow cunning eyes, faint sly smile, facing forward, plain dark shadowed palace wall behind, bold black ink shading, dramatic portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (board)1.6, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, extra people, background characters, crowd, beard, mustache, old man, woman, girl"
+  },
+  {
+    "id": "p07_k03",
+    "page": 7,
+    "panel": 3,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "2boys, duo, luxurious ancient Chinese palace banquet chamber, center furious young adult emperor Ershi in black silk robe standing up from a low couch amid wine vessels, right sinister clean-shaven eunuch Zhao Gao in tall black cap bowing slightly with sly satisfied glance, two wine-serving maids behind, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p07_k04",
+    "page": 7,
+    "panel": 4,
+    "sdxl_size": [
+      832,
+      1216
+    ],
+    "positive": "2boys, duo, dim shadowed ancient Chinese palace chamber, left sinister clean-shaven eunuch Zhao Gao in tall black cap leaning close to whisper into the ear of right young adult emperor in black silk robe whose face darkens with suspicion, oil lamp glow, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p07_k05",
+    "page": 7,
+    "panel": 5,
+    "sdxl_size": [
+      768,
+      1344
+    ],
+    "positive": "1boy, solo, gaunt exhausted wounded bearded chancellor Li Si in torn plain prison robe and broken tall black cap kneeling inside dark stone prison, chained hands gripping brush writing on long bamboo slips, small oil lamp flickering, grim despair, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (open book)1.5, (book)1.5, (split panel)1.5"
+  },
+  {
+    "id": "p07_k06",
+    "page": 7,
+    "panel": 6,
+    "sdxl_size": [
+      768,
+      1344
+    ],
+    "positive": "2boys, duo, grim ancient Chinese market square in Xianyang, left middle-aged bearded chancellor Li Si with bound hands and torn dark robe turning back with tearful grief toward right younger bearded son in plain prison robe also weeping, Qin executioners with axe and crowd in background, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p08_k01",
+    "page": 8,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, grand ancient Chinese court hall in Pengcheng, center young King Huai in black wide-sleeved overlapping V-neck Shenyi and flat crown seated on a raised wooden dais raising right hand proclaiming, rows of bearded generals in armor and robes standing below including towering young Xiang Yu and high-nosed bearded Liu Bang, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p08_k02",
+    "page": 8,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "3boys, trio, ancient Chinese audience chamber, three white-bearded elderly generals in dark overlapping robes and tall caps bowing and petitioning earnestly toward young King Huai seated at right, one old general gesturing toward a star, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 4boys, 5boys, 6+boys, multiple boys, crowd, extra people, extra person, 4 people, group of four, background characters, servant, comical face, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p08_k03",
+    "page": 8,
+    "panel": 3,
+    "sdxl_size": [
+      896,
+      1152
+    ],
+    "positive": "1boy, solo, towering fierce muscular young adult warrior Xiang Yu with intense glaring eyes in dark sleeveless lamellar armor over black overlapping robe, clenching fist tightly with burning vengeful resolve, dim timber palace hall, chest-up dramatic portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p08_k04",
+    "page": 8,
+    "panel": 4,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "3boys, trio, military command tent at Anyang, center haughty bearded general Song Yi in dark lamellar armor and tall cap sitting comfortably holding a wine cup, left towering fierce young warrior Xiang Yu in dark armor glaring impatiently, right elderly white-bearded strategist Fan Zeng in tall scholar cap frowning, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 4boys, 5boys, 6+boys, multiple boys, crowd, extra people, extra person, 4 people, group of four, background characters, servant, comical face, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p08_k05",
+    "page": 8,
+    "panel": 5,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "2boys, duo, fierce argument inside an ancient Chinese military tent, left towering fierce muscular young adult warrior Xiang Yu with wild black hair in dark sleeveless lamellar armor leaning forward pointing urgently, right haughty bearded general Song Yi in dark lamellar armor and tall cap turning away dismissively, dramatic tension, bold black ink shading, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (map)1.5, (table)1.5, (board)1.6, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 3boys, extra people, background characters, crowd, woman, girl, old man, cup, wine"
+  },
+  {
+    "id": "p08_k06",
+    "page": 8,
+    "panel": 6,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "2boys, duo, contrast scene, foreground haughty bearded general Song Yi in fine armor seated at a table feasting with wine and meat, background two ragged Chu soldiers in straw rain capes shivering hungry in the cold rain outside the tent, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p09_k01",
+    "page": 9,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "2boys, duo, dramatic dawn action inside a dim military tent, towering fierce muscular young warrior Xiang Yu in dark sleeveless lamellar armor swinging a straight double-edged bronze jian sword downward beheading shocked haughty bearded general Song Yi, sword flash, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p09_k02",
+    "page": 9,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "multiple boys, grand military tent of the Chu army, center towering fierce muscular young warrior Xiang Yu in dark sleeveless lamellar armor raising a bloodied straight bronze sword, rows of bearded generals in armor bowing low and kneeling in awe around him, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p09_k03",
+    "page": 9,
+    "panel": 3,
+    "sdxl_size": [
+      896,
+      1152
+    ],
+    "positive": "multiple boys, wide arid Yellow River bank, fierce scarred tattoo-faced warrior commander leading armored rebel soldiers with spears and axes wrecking a long fortified wooden supply corridor and burning wagons, river and boats behind, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p09_k04",
+    "page": 9,
+    "panel": 4,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, dramatic wide riverbank at the Yellow River, towering fierce warrior Xiang Yu in dark lamellar armor standing tall on a rocky bank ordering soldiers tipping over and sinking wooden troop boats, others smashing bulky bronze cauldrons with hammers and torching reed barracks, smoke rising, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p09_k05",
+    "page": 9,
+    "panel": 5,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, chaotic epic ancient battlefield before the besieged fortress of Julu, fierce muscular Chu soldiers led by young warrior Xiang Yu in dark lamellar armor slashing and routing Qin troops, captured armored Qin general Wang Li being dragged away, burning wooden siege tower and black smoke, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p09_k06",
+    "page": 9,
+    "panel": 6,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "1boy, solo, chest-up portrait of a towering fierce muscular young adult warrior Xiang Yu with wild black hair, arms crossed firmly over his chest, chin raised with a cold proud triumphant gaze, wearing dark sleeveless lamellar armor over black overlapping robe, grand ancient Chinese military tent entrance behind, dramatic low-angle view, bold black ink shading, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (seal)1.5, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (banner)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 3boys, extra people, background characters, crowd, woman, girl, old man"
+  },
+  {
+    "id": "p10_k01",
+    "page": 10,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "no humans, scenery, humble ancient Chinese village wooden gate and rammed-earth wall among trees at dusk, a dirt road leading through the open wooden gate, quiet poor village in Gaoyang, soft evening light, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p10_k02",
+    "page": 10,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "1boy, solo, chest-up portrait of a bold high-nosed bearded man Liu Bang wearing a loose dark overlapping robe, sitting on a low wooden bed with one bare foot soaking in a bronze basin of water, arrogant dismissive scowl, raising one hand in annoyance, simple ancient Chinese room behind, bold black ink shading, dramatic portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (board)1.6, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 2girls, extra people, background characters, crowd, woman, girl, maid, old man, table"
+  },
+  {
+    "id": "p10_k03",
+    "page": 10,
+    "panel": 3,
+    "sdxl_size": [
+      896,
+      1152
+    ],
+    "positive": "2boys, duo, ancient Chinese interior, left bold high-nosed bearded Liu Bang in a neat dark wide-sleeved overlapping V-neck Shenyi robe bowing deeply with both hands clasped in sincere apology, right tall lean elderly white-bearded Li Yiji in a tall cloth cap and long dark robe raising his hand with a forgiving smile, plain wall behind, bold black ink shading, dramatic composition, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (board)1.6, (signboard)1.6, (seal)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 3boys, extra people, background characters, crowd, woman, girl, old man"
+  },
+  {
+    "id": "p10_k04",
+    "page": 10,
+    "panel": 4,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "2boys, duo, candlelit ancient Chinese strategy room with a wooden map table, left tall elderly white-bearded Li Yiji in tall cloth cap leaning forward speaking and pointing firmly at a map, right bearded Liu Bang in dark Shenyi leaning in listening intently, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p10_k05",
+    "page": 10,
+    "panel": 5,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, wide open gate of the ancient Chinese walled city Chenliu, high-nosed bearded Liu Bang in dark armor riding a warhorse entering through the gate welcomed by bowing officials and cheering townspeople, elderly white-bearded Li Yiji in tall cloth cap walking beside, tall banner overhead, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p10_k06",
+    "page": 10,
+    "panel": 6,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "multiple boys, night siege of the ancient Chinese walled city Wancheng, hundreds of Liu Bang's soldiers holding torches surrounding a tall brick city wall and watchtower, bearded Liu Bang on horse at center, white-bearded old advisor Chen Hui speaking to city gate officials, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p11_k01",
+    "page": 11,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "1boy, solo, dark night mountain path outside Xianyang, terrified bearded Qin official Sima Xin in black overlapping robe and official cap whipping his galloping horse desperately, looking back over shoulder, distant torchlit city gate behind, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p11_k02",
+    "page": 11,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "2boys, duo, dim military tent interior, left anxious bearded official Sima Xin in black overlapping robe leaning forward urgently gesturing with both hands, right battle-weary bearded Qin general Zhang Han in black square-plated lamellar armor frowning gravely with hand on chin, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p11_k03",
+    "page": 11,
+    "panel": 3,
+    "sdxl_size": [
+      896,
+      1152
+    ],
+    "positive": "2boys, duo, solemn ancient Chinese surrender ceremony on a riverside plain before earthen ruins, left gaunt battle-weary bearded Qin general Zhang Han in black lamellar armor kneeling with head bowed offering a square ornate seal and wiping tears, right towering fierce young warrior Xiang Yu in dark sleeveless armor standing tall receiving surrender with stern dignity, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 3boys, 4boys, 6+boys, 5boys, crowd, extra people, 3 people, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p11_k04",
+    "page": 11,
+    "panel": 4,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "no humans, scenery, a single live deer standing calmly on the stone floor in the middle of a grand ancient Chinese palace court hall, ornate wooden pillars and bronze incense burners, sunlight slanting through latticed windows, dramatic absurd stillness, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, horse, humanoid, anthro, furry, statue, centaur"
+  },
+  {
+    "id": "p11_k05",
+    "page": 11,
+    "panel": 5,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "multiple boys, grand ancient Chinese palace court hall, sinister clean-shaven eunuch Zhao Gao in tall black cap standing coldly at center pointing an accusing finger at rows of terrified bearded court officials in tall caps bowing deeply with heads lowered, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p11_k06",
+    "page": 11,
+    "panel": 6,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "multiple boys, grand siege of the mountain pass fortress Wuguan, high-nosed bearded Liu Bang in dark armor on warhorse raising straight bronze sword leading thousands of rebel soldiers storming a stone fortress gate, blank black banners waving, smoke and distant plain beyond mountains, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3"
+  },
+  {
+    "id": "p12_k01",
+    "page": 12,
+    "panel": 1,
+    "sdxl_size": [
+      1152,
+      896
+    ],
+    "positive": "no humans, scenery, chaotic aftermath inside the grand ancient Chinese palace hall Wangyi Palace, many arrows stuck in a torn hanging imperial throne curtain and wooden pillars, overturned bronze incense burners, broken silk drapes, dim torchlight, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p12_k02",
+    "page": 12,
+    "panel": 2,
+    "sdxl_size": [
+      1024,
+      1024
+    ],
+    "positive": "no humans, scenery, dim ancient Chinese palace chamber at night, an abandoned imperial crown and black silk robe lying on the floor, a single oil lamp flickering, a toppled bronze wine vessel, quiet tragic atmosphere, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p12_k03",
+    "page": 12,
+    "panel": 3,
+    "sdxl_size": [
+      832,
+      1216
+    ],
+    "positive": "1boy, solo, chest-up portrait of a ruthless bearded armed official Yan Le wearing dark lamellar armor and helmet, holding a drawn straight double-edged bronze jian sword, cold merciless glare, dim ancient Chinese palace hall behind, bold black ink shading, dramatic vertical portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 3boys, extra people, background characters, crowd, old man, woman, girl"
+  },
+  {
+    "id": "p12_k04",
+    "page": 12,
+    "panel": 4,
+    "sdxl_size": [
+      832,
+      1216
+    ],
+    "positive": "no humans, scenery, quiet ancient Chinese garden Yichun garden at dusk, a humble freshly dug earthen grave with a plain unmarked wooden coffin, simple clay soil, a flat black royal crown resting on a stone beside the grave, sparse trees, somber atmosphere, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  },
+  {
+    "id": "p12_k05",
+    "page": 12,
+    "panel": 5,
+    "sdxl_size": [
+      832,
+      1216
+    ],
+    "positive": "1boy, solo, chest-up portrait of a grave bearded middle-aged prince Ziying wearing a black wide-sleeved overlapping V-neck Shenyi robe and tall official cap, gripping a bloodied straight double-edged bronze jian sword upright, stern resolute expression, dim ancient Chinese ancestral temple hall behind, bold black ink shading, dramatic vertical portrait, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, anime girl, 2boys, 3boys, 4boys, 6+boys, multiple boys, 2girls, 3girls, multiple girls, duo, trio, crowd, extra people, extra person, 2 people, second rider, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 3boys, extra people, background characters, crowd, old man, woman, girl"
+  },
+  {
+    "id": "p12_k06",
+    "page": 12,
+    "panel": 6,
+    "sdxl_size": [
+      1344,
+      768
+    ],
+    "positive": "no humans, scenery, breathtaking wide panoramic view from the mountain ridges of Lantian at dawn, an endless valley leading toward a distant great walled city on the plain, rows of blank dark war banners planted along the ridges, drifting morning mist and dramatic clouds, epic historical landscape, monochrome ink, no people, monochrome, greyscale, manga, ink, gekiga, fine lineart, white background",
+    "negative": "worst quality, low quality, (color)1.25, (3d)1.2, chibi, cute, moe, kawaii, cartoon, modern anime, webtoon, big eyes, wide-eyed, round face, child, shota, young boy, open mouth, surprised, blush, comical face, dot eyes, bishounen, pretty boy, flat color, same face, identical faces, clones, twins, lookalikes, repetitive faces, smudge, noise, grain, (speech bubble)1.4, (dialogue box)1.4, (text)1.4, (kanji)1.4, (japanese text)1.4, watermark, panel border, comic page, inset panel, (comic book)1.35, (manga page)1.35, (open book)1.35, (magazine)1.35, (reading)1.3, (split panel)1.35, (comic panels)1.35, (2koma)1.35, (horizontal divider)1.35, (framed portrait)1.3, earring, beret, military salute, robot, mecha, spider, signature, stamp box, modern clothes, glasses, spectacles, eyewear, hat brim, cowboy hat, oni, horns, mask, samurai, angel wings, feathered hat, blurry, bad hands, person, people, human, humans, man, men, boy, boys, girl, crowd, silhouette, shadow figure, statue, warrior, soldier, armor, helmet, hood, kneeling, humanoid, anthro, furry, standing upright, muscular human torso, portrait, face, 1boy, 1girl, 2boys, multiple boys, (katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3, (speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+  }
+]

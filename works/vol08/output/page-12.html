@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 12 - 資治通鑑 第八巻 秦紀三</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p12_k01.png" alt="Page 12 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:512px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">二世は望夷宮で斎戒</span><span class="vcol">中、趙高の女婿・閻</span><span class="vcol">楽が兵千余を率いて</span><span class="vcol">乱入！郎官らを射殺</span><span class="vcol">し、御座の帳に矢を</span><span class="vcol">射込んだ！</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p12_k02.png" alt="Page 12 Panel 2" style="object-position:center center;"><div class="balloon speech" style="left:426px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">そなた、どうして早</span><span class="vcol">く朕に告げず、この</span><span class="vcol">ような事態に至らせ</span><span class="vcol">たのか！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="balloon speech" style="left:12px;top:346px;width:142px;height:222px;font-size:15px;"><div class="vtext"><span class="vcol">申さなかったればこ</span><span class="vcol">そ生き延びました。</span><span class="vcol">早く申せばとっくに</span><span class="vcol">処刑されていました！</span></div><svg class="tail tail-b" viewBox="0 0 24 26"><path d="M6,0 Q10,14 14,24 Q16,14 19,0 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><rect x="5" y="-2" width="15" height="4" fill="#fff"/></svg></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p12_k03.png" alt="Page 12 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:266px;top:12px;width:142px;height:222px;font-size:15px;"><div class="vtext"><span class="vcol">丞相に謁見できぬか？</span><span class="vcol">一郡の王、万戸侯、</span><span class="vcol">せめて妻子とともに</span><span class="vcol">庶民に……</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="balloon speech" style="left:12px;top:380px;width:150px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">臣は丞相の命を受け、</span><span class="vcol">天下のため足下を誅</span><span class="vcol">伐す！聞き届ける能</span><span class="vcol">わず！</span></div><svg class="tail tail-b" viewBox="0 0 24 26"><path d="M6,0 Q10,14 14,24 Q16,14 19,0 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><rect x="5" y="-2" width="15" height="4" fill="#fff"/></svg></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p12_k04.png" alt="Page 12 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:226px;top:12px;width:177px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">二世は自害した。趙</span><span class="vcol">高は『六国再び立つ</span><span class="vcol">今、秦は王と称する</span><span class="vcol">が良し』と子嬰を秦</span><span class="vcol">王とし、二世を庶民</span><span class="vcol">の礼で宜春苑に葬っ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p12_k05.png" alt="Page 12 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">子嬰は病と称して廟</span><span class="vcol">に赴かず、自ら来た</span><span class="vcol">趙高を斎宮にて刺殺！</span><span class="vcol">その三族を皆殺しに</span><span class="vcol">して見せしめとした！</span></div></div><div class="sfx-box" style="left:12px;top:473px;font-size:24px;transform:rotate(-15deg);"><span class="vcol">ブスッ<span class="tcy">！！</span></span></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p12_k06.png" alt="Page 12 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">張良の策で嶢関を迂</span><span class="vcol">回し蕢山を越えた沛</span><span class="vcol">公は、藍田の南・北</span><span class="vcol">で秦軍を連破！一路</span><span class="vcol">咸陽へ進撃する——</span><span class="vcol">（第八巻・了）</span></div></div><div class="shout-box" style="left:12px;top:338px;width:108px;height:250px;font-size:17px;"><svg class="shout-svg" viewBox="0 0 108 250" width="108" height="250" preserveAspectRatio="none" aria-hidden="true"><polygon points="106.0,125.0 97.5,143.4 102.9,167.1 92.3,177.9 93.8,204.1 82.4,206.0 80.0,231.5 69.1,224.4 63.0,246.1 54.0,230.8 45.0,246.1 38.9,224.4 28.0,231.5 25.6,206.0 14.2,204.1 15.7,177.9 5.1,167.1 10.5,143.4 2.0,125.0 10.5,106.6 5.1,82.9 15.7,72.1 14.2,45.9 25.6,44.0 28.0,18.5 38.9,25.6 45.0,3.9 54.0,19.2 63.0,3.9 69.1,25.6 80.0,18.5 82.4,44.0 93.8,45.9 92.3,72.1 102.9,82.9 97.5,106.6" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">咸陽は目の前ぞ<span class="tcy">！！</span></span></div></div></div><div class="folio right">12</div><div class="folio-title">資治通鑑 第八巻 秦紀三 — 二世、望夷宮に自害す——子嬰、趙高を刺す（前207年）</div></div></body></html>

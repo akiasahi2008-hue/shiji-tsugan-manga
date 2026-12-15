@@ -1,0 +1,1919 @@
+{
+  "work_id": "vol08",
+  "title": "資治通鑑 第八巻 秦紀三",
+  "subtitle": "章邯の反撃・李斯の最期・項羽の覚醒（破釜沈舟）・劉邦の躍進・二世自害と趙高誅殺（前208〜前207年）",
+  "author": "司馬光（編）",
+  "source_file": "和訳/巻8.txt",
+  "era_negative": "(katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+  "cast": {
+    "zhang_han": {
+      "name": "章邯",
+      "role": "秦の少府・名将",
+      "appearance_en": "decisive fierce bearded Qin commander in black square-plated lamellar armor vest"
+    },
+    "li_si": {
+      "name": "李斯",
+      "role": "秦の廷尉・丞相",
+      "appearance_en": "keen calculating bearded Qin minister in tall flat black lacquer official cap and black overlapping V-neck silk Shenyi robe"
+    },
+    "huhai": {
+      "name": "胡亥（二世皇帝）",
+      "role": "秦の末子・二世皇帝",
+      "appearance_en": "hedonistic arrogant young adult ruler wearing black overlapping V-neck silk robe"
+    },
+    "zhao_gao": {
+      "name": "趙高",
+      "role": "中車府令・宦官",
+      "appearance_en": "sinister clean-shaven slender eunuch official in tall black court cap and dark overlapping robe with cunning narrow eyes"
+    },
+    "liu_bang": {
+      "name": "劉邦（劉季・沛公）",
+      "role": "泗水亭長・沛公",
+      "appearance_en": "charismatic bold high-nosed bearded rebel leader in loose overlapping V-neck robe"
+    },
+    "xiang_yu": {
+      "name": "項羽（項籍）",
+      "role": "楚の猛将・項燕の孫",
+      "appearance_en": "towering fierce muscular young adult warrior with piercing intense eyes in dark sleeveless armor over overlapping robe"
+    },
+    "xiang_liang": {
+      "name": "項梁",
+      "role": "項羽の叔父",
+      "appearance_en": "experienced stern bearded Chu aristocrat in black overlapping V-neck robe"
+    },
+    "zhang_liang": {
+      "name": "張良（子房）",
+      "role": "韓の遺臣・復讐者",
+      "appearance_en": "refined slender keen-eyed young adult nobleman in plain dark scholar overlapping V-neck robe"
+    },
+    "chen_sheng": {
+      "name": "陳勝（陳渉）",
+      "role": "大沢郷の首領・張楚王",
+      "appearance_en": "brawny fierce bearded peasant conscript leader in torn coarse overlapping hemp tunic"
+    },
+    "wu_guang": {
+      "name": "呉広",
+      "role": "屯長・仮王",
+      "appearance_en": "sturdy loyal bearded peasant soldier in coarse overlapping tunic"
+    },
+    "zhou_zhang": {
+      "name": "周章（周文）",
+      "role": "陳勝の西方遠征軍の将",
+      "appearance_en": "weathered grey-bearded rebel commander in worn dark overlapping robe and battered leather armor"
+    },
+    "tian_zang": {
+      "name": "田臧",
+      "role": "楚の将軍",
+      "appearance_en": "fierce bearded Chu general in dark lamellar vest and headcloth"
+    },
+    "li_liang": {
+      "name": "李良",
+      "role": "趙の将軍",
+      "appearance_en": "proud bearded Zhao general in dark square-plated lamellar armor and tall helmet"
+    },
+    "zhao_wu_chen": {
+      "name": "趙王・武臣",
+      "role": "趙の王",
+      "appearance_en": "sturdy middle-aged bearded king in black wide-sleeved overlapping V-neck Shenyi robe and flat crown"
+    },
+    "zhuang_jia": {
+      "name": "荘賈",
+      "role": "陳王の御者",
+      "appearance_en": "lean sly-eyed charioteer in coarse soaked tunic and headcloth"
+    },
+    "lv_chen": {
+      "name": "呂臣",
+      "role": "陳王の近侍・将軍",
+      "appearance_en": "determined bearded Chu general wearing a blue headcloth over dark overlapping robe and lamellar vest"
+    },
+    "chen_ying": {
+      "name": "陳嬰",
+      "role": "東陽の令史・上柱国",
+      "appearance_en": "honest dignified middle-aged man with short beard in plain dark scholar robe and tall cap"
+    },
+    "chen_ying_mu": {
+      "name": "陳嬰の母",
+      "role": "陳嬰の母",
+      "appearance_en": "wise elderly woman with gray hair in plain bun and deeply wrinkled stern face wearing plain dark ancient Chinese robe"
+    },
+    "fan_zeng": {
+      "name": "范増",
+      "role": "項梁・項羽の参謀",
+      "appearance_en": "white-haired white-bearded elderly strategist around seventy in tall scholar cap and plain dark wide-sleeved robe"
+    },
+    "huai_wang": {
+      "name": "懐王・熊心",
+      "role": "楚の王",
+      "appearance_en": "young thin gentle man in black wide-sleeved overlapping V-neck Shenyi robe and flat crown"
+    },
+    "han_cheng": {
+      "name": "韓王・成",
+      "role": "韓の公子・韓王",
+      "appearance_en": "gentle young bearded prince in dark overlapping V-neck Shenyi robe and flat crown"
+    },
+    "song_yi": {
+      "name": "宋義",
+      "role": "上将軍・卿子冠軍",
+      "appearance_en": "haughty bearded general in dark lamellar armor and tall cap"
+    },
+    "li_yiji": {
+      "name": "酈食其（酈生）",
+      "role": "高陽の門番・弁士",
+      "appearance_en": "tall lean elderly white-bearded scholar about sixty in simple long dark robe and tall cloth cap"
+    },
+    "sima_xin": {
+      "name": "司馬欣",
+      "role": "秦の長史",
+      "appearance_en": "anxious bearded Qin official in black overlapping robe and official cap"
+    },
+    "gao_lingjun": {
+      "name": "高陵君・顕",
+      "role": "斉の使者",
+      "appearance_en": "bearded Qi envoy in dark official robe and tall cap"
+    },
+    "li_si_son": {
+      "name": "李斯の次男",
+      "role": "李斯の子",
+      "appearance_en": "frightened young adult man with short beard in plain prison robe with bound wrists"
+    },
+    "loyal_eunuch": {
+      "name": "側近の宦官",
+      "role": "二世に仕えた宦官",
+      "appearance_en": "calm middle-aged beardless eunuch attendant in plain dark court robe"
+    },
+    "yan_le": {
+      "name": "閻楽",
+      "role": "咸陽令・趙高の娘婿",
+      "appearance_en": "ruthless bearded armed official in black lamellar vest and helmet"
+    },
+    "zi_ying": {
+      "name": "子嬰",
+      "role": "秦王",
+      "appearance_en": "grave middle-aged bearded prince in black wide-sleeved overlapping V-neck Shenyi robe and tall official cap"
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "layout": "6_wide_top",
+      "subtitle": "章邯の反撃——周章自刎、仮王・呉広も味方の刃に倒れる（前208年）",
+      "panels": [
+        {
+          "shot_ja": "曹陽から澠池へ敗走する周章軍を追撃する章邯の秦軍",
+          "shot_en": "Wide battlefield: Zhang Han leading Qin cavalry and chariots pursuing the routed rebel army of Zhou Zhang across a dusty plain",
+          "scene_ja": "前二〇八年冬、函谷関を出た周章軍を章邯が追撃。曹陽で破られ、澠池へ退く。",
+          "prompt_en": "Zhang Han's Qin army pursuing Zhou Zhang's defeated rebel forces across a dusty plain",
+          "characters": [
+            "zhang_han",
+            "zhou_zhang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二〇八年冬、函谷関を出て曹陽に駐屯した周章へ、秦の章邯が追撃の刃を向けた！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide sweeping ancient Chinese battlefield, armored Qin commander in black Terracotta style square-plated lamellar armor raising long bronze halberd leading charging Qin cavalry and war chariots pursuing fleeing ragged rebel soldiers across dusty yellow plain"
+        },
+        {
+          "shot_ja": "荒涼たる丘に突き立てられた一振りの剣——周章、自刎",
+          "shot_en": "Desolate rocky hilltop with a straight bronze sword stabbed upright into cracked earth beside a tattered dark banner, no humans",
+          "scene_ja": "十余日の後、章邯は澠池を猛攻。周章は自刎し、楚の西方軍は崩壊した。",
+          "prompt_en": "Lonely sword planted in a barren hilltop battlefield marking the death of Zhou Zhang",
+          "characters": [
+            "zhou_zhang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "章邯は十余日の後ふたたび猛攻！周章は自刎し、その軍はついに戦う力を失った——。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "sfx",
+              "text": "ザンッ！",
+              "pos": "bl",
+              "font_size": 24,
+              "angle": -15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, desolate rocky hilltop battlefield under pale overcast sky, a straight double-edged bronze jian sword stabbed upright into cracked dry ground at center, a torn dark battle banner fluttering beside it, scattered broken wooden spears and rocks, distant thin smoke, tragic silent aftermath, vertical composition",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "滎陽城壁を仰ぎ見る呉広（呉叔）の胸像",
+          "shot_en": "Chest-up portrait of burly bearded rebel commander Wu Guang in lamellar vest and headcloth glaring upward with a wooden spear shaft in hand, distant brick city wall silhouette behind",
+          "scene_ja": "滎陽を包囲した呉広は、三川郡守・李由の堅い守りを前に城を落とせない。",
+          "prompt_en": "Wu Guang glaring up at the walls of Xingyang, unable to take the city",
+          "characters": [
+            "wu_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "滎陽を包囲した仮王・呉広（呉叔）は、三川郡守・李由の守りを落とせず、兵を疲弊させていた。",
+              "pos": "tl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a burly bearded rebel commander Wu Guang wearing dark square-plated lamellar vest and cloth headcloth, fierce defiant glare looking upward, right hand gripping a long wooden spear shaft, pale sky and faint distant crenellated ancient Chinese brick city wall silhouette behind, bold black ink shading, vertical dramatic portrait",
+          "neg_extra": "(open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (picture frame)1.5, (border)1.5, (kanji)1.5, (text)1.5, 2boys, extra people, background characters, crowd, soldier, spearman, old man, reading"
+        },
+        {
+          "shot_ja": "軍議の幕舎、王命を偽って呉広を討つと謀る田臧",
+          "shot_en": "Three rebel generals gathered in a dim military tent listening to fierce bearded Tian Zang fiercely arguing and plotting",
+          "scene_ja": "楚将・田臧らは『仮王は驕りて兵の機を知らず』と謀り、王命を偽って呉広を殺す相談をもちかける。",
+          "prompt_en": "Tian Zang conspiring with fellow rebel generals inside a military tent to kill Wu Guang",
+          "characters": [
+            "tian_zang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "仮王は驕りて兵を知らず！王命と偽りて討ち、首を陳王に献ぜん！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "3boys, trio, three bearded ancient Chinese generals standing close together inside a dark canvas military tent, center fierce burly bearded general Tian Zang in dark square-plated lamellar vest pointing his finger accusingly at the others while speaking intensely, left bearded general in dark overlapping robe listening with folded arms, right bearded general in dark lamellar armor frowning with hand on sword hilt",
+          "neg_extra": "(kanji)1.6, (japanese text)1.6, (text)1.5, (calligraphy)1.5, (emblem)1.5, (symbol)1.4, (print)1.4, (split panel)1.5, (inset panel)1.5, (comic panels)1.5, (framed portrait)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.6, (teapot)1.5, (teacup)1.4, 1girl, woman, girl, kimono, japanese clothes, samurai"
+        },
+        {
+          "shot_ja": "血塗られた剣を握り、冷然と立つ田臧",
+          "shot_en": "Chest-up portrait of fierce bearded general Tian Zang in dark lamellar vest holding a bloodied straight bronze sword upright, cold glare inside a dim military tent",
+          "scene_ja": "田臧は王命を偽って呉広を殺害し、首を陳王・陳勝に献じた。陳勝は田臧を令尹・上将に任じた。",
+          "prompt_en": "Tian Zang holding a bloodied sword after killing Wu Guang by forged royal order",
+          "characters": [
+            "tian_zang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "田臧らは王命を偽って呉広を殺害し、その首を陳王・陳勝に献じた。陳勝は田臧を令尹・上将に任じた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "sfx",
+              "text": "ブスッ！！",
+              "pos": "bl",
+              "font_size": 24,
+              "angle": -15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of fierce bearded rebel general Tian Zang wearing dark lamellar vest and cloth headcloth, gripping a bloodied straight double-edged bronze jian sword upright in right hand, cold ruthless glare, draped cloth wall of a dim military tent behind, bold black ink shading, vertical dramatic portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (caption)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (manga)1.5, (comic book)1.5, (manga page)1.5, (comic page)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.5, (signature)1.5, 2boys, extra people, background characters, 1girl, girl, katana, curved sword, dual wielding, kimono"
+        },
+        {
+          "shot_ja": "煙る敖倉に立つ秦の名将・章邯",
+          "shot_en": "Chest-up portrait of bearded Qin general Zhang Han in black Terracotta style square-plated lamellar armor and tall military cap, holding a long bronze halberd upright before burning granary storehouses and smoke",
+          "scene_ja": "田臧は精兵を率いて敖倉で秦軍を迎え撃つが戦死。章邯は滎陽の李帰らをも撃破した。",
+          "prompt_en": "Victorious Qin general Zhang Han standing amid smoke after crushing Tian Zang's army at Aocang",
+          "characters": [
+            "zhang_han"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "田臧は精兵を率いて敖倉で秦軍を迎え撃つが、あえなく戦死！章邯は滎陽の李帰らをも撃破した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a victorious bearded Qin general Zhang Han wearing black Terracotta style square-plated lamellar armor and tall military cap, gripping a long bronze halberd upright, stern fierce gaze, burning wooden granary storehouses and rising smoke blurred behind, bold black ink shading, vertical dramatic portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (caption)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (manga)1.5, (comic book)1.5, (manga page)1.5, (comic page)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.5, (signature)1.5, 2boys, extra people, background characters, 1girl, girl, katana, curved sword"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "6_classic",
+      "subtitle": "李斯の「督責論」と、趙の名将・李良の離反（前208年）",
+      "panels": [
+        {
+          "shot_ja": "咸陽宮の殿上、李斯を詰問する二世皇帝",
+          "shot_en": "Angry young Emperor Ershi seated on the throne pointing accusingly at bowing chancellor Li Si in the palace hall",
+          "scene_ja": "二世は三公の位にある李斯を詰問した。「いかにして盗賊をかくも跳梁させたのか！」",
+          "prompt_en": "Emperor Ershi angrily questioning Chancellor Li Si over the spreading rebellions",
+          "characters": [
+            "huhai",
+            "li_si"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "三公の位にありながら、いかにして盗賊をかくも跳梁させたのか！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, grand ancient Chinese palace audience hall, right arrogant young adult emperor in black wide-sleeved overlapping V-neck Shenyi pointing angrily forward, left sweating bearded chancellor Li Si in tall flat black lacquer official cap bowing low with clenched hands"
+        },
+        {
+          "shot_ja": "恐怖に汗する李斯の胸像",
+          "shot_en": "Chest-up portrait of a sweating terrified bearded Qin chancellor Li Si in tall flat black lacquer official cap and black wide-sleeved overlapping V-neck Shenyi, raising one trembling open hand in desperate plea",
+          "scene_ja": "李斯は恐怖し、爵禄を惜しんで二世の意にへつらい、督責論を奉った。",
+          "prompt_en": "Terrified Li Si pleading before Emperor Ershi",
+          "characters": [
+            "li_si"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "督責を行い独断すれば、群臣百姓は過ちを救うに忙しく、叛を企つる暇なし！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a sweating terrified bearded Qin chancellor Li Si wearing tall flat black lacquer official cap and black wide-sleeved overlapping V-neck Shenyi robe, raising one trembling open hand in desperate plea, strained anxious eyes, dim plain palace hall wall behind, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (brush)1.5, writing, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (border)1.5, (kanji)1.5, (text)1.5, 2boys, extra people, background characters, old woman, old man, woman, girl"
+        },
+        {
+          "shot_ja": "咸陽の街に連なる囚人と積まれる刑死者——恐怖政治の果て",
+          "shot_en": "Long road filled with chained convicts and piled cloth-covered corpses outside the Xianyang market under a bleak sky, stern Qin guards watching",
+          "scene_ja": "二世は喜び、督責はいよいよ厳しくなった。厳しく搾る者を名官吏、人を多く殺す者を忠臣とした。",
+          "prompt_en": "Terror rule in Qin: convicts filling the roads and corpses piled in the market",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "二世は喜び、督責はなお厳しく。厳しく搾る者を名官吏、多く殺す者を忠臣とし、刑者は道に半ばし、死者は市に山をなした。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, bleak ancient Chinese street outside Xianyang market, chained ragged convicts and prisoners shuffling under guard past piled cloth-covered corpses, stern Qin soldiers with long spears watching, gloomy overcast sky"
+        },
+        {
+          "shot_ja": "趙王の命を受け、決意の表情で太原へ向かう李良",
+          "shot_en": "Chest-up portrait of proud bearded Zhao general Li Liang in dark square-plated lamellar armor and tall helmet, stern resolute expression, one fist clasped in salute at his chest, pale sky behind",
+          "scene_ja": "趙の李良は常山を平定し、趙王・武臣の命で太原へ。井陘を秦軍に塞がれ、偽の二世書簡が届く。",
+          "prompt_en": "Armored general Li Liang receiving King Wu Chen's order to attack Taiyuan",
+          "characters": [
+            "li_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "趙の李良は常山を平定し、趙王・武臣の命で太原へ。だが井陘は秦軍に塞がれ、秦将は偽の二世書簡で李良を誘降した！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a proud bearded Zhao general Li Liang wearing dark square-plated lamellar armor and tall helmet with plume, stern resolute expression, one fist clasped in salute before his chest, pale sky and faint fluttering war banner silhouette behind, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (border)1.5, (kanji)1.5, (text)1.5, reading, writing, 2boys, extra people, background characters, crowd, 1girl, girl, woman, old man"
+        },
+        {
+          "shot_ja": "道端で屈辱に耐え、拳を握りしめる李良",
+          "shot_en": "Chest-up portrait of proud bearded Zhao general Li Liang in dark lamellar armor and tall helmet gritting his teeth in furious humiliation, clenched fist, dusty road and ornate carriage silhouette blurred behind",
+          "scene_ja": "道中、李良は趙王の姉の一行と遭遇し、王と誤って道端に平伏。酔った姉は当然の礼を返さなかった。",
+          "prompt_en": "Humiliated Li Liang trembling with rage after being snubbed by the Zhao king's drunken sister",
+          "characters": [
+            "li_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "道中、李良は趙王の姉の一行と遭遇し、王と誤って道端に平伏。だが酔った姉は当然の礼を返さなかった。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "speech",
+              "text": "天下は秦に背き、有能な者先に立つ。小娘の無礼、追って討つべし！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a proud bearded Zhao general Li Liang wearing dark square-plated lamellar armor and tall helmet, gritting his teeth in furious humiliation with clenched fist, veins bulging on forehead, dusty ancient Chinese road and ornate wooden carriage silhouette blurred behind, bold black ink shading, dramatic portrait",
+          "neg_extra": "(open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (border)1.5, (kanji)1.5, (text)1.5, 2boys, extra people, background characters, crowd, woman, girl, old man"
+        },
+        {
+          "shot_ja": "夜の邯鄲を制圧し、血塗られた剣を掲げる李良",
+          "shot_en": "Chest-up portrait of fierce bearded general Li Liang in dark lamellar armor and tall helmet holding up a bloodied straight bronze jian sword, night palace hall with burning torches behind",
+          "scene_ja": "李良は激怒し、王の姉を殺して邯鄲を奇襲！趙王・武臣と邵騒を討った。",
+          "prompt_en": "Li Liang holding a bloodied sword after his night raid on Handan killed King Wu Chen",
+          "characters": [
+            "li_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "李良は激怒し、王の姉を殺して邯鄲を奇襲！趙王・武臣と邵騒を討った——張耳・陳余だけが逃れた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of fierce bearded Zhao general Li Liang wearing dark square-plated lamellar armor and tall helmet, holding up a bloodied straight double-edged bronze jian sword, ruthless triumphant glare, dark ancient Chinese palace hall with burning torches blurred behind, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (border)1.5, (kanji)1.5, (text)1.5, 2boys, extra people, background characters, crowd, woman, girl, old man"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "6_classic",
+      "subtitle": "陳勝の最期——御者に裏切られ、呂臣が仇を討つ（前208年）",
+      "panels": [
+        {
+          "shot_ja": "陳の宮殿で旧友と昔話に興じる陳王・陳勝",
+          "shot_en": "Chen Sheng seated at a wine banquet with rough old peasant friends loudly telling stories, Chen Sheng laughing uncomfortably",
+          "scene_ja": "陳王となった陳勝のもとへ旧友たちが集い、昔の貧しかった頃の話をしては大笑いした。",
+          "prompt_en": "Chen Sheng feasting with his old peasant friends who talk about his humble past",
+          "characters": [
+            "chen_sheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二〇八年、陳の宮殿。陳王・陳勝のもとへ旧友たちが集い、昔の貧しかった頃の話をしては大笑いした。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "speech",
+              "text": "陳勝よ、昔はお前も俺と一緒に畑を耕していた仲じゃないか！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, rowdy wine banquet inside ancient Chinese timber hall, center brawny bearded self-made king Chen Sheng in black Shenyi seated at low table laughing awkwardly holding wine cup, left rough toothy peasant friend in ragged hemp tunic gesturing loudly, right another peasant laughing"
+        },
+        {
+          "shot_ja": "怒号し、旧友の斬首を命ずる陳勝の胸像",
+          "shot_en": "Chest-up portrait of furious bearded king Chen Sheng in black wide-sleeved overlapping V-neck Shenyi robe, roaring with rage and thrusting his arm forward pointing downward",
+          "scene_ja": "旧友は愚かにも妄言を吐いたとして斬首され、旧友たちは皆去っていった。",
+          "prompt_en": "Chen Sheng roaring in fury, ordering the execution of an old friend",
+          "characters": [
+            "chen_sheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "妄言を吐きて威厳を軽んずる愚か者め！斬れ！！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 8,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a furious bearded king Chen Sheng wearing black wide-sleeved overlapping V-neck Shenyi robe and flat crown, roaring with rage and thrusting his arm forward pointing downward, veins bulging on forehead, dark ancient Chinese palace hall with wooden pillars behind, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (caption)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (desk)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 3boys, 4boys, extra people, background characters, crowd, 1girl, girl, katana, curved sword, old man, old woman, woman, elderly"
+        },
+        {
+          "shot_ja": "血塗られた匕首を握り、薄笑いを浮かべる御者・荘賈",
+          "shot_en": "Chest-up portrait of lean sly-eyed bearded charioteer Zhuang Jia in a soaked coarse tunic and headcloth gripping a bloodied short bronze dagger upright, cold cruel smirk, heavy rain and dim wooden chariot silhouette behind",
+          "scene_ja": "章邯の猛攻に陳王は汝陰へ敗走。十二月、下城父に至った時、御者・荘賈が主君を殺害し秦に降った。",
+          "prompt_en": "Chen Sheng murdered by his own charioteer Zhuang Jia on a rain-soaked road",
+          "characters": [
+            "zhuang_jia"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "章邯の猛攻に陳王は汝陰へ敗走。十二月、下城父に至った時、御者・荘賈が主君を殺害し秦に降った！",
+              "pos": "tl",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "sfx",
+              "text": "ズブッ！！",
+              "pos": "bl",
+              "font_size": 24,
+              "angle": -15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a lean sly-eyed bearded charioteer Zhuang Jia wearing a soaked coarse hemp tunic and cloth headcloth, gripping a bloodied short bronze dagger upright in his right hand, cold cruel smirk, heavy rain streaks and dim wooden chariot silhouette behind, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, (wooden tub)1.6, (bathtub)1.5, (bucket)1.5, 2boys, 3boys, extra people, background characters, crowd, 1girl, girl, old man, old woman, woman, katana, curved sword, smiling"
+        },
+        {
+          "shot_ja": "青頭巾の蒼頭軍を率い、陳を奪回する呂臣",
+          "shot_en": "Fierce loyal general Lu Chen wearing a blue headcloth raising a sword at the city gate, cheering blue-turbaned soldiers retaking Chen",
+          "scene_ja": "かつての近侍・呂臣は青頭巾の蒼頭軍を挙げて新陽で蜂起し、陳を奪回して荘賈を斬った。",
+          "prompt_en": "Lu Chen leading the blue-turbaned Cangtou army to recapture Chen and avenge Chen Sheng",
+          "characters": [
+            "lv_chen",
+            "zhuang_jia"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "かつての近侍・呂臣は青頭巾の蒼頭軍を率い新陽で挙兵、陳を奪回して荘賈を斬り、楚の地を取り戻した！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, recaptured ancient Chinese city gate, fierce bearded general Lu Chen wearing a bright blue headcloth and dark lamellar armor raising straight bronze sword triumphantly, blue-turbaned rebel soldiers cheering, defeated traitor kneeling below"
+        },
+        {
+          "shot_ja": "碭の丘に葬られる陳王の棺",
+          "shot_en": "Solemn funeral procession burying Chen Sheng's wooden coffin on a hilltop in Dang under a gray sky, ragged soldiers bowing their heads",
+          "scene_ja": "陳王は碭に葬られ、諡して隠王という。一方、南陽を預かった宋留は降伏し、二世に車裂きに処された。",
+          "prompt_en": "Solemn burial of King Chen Sheng at Dang, honored posthumously as King Yin",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "陳王は碭に葬られ、諡して隠王という。一方、南陽を預かった宋留は降伏し、二世に車裂きに処された！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, solemn burial ceremony atop a barren hill in Dang, ancient Chinese wooden coffin lowered by soldiers into a grave, mourning ragged rebel troops bowing their heads with black banners under heavy gray clouds"
+        },
+        {
+          "shot_ja": "青波で秦軍を破る呂臣と黥布の連合軍",
+          "shot_en": "Allied rebel army of Lu Chen and scar-faced tattooed general Ying Bu routing Qin troops at Qingpo",
+          "scene_ja": "秦の左右校が再び陳を陥落させるも、呂臣は番陽の盗賊・黥布と合流し、青波で秦軍を破った。",
+          "prompt_en": "Lu Chen and Ying Bu defeating the Qin left and right camps at Qingpo and recovering Chen",
+          "characters": [
+            "lv_chen"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "秦の左右校が再び陳を陥落させるも、呂臣は番陽の盗賊・黥布と合流！青波で秦軍を破り、再び陳を楚に帰した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, fierce battle at Qingpo riverbank, bearded general Lu Chen wearing a bright blue headcloth raising a bronze sword in the foreground, tattoo-faced fierce warrior Ying Bu thrusting a long wooden spear, charging ragged rebel soldiers routing armored Qin soldiers, dust and splashing river water, bold ink shading",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (signature)1.6, (seal)1.5, (watermark)1.5, (lettering)1.5, (caption)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (manga)1.5, (comic book)1.5, (manga page)1.5, (comic page)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (panel border)1.5, 1girl, girl, katana, curved sword"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "6_classic",
+      "subtitle": "劉邦、張良を得る——陳嬰の母の戒めと、項梁の江東挙兵（前208年）",
+      "panels": [
+        {
+          "shot_ja": "劉邦の器量に感嘆する張良の胸像",
+          "shot_en": "Chest-up portrait of refined slender clean-shaven young strategist Zhang Liang in plain dark crossing-collar robe and cloth headband, wide-eyed amazed expression, hand raised near chin in realization, pale outdoor sky behind",
+          "scene_ja": "沛公・劉邦が景駒を頼って向かう道中、張良と遭遇。張良は『太公兵法』で説くが、沛公だけがこれを理解した。",
+          "prompt_en": "Liu Bang meets Zhang Liang on the road; Zhang Liang recognizes his rare talent",
+          "characters": [
+            "zhang_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "沛公・劉邦が景駒を頼って向かう道中、張良と遭遇！張良は『太公兵法』で説くが、沛公だけがこれを理解した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "thought",
+              "text": "（沛公はおそらく天授の才——この人に従おう！）",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a refined slender clean-shaven young strategist Zhang Liang wearing a plain dark crossing-collar scholar robe and cloth headband, wide-eyed amazed expression with raised eyebrows, one hand raised near his chin in sudden realization, pale sunlit sky and faint distant hills behind, bold black ink shading, dramatic portrait",
+          "neg_extra": "(open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (bamboo scroll)1.5, (split panel)1.6, (inset panel)1.6, (comic panels)1.6, (framed portrait)1.6, (framed picture)1.5, (border)1.5, (kanji)1.5, (text)1.5, reading, writing, 2boys, extra people, background characters, crowd, 1girl, girl, woman, old man, elderly"
+        },
+        {
+          "shot_ja": "陥落した碭城——城壁に翻る沛公軍の黒旗",
+          "shot_en": "Scenery: breached ancient Chinese brick city wall and gate after a siege, blank black rebel banners waving on the battlements, smoke rising, abandoned wooden scaling ladders leaning against the wall",
+          "scene_ja": "二月、沛公と東陽寧君は碭を攻め三日で陥落。六千の兵を収めて九千人とし、下邑をも攻め落とした。",
+          "prompt_en": "Dang captured by Liu Bang's army: black banners flying over the breached city wall",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "二月、沛公と東陽寧君は碭を攻め三日で陥落！六千の兵を収めて九千人とし、下邑をも攻め落とした。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, ancient Chinese brick city wall and wooden gate breached after a fierce siege, blank black rebel banners waving on the battlements, thin smoke rising into bright sky, abandoned wooden scaling ladders leaning against the wall, scattered arrows and broken shields on the ground, dramatic historical scene",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "長江を渡る項梁の八千の江東の兵",
+          "shot_en": "Stern Xiang Liang in robes standing at the prow of a wooden boat ferrying eight thousand loyal Chu soldiers across the wide Yangtze River",
+          "scene_ja": "広陵の召平は陳王の命と偽って項梁を上柱国に拝し、項梁は八千の江東の兵を率いて長江を渡った。",
+          "prompt_en": "Xiang Liang crosses the Yangtze with eight thousand loyal soldiers",
+          "characters": [
+            "xiang_liang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "広陵の召平は陳王の命と偽って項梁を上柱国に拝し、項梁は八千の江東の兵を率いて長江を渡った！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide grand Yangtze River crossing, ancient Chinese wooden troop boats with square sails crowded with loyal warriors in dark armor holding blank banners, stern bearded noble general Xiang Liang in black overlapping V-neck robe standing at the bow raising a square bronze seal"
+        },
+        {
+          "shot_ja": "夕暮れの貧しい農家の道——陳嬰の母の戒め",
+          "shot_en": "Scenery: quiet dusk over humble ancient Chinese farmland, an empty dirt path winding past a low earthen wall and a single bare old tree on a low hill, distant misty hills under fading light, no humans",
+          "scene_ja": "東陽の若者たちは陳嬰を王に立てようとしたが、母は『にわかな大名は不吉、誰かに属するに如かず』と戒めた。",
+          "prompt_en": "Quiet farmland at dusk, the humble home of Chen Ying's mother: a low earthen wall, an empty path and a bare old tree, no people",
+          "characters": [
+            "chen_ying_mu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "我が家に尊貴の者はなかった。にわかな大名は不吉——誰かに属するに如かず！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, quiet dusk over humble ancient Chinese farmland, an empty dirt path winding past a low earthen wall and a single bare old tree on a low hill, distant misty hills under fading light, lonely mood, no buildings, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (magazine)1.6, (paper)1.6, (scroll)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, (glasses)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "二万の兵を率いて項梁に服属する陳嬰",
+          "shot_en": "Honest bearded Chen Ying standing before his assembled troops, refusing the royal title and pledging loyalty to the Xiang clan",
+          "scene_ja": "陳嬰は王となるを辞し、二万の軍を率いて項梁に服属した。",
+          "prompt_en": "Chen Ying declines kingship and joins Xiang Liang with twenty thousand men",
+          "characters": [
+            "chen_ying"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "項氏は代々将軍の家柄！名門に寄り添えば、秦を滅ぼすこと必至なり！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "multiple boys, open dirt military camp, center dignified middle-aged bearded man Chen Ying in plain dark scholar robe and tall cap speaking firmly with raised open hand to assembled peasant soldiers, elders nodding in agreement behind"
+        },
+        {
+          "shot_ja": "胡陵で秦嘉の軍を破る項梁の大軍",
+          "shot_en": "Xiang Liang's massive army of sixty to seventy thousand defeating rival rebel general Qin Jia at Huling",
+          "scene_ja": "英布らも加わった項梁の軍は六七万に膨張。陳王に背き景駒を立てた秦嘉を胡陵で斬り、景駒も梁で死んだ。",
+          "prompt_en": "Xiang Liang destroys the rival rebel Qin Jia and the pretender king Jing Ju",
+          "characters": [
+            "xiang_liang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "英布らも加わった項梁の軍は六七万に膨張！陳王に背き景駒を立てた秦嘉を胡陵で斬り、景駒も梁で死んだ。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, massive ancient Chinese rebel army advancing across the Huling plain, stern bearded commander Xiang Liang in dark armor raising a long bronze halberd on warhorse, dense ranks of spearmen and banners defeating routed rebel soldiers"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "6_wide_top",
+      "subtitle": "范増の「楚雖三戸」——懐王・熊心を擁立す（前208年）",
+      "panels": [
+        {
+          "shot_ja": "薛に集う諸将と、七十歳の策士・范増を迎える項梁",
+          "shot_en": "Wide council of Chu generals inside the walled camp at Xue; white-bearded elderly strategist Fan Zeng arrives to address Xiang Liang and the assembled commanders",
+          "scene_ja": "前二〇八年六月、項梁は陳王の死を確信し、薛に諸将を招集。そこへ七十歳の策士・范増が訪れ説いた。",
+          "prompt_en": "Xiang Liang convenes the Chu generals at Xue and receives the elderly strategist Fan Zeng",
+          "characters": [
+            "fan_zeng",
+            "xiang_liang",
+            "xiang_yu",
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "前二〇八年六月、項梁は陳王の死を確信し、薛に諸将を招集。そこへ七十歳の策士・范増が訪れ説いた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide grand ancient Chinese military council hall at Xue, white-haired white-bearded elderly strategist Fan Zeng in tall scholar cap and plain dark wide-sleeved robe standing center gesturing solemnly, stern bearded Xiang Liang and towering young warrior Xiang Yu seated left, high-nosed bearded Liu Bang seated right, other generals gathered"
+        },
+        {
+          "shot_ja": "項梁に語りかける范増、その白髯と鋭い眼光",
+          "shot_en": "Elderly white-bearded strategist Fan Zeng speaking with sharp piercing eyes, raising one finger inside the council hall",
+          "scene_ja": "范増は項梁に説いた。陳勝の敗北は当然であり、楚人は今も懐王を憐れんでいる、と。",
+          "prompt_en": "Fan Zeng explains to Xiang Liang why Chen Sheng's uprising failed",
+          "characters": [
+            "fan_zeng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "陳勝の敗北は当然！秦が六国を滅ぼす中、楚に罪はなく、楚人は懐王を憐れむ。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, elderly white-haired white-bearded strategist Fan Zeng around seventy wearing tall scholar cap and plain dark wide-sleeved overlapping V-neck robe, sharp piercing eyes, raising one finger wisely while speaking, waist-up portrait inside timber hall"
+        },
+        {
+          "shot_ja": "嵐の空と楚の山々——南公の予言",
+          "shot_en": "Scenery: dramatic storm clouds parting over rugged ancient Chinese mountains, faint sunlight breaking through, vast wilderness and wind-bent grass, epic prophetic atmosphere, no humans",
+          "scene_ja": "『楚雖三戸、秦を亡ぼすは必ず楚』——范増は懐王の孫を立てて楚の後裔を擁立すべきだと説く。",
+          "prompt_en": "Symbolic landscape for the prophecy that Chu will destroy Qin",
+          "characters": [
+            "fan_zeng"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "南公曰く——『楚は三戸にても、秦を滅ぼす者は必ず楚なり』と！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 8,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, dramatic storm clouds parting over rugged ancient Chinese mountains, faint sunlight breaking through, vast wilderness and wind-bent grass, epic prophetic atmosphere, vertical composition",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "山野で羊を放つ少年・熊心、懐王の孫",
+          "shot_en": "Gentle young shepherd Xiong Xin in a simple hemp robe sitting on a grassy hillside with a flock of sheep and a staff, looking up in surprise as soldiers approach",
+          "scene_ja": "項梁は民間に隠れていた懐王の孫・心（熊心）を探し出した。彼は人のために羊を放牧していた。",
+          "prompt_en": "Xiang Liang finds Huai Wang's grandson Xiong Xin herding sheep in the countryside",
+          "characters": [
+            "huai_wang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項梁はその言を然りとし、民間に隠れていた懐王の孫・心（熊心）を探し出した。彼は人のために羊を放牧していた！",
+              "pos": "tl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, young thin gentle shepherd Xiong Xin in plain coarse hemp robe and headcloth sitting on a grassy hillside holding wooden shepherd staff, flock of white sheep grazing around, distant soldiers approaching, bright sky"
+        },
+        {
+          "shot_ja": "夏、六月——楚の懐王として擁立される熊心",
+          "shot_en": "Grand enthronement ceremony: young Xiong Xin in royal black Shenyi and flat crown seated on a dais receiving the seal from Xiang Liang and the generals at Xuyi",
+          "scene_ja": "夏、六月、熊心を立てて楚の懐王とし、陳嬰を上柱国に封じて都を盱眙に置いた。項梁は自ら武信君と号した。",
+          "prompt_en": "Xiong Xin is enthroned as King Huai of Chu at Xuyi",
+          "characters": [
+            "huai_wang",
+            "xiang_liang",
+            "chen_ying"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "夏、六月、熊心を立てて楚の懐王とし、陳嬰を上柱国に封じて都を盱眙に置いた。項梁は自ら武信君と号した！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, grand ancient Chinese enthronement ceremony at Xuyi, young king Xiong Xin in black wide-sleeved overlapping V-neck Shenyi and flat crown seated on a wooden dais, bearded Xiang Liang and dignified Chen Ying in tall caps bowing to present a carved jade seal, rows of generals kneeling below"
+        },
+        {
+          "shot_ja": "韓王・成を擁立し、旧地奪還へ游軍する張良",
+          "shot_en": "Zhang Liang in scholar robe standing beside young Korean king Han Cheng in a modest royal robe, looking toward distant mountains with troops behind",
+          "scene_ja": "張良は韓の公子・成を韓王に立て、自らは司徒となって韓の旧地を攻略した。",
+          "prompt_en": "Zhang Liang establishes Han Cheng as King of Han and raids the old Han territory",
+          "characters": [
+            "zhang_liang",
+            "han_cheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "張良も項梁を説き、韓の公子・成を韓王に立て自ら司徒に。韓の旧地を攻めるが秦軍に奪い返され、游軍となった。",
+              "pos": "tl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese hillside military camp, left refined bearded young strategist Zhang Liang in plain dark scholar robe and tall cap pointing toward distant hills, right gentle young bearded King Han Cheng in dark overlapping V-neck Shenyi with flat crown, small infantry behind"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "6_classic",
+      "subtitle": "連勝に驕る武信君——宋義の諫め届かず、定陶に斃れる（前208年）",
+      "panels": [
+        {
+          "shot_ja": "腕を組み、夜の臨済城下を見据える章邯の胸像",
+          "shot_en": "Chest-up portrait of fierce bearded Qin general Zhang Han in black Terracotta style square-plated lamellar armor and tall cap, arms crossed over chest, stern ruthless glare, dark night sky and faint orange glow behind",
+          "scene_ja": "章邯は臨済の魏王を攻め、夜襲で斉・楚の援軍を大破！斉王・田儋と周市を斬り、魏王・咎は民を救うため焼身自殺した。",
+          "prompt_en": "Zhang Han destroys the Qi and Chu relief army at Linji in a night raid",
+          "characters": [
+            "zhang_han"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "章邯は臨済の魏王を攻め、夜襲で斉・楚の援軍を大破！斉王・田儋と周市を斬り、魏王・咎は民を救うため焼身自殺した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a fierce bearded Qin general Zhang Han wearing black Terracotta style square-plated lamellar armor and tall military cap, arms crossed firmly over his chest, stern ruthless glare, dark night sky and faint distant orange fire glow behind, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (seal)1.5, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, extra people, background characters, crowd, old man, woman, girl, horse"
+        },
+        {
+          "shot_ja": "長戟を振るい、秦軍を圧倒する項羽",
+          "shot_en": "Fierce close combat on a dusty ancient battlefield: towering young warrior Xiang Yu with wild black hair in dark sleeveless lamellar armor swinging a long bronze halberd, bearded Qin officer recoiling backward, dust clouds and banners behind",
+          "scene_ja": "項梁は東阿・濮陽で章邯を連破。項羽と沛公も雍丘で秦軍を大破し、三川郡守・李由を斬り捨てた。",
+          "prompt_en": "Xiang Yu leading the victorious Chu charge and routing the Qin army",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項梁は東阿・濮陽で章邯を連破！項羽と沛公も雍丘で秦軍を大破し、三川郡守・李由を斬り捨てた！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, fierce close combat on a dusty ancient battlefield, left towering fierce muscular young warrior Xiang Yu with wild black hair in dark sleeveless lamellar armor swinging a long bronze halberd overhead, right bearded Qin officer in black lamellar armor recoiling backward, dust clouds and broken banners behind, dynamic diagonal action, bold black ink shading",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (seal)1.5, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 3boys, 4boys, extra people, background characters, crowd, old man, woman, girl"
+        },
+        {
+          "shot_ja": "項梁を諫める宋義——「勝ちて将驕り士卒怠れば敗る」",
+          "shot_en": "Inside a dim ancient Chinese military tent, serious bearded general Song Yi in dark lamellar armor raising his open palm in earnest warning, proud stern bearded lord Xiang Liang in black overlapping Shenyi turning away with displeasure",
+          "scene_ja": "項梁は連勝に驕り、宋義の諫言を聞き入れなかった。",
+          "prompt_en": "Song Yi warns Xiang Liang that a victorious army grown arrogant and lazy will be defeated",
+          "characters": [
+            "song_yi",
+            "xiang_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "戦に勝ちて将驕り士卒怠れば必ず敗れん！秦兵日ごとに増す——君、畏るべし！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, inside a dim ancient Chinese military tent, left serious bearded general Song Yi in dark lamellar armor raising his open palm in earnest warning, right proud stern bearded lord Xiang Liang in black overlapping V-neck Shenyi listening with displeasure, bold black ink shading, dramatic composition",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (seal)1.5, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (desk)1.5, (board)1.6, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 3boys, extra people, background characters, crowd, old man, woman, girl"
+        },
+        {
+          "shot_ja": "武信君敗亡を告げる如き嵐の気配——曇天の荒野",
+          "shot_en": "Scenery: dark storm clouds gathering over a barren ancient Chinese plain and distant low hills, wind blowing dust across withered grass, ominous gathering storm, no humans",
+          "scene_ja": "宋義は斉へ向かう道中、斉使・高陵君顕に武信君の軍は必ず敗れると告げた。",
+          "prompt_en": "Ominous storm clouds over a desolate plain foretell the defeat of Xiang Liang's army",
+          "characters": [
+            "gao_lingjun"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "武信君の軍は必ず敗れん。公、徐行すれば死を免れ、疾行すれば禍に遭わん！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, dark storm clouds gathering over a barren ancient Chinese plain and distant low hills, wind blowing dust across withered grass, ominous gathering storm, vast empty landscape, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "定陶の夜、増援を得た章邯の猛攻に倒れる項梁",
+          "shot_en": "Night battle at Dingtao: the Qin army reinforced with torches overwhelming the Chu camp, Xiang Liang falling from his horse pierced by arrows",
+          "scene_ja": "二世は全軍を章邯に増援。定陶にて夜襲を受け、楚軍大破——武信君・項梁、戦死！",
+          "prompt_en": "Qin general Zhang Han annihilates the Chu army at Dingtao and Xiang Liang is killed",
+          "characters": [
+            "xiang_liang",
+            "zhang_han"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "二世は全軍を動員して章邯に増援！定陶にて楚軍を大破し、武信君・項梁は戦死した——。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "sfx",
+              "text": "ドドドッ！！",
+              "pos": "bl",
+              "font_size": 24,
+              "angle": -12
+            }
+          ],
+          "sdxl_tags": "multiple boys, dark night fierce battle at Dingtao, Qin general Zhang Han in black lamellar armor leading a massive torchlit charge of Qin cavalry and spearmen overrunning the Chu camp, bearded Xiang Liang in black Shenyi falling backward from a rearing horse pierced by arrows"
+        },
+        {
+          "shot_ja": "雨の彭城へ懐王を移し、項羽は西、沛公は碭に布陣",
+          "shot_en": "Continuous heavy rain over Pengcheng: tired Chu soldiers escorting the king's carriage eastward, the three camps visible on the horizon",
+          "scene_ja": "七月から九月まで雨。項羽と沛公は呂臣とともに懐王を彭城へ移し、項羽は西、沛公は碭に駐屯した。",
+          "prompt_en": "In months of rain Xiang Yu and Liu Bang move King Huai's capital to Pengcheng",
+          "characters": [
+            "xiang_yu",
+            "liu_bang",
+            "lv_chen"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "七月から九月まで雨。項羽と沛公は陳留を落とせず、呂臣とともに懐王を彭城へ移した。項羽は西、沛公は碭に駐屯する。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, torrential rain over an ancient Chinese road and the fortress city Pengcheng, towering fierce young warrior Xiang Yu and high-nosed bearded Liu Bang in armor riding horses escorting a closed wooden royal carriage, bearded general Lu Chen leading soldiers, rain-soaked banners"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "6_wide_top",
+      "subtitle": "趙高の陰謀と李斯の獄中上書——咸陽の市に腰斬（前208年）",
+      "panels": [
+        {
+          "shot_ja": "深夜の深宮、空ろな玉座——朝廷に臨まぬ二世",
+          "shot_en": "Scenery: wide dim ancient Chinese palace throne hall at midnight, empty imperial throne in shadows behind long silk curtains, tall bronze incense burners, cold moonlight slanting across the stone floor, no humans",
+          "scene_ja": "趙高は二世を説いて深宮に籠らせ、政事は大小ことごとく趙高が決裁するようになった。",
+          "prompt_en": "The inner palace without the emperor: an empty throne at midnight",
+          "characters": [
+            "huhai",
+            "zhao_gao"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "郎中令・趙高は二世を説いて深宮に籠らせ、朝廷に出させなかった。政事は大小ことごとく趙高が決裁する！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, wide dim ancient Chinese palace throne hall at midnight, empty imperial throne in shadows behind long flowing silk curtains, tall bronze incense burners, cold moonlight slanting across the stone floor, deep stillness, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.7, (book)1.7, (paper)1.6, (scroll)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "李斯を訪ね、諫言を促す趙高の胸像",
+          "shot_en": "Chest-up portrait of sinister clean-shaven slender Chinese court eunuch Zhao Gao in tall black court cap and dark overlapping robe, narrow cunning eyes, faint sly smile, facing forward, plain dark shadowed palace wall behind",
+          "scene_ja": "趙高は李斯に、関東の群盗が蜂起するのに主上は阿房宮を造っている、なぜ諫めないのかと持ちかけた。",
+          "prompt_en": "Zhao Gao tricks Li Si into remonstrating with Emperor Ershi at the wrong time",
+          "characters": [
+            "zhao_gao"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "関東の群盗蜂起するに、主上は阿房宮を造り犬馬を集む。君侯、なぜ諫めぬ？",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a sinister clean-shaven slender Chinese court eunuch Zhao Gao wearing a tall black court cap and dark overlapping robe, narrow cunning eyes, faint sly smile, facing forward, plain dark shadowed palace wall behind, bold black ink shading, dramatic portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (table)1.5, (board)1.6, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, extra people, background characters, crowd, beard, mustache, old man, woman, girl"
+        },
+        {
+          "shot_ja": "宴楽の最中に三度訪れた丞相を怒る二世",
+          "shot_en": "Angry young Emperor Ershi rising from a wine couch with women attendants behind, Zhao Gao beside him smirking",
+          "scene_ja": "趙高は二世が宴楽に興じる時を見計らって丞相を呼び、三度に及んで二世は激怒した。",
+          "prompt_en": "Zhao Gao times Li Si's visits during the emperor's leisure, provoking Ershi's anger",
+          "characters": [
+            "huhai",
+            "zhao_gao"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "趙高は二世が宴楽に興じる時を狙って丞相を呼び出した。三度に及んで二世は激怒！",
+              "pos": "tc",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "speech",
+              "text": "朕がくつろぐ時ばかり丞相が来る！朕を愚弄するか！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, luxurious ancient Chinese palace banquet chamber, center furious young adult emperor Ershi in black silk robe standing up from a low couch amid wine vessels, right sinister clean-shaven eunuch Zhao Gao in tall black cap bowing slightly with sly satisfied glance, two wine-serving maids behind"
+        },
+        {
+          "shot_ja": "「丞相の長男・李由は楚の盗賊と通ず」と讒言する趙高",
+          "shot_en": "Zhao Gao leaning close to seated Emperor Ershi whispering accusations with a scheming expression in a dim palace chamber",
+          "scene_ja": "趙高は『丞相の長男・李由は楚の盗賊と通じ、丞相は外廷に君臨して権勢は陛下より重い』と讒言した。",
+          "prompt_en": "Zhao Gao accuses Li Si and his son Li You of treason",
+          "characters": [
+            "zhao_gao",
+            "huhai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "李由は楚の盗賊と通じます。丞相は外廷に君臨し、その権勢は陛下より重し！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim shadowed ancient Chinese palace chamber, left sinister clean-shaven eunuch Zhao Gao in tall black cap leaning close to whisper into the ear of right young adult emperor in black silk robe whose face darkens with suspicion, oil lamp glow"
+        },
+        {
+          "shot_ja": "獄中で自らの功績三十余年をしたためる李斯",
+          "shot_en": "Battered chained Li Si kneeling in a dark stone prison writing a memorial on bamboo slips with a brush, his official cap broken",
+          "scene_ja": "李斯は獄中から上書したが、趙高は『罪人に上書の資格なし』と破棄させ、拷問を重ねた。",
+          "prompt_en": "Li Si writes a prison memorial defending his thirty years of service, but Zhao Gao discards it",
+          "characters": [
+            "li_si"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "李斯は獄中から己の功績を訴える上書をしたが、趙高は『罪人に上書の資格なし』と破棄させ拷問を重ねた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "thought",
+              "text": "（この書、読めば陛下も我が無実を悟られよう……）",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, gaunt exhausted wounded bearded chancellor Li Si in torn plain prison robe and broken tall black cap kneeling inside dark stone prison, chained hands gripping brush writing on long bamboo slips, small oil lamp flickering, grim despair",
+          "neg_extra": "(open book)1.5, (book)1.5, (split panel)1.5"
+        },
+        {
+          "shot_ja": "次男とともに咸陽の市へ引かれる李斯「黄犬を連れ上蔡の東門を出でたきに」",
+          "shot_en": "Grieving chained Li Si and his second son in prison robes led through Xianyang market toward the execution block; Li Si turns to his son in tears",
+          "scene_ja": "李斯は次男とともに腰斬の刑に処され、父子は涙に暮れた。二世は趙高を丞相とした。",
+          "prompt_en": "Li Si laments that he can never again walk his yellow dog out the east gate of Shangcai",
+          "characters": [
+            "li_si",
+            "li_si_son"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "再び黄犬を連れ、上蔡の東門を出でて狡兎を追いたい……どうして叶おうか！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "narration",
+              "text": "父子は涙に暮れ、三族皆殺し。二世は趙高を丞相とした。",
+              "pos": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, grim ancient Chinese market square in Xianyang, left middle-aged bearded chancellor Li Si with bound hands and torn dark robe turning back with tearful grief toward right younger bearded son in plain prison robe also weeping, Qin executioners with axe and crowd in background"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "6_classic",
+      "subtitle": "「先に関中に入る者が王」——沛公を西へ、項羽は北へ（前208年）",
+      "panels": [
+        {
+          "shot_ja": "彭城の殿上、諸将に約束を告げる懐王「先に関中に入り平定した者を王とする」",
+          "shot_en": "Young King Huai seated on a throne raising his hand to proclaim a covenant before assembled Chu generals including Xiang Yu and Liu Bang",
+          "scene_ja": "懐王は諸将と約を交わした——先に関中に入り平定した者を、その地の王とする、と。",
+          "prompt_en": "King Huai proclaims the covenant: whoever first pacifies Guanzhong shall be king there",
+          "characters": [
+            "huai_wang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "諸将よ、よく聴け！先に関中に入り平定した者を、その地の王とする！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "multiple boys, grand ancient Chinese court hall in Pengcheng, center young King Huai in black wide-sleeved overlapping V-neck Shenyi and flat crown seated on a raised wooden dais raising right hand proclaiming, rows of bearded generals in armor and robes standing below including towering young Xiang Yu and high-nosed bearded Liu Bang"
+        },
+        {
+          "shot_ja": "項羽は慓悍残忍——老将らは沛公を西に遣わすべきと進言",
+          "shot_en": "Several white-bearded elderly generals conferring and petitioning King Huai in the palace hall",
+          "scene_ja": "老将たちは項羽の残忍さを挙げ、長者の風ある沛公をこそ西へ遣わすべきだと進言した。",
+          "prompt_en": "The aged generals warn that cruel Xiang Yu should not be sent west, and recommend Liu Bang",
+          "characters": [
+            "huai_wang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "老将たちは言った。「項羽は慓悍残忍、襄城の民を皆生き埋めにせり。長者の風ある沛公こそ西へ遣わすべきなり！」",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "3boys, trio, ancient Chinese audience chamber, three white-bearded elderly generals in dark overlapping robes and tall caps bowing and petitioning earnestly toward young King Huai seated at right, one old general gesturing toward a star"
+        },
+        {
+          "shot_ja": "西へ行かぬ悔しさを噛みしめる項羽、叔父・項梁の仇",
+          "shot_en": "Towering fierce young warrior Xiang Yu clenching his fist and glaring west with burning vengeful eyes in a dim hall",
+          "scene_ja": "項羽は叔父・項梁を殺した秦への恨みから西へ行くことを願うが、懐王は許さなかった。",
+          "prompt_en": "Xiang Yu burns for vengeance against Qin but is denied the western campaign",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は叔父・項梁を殺した秦への恨みから沛公とともに西へ行くことを願うが、懐王は許さなかった。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "thought",
+              "text": "（叔父上……この項籍が必ず秦を滅ぼして見せよう！）",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, towering fierce muscular young adult warrior Xiang Yu with intense glaring eyes in dark sleeveless lamellar armor over black overlapping robe, clenching fist tightly with burning vengeful resolve, dim timber palace hall, chest-up dramatic portrait"
+        },
+        {
+          "shot_ja": "上将軍・宋義、安陽に軍を留め四十六日動かず",
+          "shot_en": "Haughty general Song Yi seated drinking inside a luxurious command tent while stern Xiang Yu and elderly Fan Zeng stand waiting with displeasure",
+          "scene_ja": "趙を救う楚軍の上将軍は宋義『卿子冠軍』、次将に項羽、末将に范増。だが宋義は安陽に四十六日留まり動かない！",
+          "prompt_en": "Song Yi, titled Lord Champion, halts the Chu relief army at Anyang for forty-six days",
+          "characters": [
+            "song_yi",
+            "xiang_yu",
+            "fan_zeng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "趙を救う楚軍の上将軍は宋義『卿子冠軍』、次将に項羽、末将に范増。だが宋義は安陽に四十六日留まり動かない！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "3boys, trio, military command tent at Anyang, center haughty bearded general Song Yi in dark lamellar armor and tall cap sitting comfortably holding a wine cup, left towering fierce young warrior Xiang Yu in dark armor glaring impatiently, right elderly white-bearded strategist Fan Zeng in tall scholar cap frowning"
+        },
+        {
+          "shot_ja": "「速やかに黄河を渡り、趙と挟撃すべし！」と宋義に迫る項羽",
+          "shot_en": "Fierce argument inside a military tent: towering fierce young warrior Xiang Yu in dark sleeveless lamellar armor leaning forward pointing urgently, haughty bearded general Song Yi in dark armor and tall cap turning away dismissively",
+          "scene_ja": "項羽は黄河を渡って趙と挟撃するよう宋義に迫ったが、宋義は聞き入れなかった。",
+          "prompt_en": "Xiang Yu urges an immediate crossing of the Yellow River to relieve Zhao",
+          "characters": [
+            "xiang_yu",
+            "song_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "秦、趙を囲むこと急なり！速やかに黄河を渡り、趙と挟撃して秦を破るべし！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, fierce argument inside an ancient Chinese military tent, left towering fierce muscular young adult warrior Xiang Yu with wild black hair in dark sleeveless lamellar armor leaning forward pointing urgently, right haughty bearded general Song Yi in dark lamellar armor and tall cap turning away dismissively, dramatic tension, bold black ink shading",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (map)1.5, (table)1.5, (board)1.6, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 3boys, extra people, background characters, crowd, woman, girl, old man, cup, wine"
+        },
+        {
+          "shot_ja": "「牛を刺す虻もシラミは潰せず」と笑う宋義の酒宴、寒さに震える士卒",
+          "shot_en": "Song Yi feasting with wine in a warm tent while weather-beaten soldiers shiver cold and hungry outside in pouring rain",
+          "scene_ja": "宋義は『秦と趙を戦わせて疲弊に乗ずる』と酒宴を張ったが、士卒は寒さと飢えに苦しんだ。",
+          "prompt_en": "Song Yi feasts while his soldiers shiver in the cold rain",
+          "characters": [
+            "song_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "鎧を着て兵を執るは公に及ばずとも、座して策を巡らすは公、我に及ばず！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "narration",
+              "text": "宋義は子を斉の宰相に送るべく酒宴を張ったが、士卒は寒さと飢えに苦しんだ。",
+              "pos": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, contrast scene, foreground haughty bearded general Song Yi in fine armor seated at a table feasting with wine and meat, background two ragged Chu soldiers in straw rain capes shivering hungry in the cold rain outside the tent"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "6_classic",
+      "subtitle": "項羽、卿子冠軍を斬る！破釜沈舟・巨鹿の戦い（前207年）",
+      "panels": [
+        {
+          "shot_ja": "朝早く宋義の幕舎に至り、一閃！その首を斬る項羽",
+          "shot_en": "Fierce Xiang Yu in armor slashing shocked Song Yi with a straight bronze sword inside the command tent at dawn",
+          "scene_ja": "十一月、朝早く宋義の幕舎を訪れた項羽は、その場で卿子冠軍の首を斬り落とした。",
+          "prompt_en": "Xiang Yu beheads Song Yi inside the command tent at dawn",
+          "characters": [
+            "xiang_yu",
+            "song_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "十一月、朝早く宋義の幕舎を訪れた項羽は、その場で一閃！卿子冠軍の首を斬り落とした！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "sfx",
+              "text": "ザンッ！！",
+              "pos": "bl",
+              "font_size": 24,
+              "angle": -15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dramatic dawn action inside a dim military tent, towering fierce muscular young warrior Xiang Yu in dark sleeveless lamellar armor swinging a straight double-edged bronze jian sword downward beheading shocked haughty bearded general Song Yi, sword flash"
+        },
+        {
+          "shot_ja": "「宋義は斉と謀り楚に反せり！」諸将畏伏し項羽を上将軍と推す",
+          "shot_en": "Xiang Yu standing bloodied sword in hand addressing awed generals who bow and kneel before him in the military tent",
+          "scene_ja": "項羽は『宋義は斉と謀りて楚に反せり。楚王の密命により誅したるぞ！』と宣言。諸将は恐れ伏し、項羽を推した。",
+          "prompt_en": "Xiang Yu declares Song Yi a traitor and is acclaimed acting supreme general",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "宋義は斉と謀りて楚に反せり！楚王の密命により誅したるぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            },
+            {
+              "type": "narration",
+              "text": "諸将は恐れ伏し、項羽を仮の上将軍と推した。項羽は桓楚を懐王に遣わし、正位に就いた！",
+              "pos": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, grand military tent of the Chu army, center towering fierce muscular young warrior Xiang Yu in dark sleeveless lamellar armor raising a bloodied straight bronze sword, rows of bearded generals in armor bowing low and kneeling in awe around him"
+        },
+        {
+          "shot_ja": "黄河を渡り、章邯の補給路・甬道を断つ英布と蒲将軍の二万",
+          "shot_en": "Fierce tattoo-faced warrior Ying Bu leading twenty thousand troops across the Yellow River and raiding the Qin supply corridor",
+          "scene_ja": "項羽は当陽君・蒲将軍に兵二万を与えて黄河を渡らせ、章邯の築いた補給路・甬道を遮断させた。",
+          "prompt_en": "Xiang Yu sends Ying Bu and General Pu across the Yellow River to cut Zhang Han's supply corridor",
+          "characters": [],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は当陽君・蒲将軍に兵二万を与えて黄河を渡らせ、章邯の築いた補給路・甬道を遮断させた！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide arid Yellow River bank, fierce scarred tattoo-faced warrior commander leading armored rebel soldiers with spears and axes wrecking a long fortified wooden supply corridor and burning wagons, river and boats behind"
+        },
+        {
+          "shot_ja": "船を沈め釜を砕き、三日分の糧のみを持たせる項羽",
+          "shot_en": "Dramatic scene on the riverbank: Xiang Yu ordering soldiers to sink wooden boats and smash bronze cooking cauldrons, blazing camp behind",
+          "scene_ja": "項羽は黄河を渡ると、船を沈め、釜を砕き、兵舎を焼き、三日分の糧のみを持たせた——一人として生還を期さず！",
+          "prompt_en": "Xiang Yu burns his boats and smashes the cauldrons, committing his army to fight to the death",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は黄河を渡ると、船を沈め、釜を砕き、兵舎を焼き、三日分の糧のみを持たせた——一人として生還を期さず！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, dramatic wide riverbank at the Yellow River, towering fierce warrior Xiang Yu in dark lamellar armor standing tall on a rocky bank ordering soldiers tipping over and sinking wooden troop boats, others smashing bulky bronze cauldrons with hammers and torching reed barracks, smoke rising"
+        },
+        {
+          "shot_ja": "九度戦いて秦軍を大破！捕らえられる王離、自焼する渉間",
+          "shot_en": "Epic melee at Julu: fierce Chu warriors routing the Qin army, a captured Qin general dragged away, flames in the background",
+          "scene_ja": "楚軍は九度戦いて秦軍を大破！章邯は退き、王離は捕らえられ、渉間は自ら焼死した。",
+          "prompt_en": "The Chu army routs the Qin army that besieged Julu; Wang Li is captured",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楚軍は九度戦いて秦軍を大破！章邯は退き、王離は捕らえられ、渉間は自ら焼死した——。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, chaotic epic ancient battlefield before the besieged fortress of Julu, fierce muscular Chu soldiers led by young warrior Xiang Yu in dark lamellar armor slashing and routing Qin troops, captured armored Qin general Wang Li being dragged away, burning wooden siege tower and black smoke"
+        },
+        {
+          "shot_ja": "諸侯の上将軍——腕を組み、傲然と立つ項羽の胸像",
+          "shot_en": "Chest-up portrait of Xiang Yu standing tall with arms crossed and chin raised, cold proud gaze, dark sleeveless lamellar armor over black robe, grand military tent entrance behind, dramatic low-angle view",
+          "scene_ja": "諸侯の将は轅門に入るや皆膝行し、あえて仰ぎ見る者はいなかった。項羽は初めて諸侯の上将軍となった。",
+          "prompt_en": "The allied generals kneel and crawl before Xiang Yu, who becomes supreme general of the feudal lords",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "諸侯の将は轅門に入るや皆膝行し、あえて仰ぎ見る者はなかった——項羽、ここに初めて諸侯の上将軍となる！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a towering fierce muscular young adult warrior Xiang Yu with wild black hair, arms crossed firmly over his chest, chin raised with a cold proud triumphant gaze, wearing dark sleeveless lamellar armor over black overlapping robe, grand ancient Chinese military tent entrance behind, dramatic low-angle view, bold black ink shading",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (calligraphy)1.6, (seal)1.5, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (banner)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 3boys, extra people, background characters, crowd, woman, girl, old man"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "6_classic",
+      "subtitle": "沛公、酈食其を得る——陳留開城と南陽降伏（前207年）",
+      "panels": [
+        {
+          "shot_ja": "夕暮れの高陽の里——門番・酈食其のいた村の門",
+          "shot_en": "Scenery: humble ancient Chinese village gate and rammed-earth wall among trees at dusk, a dirt road leading through the wooden gate, quiet poor village in Gaoyang, no humans",
+          "scene_ja": "昌邑を落とせず高陽へ向かった沛公。里の門番・酈食其は、沛公の騎士に『酈生は狂生に非ず』と取り次ぎを頼んだ。",
+          "prompt_en": "The village gate of Gaoyang where gatekeeper Li Yiji met Liu Bang's cavalryman",
+          "characters": [
+            "li_yiji"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "昌邑を落とせず高陽へ向かった沛公。里の門番・酈食其は、沛公の騎士に『酈生は狂生に非ず』と取り次ぎを頼んだ。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, humble ancient Chinese village wooden gate and rammed-earth wall among trees at dusk, a dirt road leading through the open wooden gate, quiet poor village in Gaoyang, soft evening light, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "足を洗いながら酈生を迎える沛公・劉邦の胸像",
+          "shot_en": "Chest-up portrait of bold high-nosed bearded Liu Bang in a loose dark robe sitting on a low bed, one bare foot soaking in a bronze basin, arrogant dismissive scowl, raising one hand in annoyance, simple ancient Chinese room behind",
+          "scene_ja": "沛公は女子に足を洗わせながら酈生を引見。酈生は揖して拝礼せず、秦を助けるのか秦を破るのかと問うた。",
+          "prompt_en": "Li Yiji meets Liu Bang, who rudely has his feet washed; Li Yiji challenges him without kneeling",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "足下は秦を助けて諸侯を攻むるか？それとも諸侯を率いて秦を破らんとするか？",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "speech",
+              "text": "青二才の儒者め！天下秦に苦しむ久し——諸侯秦を攻むるなり！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a bold high-nosed bearded man Liu Bang wearing a loose dark overlapping robe, sitting on a low wooden bed with one bare foot soaking in a bronze basin of water, arrogant dismissive scowl, raising one hand in annoyance, simple ancient Chinese room behind, bold black ink shading, dramatic portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (board)1.6, (signboard)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 2girls, extra people, background characters, crowd, woman, girl, maid, old man, table"
+        },
+        {
+          "shot_ja": "衣を正し、酈生に深々と謝る沛公・劉邦",
+          "shot_en": "Bold high-nosed bearded Liu Bang in a neat dark wide-sleeved Shenyi bowing deeply with hands clasped in sincere apology before tall elderly white-bearded Li Yiji in a tall cloth cap and long dark robe who raises his hand forgivingly",
+          "scene_ja": "沛公は足洗いを止め、衣冠を整えて謝罪し、酈生を上座に迎えた。酈生は六国の合従連衡を説いた。",
+          "prompt_en": "Liu Bang apologizes sincerely to Li Yiji and invites him to the seat of honor",
+          "characters": [
+            "liu_bang",
+            "li_yiji"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "沛公は足洗いを止め、衣冠を整えて謝罪し、酈生を上座に迎えた。酈生は六国の合従連衡を説き、沛公は喜んだ。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese interior, left bold high-nosed bearded Liu Bang in a neat dark wide-sleeved overlapping V-neck Shenyi robe bowing deeply with both hands clasped in sincere apology, right tall lean elderly white-bearded Li Yiji in a tall cloth cap and long dark robe raising his hand with a forgiving smile, plain wall behind, bold black ink shading, dramatic composition",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (board)1.6, (signboard)1.6, (seal)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 3boys, extra people, background characters, crowd, woman, girl, old man"
+        },
+        {
+          "shot_ja": "「陳留は天下の要衝、城中に糧多し」と説く酈生",
+          "shot_en": "Li Yiji leaning over a map table advising Liu Bang, pointing at a walled city marker in a candlelit room",
+          "scene_ja": "酈生は陳留の要衝たるを説き、自ら県令を説き降伏させると申し出た。",
+          "prompt_en": "Li Yiji proposes to persuade the magistrate of Chenliu to surrender",
+          "characters": [
+            "li_yiji",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "強秦に入るは虎の口に手を入るるが如し！陳留は要衝、我、県令を説かん！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, candlelit ancient Chinese strategy room with a wooden map table, left tall elderly white-bearded Li Yiji in tall cloth cap leaning forward speaking and pointing firmly at a map, right bearded Liu Bang in dark Shenyi leaning in listening intently"
+        },
+        {
+          "shot_ja": "陳留城門を開き、沛公を迎え入れる民と兵",
+          "shot_en": "The city gate of Chenliu opening wide as Liu Bang's army enters peacefully, welcoming officials and townspeople, Li Yiji standing beside him",
+          "scene_ja": "酈生の説得で陳留は開城。沛公は酈食其を広野君と号し、弟の酈商も四千の兵を率いて帰服した。",
+          "prompt_en": "Chenliu opens its gates; Li Yiji is honored as Lord of Guangye",
+          "characters": [
+            "liu_bang",
+            "li_yiji"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "酈生の説得で陳留は開城！沛公は酈食其を広野君と号し、弟の酈商も四千の兵を率いて帰服した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide open gate of the ancient Chinese walled city Chenliu, high-nosed bearded Liu Bang in dark armor riding a warhorse entering through the gate welcomed by bowing officials and cheering townspeople, elderly white-bearded Li Yiji in tall cloth cap walking beside, tall banner overhead"
+        },
+        {
+          "shot_ja": "夜陰に宛城を三重に囲み、南陽郡守・齮を降伏させる沛公",
+          "shot_en": "Night encirclement of Wancheng: Liu Bang's troops surrounding the tall city wall with torches, a white-haired old advisor speaking persuasively at the city gate",
+          "scene_ja": "沛公は張良の諫めに従い、夜陰に宛城を三重に包囲。陳恢の説得で南陽郡守・齮は降伏した。",
+          "prompt_en": "Liu Bang accepts the surrender of Nanyang governor Yi after encircling Wancheng",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "沛公は張良の諫めに従い、夜陰に宛城を三重に包囲！食客・陳恢の説得で南陽郡守・齮は降伏し、殷侯に封じられた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, night siege of the ancient Chinese walled city Wancheng, hundreds of Liu Bang's soldiers holding torches surrounding a tall brick city wall and watchtower, bearded Liu Bang on horse at center, white-bearded old advisor Chen Hui speaking to city gate officials"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout": "6_classic",
+      "subtitle": "章邯、降伏す——趙高の「鹿を指して馬となす」（前207年）",
+      "panels": [
+        {
+          "shot_ja": "咸陽の司馬門に三日留まり、追手を振り切って逃げ帰る長史・司馬欣",
+          "shot_en": "Terrified Qin envoy Sima Xin riding a horse at night along a narrow mountain path, fleeing pursuit with the Xianyang gate behind",
+          "scene_ja": "巨鹿の敗報に二世は章邯を責めた。咸陽へ赴いた司馬欣を趙高は三日間も拒み、司馬欣は間道を逃げ帰った。",
+          "prompt_en": "Sima Xin, rebuffed by Zhao Gao for three days in Xianyang, flees back along a side road",
+          "characters": [
+            "sima_xin"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "巨鹿の敗報に二世は章邯を責めた。咸陽へ赴いた長史・司馬欣を趙高は三日間も拒み、司馬欣は間道を逃げ帰った！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, dark night mountain path outside Xianyang, terrified bearded Qin official Sima Xin in black overlapping robe and official cap whipping his galloping horse desperately, looking back over shoulder, distant torchlit city gate behind"
+        },
+        {
+          "shot_ja": "「趙高が宮中を牛耳り、勝っても功を妬まれ、敗れれば死あるのみ！」と章邯に告げる司馬欣",
+          "shot_en": "Worried official Sima Xin urgently briefing battle-weary general Zhang Han inside a military tent, Zhang Han frowning in deep dismay",
+          "scene_ja": "司馬欣は章邯に、趙高は宮中を牛耳っており勝っても敗れても死あるのみ、と告げた。",
+          "prompt_en": "Sima Xin tells Zhang Han that Zhao Gao controls the court and both victory and defeat mean death",
+          "characters": [
+            "sima_xin",
+            "zhang_han"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "趙高が宮中を牛耳り、下は為す術なし。勝てば功を妬まれ、敗れれば死あるのみ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim military tent interior, left anxious bearded official Sima Xin in black overlapping robe leaning forward urgently gesturing with both hands, right battle-weary bearded Qin general Zhang Han in black square-plated lamellar armor frowning gravely with hand on chin"
+        },
+        {
+          "shot_ja": "洹水の殷墟にて、涙を流し趙高を語る章邯と、これを受け入れる項羽",
+          "shot_en": "Solemn surrender ceremony at the Yin ruins by the Huan River: weary Qin general Zhang Han kneeling with tears offering his seal before towering Xiang Yu",
+          "scene_ja": "項羽は汙水のほとりで秦軍を大破。章邯は遂に涙を流して降り、項羽は章邯を雍王、司馬欣を上将軍とした。",
+          "prompt_en": "Zhang Han surrenders in tears to Xiang Yu, who makes him King of Yong",
+          "characters": [
+            "zhang_han",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は汙水のほとりで再び秦軍を大破。章邯は遂に涙を流して降り、項羽は章邯を雍王、司馬欣を上将軍とした！",
+              "pos": "tl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, solemn ancient Chinese surrender ceremony on a riverside plain before earthen ruins, left gaunt battle-weary bearded Qin general Zhang Han in black lamellar armor kneeling with head bowed offering a square ornate seal and wiping tears, right towering fierce young warrior Xiang Yu in dark sleeveless armor standing tall receiving surrender with stern dignity"
+        },
+        {
+          "shot_ja": "咸陽宮に立つ一頭の鹿——趙高「これは馬にございます」",
+          "shot_en": "Scenery: a single live deer standing calmly on the stone floor in the middle of a grand ancient Chinese palace court hall, ornate wooden pillars and bronze incense burners, sunlight slanting through latticed windows, no humans",
+          "scene_ja": "趙高は鹿を引いて二世に献じ、『馬でございます』と言った。二世は笑って『鹿を指して馬となすとは！』と返した。",
+          "prompt_en": "Zhao Gao calls a deer a horse before the emperor",
+          "characters": [
+            "zhao_gao",
+            "huhai"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "丞相、誤れるか！鹿を指して馬となすとは！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            },
+            {
+              "type": "speech",
+              "text": "いいえ陛下、これは紛れもなく馬にございます",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, a single live deer standing calmly on the stone floor in the middle of a grand ancient Chinese palace court hall, ornate wooden pillars and bronze incense burners, sunlight slanting through latticed windows, dramatic absurd stillness, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, horse, humanoid, anthro, furry, statue, centaur"
+        },
+        {
+          "shot_ja": "鹿と言った者を法に陥れて処刑——口を閉ざす群臣",
+          "shot_en": "Terrified courtiers in rows bowing their heads low, some trembling and silent, Zhao Gao standing before them with a cold smile pointing at those who spoke",
+          "scene_ja": "近臣は黙る者、馬と阿る者、鹿と言う者に分かれた。趙高は密かに鹿と言った者を処刑！以後、群臣は口を閉ざした。",
+          "prompt_en": "Zhao Gao executes those who called the deer a deer; the court falls silent",
+          "characters": [
+            "zhao_gao"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "近臣は黙る者、馬と阿る者、鹿と言う者に分かれた。趙高は密かに鹿と言った者を処刑した！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "narration",
+              "text": "これ以後、群臣は皆趙高を恐れ、あえてその過失を言う者はいなくなった。",
+              "pos": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, grand ancient Chinese palace court hall, sinister clean-shaven eunuch Zhao Gao in tall black cap standing coldly at center pointing an accusing finger at rows of terrified bearded court officials in tall caps bowing deeply with heads lowered"
+        },
+        {
+          "shot_ja": "八月、数万の軍で武関を攻め落とす沛公——動揺する咸陽",
+          "shot_en": "Epic siege: Liu Bang's massive rebel army storming the mountain pass Wuguan under banners, smoke rising, the distant Xianyang plain beyond",
+          "scene_ja": "八月、沛公は数万の軍で武関を攻め落とした。趙高は二世の処罰を恐れ、病と称して謁見しなくなった。",
+          "prompt_en": "Liu Bang storms Wuguan with tens of thousands; Zhao Gao pleads illness and avoids the furious emperor",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "八月、沛公は数万の軍を率いて武関を攻め落とし、咸陽は震撼！趙高は二世の処罰を恐れ、病と称して謁見しなくなった——。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, grand siege of the mountain pass fortress Wuguan, high-nosed bearded Liu Bang in dark armor on warhorse raising straight bronze sword leading thousands of rebel soldiers storming a stone fortress gate, blank black banners waving, smoke and distant plain beyond mountains"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout": "6_wide_bottom",
+      "subtitle": "二世、望夷宮に自害す——子嬰、趙高を刺す（前207年）",
+      "panels": [
+        {
+          "shot_ja": "望夷宮に乱入——御座の帳に突き立つ無数の矢",
+          "shot_en": "Scenery: chaotic aftermath inside the grand ancient Chinese palace hall Wangyi Palace, many arrows stuck in a torn hanging imperial throne curtain and wooden pillars, overturned bronze incense burners, broken silk drapes, dim torchlight, no humans",
+          "scene_ja": "二世は望夷宮で斎戒中、趙高の女婿・閻楽が兵千余を率いて乱入。御座の帳に矢を射込んだ。",
+          "prompt_en": "Zhao Gao's son-in-law Yan Le storms Wangyi Palace with soldiers and shoots arrows into the throne curtain",
+          "characters": [
+            "yan_le"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "二世は望夷宮で斎戒中、趙高の女婿・閻楽が兵千余を率いて乱入！郎官らを射殺し、御座の帳に矢を射込んだ！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, chaotic aftermath inside the grand ancient Chinese palace hall Wangyi Palace, many arrows stuck in a torn hanging imperial throne curtain and wooden pillars, overturned bronze incense burners, broken silk drapes, dim torchlight, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "「なぜ早く告げなかった！」と詰る二世——空しき宮殿",
+          "shot_en": "Scenery: dim ancient Chinese palace chamber at night, an abandoned imperial crown and black silk robe lying on the floor, a single oil lamp flickering, a toppled bronze wine vessel, quiet tragic atmosphere, no humans",
+          "scene_ja": "二世は最後まで傍らを離れぬ宦官に詰ったが、宦官は『申さなかったればこそ生き延びた』と答えた。",
+          "prompt_en": "The last loyal eunuch tells Emperor Ershi that speaking out earlier would have cost him his life",
+          "characters": [
+            "huhai",
+            "loyal_eunuch"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "そなた、どうして早く朕に告げず、このような事態に至らせたのか！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            },
+            {
+              "type": "speech",
+              "text": "申さなかったればこそ生き延びました。早く申せばとっくに処刑されていました！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, dim ancient Chinese palace chamber at night, an abandoned imperial crown and black silk robe lying on the floor, a single oil lamp flickering, a toppled bronze wine vessel, quiet tragic atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "「足下自らの処置を考えられよ！」——剣を抜く閻楽の胸像",
+          "shot_en": "Chest-up portrait of ruthless bearded armed official Yan Le in dark lamellar armor and helmet, holding a drawn straight bronze sword, cold merciless glare, dim ancient Chinese palace hall behind",
+          "scene_ja": "二世は一郡の王、万戸侯、庶民となることを乞うたが許されず、閻楽に迫られて自害した。",
+          "prompt_en": "Yan Le refuses Emperor Ershi's desperate pleas for a fief or commoner life, forcing him to suicide",
+          "characters": [
+            "yan_le"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "丞相に謁見できぬか？一郡の王、万戸侯、せめて妻子とともに庶民に……",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "speech",
+              "text": "臣は丞相の命を受け、天下のため足下を誅伐す！聞き届ける能わず！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a ruthless bearded armed official Yan Le wearing dark lamellar armor and helmet, holding a drawn straight double-edged bronze jian sword, cold merciless glare, dim ancient Chinese palace hall behind, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 3boys, extra people, background characters, crowd, old man, woman, girl"
+        },
+        {
+          "shot_ja": "宜春苑の質素な墓——庶民の礼で葬られた二世",
+          "shot_en": "Scenery: quiet ancient Chinese garden Yichun garden at dusk, a humble freshly dug earthen grave with a plain wooden coffin, a flat black royal crown resting on a stone beside the grave, sparse trees, somber atmosphere, no humans",
+          "scene_ja": "二世は自害した。趙高は子嬰を秦王とし、二世を庶民の礼で宜春苑の中に葬った。",
+          "prompt_en": "Emperor Ershi is buried with commoner rites; Zhao Gao installs Ziying as King of Qin",
+          "characters": [
+            "zhao_gao",
+            "zi_ying"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "二世は自害した。趙高は『六国再び立つ今、秦は王と称するが良し』と子嬰を秦王とし、二世を庶民の礼で宜春苑に葬った。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, quiet ancient Chinese garden Yichun garden at dusk, a humble freshly dug earthen grave with a plain unmarked wooden coffin, simple clay soil, a flat black royal crown resting on a stone beside the grave, sparse trees, somber atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        },
+        {
+          "shot_ja": "血塗られた剣を握り、趙高誅殺を果たした子嬰の胸像",
+          "shot_en": "Chest-up portrait of grave bearded middle-aged prince Ziying in black wide-sleeved overlapping V-neck Shenyi robe and tall official cap, gripping a bloodied straight bronze jian sword upright, stern resolute expression, dim ancient Chinese ancestral temple hall behind",
+          "scene_ja": "子嬰は病と称して廟に赴かず、自ら来た趙高を斎宮にて刺殺し、三族を皆殺しにした。",
+          "prompt_en": "Ziying stabs Zhao Gao to death in the fasting palace and wipes out his clan",
+          "characters": [
+            "zi_ying"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "子嬰は病と称して廟に赴かず、自ら来た趙高を斎宮にて刺殺！その三族を皆殺しにして見せしめとした！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "sfx",
+              "text": "ブスッ！！",
+              "pos": "bl",
+              "font_size": 24,
+              "angle": -15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a grave bearded middle-aged prince Ziying wearing a black wide-sleeved overlapping V-neck Shenyi robe and tall official cap, gripping a bloodied straight double-edged bronze jian sword upright, stern resolute expression, dim ancient Chinese ancestral temple hall behind, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (lettering)1.5, (open book)1.6, (book)1.6, (paper)1.5, (scroll)1.5, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, 2boys, 3boys, extra people, background characters, crowd, old man, woman, girl"
+        },
+        {
+          "shot_ja": "朝焼けの藍田——咸陽へ進撃する沛公軍の旗",
+          "shot_en": "Scenery: breathtaking wide panoramic view from the mountain ridges of Lantian at dawn, an endless valley leading toward a distant great walled city on the plain, rows of blank dark war banners planted along the ridges, drifting morning mist and dramatic clouds, no humans",
+          "scene_ja": "張良の策で嶢関を迂回し蕢山を越えた沛公は、藍田の南・北で秦軍を連破！一路咸陽へ進撃する。",
+          "prompt_en": "Liu Bang outflanks Yaoguan, crosses Mount Kui and crushes the Qin army at Lantian, advancing on Xianyang",
+          "characters": [
+            "liu_bang",
+            "zhang_liang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "張良の策で嶢関を迂回し蕢山を越えた沛公は、藍田の南・北で秦軍を連破！一路咸陽へ進撃する——（第八巻・了）",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            },
+            {
+              "type": "shout",
+              "text": "咸陽は目の前ぞ！！",
+              "pos": "bl",
+              "tail": "tr",
+              "max_chars": 9,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, breathtaking wide panoramic view from the mountain ridges of Lantian at dawn, an endless valley leading toward a distant great walled city on the plain, rows of blank dark war banners planted along the ridges, drifting morning mist and dramatic clouds, epic historical landscape, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.6, (dialogue box)1.6, (text)1.6, (kanji)1.6, (japanese text)1.6, (open book)1.6, (book)1.6, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.5, (watermark)1.5, (signature)1.5, animal, bird, humanoid, statue"
+        }
+      ]
+    }
+  ]
+}

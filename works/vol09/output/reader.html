@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>資治通鑑 第九巻 漢紀一 — R2L 漫画リーダー</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #1d1c1a;
+    color: #efeae0;
+    font-family: "BIZ UDGothic", "Yu Gothic", Meiryo, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  header {
+    background: #282520;
+    border-bottom: 1px solid #443e34;
+    padding: 10px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .title-wrap h1 { margin: 0; font-size: 17px; color: #f5e6c4; }
+  .title-wrap p { margin: 2px 0 0; font-size: 12px; color: #b8ae9c; }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  button, select, a.btn {
+    background: #3a352d;
+    color: #f5efe3;
+    border: 1px solid #6b5d47;
+    border-radius: 5px;
+    padding: 7px 13px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  button:hover:not(:disabled), a.btn:hover { background: #52493b; }
+  button:disabled { opacity: 0.4; cursor: default; }
+  button.active { background: #9d7b36; border-color: #c9a24e; color: #fff; font-weight: bold; }
+  .status-pill {
+    font-size: 12px;
+    background: #2f2c26;
+    border: 1px solid #554c3c;
+    padding: 5px 10px;
+    border-radius: 999px;
+    color: #d8cdb8;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    max-width: 100%;
+  }
+  /* 日本の漫画と同じ右→左の見開き配置（左要素=次ページ、右要素=前ページ） */
+  .stage img {
+    max-height: calc(100vh - 150px);
+    width: auto;
+    max-width: 100%;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.55);
+    cursor: pointer;
+  }
+  .stage.spread img {
+    max-width: calc(50vw - 24px);
+  }
+  .caption-bar {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #cfc5b4;
+    text-align: center;
+  }
+  footer {
+    text-align: center;
+    padding: 8px 14px 14px;
+    font-size: 12px;
+    color: #9e9585;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="title-wrap">
+    <h1>資治通鑑 第九巻 漢紀一 <small style="font-weight:normal;color:#cfc5b4;">子嬰降伏・法三章・鴻門の会・項羽の分封・韓信の大将軍就任・彭城の大敗（前206〜前205年）</small></h1>
+    <p>右綴じ・右から左へ読む（←キーで次のページ / →キーで前のページ）</p>
+  </div>
+  <div class="controls">
+    <button id="nextBtn">← 次のページ</button>
+    <span class="status-pill" id="posLabel">1 / 14</span>
+    <button id="prevBtn">前のページ →</button>
+    <select id="pageSelect" aria-label="ページ選択"></select>
+    <button id="modeSingle" class="active">単ページ</button>
+    <button id="modeSpread">見開き（R2L）</button>
+    <a class="btn" href="print.html" target="_blank">全ページ印刷</a>
+    <a class="btn" href="manga.pdf" target="_blank">A4 PDF</a>
+  </div>
+</header>
+<main>
+  <div id="stage" class="stage"></div>
+  <div id="captionBar" class="caption-bar"></div>
+</main>
+<footer>画像左側クリックまたは「←」キーで次へ進みます ／ コマ画像未生成のページはネーム枠で表示されます</footer>
+<script>
+const PAGES = [{"page": 1, "subtitle": "秦王・子嬰、軹道に降る——沛公・劉邦、ついに咸陽へ入る（前206年）", "png": "page-01.png", "html": "page-01.html", "panelCount": 6, "artCount": 6}, {"page": 2, "subtitle": "法三章——父老を集め、秦民の心をつかむ劉邦（前206年）", "png": "page-02.png", "html": "page-02.html", "panelCount": 6, "artCount": 6}, {"page": 3, "subtitle": "鴻門の前夜——范増の予言と、項伯の密告（前206年）", "png": "page-03.png", "html": "page-03.html", "panelCount": 6, "artCount": 6}, {"page": 4, "subtitle": "項伯を取り込み、鴻門へ陳謝——劉邦と項羽、ついに対面（前206年）", "png": "page-04.png", "html": "page-04.html", "panelCount": 6, "artCount": 6}, {"page": 5, "subtitle": "鴻門の宴——范増の玉玦三度、項荘の剣舞（前206年）", "png": "page-05.png", "html": "page-05.html", "panelCount": 6, "artCount": 6}, {"page": 6, "subtitle": "樊噲の突入——鴻門の会・クライマックス（前206年）", "png": "page-06.png", "html": "page-06.html", "panelCount": 6, "artCount": 6}, {"page": 7, "subtitle": "鴻門より脱出——范増の嘆きと、項羽の咸陽焼討（前206年）", "png": "page-07.png", "html": "page-07.html", "panelCount": 6, "artCount": 6}, {"page": 8, "subtitle": "項羽の分封——西楚の覇王と十八諸侯王（前206年）", "png": "page-08.png", "html": "page-08.html", "panelCount": 6, "artCount": 6}, {"page": 9, "subtitle": "韓信、股を潜る——淮陰の貧士、漢へ（前206年）", "png": "page-09.png", "html": "page-09.html", "panelCount": 6, "artCount": 6}, {"page": 10, "subtitle": "大将軍・韓信——国士無双の登壇と天下三分の計（前206年）", "png": "page-10.png", "html": "page-10.html", "panelCount": 6, "artCount": 6}, {"page": 11, "subtitle": "故道の奇襲、三秦平定——そして義帝の死、陳平来たる（前206年）", "png": "page-11.png", "html": "page-11.html", "panelCount": 6, "artCount": 6}, {"page": 12, "subtitle": "彭城の大敗——五十六万の漢軍、項羽三万騎に砕かる（前205年）", "png": "page-12.png", "html": "page-12.html", "panelCount": 6, "artCount": 6}, {"page": 13, "subtitle": "滎陽の立て直し——陳平、疑いを越えて護軍中尉に（前205年）", "png": "page-13.png", "html": "page-13.html", "panelCount": 6, "artCount": 6}, {"page": 14, "subtitle": "木罌渡河——韓信、魏王・豹を俘虜す（前205年九月）", "png": "page-14.png", "html": "page-14.html", "panelCount": 6, "artCount": 6}];
+let idx = 0;
+let spread = false;
+
+const stage = document.getElementById('stage');
+const posLabel = document.getElementById('posLabel');
+const captionBar = document.getElementById('captionBar');
+const pageSelect = document.getElementById('pageSelect');
+const nextBtn = document.getElementById('nextBtn');
+const prevBtn = document.getElementById('prevBtn');
+const modeSingle = document.getElementById('modeSingle');
+const modeSpread = document.getElementById('modeSpread');
+
+PAGES.forEach((p, i) => {
+  const opt = document.createElement('option');
+  opt.value = i;
+  opt.textContent = `P${p.page}: ${p.subtitle} (${p.artCount}/${p.panelCount}画)`;
+  pageSelect.appendChild(opt);
+});
+
+function render() {
+  stage.innerHTML = '';
+  stage.className = spread ? 'stage spread' : 'stage';
+  if (!spread) {
+    const p = PAGES[idx];
+    const img = document.createElement('img');
+    img.src = p.png;
+    img.alt = `Page ${p.page}`;
+    img.title = '左半分をクリックで次のページ / 右半分をクリックで前のページ';
+    img.onclick = (e) => {
+      const r = img.getBoundingClientRect();
+      if (e.clientX - r.left < r.width / 2) move(1);
+      else move(-1);
+    };
+    stage.appendChild(img);
+    posLabel.textContent = `${p.page} / ${PAGES.length}`;
+    captionBar.textContent = `第${p.page}ページ「${p.subtitle}」（${p.panelCount}コマ / 画像生成済: ${p.artCount}/${p.panelCount}）`;
+    pageSelect.value = String(idx);
+    prevBtn.disabled = idx === 0;
+    nextBtn.disabled = idx >= PAGES.length - 1;
+  } else {
+    // R2L見開き: 右側に若いページ(rightIdx)、左側に次のページ(leftIdx)
+    const rightIdx = idx % 2 === 0 ? idx : idx - 1;
+    const leftIdx = rightIdx + 1;
+    if (leftIdx < PAGES.length) {
+      const pL = PAGES[leftIdx];
+      const imgL = document.createElement('img');
+      imgL.src = pL.png;
+      imgL.alt = `Page ${pL.page}`;
+      imgL.onclick = () => move(2);
+      stage.appendChild(imgL);
+    }
+    const pR = PAGES[rightIdx];
+    const imgR = document.createElement('img');
+    imgR.src = pR.png;
+    imgR.alt = `Page ${pR.page}`;
+    imgR.onclick = () => move(-2);
+    stage.appendChild(imgR);
+
+    const shown = leftIdx < PAGES.length ? `P${pR.page}〜P${PAGES[leftIdx].page}` : `P${pR.page}`;
+    posLabel.textContent = `${shown} / ${PAGES.length}`;
+    captionBar.textContent = leftIdx < PAGES.length
+      ? `見開き（右→左）：P${pR.page}「${pR.subtitle}」 ／ P${PAGES[leftIdx].page}「${PAGES[leftIdx].subtitle}」`
+      : `P${pR.page}「${pR.subtitle}」`;
+    pageSelect.value = String(rightIdx);
+    prevBtn.disabled = rightIdx === 0;
+    nextBtn.disabled = leftIdx >= PAGES.length - 1;
+  }
+}
+
+function move(delta) {
+  if (spread) {
+    const base = idx % 2 === 0 ? idx : idx - 1;
+    idx = Math.max(0, Math.min(PAGES.length - 1, base + (delta > 0 ? 2 : -2)));
+  } else {
+    idx = Math.max(0, Math.min(PAGES.length - 1, idx + delta));
+  }
+  render();
+  window.scrollTo(0, 0);
+}
+
+nextBtn.onclick = () => move(1);
+prevBtn.onclick = () => move(-1);
+pageSelect.onchange = () => { idx = Number(pageSelect.value); render(); };
+modeSingle.onclick = () => { spread = false; modeSingle.classList.add('active'); modeSpread.classList.remove('active'); render(); };
+modeSpread.onclick = () => { spread = true; modeSpread.classList.add('active'); modeSingle.classList.remove('active'); render(); };
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') { e.preventDefault(); move(1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); move(-1); }
+});
+
+render();
+</script>
+</body>
+</html>

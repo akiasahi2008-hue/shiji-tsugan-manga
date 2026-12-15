@@ -1,0 +1,2078 @@
+{
+  "work_id": "vol09",
+  "title": "資治通鑑 第九巻 漢紀一",
+  "subtitle": "子嬰降伏・法三章・鴻門の会・項羽の分封・韓信の大将軍就任・彭城の大敗（前206〜前205年）",
+  "author": "司馬光（編）",
+  "source_file": "和訳/巻9.txt",
+  "era_negative": "(katana, curved sword, samurai armor)1.35, (standing collar, mandarin collar, high neck collar)1.3, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+  "cast": {
+    "liu_bang": {
+      "name": "劉邦（劉季・沛公）",
+      "role": "泗水亭長・沛公",
+      "appearance_en": "charismatic bold high-nosed bearded rebel leader in loose overlapping V-neck robe"
+    },
+    "xiang_yu": {
+      "name": "項羽（項籍）",
+      "role": "楚の猛将・項燕の孫",
+      "appearance_en": "towering fierce muscular young adult warrior with piercing intense eyes in dark sleeveless armor over overlapping robe"
+    },
+    "fan_zeng": {
+      "name": "范増",
+      "role": "項梁・項羽の参謀",
+      "appearance_en": "white-haired white-bearded elderly strategist around seventy in tall scholar cap and plain dark wide-sleeved robe"
+    },
+    "zhang_liang": {
+      "name": "張良（子房）",
+      "role": "韓の遺臣・復讐者",
+      "appearance_en": "refined slender keen-eyed young adult nobleman in plain dark scholar overlapping V-neck robe"
+    },
+    "zhang_han": {
+      "name": "章邯",
+      "role": "秦の少府・名将",
+      "appearance_en": "decisive fierce bearded Qin commander in black square-plated lamellar armor vest"
+    },
+    "sima_xin": {
+      "name": "司馬欣",
+      "role": "秦の長史",
+      "appearance_en": "anxious bearded Qin official in black overlapping robe and official cap"
+    },
+    "zi_ying": {
+      "name": "子嬰",
+      "role": "秦王",
+      "appearance_en": "grave middle-aged bearded prince in black wide-sleeved overlapping V-neck Shenyi robe and tall official cap"
+    },
+    "li_yiji": {
+      "name": "酈食其（酈生）",
+      "role": "高陽の門番・弁士",
+      "appearance_en": "tall lean elderly white-bearded scholar about sixty in simple long dark robe and tall cloth cap"
+    },
+    "xiao_he": {
+      "name": "蕭何",
+      "role": "沛公の丞相・後の漢の丞相",
+      "appearance_en": "wise composed middle-aged bearded Chu official in tall black official cap and dark wide-sleeved overlapping V-neck Shenyi robe"
+    },
+    "fan_kuai": {
+      "name": "樊噲",
+      "role": "沛公の猛将・参乗",
+      "appearance_en": "burly rugged bearded general with fierce eyebrows in dark lamellar armor and simple headcloth"
+    },
+    "xiang_bo": {
+      "name": "項伯",
+      "role": "項羽の叔父・楚の左尹",
+      "appearance_en": "elder stern bearded Chu nobleman in dark overlapping V-neck robe and tall cap"
+    },
+    "xiang_zhuang": {
+      "name": "項荘",
+      "role": "項羽の一門の武将",
+      "appearance_en": "lean fierce young adult warrior in dark lamellar armor with topknot"
+    },
+    "cao_wushang": {
+      "name": "曹無傷",
+      "role": "沛公の左司馬",
+      "appearance_en": "sly slender bearded Qin official in dark robe and official cap"
+    },
+    "han_xin": {
+      "name": "韓信",
+      "role": "淮陰の貧士・後の漢大将軍",
+      "appearance_en": "tall lean handsome young adult warrior-strategist with clear sharp eyes and topknot, plain dark overlapping robe"
+    },
+    "chen_ping": {
+      "name": "陳平",
+      "role": "奇策の士・護軍中尉",
+      "appearance_en": "handsome refined middle-aged man with neat short beard and bright clever eyes in dark scholar robe and tall cap"
+    },
+    "wei_bao": {
+      "name": "魏王・豹",
+      "role": "魏の王",
+      "appearance_en": "proud bearded king in ornate dark royal robe and flat crown"
+    },
+    "dong_yi": {
+      "name": "董翳",
+      "role": "秦の都尉・翟王",
+      "appearance_en": "middle-aged bearded Qin general in dark lamellar armor and military cap"
+    },
+    "xiahou_ying": {
+      "name": "夏侯嬰（滕公）",
+      "role": "漢の太僕",
+      "appearance_en": "loyal sturdy bearded charioteer-general in dark lamellar armor and headcloth"
+    },
+    "liu_ying": {
+      "name": "劉盈（孝恵帝）",
+      "role": "劉邦の子",
+      "appearance_en": "young boy around six in simple dark crossing-collar robe with hair in a topknot"
+    },
+    "luyuan": {
+      "name": "魯元公主",
+      "role": "劉邦の娘",
+      "appearance_en": "young girl around eight in simple dark crossing-collar robe with hair in two buns"
+    },
+    "yi_di": {
+      "name": "義帝（懐王・熊心）",
+      "role": "楚の義帝",
+      "appearance_en": "young thin gentle man in black royal wide-sleeved Shenyi robe and flat crown"
+    },
+    "dong_gong": {
+      "name": "董公",
+      "role": "洛陽の三老",
+      "appearance_en": "white-haired white-bearded elderly village elder in plain dark wide-sleeved robe and tall cloth cap"
+    },
+    "tian_rong": {
+      "name": "田栄",
+      "role": "斉の将軍・斉王",
+      "appearance_en": "fierce bearded Qi general-king in dark lamellar armor"
+    },
+    "chen_yu": {
+      "name": "陳余",
+      "role": "趙の将軍",
+      "appearance_en": "proud bearded Zhao general in dark lamellar armor"
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "layout": "6_wide_top",
+      "subtitle": "秦王・子嬰、軹道に降る——沛公・劉邦、ついに咸陽へ入る（前206年）",
+      "panels": [
+        {
+          "shot_ja": "軹道に白馬と白木の車で降伏する秦王・子嬰と劉邦",
+          "shot_en": "Wide scene outside Xianyang: young Qin king Ziying in plain white robe with a rope around his neck kneeling beside a plain white wooden carriage with white horses, offering the imperial jade seal to Liu Bang",
+          "scene_ja": "冬十月、秦王・子嬰は白木の車に白馬を引き、首に紐をかけ玉璽・兵符を捧げて軹道の傍らで降伏した。",
+          "prompt_en": "King Ziying of Qin surrenders to Liu Bang at Zhidao beside Xianyang",
+          "characters": [
+            "zi_ying",
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "冬十月、秦王・子嬰は白木の車に白馬を引き、首に紐をかけ玉璽・兵符を捧げて軹道の傍らで降伏した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, wide ancient Chinese road outside Xianyang city wall at dawn, a plain white wooden carriage with two white horses halted on the road, a square carved jade imperial seal resting on a low wooden stand in the foreground, a white silk cord hanging beside it, blank dark banners and misty mountains behind, solemn surrender scene, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "子嬰を助命し役人に預ける劉邦の胸像",
+          "shot_en": "Chest-up portrait of high-nosed bearded Liu Bang in dark lamellar armor raising his open palm calmly to stay his generals, merciful resolute expression",
+          "scene_ja": "諸将は子嬰を斬れと言ったが、劉邦は『降伏した者を殺すは不吉』と許した。",
+          "prompt_en": "Liu Bang spares the surrendered King Ziying",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "降伏してきた者を殺すは不吉なり。懐王が我を遣わされたのは寛容なるがゆえだ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, plain ancient Chinese palace courtyard at dawn, a square carved white jade imperial seal resting on a low stone pedestal in the foreground, a sheathed straight bronze sword lying on the stone flags before it, bare stone walls and simple wooden pillars, thin morning mist, calm peaceful atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "咸陽の宝庫に殺到し財宝を奪い合う諸将",
+          "shot_en": "Chaotic scene inside the captured Qin treasury: soldiers and generals greedily grabbing piles of gold ingots, bronze vessels and silk cloth",
+          "scene_ja": "沛公は西進して咸陽に入った。諸将は皆争って金銀や絹布の蔵に殺到し、山分けした。",
+          "prompt_en": "Liu Bang's generals ransack the Qin treasury in Xianyang",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "沛公は西進して咸陽に入った。諸将は皆争って金銀や絹布の蔵に殺到し、山分けした。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, chaotic ancient Chinese palace treasure vault, greedy soldiers and generals in armor and robes fighting and shoving each other while scooping up gleaming gold ingots, coins and rolls of silk cloth from open wooden treasure chests, gold and silk spilling across the floor, dramatic chaotic movement, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "秦の丞相府で地図と戸籍を押収する蕭何",
+          "shot_en": "Composed middle-aged official Xiao He in tall black cap holding a neatly tied bundle of bamboo document scrolls and a rolled map in a Qin government archive room",
+          "scene_ja": "蕭何だけは真っ先に秦の丞相府に入り、地図と戸籍簿を収拾して保管した。",
+          "prompt_en": "While others loot treasures, Xiao He secures the Qin maps and population registers",
+          "characters": [
+            "xiao_he"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "諸将が財宝に群がる中、蕭何だけは真っ先に秦の丞相府に入り、地図と戸籍簿を押収して保管した！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, ancient Chinese stone storeroom with plain bare walls, a single large sealed wooden chest bound with bronze straps standing alone on the stone floor, a small oil lamp on the floor beside it casting warm light, deep shadows, sparse empty room, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "秦の宮殿の豪奢に酔う劉邦を諫める樊噲",
+          "shot_en": "Luxurious Qin palace chamber: Liu Bang reclining on a low couch with wine cup among silk curtains, burly bearded general Fan Kuai kneeling and admonishing him earnestly",
+          "scene_ja": "沛公は秦の宮殿・美女・重宝を目にし咸陽に留まろうとした。樊噲が『奢侈は皆秦滅亡の因』と諫めた。",
+          "prompt_en": "Fan Kuai admonishes Liu Bang for indulging in the Qin palace's luxuries",
+          "characters": [
+            "liu_bang",
+            "fan_kuai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "沛公は天下を欲するか、ただの金持ちになりたいのか！奢侈は秦滅亡の原因ぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, torso portrait of a burly rugged bearded general Fan Kuai in dark lamellar armor with a thick fur collar, pointing his right index finger sternly forward with fierce glaring eyes and clenched jaw, plain misty outdoor camp background, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "張良の諫言に頷き、覇上へ軍を返す劉邦",
+          "shot_en": "Refined strategist Zhang Liang in plain dark scholar robe speaking calmly and persuasively beside high-nosed bearded Liu Bang, who listens and nods",
+          "scene_ja": "張良も『忠言は耳に逆らえども行いに利あり。樊噲の言を聞かれよ』と諫め、沛公は覇上へ軍を戻した。",
+          "prompt_en": "Zhang Liang persuades Liu Bang to heed Fan Kuai and return to Bashang",
+          "characters": [
+            "zhang_liang",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "忠言は耳に逆らえども行いに利あり。樊噲の言を聞かれよ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese palace corridor, left refined slender clean-shaven young strategist Zhang Liang in plain dark scholar overlapping V-neck robe standing and speaking calmly with hands clasped, right high-nosed bearded Liu Bang in dark robe standing and listening thoughtfully with a nod, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "6_classic",
+      "subtitle": "法三章——父老を集め、秦民の心をつかむ劉邦（前206年）",
+      "panels": [
+        {
+          "shot_ja": "覇上に秦の父老・豪傑を集めて告げる沛公",
+          "shot_en": "Liu Bang standing before assembled Qin elders and local leaders in a courtyard at Bashang, proclaiming his policy",
+          "scene_ja": "十一月、沛公は覇上に軍を戻し、関中の父老・豪傑をことごとく集めて告げた。",
+          "prompt_en": "Liu Bang summons the Qin elders and worthies at Bashang",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "十一月、沛公は覇上に軍を戻し、関中の父老・豪傑をことごとく集めて告げた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide outdoor ancient Chinese courtyard at Bashang, high-nosed bearded Liu Bang in dark robe standing on a low stone platform and addressing a crowd of Qin elders and local leaders in plain robes bowing and listening below, bright sky, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "法三章を宣言する劉邦",
+          "shot_en": "High-nosed bearded Liu Bang in a dark robe standing boldly and proclaiming to rows of Qin elders, one hand raised with three fingers spread",
+          "scene_ja": "沛公は秦の苛酷な法をことごとく廃し、殺人・傷害・盗みの三つのみを約束した。",
+          "prompt_en": "Liu Bang proclaims the Three Laws: murder, injury and theft",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "父老よ、秦の苛法を廃す！人を殺せば死、傷つけ盗めば罪。これぞ法三章なり！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, ancient Chinese courtyard, central high-nosed bearded Liu Bang in dark wide-sleeved overlapping robe standing tall and raising his hand with three fingers spread while proclaiming, rows of Qin elders in plain robes listening below, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "牛と酒を辞退する沛公",
+          "shot_en": "Gray-bearded Qin elder offering a clay wine jar and basket of food to Liu Bang, who raises his palm with a modest kind smile to decline",
+          "scene_ja": "秦の民は大いに喜び、牛や酒食を携えて軍をねぎらおうとしたが、沛公は『民に負担をかけたくない』と辞退した。",
+          "prompt_en": "Liu Bang declines the wine and cattle offered by the grateful Qin people",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "民は争って牛や酒食を携えて軍をねぎらったが、沛公は『兵糧は足りている。民に負担をかけたくない』と辞退した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese village road outside camp, left gray-bearded Qin elder in plain robe offering a clay wine jar and a basket of food, right high-nosed bearded Liu Bang in dark robe raising his open palm with a kind modest smile to decline, warm atmosphere, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "沛公を秦王に望む秦の民",
+          "shot_en": "Joyful crowd of Qin commoners raising hands and kneeling in hope, looking upward with happy faces",
+          "scene_ja": "秦の民はますます歓喜し、沛公が秦王とならないことのみを恐れた！",
+          "prompt_en": "The people of Qin rejoice and hope Liu Bang will become their king",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "秦の民はますます歓喜し、沛公が秦王とならないことのみを恐れた！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "multiple boys, joyful crowd of Qin commoners and elders in plain robes raising their hands and looking up with happy hopeful faces, warm sunlight, people kneeling in gratitude, lively cheerful atmosphere, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "新安の南に掘られた巨大な穴——秦の降兵二十余万、生き埋め",
+          "shot_en": "Scenery: huge freshly dug dark earthen pit outside an ancient Chinese city wall at night, rows of broken wooden spears and torn blank war banners stuck in the earth around the rim, burning torches flickering in the wind, cold full moon behind clouds, ominous mass grave, no humans",
+          "scene_ja": "項羽の楚軍は、降伏した秦兵二十余万が心服せぬと見て、新安城の南で夜間に生き埋めにした！",
+          "prompt_en": "Xiang Yu's Chu army buries more than two hundred thousand surrendered Qin soldiers alive at Xin'an",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽の楚軍は、降伏した秦兵二十余万が心服せぬと見て、新安城の南で夜間に生き埋めにした！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, huge freshly dug dark earthen pit outside an ancient Chinese city wall at night, rows of broken wooden spears and torn blank war banners stuck in the earth around the rim, burning torches flickering in the wind, cold full moon behind clouds, ominous mass grave, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "曹無傷の密告に激怒する項羽",
+          "shot_en": "Inside a dim military tent at night, towering fierce Xiang Yu in dark sleeveless armor springing up in furious rage with clenched fists, sly official Cao Wushang kneeling and whispering a report",
+          "scene_ja": "沛公の左司馬・曹無傷が密かに項羽へ『沛公は関中の王となり、珍宝を独占しております』と告げた！",
+          "prompt_en": "Cao Wushang secretly informs Xiang Yu that Liu Bang plans to become King of Guanzhong",
+          "characters": [
+            "xiang_yu",
+            "cao_wushang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "沛公の左司馬・曹無傷が密かに項羽へ『沛公は関中の王となり、珍宝を独占しております』と告げた！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim ancient Chinese military tent at night, right towering fierce muscular young warrior Xiang Yu in dark sleeveless lamellar armor springing up in furious rage with clenched fists, left sly slender bearded official Cao Wushang in dark robe kneeling and whispering a report, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "6_classic",
+      "subtitle": "鴻門の前夜——范増の予言と、項伯の密告（前206年）",
+      "panels": [
+        {
+          "shot_ja": "鴻門に四十万、覇上に十万——対峙する両軍の陣営",
+          "shot_en": "Scenery: wide ancient Chinese landscape at dusk with two vast military encampments facing each other across a plain, countless blank dark war banners and tents, distant hills, tense atmosphere, no humans",
+          "scene_ja": "項羽の軍四十万は鴻門に、沛公の軍十万は覇上に陣し、両軍は相対した。",
+          "prompt_en": "Xiang Yu's 400,000 troops at Hongmen face Liu Bang's 100,000 at Bashang",
+          "characters": [
+            "xiang_yu",
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽の軍四十万は鴻門に、沛公の軍十万は覇上に陣し、両軍は相対した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, wide ancient Chinese landscape at dusk with two vast military encampments facing each other across a plain, countless blank black war banners and tents, distant hills, tense atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "項羽に「沛公の気は天子の気」と迫る范増",
+          "shot_en": "Dim ancient Chinese military tent: elderly white-haired white-bearded strategist Fan Zeng in tall scholar cap and dark wide-sleeved robe leaning forward and pointing sharply toward towering fierce young warrior Xiang Yu seated frowning doubtfully",
+          "scene_ja": "范増は項羽に説いた。「沛公の気は龍虎の形をなし五色を成す。これ天子の気なり！」",
+          "prompt_en": "Fan Zeng warns Xiang Yu that Liu Bang's aura is that of a Son of Heaven, urging an immediate attack",
+          "characters": [
+            "fan_zeng",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "沛公の気は龍虎の形をなし、五色を成す。これ天子の気なり！急ぎ撃て！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, ominous dark thunderclouds gathering over an ancient Chinese military camp at dusk, rows of tents and tall blank black war banners bending in the rising wind, distant mountains, tense foreboding atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "夜陰に馬を走らせ張良を訪ねる項伯",
+          "shot_en": "Inside a dim military tent at night, stern bearded Xiang Bo in dark robe grips the arm of refined young strategist Zhang Liang, urgently warning him to flee",
+          "scene_ja": "項羽の末の叔父・項伯は張良と旧知の間柄ゆえ、夜陰に馬を走らせて事の次第を告げに来た。",
+          "prompt_en": "Xiang Bo rides through the night to warn his old friend Zhang Liang",
+          "characters": [
+            "xiang_bo",
+            "zhang_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "ただちに我とともに逃げよ！ともに死ぬべきではない！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dark night inside ancient Chinese military tent, left elderly stern bearded Chu nobleman Xiang Bo in dark overlapping robe gripping the arm of right refined young strategist Zhang Liang in plain dark scholar robe, urgent warning, torchlight behind",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「逃げるは不義」と項伯の誘いを断る張良",
+          "shot_en": "Dark night outside an ancient Chinese military tent: elderly stern bearded Xiang Bo leaning close and gripping the arm of refined slender clean-shaven young strategist Zhang Liang in plain dark scholar robe, who pulls his arm away with calm resolute refusal",
+          "scene_ja": "張良は『沛公を送り届けている身。危急にあるに逃げるは不義なり』と告げた。",
+          "prompt_en": "Zhang Liang refuses to flee, saying it would be dishonorable to abandon Liu Bang in danger",
+          "characters": [
+            "zhang_liang",
+            "xiang_bo"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "沛公は危急にあり。見捨てて逃ぐるは不義なり。告げずにはいられぬ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, dark night mountain road under a cold full moon, a single tall bare wooden post with a torn blank dark war banner flapping in the wind, mist drifting between dark pine trees, distant silent peaks, lonely atmosphere, monochrome ink, no people, no buildings",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "張良の報告に驚愕する劉邦",
+          "shot_en": "Dim military tent at night: high-nosed bearded Liu Bang sitting up in shock with wide eyes and cold sweat, young strategist Zhang Liang leaning close reporting gravely",
+          "scene_ja": "張良が入って事の次第を告げると、劉邦は大いに驚いた。",
+          "prompt_en": "Zhang Liang reports the danger to a shocked Liu Bang",
+          "characters": [
+            "liu_bang",
+            "zhang_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "如何せん！我が兵は項羽に及ばず。いかがすればよいか？",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim ancient Chinese military tent at night, left high-nosed bearded Liu Bang in dark robe sitting up in shock with wide startled eyes and cold sweat, right slender young strategist Zhang Liang in plain dark scholar robe leaning close and reporting gravely, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "項伯を兄として迎えんとする劉邦",
+          "shot_en": "Military tent at night: high-nosed bearded Liu Bang clasping his hands respectfully with earnest expression, young strategist Zhang Liang turning to go and invite Xiang Bo",
+          "scene_ja": "劉邦は『我がために項伯を招き入れよ。我、彼を兄として事えよう』と言った。",
+          "prompt_en": "Liu Bang asks Zhang Liang to invite Xiang Bo in, promising to honor him as an elder brother",
+          "characters": [
+            "liu_bang",
+            "zhang_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "我がために項伯を招き入れよ。我、彼を兄として事えよう！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, military tent at night, left refined young strategist Zhang Liang in plain dark scholar robe turning to leave, right high-nosed bearded Liu Bang in dark robe clasping his hands respectfully with earnest expression, warm lamp glow, bold ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "6_classic",
+      "subtitle": "項伯を取り込み、鴻門へ陳謝——劉邦と項羽、ついに対面（前206年）",
+      "panels": [
+        {
+          "shot_ja": "項伯を兄として酒を勧め、婚姻を約す劉邦",
+          "shot_en": "Warm military tent banquet: high-nosed bearded Liu Bang raising a large bronze wine cup respectfully to elderly stern Xiang Bo, who receives it",
+          "scene_ja": "劉邦は項伯に大杯の酒を捧げて長寿を祝い、婚姻の約束を結んだ。",
+          "prompt_en": "Liu Bang honors Xiang Bo as an elder brother and seals a marriage pact",
+          "characters": [
+            "liu_bang",
+            "xiang_bo"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "劉邦は項伯に大杯の酒を捧げて長寿を祝い、婚姻の約束を結び、入関以来何一つ手を付けていないと弁明した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, warm ancient Chinese military tent banquet, left high-nosed bearded Liu Bang in dark robe raising a large bronze wine cup respectfully with a warm smile, right elderly stern bearded Xiang Bo in dark overlapping robe receiving the cup, mutual vow, lamp glow, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「明朝早く自ら謝罪せよ」と劉邦に告げる項伯",
+          "shot_en": "Night outside a military tent: elderly stern bearded Xiang Bo in dark overlapping robe leaning toward high-nosed bearded Liu Bang in dark robe, raising his finger in solemn reminder, Liu Bang listens and nods respectfully",
+          "scene_ja": "項伯は承諾し、劉邦に『明朝、早く自ら出向いて謝罪せねばならぬ』と告げた。",
+          "prompt_en": "Xiang Bo reminds Liu Bang to come apologize in person at dawn",
+          "characters": [
+            "xiang_bo",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "明朝、早く自ら出向いて謝罪せねばならぬぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, dark night outside an ancient Chinese military camp, a white horse saddled and waiting beside a tent, a lit lantern hanging from the tent pole, distant torchlit watchtowers, cold moonlight, tense quiet atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "項羽を諫める項伯「大功ある者を撃つは不義」",
+          "shot_en": "Dim military tent at night: elderly stern Xiang Bo in dark robe gesturing persuasively, towering fierce young warrior Xiang Yu in dark sleeveless armor listening with furrowed brow",
+          "scene_ja": "項伯は帰着すると項羽を諫めた。「沛公が先に関中を破りしゆえ、公は入ることができた。大功ある者を撃つは不義なり！」",
+          "prompt_en": "Xiang Bo persuades Xiang Yu that attacking Liu Bang, who has won great merit, would be unjust",
+          "characters": [
+            "xiang_bo",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "沛公が先に関中を破りしゆえ、公は入れた。大功ある者を撃つは不義なり！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, bust portrait of a stern young Chinese warrior with long black hair tied in a high topknot, arms crossed over his chest, serious thoughtful frown, wearing dark lamellar armor over a black robe, plain pale sky behind, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "百余騎を従え鴻門へ赴く劉邦",
+          "shot_en": "Liu Bang on a warhorse leading about a hundred mounted retainers along a morning road toward the Hongmen military camp, banners and morning mist",
+          "scene_ja": "翌朝、沛公は百余騎を従えて鴻門へ赴き、項羽に拝謁して陳謝した。",
+          "prompt_en": "Liu Bang rides to Hongmen with about a hundred horsemen to apologize to Xiang Yu",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "翌朝、沛公は百余騎を従えて鴻門へ赴き、項羽に拝謁して陳謝した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "multiple boys, morning ancient Chinese road leading to Hongmen military camp, high-nosed bearded Liu Bang in dark armor riding a warhorse at the front with a composed face, a column of mounted retainers in dark robes and armor carrying long spears behind him, morning mist and distant military tents ahead, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45, (banner)1.6, (flag)1.6, (pennant)1.5, (calligraphy)1.6, (emblem)1.5, (sign)1.5, (text)1.5"
+        },
+        {
+          "shot_ja": "鴻門の陣営で項羽に深々と陳謝する劉邦",
+          "shot_en": "Grand ancient Chinese military tent at Hongmen: high-nosed bearded Liu Bang in formal dark robe bowing deeply with hands clasped before towering Xiang Yu seated on a raised seat",
+          "scene_ja": "劉邦は項羽に陳謝した。「将軍と力を合わせ秦を攻め、思いがけず先に関中に入りました」",
+          "prompt_en": "Liu Bang bows deeply in apology before Xiang Yu at Hongmen",
+          "characters": [
+            "liu_bang",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "将軍と秦を攻め、思いがけず先に関中に入りました。讒言の罪、どうかお許しを！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, grand ancient Chinese military tent at Hongmen, left high-nosed bearded Liu Bang in dark formal wide-sleeved robe bowing deeply with hands clasped in humble apology, right towering fierce muscular young warrior Xiang Yu in dark sleeveless lamellar armor seated high on a large wooden throne above him looking down sternly, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「曹無傷が言ったのだ」と答える項羽",
+          "shot_en": "Chest-up portrait of towering fierce muscular young warrior Xiang Yu in dark sleeveless lamellar armor, waving his hand dismissively with a blunt honest expression",
+          "scene_ja": "項羽は『これは沛公の左司馬・曹無傷が言ったのだ』と答え、沛公を引き留めて酒宴を開いた。",
+          "prompt_en": "Xiang Yu blames Cao Wushang's slander and invites Liu Bang to banquet",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "これは左司馬・曹無傷が言ったのだ。さもなくば我が何ぞこのようにならん！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, torso portrait of a towering fierce muscular young warrior Xiang Yu with wild black hair and a blunt honest grin, one hand raised palm outward in a careless dismissive wave, wearing dark sleeveless lamellar armor over black robe, wide sunlit ancient Chinese military camp with tents and blank banners far behind, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "6_wide_top",
+      "subtitle": "鴻門の宴——范増の玉玦三度、項荘の剣舞（前206年）",
+      "panels": [
+        {
+          "shot_ja": "鴻門の陣営に設けられた酒宴の席（人物なしの情景）",
+          "shot_en": "Scenery: grand ancient Chinese military tent banquet interior at Hongmen, rows of low wooden tables set with bronze wine vessels and dishes, thick draped tent walls, tall blank dark war banners standing along the sides, warm torchlight and long shadows, no humans",
+          "scene_ja": "鴻門の陣営で酒宴が始まった。項羽は東面、沛公は北面、范増は南面して座した。",
+          "prompt_en": "The Hongmen banquet is set inside the military tent",
+          "characters": [
+            "xiang_yu",
+            "liu_bang",
+            "fan_zeng",
+            "xiang_bo"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "鴻門の陣営で酒宴が始まった。項羽は東面、沛公は北面、范増は南面して座した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, wide ancient Chinese military camp at night, a huge grand command tent glowing with warm lamp light from within, rows of smaller tents and tall blank dark war banners around it, full moon and distant hills, quiet tense atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "項羽に目配せし、玉玦を三度掲げる范増",
+          "shot_en": "Dim ancient Chinese banquet tent: elderly white-haired white-bearded strategist Fan Zeng in tall scholar cap and dark wide-sleeved robe raising a round jade ring high in his right hand and glancing sideways with urgent intense eyes, towering Xiang Yu in dark armor seated on a raised seat looking away coldly",
+          "scene_ja": "范増はしきりに項羽へ目配せし、佩びた玉玦を掲げて決断を促すこと三度——項羽は黙然と応じなかった。",
+          "prompt_en": "Fan Zeng silently signals Xiang Yu three times with his jade ring, but Xiang Yu does not respond",
+          "characters": [
+            "fan_zeng",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "范増はしきりに項羽へ目配せし、佩びた玉玦を掲げて決断を促すこと三度——項羽は黙然と応じなかった。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim ancient Chinese banquet tent, left elderly white-haired white-bearded strategist Fan Zeng in tall scholar cap and dark wide-sleeved robe raising a round jade ring high in his right hand and glancing sideways with urgent intense eyes, right towering fierce young warrior Xiang Yu in dark sleeveless lamellar armor seated on a raised seat looking away coldly, torchlight, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "席を外し、項荘に沛公暗殺を命ずる范増",
+          "shot_en": "Night outside the military tent: elderly white-bearded Fan Zeng in tall cap leaning close to lean fierce young warrior Xiang Zhuang in dark lamellar armor with one hand on his shoulder and sinister commanding eyes",
+          "scene_ja": "范増は席を立って外に出て項荘を召し、隙を見て沛公を刺し殺せと命じた。",
+          "prompt_en": "Fan Zeng summons Xiang Zhuang and orders him to kill Liu Bang during a sword dance",
+          "characters": [
+            "fan_zeng",
+            "xiang_zhuang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "君王は情に脆い。お前が祝いを述べ、剣舞を所望して隙を見て沛公を刺せ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dark night outside ancient Chinese military tent, left elderly white-haired white-bearded Fan Zeng in tall scholar cap and dark wide-sleeved robe leaning close to right lean fierce young warrior Xiang Zhuang in dark lamellar armor with topknot, Fan Zeng's hand on his shoulder with sinister commanding eyes, Xiang Zhuang nodding grimly, torchlight, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "宴席に進み出て剣舞を所望する項荘",
+          "shot_en": "Military tent banquet: lean fierce young warrior Xiang Zhuang in dark lamellar armor with topknot bowing with hands clasped, requesting a sword dance before seated towering Xiang Yu",
+          "scene_ja": "項荘は入って長寿を祝し、『軍中に娯楽なし。願わくは剣舞を披露せん』と所望した。",
+          "prompt_en": "Xiang Zhuang enters the banquet and asks to perform a sword dance",
+          "characters": [
+            "xiang_zhuang",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "君王と沛公、酒を酌み交わされますが軍中に娯楽なし。願わくは剣舞を披露せん！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military tent banquet, left lean fierce young warrior Xiang Zhuang in dark lamellar armor with topknot bowing with hands clasped and requesting to perform a sword dance, right towering fierce warrior Xiang Yu in dark sleeveless lamellar armor seated on a raised seat nodding in approval, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "項荘の剣舞を身をもって遮る項伯",
+          "shot_en": "Tense sword dance inside a military tent banquet: lean fierce Xiang Zhuang lunging with a straight bronze sword while elderly stern Xiang Bo spreads his arms with his own sword to block and shield Liu Bang",
+          "scene_ja": "項荘が剣を抜いて舞い始めると、項伯もまた剣を抜いて舞い、常にその身をもって沛公を庇い隠した！",
+          "prompt_en": "As Xiang Zhuang dances with his sword, Xiang Bo joins in, always shielding Liu Bang with his own body",
+          "characters": [
+            "xiang_zhuang",
+            "xiang_bo"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項荘が剣を抜いて舞い始めると、項伯もまた剣を抜いて舞い、常にその身をもって沛公を庇い隠した！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, tense sword dance inside an ancient Chinese military tent banquet, left lean fierce young warrior Xiang Zhuang in dark lamellar armor with topknot swinging a straight double-edged bronze sword with aggressive eyes, right elderly stern bearded Xiang Bo in dark wide-sleeved robe holding a straight bronze sword with arms spread wide blocking him protectively, dynamic action, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "陣門の樊噲に事の危急を告げる張良",
+          "shot_en": "Night outside the military tent gate: refined young strategist Zhang Liang leaning out with urgent grave face toward burly rugged bearded Fan Kuai in dark armor gripping a sword and round shield",
+          "scene_ja": "張良は陣門に至って樊噲に告げた。「項荘は剣を抜いて舞い、その意は常に沛公を狙う。危急なり！」",
+          "prompt_en": "Zhang Liang tells Fan Kuai at the camp gate that Xiang Zhuang intends to kill Liu Bang",
+          "characters": [
+            "zhang_liang",
+            "fan_kuai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "項荘は剣を抜いて舞い、その意は常に沛公を狙う。危急なり！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, night outside an ancient Chinese military tent gate, left refined slender clean-shaven young strategist Zhang Liang in plain dark scholar robe leaning out with an urgent grave face, right burly rugged bearded general Fan Kuai in dark lamellar armor gripping a straight sword and round shield with fierce eager eyes, torchlight, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "6_classic",
+      "subtitle": "樊噲の突入——鴻門の会・クライマックス（前206年）",
+      "panels": [
+        {
+          "shot_ja": "盾で衛兵を弾き飛ばし、陣営へ突入する樊噲",
+          "shot_en": "Dramatic action outside the military tent gate at night: burly rugged bearded Fan Kuai in dark lamellar armor charging forward and slamming his round shield into two armored guards, sending them sprawling",
+          "scene_ja": "樊噲は剣を帯び盾を抱え、盾で衛兵を弾き飛ばして中へ突入した！",
+          "prompt_en": "Fan Kuai bursts into the Hongmen camp, knocking down the guards with his shield",
+          "characters": [
+            "fan_kuai"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "我、中に入り沛公と生死をともにせん！！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 8,
+              "font_size": 17
+            }
+          ],
+          "sdxl_tags": "3boys, trio, dramatic action outside an ancient Chinese military tent gate at night, burly rugged bearded general Fan Kuai in dark lamellar armor charging forward and slamming his round shield into two armored guards and sending them sprawling to the ground, straight bronze sword in his other hand, dynamic diagonal action, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "帳を裂き、項羽を睨みつける樊噲",
+          "shot_en": "Fierce burly bearded Fan Kuai in dark lamellar armor standing tall with round shield at his side, eyes glaring with wild hair bristling and veins bulging in fury, torn tent curtains behind",
+          "scene_ja": "樊噲は帳を押し分けて立ち、目を怒らせて項羽を睨みつけた。髪は逆立ち、眼角は裂けんばかりであった！",
+          "prompt_en": "Fan Kuai glares furiously at Xiang Yu inside the banquet tent",
+          "characters": [
+            "fan_kuai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "樊噲は帳を押し分けて立って項羽を睨みつけた。目を怒らせ、髪は逆立ち、眼角は裂けんばかりであった！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, fierce burly rugged bearded warrior Fan Kuai in dark lamellar armor standing tall with a round shield at his side and torn tent curtains behind, eyes glaring wide with wild hair bristling and veins bulging in fury, bold black ink shading, dramatic vertical portrait",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「壮士なり！大杯の酒を賜え！」大杯を飲み干す樊噲",
+          "shot_en": "Military tent banquet: towering Xiang Yu seated on a raised seat extending his hand in admiration, burly bearded Fan Kuai in dark lamellar armor standing and drinking from a huge bronze wine cup",
+          "scene_ja": "項羽は剣の柄に手をかけ身を起こし『壮士なり！大杯の酒を賜え！』と言った。樊噲は拝謝して立ち、立ったまま飲み干した。",
+          "prompt_en": "Xiang Yu honors Fan Kuai as a hero and orders a huge cup of wine, which Fan Kuai drinks in one gulp",
+          "characters": [
+            "xiang_yu",
+            "fan_kuai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "壮士なり！大杯の酒を賜え！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military tent banquet, right towering fierce warrior Xiang Yu in dark sleeveless lamellar armor seated on a raised seat extending his hand in admiration, left burly rugged bearded Fan Kuai in dark lamellar armor standing and raising a huge bronze wine cup to drink in one gulp, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "盾の上で生の豚肩肉を切り食らう樊噲",
+          "shot_en": "Dim military tent banquet: burly rugged Fan Kuai kneeling and cutting a raw pork shoulder with his sword on his upturned round shield, towering Xiang Yu seated nearby watching with raised brows",
+          "scene_ja": "項羽は『豚の肩肉を賜え』と言い、樊噲は盾を伏せて生の豚肩を載せ、剣で切り刻んで平らげた。",
+          "prompt_en": "Xiang Yu has a raw pork shoulder given to Fan Kuai, who cuts it on his shield and eats it all",
+          "characters": [
+            "fan_kuai",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "壮士よ、なお飲めるか？",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim ancient Chinese military tent banquet, left burly rugged bearded Fan Kuai in dark lamellar armor kneeling and cutting a raw pork shoulder with his sword on his upturned round shield, right towering fierce warrior Xiang Yu in dark sleeveless lamellar armor seated watching with raised brows, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「死すら辞さず、大杯の酒など！」と応える樊噲",
+          "shot_en": "Chest-up portrait of burly rugged bearded Fan Kuai in dark lamellar armor, fearless fierce grin with raised chin, holding a large bronze wine cup",
+          "scene_ja": "項羽は『なお飲めるか』と問い、樊噲は『臣は死すら辞さず。大杯の酒など、どうして断りましょうか！』と答えた。",
+          "prompt_en": "Fan Kuai answers that he will not refuse even death, let alone a cup of wine",
+          "characters": [
+            "fan_kuai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "臣は死すら辞さず。大杯の酒など、どうして断りましょうか！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a burly rugged bearded warrior Fan Kuai wearing dark lamellar armor, fearless fierce grin with raised chin, holding a large bronze wine cup, dim banquet tent behind, bold black ink shading, dramatic portrait",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "項羽を一喝する樊噲「亡秦の覆轍を踏むもの」",
+          "shot_en": "Dim military tent banquet: burly bearded Fan Kuai in dark lamellar armor stepping forward and pointing accusingly with fierce righteous glare, towering Xiang Yu seated with a startled speechless expression",
+          "scene_ja": "樊噲は『秦王は虎狼の心あり。沛公の大功を撃つは、滅びた秦のやり方を継ぐもの』と一喝した。項羽は答える言葉もなく『座れ！』と言った。",
+          "prompt_en": "Fan Kuai denounces Xiang Yu for repeating the doomed tyranny of Qin; Xiang Yu has no answer",
+          "characters": [
+            "fan_kuai",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "秦王は虎狼の心あり。沛公の大功を撃つは、亡秦の覆轍を踏むもの！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim ancient Chinese military tent banquet, left burly rugged bearded warrior Fan Kuai in dark lamellar armor stepping forward and pointing accusingly with a fierce righteous glare, right towering fierce warrior Xiang Yu in dark sleeveless lamellar armor seated with a startled speechless expression, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "6_classic",
+      "subtitle": "鴻門より脱出——范増の嘆きと、項羽の咸陽焼討（前206年）",
+      "panels": [
+        {
+          "shot_ja": "酒宴の席を立ち、樊噲を連れ出す劉邦",
+          "shot_en": "Back exit of a military tent at night: high-nosed bearded Liu Bang in dark robe stepping out hastily with tense face, burly bearded Fan Kuai in dark armor following closely",
+          "scene_ja": "酒宴の席を立った沛公は厠へ赴き、そのまま樊噲を合図して連れ出した。",
+          "prompt_en": "Liu Bang leaves the banquet for the latrine and brings Fan Kuai out with him",
+          "characters": [
+            "liu_bang",
+            "fan_kuai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "酒宴の席を立った沛公は厠へ赴き、そのまま樊噲を合図して連れ出した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, back exit of an ancient Chinese military tent at night, left high-nosed bearded Liu Bang in dark robe stepping out hastily with tense face, right burly rugged bearded Fan Kuai in dark lamellar armor following closely, torchlight, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「包丁とまな板の間、何の挨拶ぞ！」と促す樊噲",
+          "shot_en": "Night outside a military camp: high-nosed bearded Liu Bang looking back anxiously, burly bearded Fan Kuai gesturing forward urgently with firm expression",
+          "scene_ja": "劉邦は『まだ辞去の挨拶をしていない』と憂えたが、樊噲は『いま相手は包丁とまな板、我らは魚肉なり。何の挨拶ぞ！』と言った。",
+          "prompt_en": "Fan Kuai tells Liu Bang they are like fish and meat on the chopping block and must flee without ceremony",
+          "characters": [
+            "liu_bang",
+            "fan_kuai"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "いま相手は包丁とまな板、我らは魚肉なり。何の挨拶が必要ぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim night path leaving an ancient Chinese military camp, left high-nosed bearded Liu Bang in dark robe hurrying forward while glancing back uneasily, right burly rugged bearded Fan Kuai in dark lamellar armor gripping Liu Bang's arm and striding quickly forward with a firm urgent expression, torchlight, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "単騎で間道を急ぐ劉邦",
+          "shot_en": "Lone high-nosed bearded Liu Bang in dark robe riding a galloping horse along a dark narrow mountain path at night, looking back over his shoulder, torchlit camp in the distance",
+          "scene_ja": "沛公は車馬を捨てて単騎となり、樊噲ら四人と徒歩で驪山の麓を抜け、間道を覇上へ急いだ。",
+          "prompt_en": "Liu Bang flees alone on horseback by a side path while Fan Kuai and three others run on foot",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "沛公は車馬を捨てて単騎となり、樊噲ら四人と徒歩で驪山の麓を抜け、間道を覇上へ急いだ。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, high-nosed bearded Liu Bang in dark ancient Chinese robe riding a galloping horse along a dark narrow mountain path at night, looking back over his shoulder with tense face, distant torchlit military camp behind, bold black ink shading, dynamic vertical composition",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "白璧と玉斗を捧げる張良",
+          "shot_en": "Military tent at night: refined young strategist Zhang Liang in plain dark scholar robe bowing respectfully and presenting a white jade disc and a jade cup with both hands to towering Xiang Yu seated on a raised seat",
+          "scene_ja": "張良は項羽に白璧を献じ、范増に玉斗を捧げ、『沛公は酒に酔い潰れ、お別れの挨拶ができませんでした』と陳謝した。",
+          "prompt_en": "Zhang Liang presents a white jade disc to Xiang Yu and a jade cup to Fan Zeng, excusing Liu Bang's absence",
+          "characters": [
+            "zhang_liang",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "沛公は酒に酔い潰れ、お別れの挨拶ができませんでした。白璧と玉斗を捧げます。",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military tent at night, left refined slender young strategist Zhang Liang in plain dark scholar robe bowing respectfully and presenting a white jade disc and a jade cup with both hands, right towering fierce warrior Xiang Yu in dark sleeveless lamellar armor seated on a raised seat looking at him, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "玉斗を地に叩きつけ、剣で砕く范増",
+          "shot_en": "Dramatic portrait of white-haired white-bearded Fan Zeng in tall scholar cap and dark robe, furiously smashing a jade cup on the ground with his sword, despairing angry expression, dim military tent",
+          "scene_ja": "范増は玉斗を受け取ると地に叩きつけ、剣で砕いて『ああ！青二才どもはともに謀るに足らず！』と嘆いた。",
+          "prompt_en": "Fan Zeng smashes the jade cup on the floor and laments that the young Xiang Yu cannot be trusted with strategy",
+          "characters": [
+            "fan_zeng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "ああ！青二才どもはともに謀るに足らず！天下を奪う者は必ずや沛公ぞ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, shattered fragments of a white jade cup scattered across the floor inside an ancient Chinese military tent, a straight bronze sword lying diagonally among the gleaming shards, dim lamp light and long shadows, tense tragic aftermath, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "咸陽を焼き払う項羽と、釜茹でにされる韓生",
+          "shot_en": "Towering Xiang Yu in dark sleeveless lamellar armor standing with his back half-turned watching a grand ancient Chinese palace burning fiercely at night, flames and thick smoke rising",
+          "scene_ja": "項羽は咸陽を焼き払い、子嬰を殺し、諫めた韓生を釜茹でに処した——「楚人は沐猴にして冠す」と。",
+          "prompt_en": "Xiang Yu burns Xianyang and executes Han Sheng, who mocked the Chu men as monkeys wearing crowns",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は咸陽を焼き払い、子嬰を殺し、諫めた韓生を釜茹でに処した——「楚人は沐猴にして冠す」と。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, towering fierce muscular young warrior Xiang Yu in dark sleeveless lamellar armor standing at night watching a grand ancient Chinese palace complex burning fiercely with leaping flames and thick black smoke, seen from behind half-turned with stern profile, bold black ink shading, dramatic scene",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "6_classic",
+      "subtitle": "項羽の分封——西楚の覇王と十八諸侯王（前206年）",
+      "panels": [
+        {
+          "shot_ja": "「義帝」と尊称された懐王・熊心",
+          "shot_en": "Chest-up portrait of young thin gentle Yi Di in black royal wide-sleeved Shenyi robe and flat crown, seated on a distant throne with a quiet helpless expression, dim palace hall",
+          "scene_ja": "項羽は懐王を尊んで義帝と称したが、その命令は用いなかった。",
+          "prompt_en": "Xiang Yu honors King Huai as Emperor Yi while stripping him of real power",
+          "characters": [
+            "yi_di"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は懐王を尊んで義帝と称したが、その命令は用いなかった。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a young thin gentle Emperor Yi wearing a black wide-sleeved royal Shenyi robe and flat crown, seated on a distant throne with a quiet helpless expression, dim ancient Chinese palace hall, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "西楚の覇王・項羽と、漢王に封じられた劉邦",
+          "shot_en": "Grand palace hall: towering Xiang Yu in dark armor standing haughtily with a royal jade seal, high-nosed bearded Liu Bang in dark wide-sleeved robe bowing slightly with a calm guarded expression",
+          "scene_ja": "二月、項羽は西楚の覇王となり彭城に都す。劉邦は漢王に封じられ、巴・蜀・漢中の四十一県、南鄭に都した。",
+          "prompt_en": "Xiang Yu makes himself Hegemon-King of Western Chu and exiles Liu Bang to Hanzhong as King of Han",
+          "characters": [
+            "xiang_yu",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "二月、項羽は西楚の覇王となり彭城に都す。劉邦は漢王に封じられ、巴・蜀・漢中の四十一県、南鄭に都した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, grand ancient Chinese palace hall, left towering fierce warrior Xiang Yu in dark armor standing haughtily holding a glowing royal jade seal, right high-nosed bearded Liu Bang in dark wide-sleeved robe bowing slightly with a calm guarded expression, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "関中を三分し、三秦の王を封ずる項羽",
+          "shot_en": "Ancient Chinese court: three bearded Qin generals in dark lamellar armor and court caps receiving royal flat crowns from attendants, gaunt Zhang Han at left, anxious Sima Xin at center, middle-aged Dong Yi at right",
+          "scene_ja": "項羽は関中を三分し、章邯を雍王、司馬欣を塞王、董翳を翟王に封じて漢王を遮らせた。",
+          "prompt_en": "Xiang Yu divides Guanzhong among the three surrendered Qin generals Zhang Han, Sima Xin and Dong Yi",
+          "characters": [
+            "zhang_han",
+            "sima_xin",
+            "dong_yi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は関中を三分し、章邯を雍王、司馬欣を塞王、董翳を翟王に封じて漢王を遮らせた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "3boys, trio, grand ancient Chinese palace court, three bearded Qin generals in dark lamellar armor and court caps kneeling side by side receiving royal flat crowns, left gaunt battle-scarred Zhang Han, center anxious Sima Xin, right middle-aged Dong Yi, attendants holding bronze trays, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "分封に不満を募らせる田栄と陳余",
+          "shot_en": "Ancient Chinese military camp at dusk: fierce bearded Qi general Tian Rong in dark armor standing with arms crossed and jaw clenched, proud bearded Zhao general Chen Yu in dark armor standing beside him with a resentful sideways glare",
+          "scene_ja": "田栄は項梁に背き楚に従わなかったため封ぜられず、陳余も将印を捨てて趙に留まったため封じられなかった。",
+          "prompt_en": "Tian Rong and Chen Yu are left out of Xiang Yu's enfeoffment and seethe with resentment",
+          "characters": [
+            "tian_rong",
+            "chen_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "田栄は項梁に背き楚に従わなかったため封ぜられず、陳余も将印を捨てて趙に留まったため封じられなかった。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military camp at dusk, left fierce bearded Qi general Tian Rong in dark lamellar armor standing with arms crossed and jaw clenched, right proud bearded Zhao general Chen Yu in dark lamellar armor standing beside him with a resentful sideways glare, rows of blank black war banners and tents behind, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "漢王の怒りを静め、漢中行きを勧める蕭何",
+          "shot_en": "Military tent: high-nosed bearded Liu Bang rising in anger with clenched fists, wise composed middle-aged bearded official Xiao He in tall black cap raising his palm calmly in persuasion",
+          "scene_ja": "漢王は怒り項羽を攻撃しようとしたが、蕭何が『漢中に入り民を慈しみ賢人を用い、巴蜀を収めて後に天下を争うべきです』と諫めた。",
+          "prompt_en": "Xiao He calms the furious Liu Bang and urges him to accept Hanzhong and bide his time",
+          "characters": [
+            "liu_bang",
+            "xiao_he"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "漢中に入り、民を慈しみ賢人を用い、巴・蜀を収めて後に天下を争うべきです！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military tent, left high-nosed bearded Liu Bang in dark robe standing rigidly with clenched fists and an angry glare, right wise composed middle-aged bearded official Xiao He in tall black cap and dark robe standing calmly with hands clasped and serious pleading eyes, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "山道の桟道を焼き払う張良",
+          "shot_en": "Mountain cliff road: soldiers with torches setting fire to a long wooden plank road along a sheer cliff, refined young strategist Zhang Liang in dark scholar robe standing and pointing forward, mountains and clouds behind",
+          "scene_ja": "夏四月、漢王は南鄭へ赴く。張良は漢王に桟道を焼き払い、東へ進む気なきを示すよう進言した。",
+          "prompt_en": "Zhang Liang advises burning the plank roads to show Xiang Yu that Liu Bang has no intention of returning east",
+          "characters": [
+            "zhang_liang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "夏四月、漢王は南鄭へ赴く。張良は漢王に桟道を焼き払い、東へ進む気なきを示すよう進言した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, dramatic ancient Chinese mountain cliff road, soldiers holding torches setting fire to a long wooden plank road built along a sheer cliff, refined slender young strategist Zhang Liang in plain dark scholar robe standing at the side pointing forward, flames and smoke, distant mountains, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "6_classic",
+      "subtitle": "韓信、股を潜る——淮陰の貧士、漢へ（前206年）",
+      "panels": [
+        {
+          "shot_ja": "斉王となり三斉を併合する田栄",
+          "shot_en": "Fierce bearded Qi general Tian Rong in dark lamellar armor standing triumphantly raising a bronze sword before cheering Qi soldiers with blank banners",
+          "scene_ja": "田栄は田都を撃ち、膠東へ逃げた田市を殺して斉王となり、三斉を併合した。陳余も田栄の兵を得て趙を奪おうとした。",
+          "prompt_en": "Tian Rong makes himself King of Qi and unites the three Qi territories; Chen Yu borrows troops from him",
+          "characters": [
+            "tian_rong"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "田栄は田都を撃ち、膠東へ逃げた田市を殺して斉王となり、三斉を併合した。陳余も田栄の兵を得て趙を奪おうとした。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, fierce bearded Qi general Tian Rong in dark lamellar armor standing triumphantly raising a straight bronze sword, cheering Qi soldiers in armor raising spears and blank banners behind him, dusty ancient Chinese camp, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "城下で釣りをする貧しい韓信",
+          "shot_en": "Young lean poor Han Xin in a ragged plain dark robe sitting alone fishing on a quiet riverbank beneath an ancient Chinese city wall, a simple bowl of rice beside him",
+          "scene_ja": "淮陰の韓信は貧しく、城下で釣りをしていた。洗濯の老婆が飢えを見かねて食事を恵んだ。",
+          "prompt_en": "Poor young Han Xin fishes by the river below the city wall; a washerwoman pities him and gives him food",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "淮陰の韓信は貧しく、城下で釣りをしていた。洗濯の老婆が飢えを見かねて食事を恵んだ。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, young lean poor Han Xin in a ragged plain dark robe sitting alone fishing on a quiet riverbank beneath an ancient Chinese city wall, a simple wooden bowl of rice beside him, thoughtful distant eyes, bamboo fishing rod, calm river and willow trees, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "屠殺の若者の股をくぐる韓信",
+          "shot_en": "Ancient Chinese market street: burly grinning young butcher with hair tied in a topknot standing with legs apart and arms crossed looking down mockingly, tall lean young Han Xin in plain dark robe crawling on hands and knees through his legs",
+          "scene_ja": "屠殺の若者に『死を恐れるなら我が股をくぐれ』と挑まれ、韓信は身をかがめて股をくぐった！市場の人々は皆嘲笑した。",
+          "prompt_en": "A young butcher forces Han Xin to crawl between his legs; the market crowd laughs",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "屠殺の若者に『死を恐れるなら我が股をくぐれ』と挑まれ、韓信は身をかがめて股をくぐった！市場の人々は皆嘲笑した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese market street, left burly grinning young butcher with hair tied in a topknot standing with legs apart and arms crossed looking down mockingly, right tall lean young Han Xin in plain dark robe crawling on hands and knees through his legs, wooden market stalls and laughing onlookers behind, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "斬首寸前で夏侯嬰に救われる韓信",
+          "shot_en": "Muddy execution ground: tall lean young Han Xin in plain dark robe bound with rope kneeling and looking up with fearless intense eyes shouting, sturdy bearded official-general Xiahou Ying raising his hand to halt the execution",
+          "scene_ja": "韓信は項羽を去り漢へ。斬られかけた時『上は天下を得んとせずや、何ぞ壮士を斬る！』と叫び、夏侯嬰に救われた。",
+          "prompt_en": "Han Xin, about to be executed with other prisoners, shouts at Xiahou Ying and is spared",
+          "characters": [
+            "han_xin",
+            "xiahou_ying"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は項羽を去り漢へ。斬られかけた時『上は天下を得んとせずや、何ぞ壮士を斬る！』と叫び、夏侯嬰に救われた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, muddy ancient Chinese execution ground, left tall lean young Han Xin in plain dark robe bound with rope kneeling and looking up with fearless intense eyes shouting, right sturdy bearded official-general Xiahou Ying in dark armor raising his hand to halt the execution, executioner and other bound prisoners behind, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "月夜の道を馬で追う蕭何",
+          "shot_en": "Urgent night ride: wise composed middle-aged bearded official Xiao He in tall black cap and dark robe leaning low on a galloping horse along a moonlit road, full moon and dark hills behind",
+          "scene_ja": "韓信は重用されぬと見て逃亡した。蕭何はこれを聞くや漢王に告げる間もなく、自ら月夜の道を馬で追いかけた！",
+          "prompt_en": "Xiao He rides through the moonlit night to chase the fleeing Han Xin",
+          "characters": [
+            "xiao_he"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は重用されぬと見て逃亡した。蕭何はこれを聞くや漢王に告げる間もなく、自ら月夜の道を馬で追いかけた！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, wise composed middle-aged bearded official Xiao He in tall black cap and dark wide-sleeved robe leaning low on a galloping horse along a moonlit ancient Chinese road at night, anxious determined face, full moon and dark hills behind, dynamic motion, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「韓信を追ったのです！」と答える蕭何",
+          "shot_en": "Ancient Chinese military tent: high-nosed bearded Liu Bang standing in angry disbelief, wise composed bearded official Xiao He in tall black cap and dusty dark robe bowing slightly with calm resolute expression",
+          "scene_ja": "戻った蕭何に漢王は『なぜ逃亡した』と詰問した。蕭何は『臣は逃亡したのではなく、韓信を追ったのです！』と答えた。",
+          "prompt_en": "Xiao He returns and tells the angry Liu Bang that he went to chase Han Xin",
+          "characters": [
+            "liu_bang",
+            "xiao_he"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "臣は逃亡したのではなく、韓信を追ったのです！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military tent, left high-nosed bearded Liu Bang in dark robe standing in angry disbelief with clenched fists, right wise composed middle-aged bearded official Xiao He in tall black cap and dusty dark robe bowing slightly with calm resolute expression, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout": "6_wide_top",
+      "subtitle": "大将軍・韓信——国士無双の登壇と天下三分の計（前206年）",
+      "panels": [
+        {
+          "shot_ja": "壇場を設け、韓信を大将軍に拝す漢王",
+          "shot_en": "Grand outdoor altar ceremony at Nanzheng: tall lean young general Han Xin in dark lamellar armor kneeling to receive a ceremonial axe and seal from high-nosed bearded Liu Bang on a raised earthen altar, tall blank banners and rows of astonished generals below",
+          "scene_ja": "蕭何は『韓信は国士無双』と説き、漢王は吉日を選び壇場を設けて具礼を行い、韓信を大将軍に拝した！全軍驚愕した。",
+          "prompt_en": "Liu Bang builds an altar, fasts, and appoints Han Xin commander-in-chief in full ceremony; the whole army is astonished",
+          "characters": [
+            "han_xin",
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "蕭何は『韓信は国士無双』と説き、漢王は吉日を選び壇場を設けて具礼を行い、韓信を大将軍に拝した！全軍驚愕した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, grand ancient Chinese outdoor altar ceremony site at dawn, tall earthen altar platform with ceremonial stone steps and bronze cauldrons, rows of tall blank black war banners surrounding it, misty mountains and vast sky behind, solemn majestic atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「大王自ら量られよ。項王に及びますか？」と問う韓信",
+          "shot_en": "Ancient Chinese military tent: tall lean young Han Xin in dark armor speaking boldly with open hand, high-nosed bearded Liu Bang in dark robe seated listening gravely with hand on chin",
+          "scene_ja": "韓信は漢王に問うた。「勇・強・仁・兵において、大王は項王に及びますか？」漢王は黙然として『及ばない』と答えた。",
+          "prompt_en": "Han Xin asks Liu Bang whether he can match Xiang Yu in courage, strength, benevolence and military power",
+          "characters": [
+            "han_xin",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "大王自ら量られよ。勇・強・仁・兵、項王に及びますか？",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "2boys, duo, dim ancient Chinese military tent, left tall lean handsome young warrior Han Xin in dark lamellar armor pointing firmly at his own chest with confident sharp eyes, right high-nosed bearded Liu Bang in dark armor seated back with a startled thoughtful frown, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "項羽の弱点を見抜く韓信「匹夫の勇、婦人の仁」",
+          "shot_en": "Chest-up portrait of tall lean handsome young strategist Han Xin in dark lamellar armor, confident sharp eyes, raising one finger while explaining",
+          "scene_ja": "韓信は項羽の強さと弱さを説いた。項王の勇は千人を圧すとも将を用いず、ただの匹夫の勇。その仁も婦人の仁に過ぎない、と。",
+          "prompt_en": "Han Xin explains that Xiang Yu's courage is mere personal bravery and his kindness is womanly pity",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "項王の勇はただの匹夫の勇。その仁も婦人の仁に過ぎず、賢才を用いられませぬ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, fierce ancient Chinese battlefield, towering muscular young warrior Xiang Yu in dark sleeveless armor swinging a long bronze halberd and scattering armored soldiers, dust clouds and broken banners, dynamic action, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "項羽は約に背き民心を失ったと説く韓信",
+          "shot_en": "Military tent: tall lean young Han Xin in dark armor gesturing and explaining earnestly, high-nosed bearded Liu Bang seated listening intently, an older bearded general listening with folded arms",
+          "scene_ja": "韓信は『項王は義帝の約に背き、通過する地を残滅し、天下の民心を失いました』と説いた。",
+          "prompt_en": "Han Xin explains that Xiang Yu broke the covenant and lost the hearts of the realm by ravaging every land he passed",
+          "characters": [
+            "han_xin",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "項王は義帝の約に背き、通過する地を残滅し、天下の民心を失いました！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, ancient Chinese city in ruins at dusk, burning wooden houses and broken city gate, thick black smoke rising into dark sky, abandoned broken banners and scattered debris, desolate tragic landscape, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "三秦の民は三王を骨髄まで怨むと説く韓信",
+          "shot_en": "Chest-up portrait of tall lean handsome young Han Xin in dark lamellar armor, leaning forward with sharp intense eyes and open palm explaining",
+          "scene_ja": "韓信は『三秦の父兄は章邯ら三人の王を骨髄まで怨んでおります』と説いた。",
+          "prompt_en": "Han Xin points out that the people of Qin hate the three surrendered kings to the marrow",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "三秦の父兄は章邯ら三人の王を骨髄まで怨んでおります！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "3boys, trio, grand ancient Chinese palace hall, three stern bearded Qin kings in dark lamellar armor and court caps standing side by side, left gaunt battle-scarred Zhang Han with cold scowl, center anxious Sima Xin sweating nervously, right middle-aged Dong Yi with grim frown, plain wall behind, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「東進すれば三秦は檄文一篇で平定！」と説く韓信",
+          "shot_en": "Ancient Chinese military tent: tall lean young Han Xin in dark armor pointing forward with confident smile, high-nosed bearded Liu Bang in dark robe rising with joyful excited eyes",
+          "scene_ja": "韓信は『いま大王が東進なされば、三秦の地は檄文一篇で平定できましょう！』と説いた。漢王は大いに喜び、韓信の計に従った。",
+          "prompt_en": "Han Xin promises that one proclamation will pacify the three Qin regions if Liu Bang marches east; Liu Bang rejoices",
+          "characters": [
+            "han_xin",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "いま大王が東進なされば、三秦の地は檄文一篇で平定できましょう！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, vast ancient Chinese mountain valley at dawn, a long dirt march route winding toward a distant great walled city on the plain, countless blank black war banners planted along the ridges, golden rays breaking through dramatic clouds, epic hopeful atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout": "6_classic",
+      "subtitle": "故道の奇襲、三秦平定——そして義帝の死、陳平来たる（前206年）",
+      "panels": [
+        {
+          "shot_ja": "故道より出兵し、三秦を奇襲する漢軍",
+          "shot_en": "Ancient Chinese army marching out of a narrow misty mountain pass at dawn, tall blank black banners, armored soldiers and supply wagons, tall lean young commander Han Xin riding at the front pointing forward",
+          "scene_ja": "八月、漢王は韓信の計に従い故道から出兵して雍を奇襲。章邯は陳倉・好畤で迎撃したが敗れ、廃丘へ逃れた。",
+          "prompt_en": "Liu Bang's Han army marches out of the old road and surprises Yong; Zhang Han is defeated at Chencang and Haozhi",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "八月、漢王は韓信の計に従い故道から出兵して雍を奇襲。章邯は陳倉・好畤で迎撃したが敗れ、廃丘へ逃れた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, ancient Chinese army marching out of a narrow misty mountain pass at dawn, tall blank black banners, armored soldiers and supply wagons, tall lean handsome young commander Han Xin in dark lamellar armor riding a warhorse at the front pointing forward, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "三秦平定——咸陽に至る漢王",
+          "shot_en": "Liu Bang on a warhorse entering an ancient Chinese city gate, defeated Qin generals Sima Xin and Dong Yi kneeling and surrendering, banners waving and soldiers cheering",
+          "scene_ja": "漢王は咸陽に至り、塞王・司馬欣と翟王・董翳を降した。廃丘の章邯は包囲の末に自害し、三秦はことごとく平定された。",
+          "prompt_en": "Liu Bang accepts the surrender of the three Qin kings and pacifies Guanzhong",
+          "characters": [
+            "liu_bang",
+            "sima_xin",
+            "dong_yi"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "漢王は咸陽に至り、塞王・司馬欣と翟王・董翳を降した。廃丘の章邯は包囲の末に自害し、三秦はことごとく平定された。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, triumphant Han army entering an ancient Chinese city gate at Xianyang, high-nosed bearded Liu Bang in dark armor on a warhorse, defeated Qin generals Sima Xin and Dong Yi in dark armor kneeling and offering seals in surrender, waving blank banners, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "長江の船中で殺害される義帝",
+          "shot_en": "Scenery: dark misty Yangtze River at night, a solitary ancient Chinese wooden boat with a dim lantern drifting on black water, reeds along the bank, cold moonlight, somber tragic atmosphere, no humans",
+          "scene_ja": "項羽は義帝を長沙の郴県へ移させ、九江王・衡山王・臨江王に命じて長江の船中で殺害させた！",
+          "prompt_en": "Xiang Yu has Emperor Yi murdered aboard a boat on the Yangtze River",
+          "characters": [
+            "yi_di"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は義帝を長沙の郴県へ移させ、九江王・衡山王・臨江王に命じて長江の船中で殺害させた！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, dark misty Yangtze River at night, a solitary ancient Chinese wooden boat with a dim lantern drifting on black water, reeds along the bank, cold moonlight, somber tragic atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "社祭で肉を公平に分ける陳平",
+          "shot_en": "Ancient Chinese village festival courtyard with a wooden table: handsome young man Chen Ping in plain dark robe cutting and dividing meat fairly with a knife, white-bearded village elders smiling and praising",
+          "scene_ja": "陽武の陳平は貧しかったが読書を好んだ。里の社祭で肉を配ると極めて公平で、父老らは『陳家の若者の切り分けは見事なり！』と称賛した。",
+          "prompt_en": "Young Chen Ping divides the sacrificial meat with perfect fairness at a village festival",
+          "characters": [
+            "chen_ping"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "ああ、我が天下を分かつの役を得たらば、またこの肉の如くならん！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "multiple boys, ancient Chinese village festival courtyard with a wooden table, center handsome refined young man Chen Ping in plain dark robe cutting and dividing meat fairly with a knife, left and right white-bearded village elders smiling and praising, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "陳平、項羽を去り漢へ——車に同乗させる漢王",
+          "shot_en": "Ancient Chinese horse-drawn carriage: high-nosed bearded Liu Bang sitting generously and gesturing welcomingly, handsome refined scholar Chen Ping in dark robe and tall cap sitting beside him smiling calmly",
+          "scene_ja": "陳平は項羽を去り漢へ。漢王は即日彼を都尉とし、車に同乗させて諸将を監督させた。",
+          "prompt_en": "Chen Ping defects to Liu Bang, who instantly makes him a commandant and shares his carriage with him",
+          "characters": [
+            "chen_ping",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "陳平は項羽を去り漢へ。漢王は即日彼を都尉とし、車に同乗させて諸将を監督させた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese horse-drawn carriage on the road, left high-nosed bearded Liu Bang in dark robe sitting generously and gesturing welcomingly, right handsome refined scholar Chen Ping in dark robe and tall cap sitting beside him smiling calmly, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "義帝の喪を発すべきと説く三老・董公",
+          "shot_en": "Ancient Chinese hall: white-haired white-bearded elderly village elder Dong Gong in plain dark wide-sleeved robe and tall cloth cap bowing respectfully with solemn moral conviction, high-nosed bearded Liu Bang in dark robe listening with serious eyes",
+          "scene_ja": "三老・董公が『義帝の喪を発し、天下の賊・項羽を討つべきです』と説くと、漢王は『誠にその通りだ！』と言い、全軍に喪を発した。",
+          "prompt_en": "Village elder Dong Gong urges Liu Bang to mourn Emperor Yi publicly and rally the realm against Xiang Yu",
+          "characters": [
+            "dong_gong",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "徳に従う者は栄え、徳に背く者は滅ぶ。義帝の喪を発し、賊・項羽を討つべし！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese hall, left white-haired white-bearded elderly village elder Dong Gong in plain dark wide-sleeved robe and tall cloth cap bowing respectfully and speaking with solemn moral conviction, right high-nosed bearded Liu Bang in dark robe listening with serious eyes, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout": "6_classic",
+      "subtitle": "彭城の大敗——五十六万の漢軍、項羽三万騎に砕かる（前205年）",
+      "panels": [
+        {
+          "shot_ja": "彭城に入り、酒宴に耽る漢王",
+          "shot_en": "Luxuriously decorated ancient Chinese palace hall in Pengcheng: high-nosed bearded Liu Bang in dark silk robe reclining on a couch holding a wine cup with drunken relaxed grin, bronze vessels, delicacies and celebrating attendants around",
+          "scene_ja": "漢王は五諸侯の軍五十六万を率いて彭城に入り、項羽の財宝・美女を収め、連日酒宴を開いて享楽に耽った！",
+          "prompt_en": "Liu Bang occupies Pengcheng with 560,000 troops and indulges in wine and pleasure",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "漢王は五諸侯の軍五十六万を率いて彭城に入り、項羽の財宝・美女を収め、連日酒宴を開いて享楽に耽った！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, luxuriously decorated ancient Chinese palace hall in Pengcheng, high-nosed bearded Liu Bang in dark silk robe reclining on a low couch holding a bronze wine cup with a drunken relaxed grin, bronze wine vessels and table of delicacies, celebrating attendants and generals around, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "精兵三万を率いて彭城を急襲する項羽",
+          "shot_en": "Fierce cavalry charge: towering Xiang Yu on a warhorse raising a long bronze halberd leading three thousand armored riders in a dust cloud at dawn, blank banners flying",
+          "scene_ja": "項羽は諸将に斉を攻めさせたまま、自ら精兵三万を率いて南下。朝方に漢軍を急襲し、正午にはこれを大破した！",
+          "prompt_en": "Xiang Yu rides south with thirty thousand elite cavalry and crushes the Han army by noon",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽は諸将に斉を攻めさせたまま、自ら精兵三万を率いて南下。朝方に漢軍を急襲し、正午にはこれを大破した！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, huge billowing dust cloud raised by thousands of galloping cavalry at dawn on an ancient Chinese plain, a dense forest of long spears and lances rising diagonally from the swirling dust toward a distant walled city on the horizon, dramatic backlight, epic charge, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "睢水に落ち、死体で流れを塞ぐ漢軍",
+          "shot_en": "Chaotic ancient Chinese battlefield beside a river: fleeing Han soldiers in dark armor falling and being pushed into the surging river, broken chariots and banners in the water, pursuing Chu cavalry",
+          "scene_ja": "漢軍は皆逃れ、睢水に落ちて死ぬ者十余万。睢水は死体で流れが塞がるほどであった！",
+          "prompt_en": "More than a hundred thousand Han soldiers drown in the Sui River, which is choked with corpses",
+          "characters": [],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "漢軍は皆逃れ、睢水に落ちて死ぬ者十余万。睢水は死体で流れが塞がるほどであった！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, chaotic ancient Chinese battlefield beside a river, fleeing Han soldiers in dark armor falling and being pushed into the surging river, broken chariots and banners in the water, pursuing Chu cavalry on the bank, dramatic tragedy, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "大風に救われ、十余騎で包囲を脱する劉邦",
+          "shot_en": "Violent windstorm on an ancient Chinese battlefield: towering swirling dust clouds darkening the sky, bent trees and swirling blank banners, Chu soldiers staggering and shielding their faces, high-nosed bearded Liu Bang on horse escaping with a dozen riders in the foreground",
+          "scene_ja": "楚軍は漢王を三重に囲んだが、突如北西より大風が吹き荒れ砂塵天を覆い、楚軍は大乱！漢王は十余騎で包囲を脱した。",
+          "prompt_en": "A sudden great wind from the northwest throws the Chu army into chaos, allowing Liu Bang to escape the encirclement with about a dozen riders",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楚軍は漢王を三重に囲んだが、突如北西より大風が吹き荒れ砂塵天を覆い、楚軍は大乱！漢王は十余騎で包囲を脱した。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, violent windstorm on an ancient Chinese battlefield, towering swirling dust clouds darkening the sky, bent trees and swirling blank banners, armored Chu soldiers staggering and shielding their faces, high-nosed bearded Liu Bang on a warhorse escaping with a dozen riders in the foreground, dynamic dramatic scene, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "道中で子・劉盈と魯元公主を車に乗せる劉邦",
+          "shot_en": "Dusty ancient Chinese road: high-nosed bearded Liu Bang in dark robe on a wooden carriage reaching down to pull up a frightened young boy Liu Ying and young girl Luyuan in simple dark robes running beside the carriage",
+          "scene_ja": "漢王は道中で我が子・劉盈と魯元公主に会い、車に乗せてともに逃れた。",
+          "prompt_en": "Liu Bang meets his children Liu Ying and Princess Luyuan on the road and lifts them onto his carriage",
+          "characters": [
+            "liu_bang",
+            "liu_ying",
+            "luyuan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "漢王は道中で我が子・劉盈と魯元公主に会い、車に乗せてともに逃れた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, dusty ancient Chinese road at dusk, two small pairs of straw sandals left on the roadside beside deep wooden carriage wheel ruts, distant dust cloud and low hills on the horizon, poignant lonely atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "子を三度車から突き落とす劉邦と、拾い上げる夏侯嬰",
+          "shot_en": "Bouncing wooden carriage on a dusty road: high-nosed bearded Liu Bang on the carriage glaring in furious panic with raised arm, sturdy bearded charioteer-general Xiahou Ying in dark armor holding the reins in one hand and clutching a frightened young boy in his other arm",
+          "scene_ja": "楚の追手迫る中、漢王は我が子を三度も車から突き落とした。夏侯嬰はその都度拾い上げ、『急迫すといえど、何ぞ子を捨てて車を走らせん！』と諫めた。",
+          "prompt_en": "Threatened by Chu pursuers, Liu Bang pushes his children off the carriage three times; Xiahou Ying picks them up each time and protests",
+          "characters": [
+            "liu_bang",
+            "xiahou_ying",
+            "liu_ying"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "急迫すといえど、何ぞ子を捨てて車を走らせん！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 16
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, close-up of a rough ancient Chinese dirt road at dusk, a single small worn straw sandal lying in a deep wooden carriage wheel rut, several arrows half-buried in the dust behind, wind-blown dust, distant low hills, lonely urgent atmosphere, monochrome ink, no people, no buildings",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout": "6_classic",
+      "subtitle": "滎陽の立て直し——陳平、疑いを越えて護軍中尉に（前205年）",
+      "panels": [
+        {
+          "shot_ja": "下邑で漢王に三将を説く張良",
+          "shot_en": "Ancient Chinese military tent at Xiayi: high-nosed bearded Liu Bang in dark robe seated with worried eager eyes, slender young strategist Zhang Liang in plain dark scholar robe raising three fingers while speaking with calm confidence",
+          "scene_ja": "漢王は下邑で張良に問うた。「函谷関以東の地をこの三人に与え、ともに功業を成し遂げよ」と。",
+          "prompt_en": "At Xiayi, Zhang Liang names three men — Ying Bu, Peng Yue and Han Xin — to whom the east should be promised",
+          "characters": [
+            "liu_bang",
+            "zhang_liang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "九江王・黥布、彭越、韓信。この三人に関東の地を与えれば楚を破れます！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, three tall blank black war banners standing in a row before a distant ancient Chinese fortress at dawn, misty plain and mountains, symbolic three-pronged strategy, dramatic clouds, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "関中から兵糧と援兵を送る蕭何",
+          "shot_en": "Ancient Chinese supply convoy of wooden ox carts loaded with grain and files of peasant recruits marching along a mountain road toward Xingyang, wise composed official Xiao He in tall black cap standing at the roadside directing",
+          "scene_ja": "五月、漢王は滎陽に至った。蕭何は関中の老弱まで動員して送り、漢軍は再び大いに盛り返した！",
+          "prompt_en": "Xiao He sends supplies and troops from Guanzhong to Xingyang, and the Han army recovers its strength",
+          "characters": [
+            "xiao_he"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "五月、漢王は滎陽に至った。蕭何は関中の老弱まで動員して送り、漢軍は再び大いに盛り返した！",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, ancient Chinese supply convoy of wooden ox carts loaded with grain and files of peasant recruits marching along a mountain road toward Xingyang, wise composed middle-aged bearded official Xiao He in tall black cap and dark robe standing at the roadside directing them forward, distant fortress and mountains, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "滎陽の東で楚の騎兵を破る漢の騎兵",
+          "shot_en": "Fierce cavalry battle on the eastern plain of Xingyang: Han cavalrymen in dark armor charging and routing Chu horsemen, blank banners, dust clouds",
+          "scene_ja": "楚の騎兵は猛威を振るったが、灌嬰ら漢の騎兵が滎陽の東でこれを大破！漢軍は甬道を築き敖倉の糧を運んだ。",
+          "prompt_en": "Han cavalry under Guan Ying routs the Chu horsemen east of Xingyang, opening the supply road from Aocang",
+          "characters": [],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楚の騎兵は猛威を振るったが、灌嬰ら漢の騎兵が滎陽の東でこれを大破！漢軍は甬道を築き敖倉の糧を運んだ。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, wide ancient Chinese plain during a fierce cavalry clash, a huge swirling cloud of dust with long spears and lances clashing in the air, broken chariot wheels and fallen spears scattered in the dust, dramatic stormy sky, epic battle atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45, (panel)1.7, (comic panel)1.7, (panel border)1.7, (frame)1.6, (lettering)1.7, (caption)1.7, (kanji)1.8, (japanese text)1.8, (speech bubble)1.8"
+        },
+        {
+          "shot_ja": "陳平の悪評を漢王に告げる周勃・灌嬰ら",
+          "shot_en": "Ancient Chinese military tent: two stern bearded generals in armor leaning toward high-nosed bearded Liu Bang and whispering accusations with suspicious faces, Liu Bang frowning with doubt",
+          "scene_ja": "周勃・灌嬰らは漢王に告げた。「陳平は美男なるも、賄賂を受け、金の多い者を良く配置しております」と。",
+          "prompt_en": "Zhou Bo and Guan Ying accuse Chen Ping of taking bribes and favoring those who pay him",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "周勃・灌嬰らは漢王に告げた。「陳平は美男なるも、賄賂を受け、金の多い者を良く配置しております」と。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, dim ancient Chinese military tent, left and center two stern bearded generals in dark armor leaning toward right high-nosed bearded Liu Bang and whispering accusations with suspicious faces, Liu Bang frowning with doubt, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "陳平を詰問する漢王",
+          "shot_en": "Ancient Chinese military tent: high-nosed bearded Liu Bang in dark robe pointing accusingly with stern suspicious eyes, handsome refined middle-aged scholar Chen Ping in dark robe and tall cap standing calm and composed",
+          "scene_ja": "漢王は陳平を召して詰問した。「先生は魏・楚を渡り歩き、今また我に従う。信義ある者とはかくも二心多きものか！」",
+          "prompt_en": "Liu Bang confronts Chen Ping over his shifting loyalties, from Wei to Chu and now to Han",
+          "characters": [
+            "liu_bang",
+            "chen_ping"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "先生は魏・楚を渡り歩き、今また我に従う。信義ある者とはかくも二心多きか！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military tent, left high-nosed bearded Liu Bang in dark robe pointing accusingly with stern suspicious eyes, right handsome refined middle-aged scholar Chen Ping in dark robe and tall cap standing calm and composed, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "「策を用いられねば立ち去ります」と堂々と答える陳平",
+          "shot_en": "Chest-up portrait of handsome refined middle-aged scholar Chen Ping in dark robe and tall cap, calm confident expression with open hand, clear clever eyes",
+          "scene_ja": "陳平は『臣は身一つで参りました。策を用いられるなら用いられよ。用いられねば金を封じてお返しし、立ち去ります』と答えた。",
+          "prompt_en": "Chen Ping boldly answers that if his plans are useful, he will stay; if not, he will return the gold and leave",
+          "characters": [
+            "chen_ping"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "策を用いられるなら用いられよ。用いられねば金を封じて返し、立ち去ります！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "1boy, solo, chest-up portrait of a handsome refined middle-aged scholar Chen Ping wearing a dark overlapping robe and tall cap, calm confident expression with open hand, clear clever eyes, dim ancient Chinese military tent behind, bold black ink shading, dramatic portrait",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout": "6_wide_bottom",
+      "subtitle": "木罌渡河——韓信、魏王・豹を俘虜す（前205年九月）",
+      "panels": [
+        {
+          "shot_ja": "陳平を護軍中尉とし、韓信に魏討伐を命ずる漢王",
+          "shot_en": "Ancient Chinese military tent: high-nosed bearded Liu Bang in dark robe handing a tall wooden command baton to tall lean young general Han Xin in dark armor, who receives it with a confident bow",
+          "scene_ja": "漢王は陳平を護軍中尉とし諸将を監督させた。魏豹は漢に背き、漢王は韓信を左丞相として魏を伐たせた。",
+          "prompt_en": "Liu Bang promotes Chen Ping to guard the army, and sends Han Xin as Left Chancellor against the rebellious King Wei Bao",
+          "characters": [
+            "liu_bang",
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "漢王は陳平を護軍中尉とし諸将を監督させた。魏豹は漢に背き、漢王は韓信を左丞相として魏を伐たせた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military tent, left high-nosed bearded Liu Bang in dark robe handing a tall wooden command baton to right tall lean handsome young general Han Xin in dark lamellar armor, Han Xin receiving it with a confident bow, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "夕暮れの魏の宮殿——使者を拒み閉ざされた門",
+          "shot_en": "Scenery: grand ancient Chinese palace gate at dusk, massive closed wooden doors, rows of blank dark war banners above the wall, cold empty stone courtyard, no humans",
+          "scene_ja": "魏王・豹は漢王の召しを拒み、『漢王は傲慢で人を侮り、臣下を奴隷のように罵る。私は二度と見ぬ！』と言った。",
+          "prompt_en": "King Wei Bao refuses to receive Liu Bang's envoy",
+          "characters": [
+            "wei_bao"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "漢王は傲慢で人を侮り、臣下を奴隷のように罵る。私は二度と見ぬ！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "no humans, scenery, ancient Chinese palace courtyard in cold rain, massive closed wooden doors set in a bare stone wall, wet flagstones reflecting dim lantern light, thin mist, empty silent forbidding atmosphere, monochrome ink, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "魏の将を聞き、余裕を見せる漢王",
+          "shot_en": "Ancient Chinese military tent: high-nosed bearded Liu Bang in dark robe sitting relaxed and laughing confidently with raised hand, tall lean elderly white-bearded Li Yiji in tall cloth cap reporting with hands clasped",
+          "scene_ja": "漢王は魏の将を聞いて『柏直か。乳臭い小児、何ぞ韓信に敵せん！我が方に憂いなし！』と笑った。",
+          "prompt_en": "Liu Bang dismisses Wei's commanders as no match for Han Xin",
+          "characters": [
+            "liu_bang",
+            "li_yiji"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "魏の大将は柏直か。乳臭い小児、何ぞ韓信に敵せん！我が方に憂いなし！",
+              "pos": "tr",
+              "tail": "bl",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "2boys, duo, ancient Chinese military camp, left high-nosed bearded Liu Bang in dark lamellar armor standing confidently with hands on hips and a smug smile, right tall lean elderly white-bearded Li Yiji in dark robe and tall cloth cap standing with hands clasped reporting, tents and spears behind, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "船を並べて渡河するふりをする韓信",
+          "shot_en": "Ancient Chinese Yellow River bank at dusk: tall lean young general Han Xin in dark armor standing and pointing forward toward a row of linked wooden troop boats on the river, dusty hills and a distant fortress on the opposite bank",
+          "scene_ja": "魏王は蒲坂に大軍を集め臨晋を塞いだ。韓信は船を並べ臨晋から渡るように見せかけ、密かに伏兵を夏陽へ向けた。",
+          "prompt_en": "Han Xin lines up boats at Linjin as a feint while secretly sending his strike force toward Xiayang",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "魏王は蒲坂に大軍を集め臨晋を塞いだ。韓信は船を並べ臨晋から渡るように見せかけ、密かに伏兵を夏陽へ向けた。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide ancient Chinese Yellow River bank at dusk, tall lean handsome young general Han Xin in dark lamellar armor standing on a low ridge pointing forward toward a long row of linked wooden troop boats lined up along the river, soldiers boarding noisily, distant fortress on the opposite bank, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "木罌の筏で夏陽から密かに黄河を渡る伏兵",
+          "shot_en": "Night river crossing of ancient Chinese soldiers on rafts made of tied wooden barrels: tall lean young Han Xin in dark armor standing on a raft holding a torch aloft, dark river and cliffs, stealthy determined faces",
+          "scene_ja": "伏兵は木罌の筏で夏陽から黄河を渡り、安邑を奇襲！魏王・豹は驚き迎撃したが、九月、韓信に捕らえられ虜となった。",
+          "prompt_en": "Han Xin's hidden troops cross the Yellow River on rafts of tied wooden barrels and storm Anyi by surprise",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "伏兵は木罌の筏で夏陽から黄河を渡り、安邑を奇襲！魏王・豹は驚き迎撃したが、九月、韓信に捕らえられ虜となった。",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, stealthy night river crossing of ancient Chinese soldiers on crude rafts made of tied wooden barrels, tall lean handsome young commander Han Xin in dark lamellar armor standing on a raft holding a burning torch aloft, dark surging river and cliffs, determined faces, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        },
+        {
+          "shot_ja": "魏を平定し、北の趙・代へと向かう韓信の軍",
+          "shot_en": "Epic wide panoramic ancient Chinese landscape: a long marching column of Han soldiers with countless blank black banners winding along a mountain road toward northern fortress passes at dawn, tall lean young general Han Xin in dark armor on a warhorse leading at the front",
+          "scene_ja": "韓信は魏の地をことごとく平定し、河東・上党・太原郡を置いた。兵三万を請い、張耳を伴い北の趙・代へ向かう——（第九巻・了）",
+          "prompt_en": "Han Xin completes the conquest of Wei and leads his army north toward Zhao and Dai; the Chu-Han struggle escalates",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は魏の地を平定し、河東・上党・太原郡を置いた。兵三万を請い、張耳を伴い北の趙・代へ向かう——（第九巻・了）",
+              "pos": "tr",
+              "max_chars": 9,
+              "font_size": 15
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide panoramic ancient Chinese landscape at dawn, a long marching column of Han soldiers with countless blank black banners winding along a mountain road toward northern fortress passes, tall lean handsome young general Han Xin in dark lamellar armor on a warhorse leading at the front, majestic mountains and dramatic clouds, epic scale, bold black ink shading",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.55, (book)1.55, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (picture frame)1.5, (horizontal divider)1.6, (border)1.5, (panel border)1.5, (watermark)1.45, (signature)1.45"
+        }
+      ]
+    }
+  ]
+}

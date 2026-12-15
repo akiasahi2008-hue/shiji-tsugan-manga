@@ -640,24 +640,60 @@ def build_reader_html(
     justify-content: center;
     padding: 16px;
   }}
+  .zoom-controls {{
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }}
+  .zoom-controls button {{
+    padding: 7px 10px;
+    min-width: 36px;
+  }}
+  #zoomReset {{
+    min-width: 62px;
+    font-variant-numeric: tabular-nums;
+  }}
+  #fullscreenBtn {{
+    min-width: 82px;
+  }}
   .stage {{
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 6px;
+    width: 100%;
     max-width: 100%;
+    max-height: calc(100vh - 150px);
+    overflow: auto;
+    padding: 4px;
+    scrollbar-width: thin;
+    scrollbar-color: #6b5d47 #22201d;
+  }}
+  .stage.is-zoomed {{
+    align-items: flex-start;
+    justify-content: flex-start;
   }}
   /* 日本の漫画と同じ右→左の見開き配置（左要素=次ページ、右要素=前ページ） */
   .stage img {{
-    max-height: calc(100vh - 150px);
+    height: calc(var(--fit-h, calc(100vh - 158px)) * var(--zoom, 1));
     width: auto;
-    max-width: 100%;
+    max-width: none;
+    max-height: none;
+    flex: 0 0 auto;
     background: #fff;
     box-shadow: 0 10px 30px rgba(0,0,0,0.55);
     cursor: pointer;
   }}
-  .stage.spread img {{
-    max-width: calc(50vw - 24px);
+  .stage:fullscreen {{
+    width: 100vw;
+    height: 100vh;
+    max-width: 100vw;
+    max-height: 100vh;
+    padding: 12px;
+    background: #11100f;
+  }}
+  .stage:fullscreen img {{
+    box-shadow: 0 0 24px rgba(0,0,0,0.8);
   }}
   .caption-bar {{
     margin-top: 10px;
@@ -677,7 +713,7 @@ def build_reader_html(
 <header>
   <div class="title-wrap">
     <h1>{title} <small style="font-weight:normal;color:#cfc5b4;">{subtitle}</small></h1>
-    <p>右綴じ・右から左へ読む（←キーで次のページ / →キーで前のページ）</p>
+    <p>右綴じ・右から左へ読む（←キーで次のページ / →キーで前のページ ／ ＋−で紙面拡大縮小 ／ Fで全画面）</p>
   </div>
   <div class="controls">
     <button id="nextBtn">← 次のページ</button>
@@ -686,6 +722,12 @@ def build_reader_html(
     <select id="pageSelect" aria-label="ページ選択"></select>
     <button id="modeSingle" class="active">単ページ</button>
     <button id="modeSpread">見開き（R2L）</button>
+    <span class="zoom-controls" role="group" aria-label="紙面の拡大縮小">
+      <button type="button" id="zoomOut" aria-label="紙面を縮小" title="紙面を縮小（−キー / Ctrl+ホイール下）">−</button>
+      <button type="button" id="zoomReset" aria-label="紙面の表示倍率を100%に戻す" title="表示倍率を100%に戻す（0キー）">100%</button>
+      <button type="button" id="zoomIn" aria-label="紙面を拡大" title="紙面を拡大（＋キー / Ctrl+ホイール上）">＋</button>
+    </span>
+    <button type="button" id="fullscreenBtn" aria-label="紙面だけを全画面表示" aria-pressed="false" title="紙面だけを全画面表示（Fキー / Escで終了）">全画面</button>
     <a class="btn" href="print.html" target="_blank">全ページ印刷</a>
     <a class="btn" href="manga.pdf" target="_blank">A4 PDF</a>
   </div>
@@ -694,7 +736,7 @@ def build_reader_html(
   <div id="stage" class="stage"></div>
   <div id="captionBar" class="caption-bar"></div>
 </main>
-<footer>画像左側クリックまたは「←」キーで次へ進みます ／ コマ画像未生成のページはネーム枠で表示されます</footer>
+<footer>画像左側クリックまたは「←」キーで次へ進みます ／ ＋−ボタン・Ctrl+ホイールで紙面だけ拡大縮小 ／ 「全画面」またはFキーで紙面だけ全画面表示（Escで終了）</footer>
 <script>
 const PAGES = {pages_json};
 let idx = 0;
@@ -708,6 +750,12 @@ const nextBtn = document.getElementById('nextBtn');
 const prevBtn = document.getElementById('prevBtn');
 const modeSingle = document.getElementById('modeSingle');
 const modeSpread = document.getElementById('modeSpread');
+const zoomOut = document.getElementById('zoomOut');
+const zoomIn = document.getElementById('zoomIn');
+const zoomReset = document.getElementById('zoomReset');
+const fullscreenBtn = document.getElementById('fullscreenBtn');
+const MIN_ZOOM = 0.5, MAX_ZOOM = 3.0, ZOOM_STEP = 0.25;
+let zoom = 1;
 
 PAGES.forEach((p, i) => {{
   const opt = document.createElement('option');
@@ -764,7 +812,79 @@ function render() {{
     prevBtn.disabled = rightIdx === 0;
     nextBtn.disabled = leftIdx >= PAGES.length - 1;
   }}
+  applyZoom();
 }}
+
+function pageAspect() {{
+  const im = stage.querySelector('img');
+  if (im && im.naturalWidth > 0 && im.naturalHeight > 0) return im.naturalWidth / im.naturalHeight;
+  return 1414 / 2000;
+}}
+
+function computeFitHeight() {{
+  const fs = document.fullscreenElement === stage;
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const pad = fs ? 24 : 8;
+  const availH = Math.max(120, (fs ? vh : vh - 150) - pad);
+  let availW;
+  if (spread) {{
+    const stageW = fs ? vw - 24 : vw - 32;
+    availW = Math.max(80, (stageW - 6) / 2 - pad);
+  }} else {{
+    availW = Math.max(80, (fs ? vw - 24 : vw - 32) - pad);
+  }}
+  const asp = pageAspect();
+  return Math.max(120, Math.min(availH, availW / asp));
+}}
+
+function applyZoom() {{
+  const fitH = computeFitHeight();
+  stage.style.setProperty('--fit-h', fitH.toFixed(1) + 'px');
+  stage.style.setProperty('--zoom', String(zoom));
+  stage.classList.toggle('is-zoomed', zoom > 1.001);
+  zoomReset.textContent = Math.round(zoom * 100) + '%';
+  zoomOut.disabled = zoom <= MIN_ZOOM + 0.001;
+  zoomIn.disabled = zoom >= MAX_ZOOM - 0.001;
+}}
+
+function setZoom(v) {{
+  zoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, Math.round(v * 100) / 100));
+  applyZoom();
+}}
+function stepZoom(dir) {{ setZoom(zoom + dir * ZOOM_STEP); }}
+
+zoomOut.onclick = () => stepZoom(-1);
+zoomIn.onclick = () => stepZoom(1);
+zoomReset.onclick = () => {{ setZoom(1); stage.scrollTo(0, 0); }};
+
+if (stage.requestFullscreen) {{
+  fullscreenBtn.onclick = () => {{
+    if (document.fullscreenElement === stage) {{
+      document.exitFullscreen();
+    }} else {{
+      stage.requestFullscreen().catch(() => {{}});
+    }}
+  }};
+  document.addEventListener('fullscreenchange', () => {{
+    const fs = document.fullscreenElement === stage;
+    fullscreenBtn.textContent = fs ? '全画面終了' : '全画面';
+    fullscreenBtn.setAttribute('aria-pressed', fs ? 'true' : 'false');
+    requestAnimationFrame(() => applyZoom());
+  }});
+}} else {{
+  fullscreenBtn.hidden = true;
+}}
+
+stage.addEventListener('load', () => applyZoom(), true);
+window.addEventListener('resize', () => applyZoom());
+
+// Ctrl+ホイール／トラックパッドのピンチはブラウザ拡大を止め、紙面だけを拡大縮小
+document.addEventListener('wheel', (e) => {{
+  if (!e.ctrlKey) return;
+  e.preventDefault();
+  stepZoom(e.deltaY < 0 ? 1 : -1);
+}}, {{ passive: false }});
 
 function move(delta) {{
   if (spread) {{
@@ -780,12 +900,27 @@ function move(delta) {{
 nextBtn.onclick = () => move(1);
 prevBtn.onclick = () => move(-1);
 pageSelect.onchange = () => {{ idx = Number(pageSelect.value); render(); }};
-modeSingle.onclick = () => {{ spread = false; modeSingle.classList.add('active'); modeSpread.classList.remove('active'); render(); }};
-modeSpread.onclick = () => {{ spread = true; modeSpread.classList.add('active'); modeSingle.classList.remove('active'); render(); }};
+modeSingle.onclick = () => {{ spread = false; modeSingle.classList.add('active'); modeSpread.classList.remove('active'); stage.scrollTo(0, 0); render(); }};
+modeSpread.onclick = () => {{ spread = true; modeSpread.classList.add('active'); modeSingle.classList.remove('active'); stage.scrollTo(0, 0); render(); }};
 
 document.addEventListener('keydown', (e) => {{
+  // ブラウザのページ拡大（Ctrl＋＋/−/0）を抑止し、紙面だけを拡大縮小
+  if (e.ctrlKey && (e.key === '+' || e.key === '=' || e.key === '-' || e.key === '_' || e.key === '0')) {{
+    e.preventDefault();
+    if (e.key === '0') {{ setZoom(1); stage.scrollTo(0, 0); }}
+    else if (e.key === '+' || e.key === '=') stepZoom(1);
+    else stepZoom(-1);
+    return;
+  }}
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.key === 'ArrowLeft') {{ e.preventDefault(); move(1); }}
   if (e.key === 'ArrowRight') {{ e.preventDefault(); move(-1); }}
+  if (e.key === '+' || e.key === '=') {{ e.preventDefault(); stepZoom(1); }}
+  if (e.key === '-' || e.key === '_') {{ e.preventDefault(); stepZoom(-1); }}
+  if (e.key === '0') {{ e.preventDefault(); setZoom(1); stage.scrollTo(0, 0); }}
+  if (e.key === 'f' || e.key === 'F') {{
+    if (!fullscreenBtn.hidden) {{ e.preventDefault(); fullscreenBtn.click(); }}
+  }}
 }});
 
 render();

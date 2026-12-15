@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 04 - 資治通鑑 第十二巻 漢紀四</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p04_k01.png" alt="Page 4 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:552px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">梁王・彭越は陳豨討</span><span class="vcol">伐の徴兵に病と称し</span><span class="vcol">て自ら出ず、将軍に</span><span class="vcol">兵を率いさせただけ</span><span class="vcol">だった。劉邦は怒り、</span><span class="vcol">使者に詰問させた。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p04_k02.png" alt="Page 4 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:380px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">彭越は恐れて自ら謝</span><span class="vcol">罪しようとしたが、</span><span class="vcol">将軍の扈輒に止めら</span><span class="vcol">れ、ついに捕縛され</span><span class="vcol">て蜀へ送られる途中</span><span class="vcol">であった。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p04_k03.png" alt="Page 4 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:386px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">彭越を蜀へ流すとは</span><span class="vcol">甘い。ここで始末し</span><span class="vcol">なければ後患を残し</span><span class="vcol">ます。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p04_k04.png" alt="Page 4 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">彭越は再び謀反の罪</span><span class="vcol">を着せられて処刑さ</span><span class="vcol">れ、その肉を塩漬け</span><span class="vcol">にして諸侯に送られ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p04_k05.png" alt="Page 4 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">梁の大夫・欒布は斉</span><span class="vcol">から戻ると、彭越の</span><span class="vcol">首の下で復命し、祠</span><span class="vcol">を設えて慟哭した。</span><span class="vcol">役人が捕らえ、劉邦</span><span class="vcol">は煮殺そうとした。</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p04_k06.png" alt="Page 4 Panel 6" style="object-position:center 20%;"><div class="balloon speech" style="left:461px;top:12px;width:127px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">彭越が反したならば、</span><span class="vcol">誰か降伏せぬ者ぞ。</span><span class="vcol">煮るならば煮られよ！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="folio right">4</div><div class="folio-title">資治通鑑 第十二巻 漢紀四 — 彭越の死と欒布の涙——功臣の最期（前196年）</div></div></body></html>

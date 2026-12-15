@@ -1,0 +1,1349 @@
+{
+  "work_id": "vol10",
+  "title": "資治通鑑 第十巻 漢紀二",
+  "subtitle": "井陘の背水の陣・広武君師事・随何の弁舌・陳平の反間計・紀信の身代わり・濰水の戦い・広武の対峙と鴻溝の和（前204〜前203年）",
+  "author": "司馬光（編）",
+  "source_file": "和訳/巻10.txt",
+  "era_negative": "(katana, curved sword, samurai armor, kabuto)1.4, (standing collar, mandarin collar, high neck collar, qing queue, braided queue)1.4, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie, glasses)1.3, (tang dynasty, song dynasty, ming dynasty, qing dynasty, japanese kimono, japanese clothes, obi)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+  "cast": {
+    "liu_bang": {
+      "name": "劉邦（漢王・高帝）",
+      "role": "漢王・皇帝",
+      "appearance_en": "bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown"
+    },
+    "xiang_yu": {
+      "name": "項羽（項籍）",
+      "role": "西楚の覇王",
+      "appearance_en": "towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak"
+    },
+    "zhang_liang": {
+      "name": "張良（子房）",
+      "role": "漢の軍師",
+      "appearance_en": "slender refined keen-eyed strategist Zhang Liang with thin beard in dark Han scholar robe and tall jinxian guan cap"
+    },
+    "han_xin": {
+      "name": "韓信",
+      "role": "漢の大将軍",
+      "appearance_en": "tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe"
+    },
+    "chen_ping": {
+      "name": "陳平",
+      "role": "漢の護軍中尉・丞相",
+      "appearance_en": "handsome clever middle-aged strategist Chen Ping with neat short beard in dark Han official robe and tall jinxian guan cap"
+    },
+    "xiao_he": {
+      "name": "蕭何",
+      "role": "漢の丞相・相国",
+      "appearance_en": "composed middle-aged bearded chancellor Xiao He in dark Han official robe with wide sleeves and tall jinxian guan cap"
+    },
+    "fan_kuai": {
+      "name": "樊噲",
+      "role": "漢の猛将",
+      "appearance_en": "burly rugged bearded general Fan Kuai with fierce eyebrows in dark Han lamellar armor and military cap"
+    },
+    "li_yiji": {
+      "name": "酈食其（酈生）",
+      "role": "漢の弁士",
+      "appearance_en": "tall lean white-bearded elderly scholar Li Yiji in plain dark Han robe and tall cloth scholar cap"
+    },
+    "zhang_er": {
+      "name": "張耳",
+      "role": "趙王",
+      "appearance_en": "dignified middle-aged bearded Zhao king Zhang Er in dark royal robe with crossed collar and tall guan crown"
+    },
+    "chen_yu": {
+      "name": "陳余（成安君）",
+      "role": "趙の将軍",
+      "appearance_en": "proud bearded Zhao general Chen Yu in dark lamellar armor and Zhao military cap"
+    },
+    "li_zuoche": {
+      "name": "李左車（広武君）",
+      "role": "趙の知将",
+      "appearance_en": "white-bearded elderly strategist Li Zuoche in dark scholar robe and tall cloth cap with calm wise eyes"
+    },
+    "zhao_wang_xie": {
+      "name": "趙王歇",
+      "role": "趙の王",
+      "appearance_en": "young worried Zhao king Xie in dark royal robe and tall guan crown"
+    },
+    "sui_he": {
+      "name": "随何",
+      "role": "漢の弁士",
+      "appearance_en": "witty middle-aged bearded Han diplomat Sui He in dark scholar robe and tall jinxian guan cap"
+    },
+    "qing_bu": {
+      "name": "黥布（英布・九江王）",
+      "role": "九江王・淮南王",
+      "appearance_en": "fierce scarred bearded warrior-king Qing Bu with a facial tattoo mark, dark royal robe over lamellar armor and tall guan crown"
+    },
+    "ji_xin": {
+      "name": "紀信",
+      "role": "漢の将軍",
+      "appearance_en": "loyal bearded Han general Ji Xin in dark lamellar armor and Han military cap"
+    },
+    "cao_jiu": {
+      "name": "曹咎",
+      "role": "楚の大司馬",
+      "appearance_en": "hot-tempered bearded Chu general Cao Jiu in dark lamellar armor and Chu military cap"
+    },
+    "long_qie": {
+      "name": "龍且",
+      "role": "楚の大将",
+      "appearance_en": "arrogant muscular bearded Chu general Long Qie in heavy dark lamellar armor and Chu military cap"
+    },
+    "kuai_che": {
+      "name": "蒯徹",
+      "role": "斉の弁士",
+      "appearance_en": "sharp-eyed persuasive itinerant strategist Kuai Che in plain dark Han scholar robe and simple cloth cap"
+    },
+    "wu_she": {
+      "name": "武渉",
+      "role": "楚の使者",
+      "appearance_en": "earnest middle-aged bearded Chu envoy Wu She in dark diplomatic robe and tall guan cap"
+    },
+    "tian_rong": {
+      "name": "田栄",
+      "role": "斉王",
+      "appearance_en": "fierce bearded Qi king Tian Rong in dark royal robe over lamellar armor and tall guan crown"
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "layout": "6_wide_top",
+      "subtitle": "井陘の戦い①——背水の陣、趙軍二十万を前に（前204年）",
+      "panels": [
+        {
+          "shot_ja": "井陘口に集結する趙軍二十万と険しい山道",
+          "shot_en": "wide daunting mountain pass of Jingxing with narrow winding road between steep cliffs, massive Zhao army in Han-era lamellar armor and spear banners a",
+          "scene_ja": "井陘口に集結する趙軍二十万と険しい山道",
+          "prompt_en": "wide daunting mountain pass of Jingxing with narrow winding road between steep cliffs, massive Zhao army in Han-era lamellar armor and spear banners a",
+          "characters": [
+            "chen_yu",
+            "zhao_wang_xie"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "冬十月、韓信・張耳は数万の漢軍を率いて趙を攻めた。趙王歇と成安君・陳余は井陘口に二十万と号する大軍を集めた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, proud bearded Zhao general Chen Yu in dark lamellar armor and Zhao military cap, young worried Zhao king Xie in dark royal robe and tall guan crown, wide daunting mountain pass of Jingxing with narrow winding road between steep cliffs, massive Zhao army in Han-era lamellar armor and spear banners arrayed across the valley, Zhao king and general on a raised command platform, war banners fluttering, dramatic overhead composition, Han dynasty military",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "李左車、陳余に井陘の険を説く",
+          "shot_en": "inside Zhao command tent, white-bearded elderly strategist Li Zuoche in dark Han scholar robe and tall cloth cap earnestly gesturing toward the distan",
+          "scene_ja": "李左車、陳余に井陘の険を説く",
+          "prompt_en": "inside Zhao command tent, white-bearded elderly strategist Li Zuoche in dark Han scholar robe and tall cloth cap earnestly gesturing toward the distan",
+          "characters": [
+            "li_zuoche",
+            "chen_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "井陘の道は車二列を通さず。深溝高塁を築き、奇兵で糧道を断つべし。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, white-bearded elderly strategist Li Zuoche in dark scholar robe and tall cloth cap with calm wise eyes, proud bearded Zhao general Chen Yu in dark lamellar armor and Zhao military cap, inside Zhao command tent, white-bearded elderly strategist Li Zuoche in dark Han scholar robe and tall cloth cap earnestly gesturing toward the distant mountain pass, proud bearded general Chen Yu in dark Han lamellar armor and military cap listening with dismissive frown, Han dynasty military tent",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4, (map)1.3, (open book)1.6, (paper)1.5"
+        },
+        {
+          "shot_ja": "陳余、李左車の策を退ける",
+          "shot_en": "proud bearded Zhao general Chen Yu in dark Han lamellar armor and military cap standing arms crossed with arrogant confident smirk, exhaling dismissiv",
+          "scene_ja": "陳余、李左車の策を退ける",
+          "prompt_en": "proud bearded Zhao general Chen Yu in dark Han lamellar armor and military cap standing arms crossed with arrogant confident smirk, exhaling dismissiv",
+          "characters": [
+            "chen_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "義兵は奇計を用いず。韓信ごとき若輩、恐るるに足らず！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, proud bearded Zhao general Chen Yu in dark lamellar armor and Zhao military cap, proud bearded Zhao general Chen Yu in dark Han lamellar armor and military cap standing arms crossed with arrogant confident smirk, exhaling dismissively, Zhao war banners and tent interior behind him, dramatic shadows, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "偵察の報告に喜ぶ韓信",
+          "shot_en": "inside Han army night tent lit by oil lamp, tall lean sharp-eyed general Han Xin in dark Han lamellar armor over crossed-collar robe leaning forward w",
+          "scene_ja": "偵察の報告に喜ぶ韓信",
+          "prompt_en": "inside Han army night tent lit by oil lamp, tall lean sharp-eyed general Han Xin in dark Han lamellar armor over crossed-collar robe leaning forward w",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "趙軍は李左車の策を用いずか。ならば勝てる！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, inside Han army night tent lit by oil lamp, tall lean sharp-eyed general Han Xin in dark Han lamellar armor over crossed-collar robe leaning forward with a rare fierce smile, fist clenched on knee, Han dynasty military",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "井陘口を前に背水の陣を敷く漢軍",
+          "shot_en": "wide night mountain gorge under cold moon, Han army in dark lamellar armor setting up camp with torches, a long column of two thousand light cavalry c",
+          "scene_ja": "井陘口を前に背水の陣を敷く漢軍",
+          "prompt_en": "wide night mountain gorge under cold moon, Han army in dark lamellar armor setting up camp with torches, a long column of two thousand light cavalry c",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は井陘口の三十里手前で宿営し、夜半、軽騎兵二千に赤旗を持たせ間道の山陰へ伏せた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "no humans, wide night mountain gorge under cold moon, Han army in dark lamellar armor setting up camp with torches, a long column of two thousand light cavalry carrying bright red flags disappearing along a hidden mountain path, river glinting in the valley, Han dynasty military, dramatic night scene, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "翌朝、川を背に陣を敷く漢軍と嘲る趙軍",
+          "shot_en": "wide contrasting battlefield composition, left Han army in dark lamellar armor drawn up with their backs to a wide river and Han Xin standing calmly b",
+          "scene_ja": "翌朝、川を背に陣を敷く漢軍と嘲る趙軍",
+          "prompt_en": "wide contrasting battlefield composition, left Han army in dark lamellar armor drawn up with their backs to a wide river and Han Xin standing calmly b",
+          "characters": [
+            "han_xin",
+            "chen_yu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "明けて、韓信はわざと川を背にして陣を敷いた。趙軍はこれを見て皆大笑した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, proud bearded Zhao general Chen Yu in dark lamellar armor and Zhao military cap, wide contrasting battlefield composition, left Han army in dark lamellar armor drawn up with their backs to a wide river and Han Xin standing calmly before them, right Zhao army on higher ground laughing and pointing from their fortifications under Chen Yu, Han dynasty banners, dramatic tension",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "6_wide_bottom",
+      "subtitle": "井陘の戦い②——赤旗沸き、趙軍総崩れ（前204年）",
+      "panels": [
+        {
+          "shot_ja": "決死の漢軍、趙軍の総攻撃を受ける",
+          "shot_en": "fierce close combat at a riverbank, Han general Han Xin in dark Han lamellar armor shouting and thrusting a halberd forward, Han soldiers in lamellar ",
+          "scene_ja": "決死の漢軍、趙軍の総攻撃を受ける",
+          "prompt_en": "fierce close combat at a riverbank, Han general Han Xin in dark Han lamellar armor shouting and thrusting a halberd forward, Han soldiers in lamellar ",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "退路はなし！ この一戦に勝てば生き、退けば死あるのみ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, fierce close combat at a riverbank, Han general Han Xin in dark Han lamellar armor shouting and thrusting a halberd forward, Han soldiers in lamellar armor fighting desperately with backs to the river behind, Zhao troops swarming from front, ink brush action lines, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "伏兵、趙軍の本営に赤旗を掲げる",
+          "shot_en": "dramatic wide view of the Zhao fortress on high ground now overrun by Han light cavalry who plant dozens of bright red Han flags on the ramparts and w",
+          "scene_ja": "伏兵、趙軍の本営に赤旗を掲げる",
+          "prompt_en": "dramatic wide view of the Zhao fortress on high ground now overrun by Han light cavalry who plant dozens of bright red Han flags on the ramparts and w",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "その時、山陰に伏せていた二千の騎兵が突如、趙軍の空になった本営に殺到し、赤い漢の旗を立てた！",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "no humans, dramatic wide view of the Zhao fortress on high ground now overrun by Han light cavalry who plant dozens of bright red Han flags on the ramparts and watchtowers, empty Zhao camp in disarray, dust and battle smoke, Han dynasty warfare, striking visual contrast, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "赤旗を見て色を失う趙軍の兵士たち",
+          "shot_en": "panicked Zhao soldiers in Han-era lamellar armor and military caps pointing in terror toward the red flags on the hill behind them, dropping spears an",
+          "scene_ja": "赤旗を見て色を失う趙軍の兵士たち",
+          "prompt_en": "panicked Zhao soldiers in Han-era lamellar armor and military caps pointing in terror toward the red flags on the hill behind them, dropping spears an",
+          "characters": [
+            "chen_yu"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "本営が落ちた！ 漢の旗だ！ 我らは挟撃された！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, proud bearded Zhao general Chen Yu in dark lamellar armor and Zhao military cap, panicked Zhao soldiers in Han-era lamellar armor and military caps pointing in terror toward the red flags on the hill behind them, dropping spears and turning to flee, their general Chen Yu in dark lamellar armor gripping his sword in shock among the chaos, Han dynasty battlefield",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "壊乱する趙軍を討つ漢軍",
+          "shot_en": "dynamic diagonal battlefield composition, Han soldiers in dark lamellar armor charging from left and right with spears and halberds, disorderly Zhao s",
+          "scene_ja": "壊乱する趙軍を討つ漢軍",
+          "prompt_en": "dynamic diagonal battlefield composition, Han soldiers in dark lamellar armor charging from left and right with spears and halberds, disorderly Zhao s",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "趙軍は大いに混乱し、逃げる者を追って漢軍は四方から討ちかかり、大勝を得た。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1boy, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, dynamic diagonal battlefield composition, Han soldiers in dark lamellar armor charging from left and right with spears and halberds, disorderly Zhao soldiers fleeing and falling, Han Xin on horseback leading the counterattack, dust and motion lines, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "成安君・陳余、泜水のほとりで果てる",
+          "shot_en": "tragic moment at the bank of a shallow river, wounded Zhao general Chen Yu in dark Han lamellar armor kneeling and falling amidst broken banners and r",
+          "scene_ja": "成安君・陳余、泜水のほとりで果てる",
+          "prompt_en": "tragic moment at the bank of a shallow river, wounded Zhao general Chen Yu in dark Han lamellar armor kneeling and falling amidst broken banners and r",
+          "characters": [
+            "chen_yu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "成安君・陳余は泜水のほとりで斬られ、趙王歇は捕らえられた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1boy, proud bearded Zhao general Chen Yu in dark lamellar armor and Zhao military cap, tragic moment at the bank of a shallow river, wounded Zhao general Chen Yu in dark Han lamellar armor kneeling and falling amidst broken banners and reeds, distant Han cavalry approaching, overcast sky, somber atmosphere, Han dynasty battlefield",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "広武君・李左車の捕縛",
+          "shot_en": "two Han soldiers in dark lamellar armor tightly binding the arms of elderly white-bearded strategist Li Zuoche in dark scholar robe and tall cloth cap",
+          "scene_ja": "広武君・李左車の捕縛",
+          "prompt_en": "two Han soldiers in dark lamellar armor tightly binding the arms of elderly white-bearded strategist Li Zuoche in dark scholar robe and tall cloth cap",
+          "characters": [
+            "li_zuoche"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は『広武君を生け捕りにした者に千金を与える』と触れさせ、李左車は縛られて韓信の前に引き出された。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, white-bearded elderly strategist Li Zuoche in dark scholar robe and tall cloth cap with calm wise eyes, two Han soldiers in dark lamellar armor tightly binding the arms of elderly white-bearded strategist Li Zuoche in dark scholar robe and tall cloth cap, Li Zuoche standing with dignified calm, ragged captured Zhao banners in background, morning light, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "6_classic",
+      "subtitle": "広武君を師とし、燕・斉を図る——韓信の器量",
+      "panels": [
+        {
+          "shot_ja": "韓信、李左車の縄を解き東面して師事",
+          "shot_en": "inside a Han military tent, Han general Han Xin in dark lamellar armor bowing respectfully with hands clasped toward elderly white-bearded strategist ",
+          "scene_ja": "韓信、李左車の縄を解き東面して師事",
+          "prompt_en": "inside a Han military tent, Han general Han Xin in dark lamellar armor bowing respectfully with hands clasped toward elderly white-bearded strategist ",
+          "characters": [
+            "han_xin",
+            "li_zuoche"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は李左車の縄を解き、東面の上座に座らせて師として事えた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, white-bearded elderly strategist Li Zuoche in dark scholar robe and tall cloth cap with calm wise eyes, inside a Han military tent, Han general Han Xin in dark lamellar armor bowing respectfully with hands clasped toward elderly white-bearded strategist Li Zuoche seated in the honored eastern seat in dark scholar robe and tall cloth cap, captured banners in corner, humble solemn mood, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "韓信、燕・斉攻略の策を問う",
+          "shot_en": "Han general Han Xin seated attentively across from elderly strategist Li Zuoche in a candlelit tent, Han Xin leaning forward with sincere questioning ",
+          "scene_ja": "韓信、燕・斉攻略の策を問う",
+          "prompt_en": "Han general Han Xin seated attentively across from elderly strategist Li Zuoche in a candlelit tent, Han Xin leaning forward with sincere questioning ",
+          "characters": [
+            "han_xin",
+            "li_zuoche"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "北の燕、東の斉を攻めんと思う。いかにすれば功を成さん？",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, white-bearded elderly strategist Li Zuoche in dark scholar robe and tall cloth cap with calm wise eyes, Han general Han Xin seated attentively across from elderly strategist Li Zuoche in a candlelit tent, Han Xin leaning forward with sincere questioning eyes, Li Zuoche composed in dark scholar robe and tall cloth cap, Han dynasty military council",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "李左車、辞しつつも策を説く",
+          "shot_en": "close chest-up portrait of elderly white-bearded strategist Li Zuoche in dark Han scholar robe and tall cloth cap, calm wise eyes slightly lowered, hu",
+          "scene_ja": "李左車、辞しつつも策を説く",
+          "prompt_en": "close chest-up portrait of elderly white-bearded strategist Li Zuoche in dark Han scholar robe and tall cloth cap, calm wise eyes slightly lowered, hu",
+          "characters": [
+            "li_zuoche"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "敗亡の俘虜に過ぎぬ臣に、何の策がありましょう。ただ……",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, white-bearded elderly strategist Li Zuoche in dark scholar robe and tall cloth cap with calm wise eyes, close chest-up portrait of elderly white-bearded strategist Li Zuoche in dark Han scholar robe and tall cloth cap, calm wise eyes slightly lowered, humble yet penetrating expression, tent interior with oil lamp glow, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "李左車の献策——燕に使者、斉へは奇策",
+          "shot_en": "elderly strategist Li Zuoche gesturing calmly with open palm while speaking across a low wooden table to Han general Han Xin who nods with brightening",
+          "scene_ja": "李左車の献策——燕に使者、斉へは奇策",
+          "prompt_en": "elderly strategist Li Zuoche gesturing calmly with open palm while speaking across a low wooden table to Han general Han Xin who nods with brightening",
+          "characters": [
+            "li_zuoche",
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "兵を休め、燕に使者を送れば燕は従う。次に斉へ大兵を向くべし。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, white-bearded elderly strategist Li Zuoche in dark scholar robe and tall cloth cap with calm wise eyes, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, elderly strategist Li Zuoche gesturing calmly with open palm while speaking across a low wooden table to Han general Han Xin who nods with brightening eyes, oil lamp and simple tent interior, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "燕を平らぐ漢の使者",
+          "shot_en": "wide view of a Han dynasty northern fortress city gate opening under pale dawn sky, a small Han diplomatic mission of riders in dark robes and caps ap",
+          "scene_ja": "燕を平らぐ漢の使者",
+          "prompt_en": "wide view of a Han dynasty northern fortress city gate opening under pale dawn sky, a small Han diplomatic mission of riders in dark robes and caps ap",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信はその計を用い、燕は戦わずして降った。次に東の斉へ兵を向けようとした。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, wide view of a Han dynasty northern fortress city gate opening under pale dawn sky, a small Han diplomatic mission of riders in dark robes and caps approaching with blank banners, cool mist over mountains, peaceful surrender atmosphere, Han dynasty, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "韓信、斉攻略へ軍を進める",
+          "shot_en": "Han general Han Xin in dark lamellar armor on horseback at the head of a long marching column of Han infantry and banners moving east along a mountain",
+          "scene_ja": "韓信、斉攻略へ軍を進める",
+          "prompt_en": "Han general Han Xin in dark lamellar armor on horseback at the head of a long marching column of Han infantry and banners moving east along a mountain",
+          "characters": [
+            "han_xin"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "一方、漢王の側では、項羽の大軍と対峙する日々が続いていた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1boy, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, Han general Han Xin in dark lamellar armor on horseback at the head of a long marching column of Han infantry and banners moving east along a mountain road, determined profile, windswept cloak, Han dynasty campaign",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "6_classic",
+      "subtitle": "随何の弁舌——九江王・黥布を漢へ引き込む（前204年）",
+      "panels": [
+        {
+          "shot_ja": "九江の宮殿で黥布に謁見する随何",
+          "shot_en": "inside a southern Chinese palace hall, witty Han diplomat Sui He in dark scholar robe and tall jinxian guan cap standing and speaking boldly with open",
+          "scene_ja": "九江の宮殿で黥布に謁見する随何",
+          "prompt_en": "inside a southern Chinese palace hall, witty Han diplomat Sui He in dark scholar robe and tall jinxian guan cap standing and speaking boldly with open",
+          "characters": [
+            "sui_he",
+            "qing_bu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "大王が楚を強しとし漢を弱しとするゆえ、私が参ったのです。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, witty middle-aged bearded Han diplomat Sui He in dark scholar robe and tall jinxian guan cap, fierce scarred bearded warrior-king Qing Bu with a facial tattoo mark, dark royal robe over lamellar armor and tall guan crown, inside a southern Chinese palace hall, witty Han diplomat Sui He in dark scholar robe and tall jinxian guan cap standing and speaking boldly with open hand, warrior-king Qing Bu in dark royal robe over lamellar armor and tall guan crown seated on dais listening with guarded frown, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "楚の使者の前で告げる随何",
+          "shot_en": "tense palace hall, Han diplomat Sui He striding forward and pointing at shocked Chu envoy seated beside him, declaring loudly, King Qing Bu rising hal",
+          "scene_ja": "楚の使者の前で告げる随何",
+          "prompt_en": "tense palace hall, Han diplomat Sui He striding forward and pointing at shocked Chu envoy seated beside him, declaring loudly, King Qing Bu rising hal",
+          "characters": [
+            "sui_he",
+            "qing_bu"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "九江王はすでに漢に帰しました！ 楚がなぜ出兵できましょう！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, witty middle-aged bearded Han diplomat Sui He in dark scholar robe and tall jinxian guan cap, fierce scarred bearded warrior-king Qing Bu with a facial tattoo mark, dark royal robe over lamellar armor and tall guan crown, tense palace hall, Han diplomat Sui He striding forward and pointing at shocked Chu envoy seated beside him, declaring loudly, King Qing Bu rising halfway with startled angry face, Chu envoy recoiling and reaching for sword, retainers in Han robes reacting, dramatic diagonal composition, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "随何、黥布を説き伏せる",
+          "shot_en": "close two-shot in palace hall, Sui He leaning in urgently with intense persuasive eyes and raised finger, Qing Bu gripping the armrest of his seat wit",
+          "scene_ja": "随何、黥布を説き伏せる",
+          "prompt_en": "close two-shot in palace hall, Sui He leaning in urgently with intense persuasive eyes and raised finger, Qing Bu gripping the armrest of his seat wit",
+          "characters": [
+            "sui_he",
+            "qing_bu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "事はすでに定まりました。楚の使者を殺し、漢と通じるべきです！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, witty middle-aged bearded Han diplomat Sui He in dark scholar robe and tall jinxian guan cap, fierce scarred bearded warrior-king Qing Bu with a facial tattoo mark, dark royal robe over lamellar armor and tall guan crown, close two-shot in palace hall, Sui He leaning in urgently with intense persuasive eyes and raised finger, Qing Bu gripping the armrest of his seat with furrowed brow, decision forming in his eyes, flickering torchlight, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "九江を攻める楚の龍且",
+          "shot_en": "fierce battle outside a southern walled city, arrogant Chu general Long Qie in heavy dark Han lamellar armor leading cavalry and infantry attack throu",
+          "scene_ja": "九江を攻める楚の龍且",
+          "prompt_en": "fierce battle outside a southern walled city, arrogant Chu general Long Qie in heavy dark Han lamellar armor leading cavalry and infantry attack throu",
+          "characters": [
+            "long_qie"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楚は項声と龍且を遣わして九江を攻め、数カ月後、龍且は九江の軍を破った。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, arrogant muscular bearded Chu general Long Qie in heavy dark lamellar armor and Chu military cap, fierce battle outside a southern walled city, arrogant Chu general Long Qie in heavy dark Han lamellar armor leading cavalry and infantry attack through smoke and dust, Chu banners, defended gates, dynamic charging composition, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "劉邦、床に座したまま足を洗いながら黥布に会う",
+          "shot_en": "inside a humble Han military tent, bearded high-nosed Liu Bang in dark Han king robe and tall black guan crown slouching casually on a raised couch wi",
+          "scene_ja": "劉邦、床に座したまま足を洗いながら黥布に会う",
+          "prompt_en": "inside a humble Han military tent, bearded high-nosed Liu Bang in dark Han king robe and tall black guan crown slouching casually on a raised couch wi",
+          "characters": [
+            "liu_bang",
+            "qing_bu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "黥布は敗れて漢へ逃げ込んだ。漢王は寝台に足を投げ出し、足を洗わせながら黥布を引見した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, fierce scarred bearded warrior-king Qing Bu with a facial tattoo mark, dark royal robe over lamellar armor and tall guan crown, inside a humble Han military tent, bearded high-nosed Liu Bang in dark Han king robe and tall black guan crown slouching casually on a raised couch with bare feet in a basin while having his feet washed by a servant, warrior-king Qing Bu in dark royal robe standing rigid with humiliated furious expression, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "王同然の宿舎を与えられ驚く黥布",
+          "shot_en": "Qing Bu in dark royal robe over lamellar armor and tall guan crown standing inside a luxurious Han dynasty guest tent filled with fine lacquer vessels",
+          "scene_ja": "王同然の宿舎を与えられ驚く黥布",
+          "prompt_en": "Qing Bu in dark royal robe over lamellar armor and tall guan crown standing inside a luxurious Han dynasty guest tent filled with fine lacquer vessels",
+          "characters": [
+            "qing_bu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "我が宿舎、帳幕・器財・侍従まで漢王と同じとは……！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, fierce scarred bearded warrior-king Qing Bu with a facial tattoo mark, dark royal robe over lamellar armor and tall guan crown, Qing Bu in dark royal robe over lamellar armor and tall guan crown standing inside a luxurious Han dynasty guest tent filled with fine lacquer vessels, silk curtains and attendants in Han dress, his anger turning to astonished satisfaction, warm lamp light, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "6_wide_top",
+      "subtitle": "陳平の反間計——数万斤の黄金と、崩れゆく項羽の信頼（前204年）",
+      "panels": [
+        {
+          "shot_ja": "荥陽の漢王陣営、陳平の献策",
+          "shot_en": "inside the Han camp at Xingyang, bearded Liu Bang in dark Han king robe and black guan crown leaning forward on a low table with serious eyes, strateg",
+          "scene_ja": "荥陽の漢王陣営、陳平の献策",
+          "prompt_en": "inside the Han camp at Xingyang, bearded Liu Bang in dark Han king robe and black guan crown leaning forward on a low table with serious eyes, strateg",
+          "characters": [
+            "liu_bang",
+            "chen_ping"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "天下はいつ定まるのか。陳平よ、汝の見るところを聞こう。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, handsome clever middle-aged strategist Chen Ping with neat short beard in dark Han official robe and tall jinxian guan cap, inside the Han camp at Xingyang, bearded Liu Bang in dark Han king robe and black guan crown leaning forward on a low table with serious eyes, strategist Chen Ping in dark Han official robe and tall jinxian guan cap standing beside him leaning in with a cunning smile, Han dynasty military tent",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "陳平の反間の策",
+          "shot_en": "close portrait of clever bearded strategist Chen Ping in dark Han official robe and tall jinxian guan cap, raising one finger with a subtle knowing sm",
+          "scene_ja": "陳平の反間の策",
+          "prompt_en": "close portrait of clever bearded strategist Chen Ping in dark Han official robe and tall jinxian guan cap, raising one finger with a subtle knowing sm",
+          "characters": [
+            "chen_ping"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "項王の忠臣は数人。数万斤の黄金で、その君臣を離間させましょう。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, handsome clever middle-aged strategist Chen Ping with neat short beard in dark Han official robe and tall jinxian guan cap, close portrait of clever bearded strategist Chen Ping in dark Han official robe and tall jinxian guan cap, raising one finger with a subtle knowing smile, flickering oil lamp light from below, conspiratorial atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "劉邦、黄金四万斤を惜しまず与える",
+          "shot_en": "Liu Bang in dark Han king robe and tall guan crown decisively pushing a large bronze basin overflowing with gold ingots and coins toward strategist Ch",
+          "scene_ja": "劉邦、黄金四万斤を惜しまず与える",
+          "prompt_en": "Liu Bang in dark Han king robe and tall guan crown decisively pushing a large bronze basin overflowing with gold ingots and coins toward strategist Ch",
+          "characters": [
+            "liu_bang",
+            "chen_ping"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "よし！ 金四万斤を任せる。使い道は汝に一任する！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, handsome clever middle-aged strategist Chen Ping with neat short beard in dark Han official robe and tall jinxian guan cap, Liu Bang in dark Han king robe and tall guan crown decisively pushing a large bronze basin overflowing with gold ingots and coins toward strategist Chen Ping, Chen Ping accepting with a deep respectful bow, Han dynasty tent interior, dramatic contrast of dark ink and bright gold",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "項羽の使者を丁重に迎える陳平",
+          "shot_en": "elaborate Han dynasty banquet setting inside a military tent, Chen Ping in dark official robe and tall jinxian guan cap bowing politely to a Chu envoy",
+          "scene_ja": "項羽の使者を丁重に迎える陳平",
+          "prompt_en": "elaborate Han dynasty banquet setting inside a military tent, Chen Ping in dark official robe and tall jinxian guan cap bowing politely to a Chu envoy",
+          "characters": [
+            "chen_ping"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "項羽が使者を送ると、陳平は最高の饗応「太牢」を用意して使者を迎えようとした。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome clever middle-aged strategist Chen Ping with neat short beard in dark Han official robe and tall jinxian guan cap, elaborate Han dynasty banquet setting inside a military tent, Chen Ping in dark official robe and tall jinxian guan cap bowing politely to a Chu envoy in dark diplomatic robe approaching, attendants in Han robes carrying bronze vessels of beef, lamb and pork with wine jars, luxurious hospitality, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "使者の顔を見て驚いたふりをする陳平",
+          "shot_en": "Chen Ping in dark Han official robe and tall jinxian guan cap feigning shock with raised eyebrows and open palm, glancing back toward the banquet atte",
+          "scene_ja": "使者の顔を見て驚いたふりをする陳平",
+          "prompt_en": "Chen Ping in dark Han official robe and tall jinxian guan cap feigning shock with raised eyebrows and open palm, glancing back toward the banquet atte",
+          "characters": [
+            "chen_ping"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "亜父・范増殿の使者かと思えば……項王の使者とは？",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, handsome clever middle-aged strategist Chen Ping with neat short beard in dark Han official robe and tall jinxian guan cap, Chen Ping in dark Han official robe and tall jinxian guan cap feigning shock with raised eyebrows and open palm, glancing back toward the banquet attendants who begin hastily withdrawing the fine dishes, Chu envoy in dark robe looking confused and insulted, Han dynasty tent",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "粗末な食事に変えられ、激怒する楚の使者",
+          "shot_en": "humble meal of coarse grain and plain vegetables on a rough wooden tray being set before an insulted Chu envoy in dark diplomatic robe and tall guan c",
+          "scene_ja": "粗末な食事に変えられ、激怒する楚の使者",
+          "prompt_en": "humble meal of coarse grain and plain vegetables on a rough wooden tray being set before an insulted Chu envoy in dark diplomatic robe and tall guan c",
+          "characters": [],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "使者の顔を見ると、陳平はにわかに粗末な飯に変えさせた。使者は帰って項羽に報告し、項羽は范増を疑い始めた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, humble meal of coarse grain and plain vegetables on a rough wooden tray being set before an insulted Chu envoy in dark diplomatic robe and tall guan cap, his face red with anger while Han attendants in dark robes smirk and carry away bronze feast vessels, Han dynasty tent interior, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "6_classic",
+      "subtitle": "紀信の身代わり——荥陽城を脱出せよ（前204年）",
+      "panels": [
+        {
+          "shot_ja": "楚軍、荥陽を包囲し漢王を追い詰める",
+          "shot_en": "wide siege scene of the walled city of Xingyang surrounded by dense Chu army camps and siege towers, fierce general Xiang Yu in dark lamellar armor on",
+          "scene_ja": "楚軍、荥陽を包囲し漢王を追い詰める",
+          "prompt_en": "wide siege scene of the walled city of Xingyang surrounded by dense Chu army camps and siege towers, fierce general Xiang Yu in dark lamellar armor on",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "夏四月、楚軍は荥陽を激しく包囲した。漢王は和睦を請うたが、范増が項羽を促し、城は落城の危機にあった。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, wide siege scene of the walled city of Xingyang surrounded by dense Chu army camps and siege towers, fierce general Xiang Yu in dark lamellar armor on a black warhorse commanding from a hill, banners covering the plain, smoke rising from the walls, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "紀信、漢王に身代わりを申し出る",
+          "shot_en": "inside a dim city chamber, loyal bearded general Ji Xin in dark Han lamellar armor and military cap kneeling with fist to chest, looking up with fierc",
+          "scene_ja": "紀信、漢王に身代わりを申し出る",
+          "prompt_en": "inside a dim city chamber, loyal bearded general Ji Xin in dark Han lamellar armor and military cap kneeling with fist to chest, looking up with fierc",
+          "characters": [
+            "ji_xin",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "王よ、この紀信が王に扮します。その隙に荥陽を脱してください！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, loyal bearded Han general Ji Xin in dark lamellar armor and Han military cap, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, inside a dim city chamber, loyal bearded general Ji Xin in dark Han lamellar armor and military cap kneeling with fist to chest, looking up with fierce resolve at bearded Liu Bang in dark Han king robe and black guan crown who leans forward deeply moved, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "夜、女子二千を鎧させて東門から出す",
+          "shot_en": "night scene at the east gate of a walled city, long procession of women in dark Han lamellar armor and caps marching out with torches to confuse the b",
+          "scene_ja": "夜、女子二千を鎧させて東門から出す",
+          "prompt_en": "night scene at the east gate of a walled city, long procession of women in dark Han lamellar armor and caps marching out with torches to confuse the b",
+          "characters": [
+            "chen_ping"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "陳平は夜、女子二千余人に鎧を着せ、東門から出して楚軍を驚かせた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome clever middle-aged strategist Chen Ping with neat short beard in dark Han official robe and tall jinxian guan cap, night scene at the east gate of a walled city, long procession of women in dark Han lamellar armor and caps marching out with torches to confuse the besieging Chu army, strategist Chen Ping in dark official robe watching from the gate tower, dramatic moonlight and firelight, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "王の車に乗り黄屋左纛を立てる紀信",
+          "shot_en": "dramatic low-angle view of a grand Han royal chariot with a yellow canopy and yak-tail banner emerging from a city gate at night, Ji Xin in dark Han k",
+          "scene_ja": "王の車に乗り黄屋左纛を立てる紀信",
+          "prompt_en": "dramatic low-angle view of a grand Han royal chariot with a yellow canopy and yak-tail banner emerging from a city gate at night, Ji Xin in dark Han k",
+          "characters": [
+            "ji_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "紀信は漢王の車に乗り、天子の黄色い覆いと左纛を立てて『食尽き、漢王降る』と叫んだ。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, loyal bearded Han general Ji Xin in dark lamellar armor and Han military cap, dramatic low-angle view of a grand Han royal chariot with a yellow canopy and yak-tail banner emerging from a city gate at night, Ji Xin in dark Han king robe and tall guan crown standing in the chariot impersonating Liu Bang with calm resolve, torches and armored Chu soldiers bowing and crowding around in the foreground, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "項羽、偽りと知り紀信を焼き殺す",
+          "shot_en": "furious Xiang Yu in dark lamellar armor on horseback pointing his sword in rage, captured Ji Xin in dark Han king robe bound and kneeling before him w",
+          "scene_ja": "項羽、偽りと知り紀信を焼き殺す",
+          "prompt_en": "furious Xiang Yu in dark lamellar armor on horseback pointing his sword in rage, captured Ji Xin in dark Han king robe bound and kneeling before him w",
+          "characters": [
+            "xiang_yu",
+            "ji_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "漢王はどこだ！ この偽物め、焼き殺せ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, loyal bearded Han general Ji Xin in dark lamellar armor and Han military cap, furious Xiang Yu in dark lamellar armor on horseback pointing his sword in rage, captured Ji Xin in dark Han king robe bound and kneeling before him with unbroken defiant expression, Chu soldiers holding torches in background, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "荥陽を脱し成皋へ逃れる劉邦",
+          "shot_en": "night escape scene, bearded Liu Bang in dark Han king robe and black guan crown riding a horse hard with a few loyal riders along a mountain path away",
+          "scene_ja": "荥陽を脱し成皋へ逃れる劉邦",
+          "prompt_en": "night escape scene, bearded Liu Bang in dark Han king robe and black guan crown riding a horse hard with a few loyal riders along a mountain path away",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 25%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "紀信の犠牲に守られ、劉邦は荥陽を脱して成皋へ逃れた。だが項羽はなお食糧の要衝・敖倉を狙っていた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1boy, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, night escape scene, bearded Liu Bang in dark Han king robe and black guan crown riding a horse hard with a few loyal riders along a mountain path away from a distant burning city, looking back with grief and determination, moonlight and dust, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "6_classic",
+      "subtitle": "成皋・氾水の戦い——曹咎、怒りに駆られて自滅（前203年）",
+      "panels": [
+        {
+          "shot_ja": "項羽、曹咎に成皋の守りを命じる",
+          "shot_en": "inside a Chu military tent, fierce Xiang Yu in dark lamellar armor and cloak giving stern orders with raised finger to hot-tempered bearded general Ca",
+          "scene_ja": "項羽、曹咎に成皋の守りを命じる",
+          "prompt_en": "inside a Chu military tent, fierce Xiang Yu in dark lamellar armor and cloak giving stern orders with raised finger to hot-tempered bearded general Ca",
+          "characters": [
+            "xiang_yu",
+            "cao_jiu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "成皋を守れ。漢が挑発しても決して戦うな。十五日で彭越を平らげて戻る。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, hot-tempered bearded Chu general Cao Jiu in dark lamellar armor and Chu military cap, inside a Chu military tent, fierce Xiang Yu in dark lamellar armor and cloak giving stern orders with raised finger to hot-tempered bearded general Cao Jiu in dark lamellar armor kneeling and receiving command, Han dynasty military",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "成皋城外で楚軍を罵倒する漢軍",
+          "shot_en": "wide view of Han soldiers in dark lamellar armor and cloth caps standing outside a fortified Han-era city wall, shouting insults and waving banners to",
+          "scene_ja": "成皋城外で楚軍を罵倒する漢軍",
+          "prompt_en": "wide view of Han soldiers in dark lamellar armor and cloth caps standing outside a fortified Han-era city wall, shouting insults and waving banners to",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "漢軍は城下で楚軍を連日罵倒し、侮辱した。曹咎は怒りを抑えきれなくなった。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, wide view of Han soldiers in dark lamellar armor and cloth caps standing outside a fortified Han-era city wall, shouting insults and waving banners toward the gate, defenders on the wall enraged and pointing back, Han dynasty siege",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "曹咎、怒りに任せ氾水を渡る",
+          "shot_en": "hot-tempered Chu general Cao Jiu in dark Han lamellar armor charging on horseback into a shallow river with drawn sword, Chu cavalry and infantry wadi",
+          "scene_ja": "曹咎、怒りに任せ氾水を渡る",
+          "prompt_en": "hot-tempered Chu general Cao Jiu in dark Han lamellar armor charging on horseback into a shallow river with drawn sword, Chu cavalry and infantry wadi",
+          "characters": [
+            "cao_jiu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "匈奴めが！ この辱め、黙っておけぬ！ 全軍、城を出て討て！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, hot-tempered bearded Chu general Cao Jiu in dark lamellar armor and Chu military cap, hot-tempered Chu general Cao Jiu in dark Han lamellar armor charging on horseback into a shallow river with drawn sword, Chu cavalry and infantry wading behind him, splashing water and furious expression, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "半渡を討つ漢軍の伏兵",
+          "shot_en": "dramatic ambush at a river ford, Han cavalry and infantry in dark lamellar armor charging from concealed positions along the banks and striking Chu so",
+          "scene_ja": "半渡を討つ漢軍の伏兵",
+          "prompt_en": "dramatic ambush at a river ford, Han cavalry and infantry in dark lamellar armor charging from concealed positions along the banks and striking Chu so",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楚軍が半ば渡ったところで漢軍が一斉に攻撃し、楚軍を大いに破った。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, dramatic ambush at a river ford, Han cavalry and infantry in dark lamellar armor charging from concealed positions along the banks and striking Chu soldiers struggling in midstream, broken Chu banners drifting in water, chaotic splashing, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "曹咎・司馬欣・董翳、氾水の岸で自刎",
+          "shot_en": "somber riverside scene, defeated general Cao Jiu in dark lamellar armor kneeling on the riverbank holding a sword with bowed head, two other Han-era g",
+          "scene_ja": "曹咎・司馬欣・董翳、氾水の岸で自刎",
+          "prompt_en": "somber riverside scene, defeated general Cao Jiu in dark lamellar armor kneeling on the riverbank holding a sword with bowed head, two other Han-era g",
+          "characters": [
+            "cao_jiu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "大司馬・曹咎、塞王・司馬欣、翟王・董翳は氾水のほとりで自刎した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, hot-tempered bearded Chu general Cao Jiu in dark lamellar armor and Chu military cap, somber riverside scene, defeated general Cao Jiu in dark lamellar armor kneeling on the riverbank holding a sword with bowed head, two other Han-era generals fallen nearby, shattered banners in the reeds, gray overcast sky, tragic atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "項羽、急ぎ成皋へ取って返す",
+          "shot_en": "fierce Xiang Yu in dark lamellar armor and dark cloak on a black warhorse galloping westward at the head of his army, furious eyes fixed ahead, Chu ba",
+          "scene_ja": "項羽、急ぎ成皋へ取って返す",
+          "prompt_en": "fierce Xiang Yu in dark lamellar armor and dark cloak on a black warhorse galloping westward at the head of his army, furious eyes fixed ahead, Chu ba",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "曹咎め、我が命に背きおって！ 成皋を奪い返す！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, fierce Xiang Yu in dark lamellar armor and dark cloak on a black warhorse galloping westward at the head of his army, furious eyes fixed ahead, Chu banners streaming behind, dust clouds and dramatic speed lines, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "6_wide_bottom",
+      "subtitle": "濰水の戦い——韓信、砂袋で川を堰き止め龍且を斬る（前203年）",
+      "panels": [
+        {
+          "shot_ja": "斉を急襲し臨淄を落とす韓信",
+          "shot_en": "wide chaotic battle at the walls of Linzi, Han general Han Xin in dark lamellar armor leading cavalry charge through the city gate, fleeing Qi king Ti",
+          "scene_ja": "斉を急襲し臨淄を落とす韓信",
+          "prompt_en": "wide chaotic battle at the walls of Linzi, Han general Han Xin in dark lamellar armor leading cavalry charge through the city gate, fleeing Qi king Ti",
+          "characters": [
+            "han_xin",
+            "tian_rong"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は斉への使者・酈食其が説得した斉を急襲し、臨淄を平定した。斉王田栄は高密へ逃れ、楚に救援を求めた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, fierce bearded Qi king Tian Rong in dark royal robe over lamellar armor and tall guan crown, wide chaotic battle at the walls of Linzi, Han general Han Xin in dark lamellar armor leading cavalry charge through the city gate, fleeing Qi king Tian Rong in dark royal robe and guan crown riding away with attendants, smoke and broken Qi banners, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "楚の龍且、二十万を率いて斉を救援",
+          "shot_en": "arrogant muscular Chu general Long Qie in heavy dark Han lamellar armor on a huge warhorse raising his halberd confidently, vast Chu army arrayed behi",
+          "scene_ja": "楚の龍且、二十万を率いて斉を救援",
+          "prompt_en": "arrogant muscular Chu general Long Qie in heavy dark Han lamellar armor on a huge warhorse raising his halberd confidently, vast Chu army arrayed behi",
+          "characters": [
+            "long_qie",
+            "han_xin"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "韓信ごとき、我が二十万の軍を前に何ができようか！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, arrogant muscular bearded Chu general Long Qie in heavy dark lamellar armor and Chu military cap, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, arrogant muscular Chu general Long Qie in heavy dark Han lamellar armor on a huge warhorse raising his halberd confidently, vast Chu army arrayed behind him on one side, distant Han army under Han Xin across the Wei river, Han dynasty battlefield",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "夜、砂袋で濰水を堰き止める漢軍",
+          "shot_en": "night scene at a wide river, Han soldiers in dark lamellar armor and cloth caps piling hundreds of sandbags across the upper stream to dam the river, ",
+          "scene_ja": "夜、砂袋で濰水を堰き止める漢軍",
+          "prompt_en": "night scene at a wide river, Han soldiers in dark lamellar armor and cloth caps piling hundreds of sandbags across the upper stream to dam the river, ",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は前夜、一万余りの砂袋を作らせ、上流の濰水を堰き止めさせた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, night scene at a wide river, Han soldiers in dark lamellar armor and cloth caps piling hundreds of sandbags across the upper stream to dam the river, torches lighting the work, water level dropping downstream, methodical secret operation, Han dynasty military, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "韓信、わざと敗走し龍且を誘う",
+          "shot_en": "dawn battle at a shallow river ford, Han general Han Xin in dark lamellar armor turning his horse and retreating across the water with his guard, Chu ",
+          "scene_ja": "韓信、わざと敗走し龍且を誘う",
+          "prompt_en": "dawn battle at a shallow river ford, Han general Han Xin in dark lamellar armor turning his horse and retreating across the water with his guard, Chu ",
+          "characters": [
+            "han_xin",
+            "long_qie"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "韓信、逃げたぞ！ 追え！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, arrogant muscular bearded Chu general Long Qie in heavy dark lamellar armor and Chu military cap, dawn battle at a shallow river ford, Han general Han Xin in dark lamellar armor turning his horse and retreating across the water with his guard, Chu general Long Qie in heavy dark lamellar armor spurring his horse forward in triumph shouting and pursuing across the river, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "砂袋を撤去し、濁流が龍且軍を呑む",
+          "shot_en": "catastrophic flash flood surging down a river valley into the middle of a crossing army, Chu general Long Qie in dark lamellar armor struggling in sur",
+          "scene_ja": "砂袋を撤去し、濁流が龍且軍を呑む",
+          "prompt_en": "catastrophic flash flood surging down a river valley into the middle of a crossing army, Chu general Long Qie in dark lamellar armor struggling in sur",
+          "characters": [
+            "long_qie"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信が砂袋を撤去させると、堰き止めていた濁流が一気に押し寄せ、楚軍を分断した！",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, arrogant muscular bearded Chu general Long Qie in heavy dark lamellar armor and Chu military cap, catastrophic flash flood surging down a river valley into the middle of a crossing army, Chu general Long Qie in dark lamellar armor struggling in surging muddy water as his horse stumbles, soldiers swept away and banners engulfed, immense wave towering, dramatic ink brush action, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "龍且斬られ、項羽初めて恐れる",
+          "shot_en": "dramatic split composition in one scene, left Han general Han Xin in dark lamellar armor standing victorious holding his bloodied sword beside a falle",
+          "scene_ja": "龍且斬られ、項羽初めて恐れる",
+          "prompt_en": "dramatic split composition in one scene, left Han general Han Xin in dark lamellar armor standing victorious holding his bloodied sword beside a falle",
+          "characters": [
+            "xiang_yu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "韓信は龍且を斬り、楚軍は降伏した。龍且の死を聞き、項羽は初めて大いに恐れた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, dramatic split composition in one scene, left Han general Han Xin in dark lamellar armor standing victorious holding his bloodied sword beside a fallen Chu banner and defeated Long Qie, right distant Xiang Yu in dark armor hearing the news with wide shocked eyes, Han dynasty battlefield, high contrast ink",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "6_wide_top",
+      "subtitle": "広武の対峙と鴻溝の和——天下を中分す（前203年）",
+      "panels": [
+        {
+          "shot_ja": "武渉・蒯徹の誘いを断る韓信",
+          "shot_en": "inside a Han army tent, sharp-eyed persuasive strategist Kuai Che in plain dark scholar robe and cloth cap gesturing earnestly while speaking to Han X",
+          "scene_ja": "武渉・蒯徹の誘いを断る韓信",
+          "prompt_en": "inside a Han army tent, sharp-eyed persuasive strategist Kuai Che in plain dark scholar robe and cloth cap gesturing earnestly while speaking to Han X",
+          "characters": [
+            "han_xin",
+            "kuai_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "漢王我を厚く遇す。利を見て義を忘るるは、我が為す所にあらず。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, tall lean handsome Han general Han Xin with sharp eyes and topknot in dark Han lamellar armor over crossed-collar robe, sharp-eyed persuasive itinerant strategist Kuai Che in plain dark Han scholar robe and simple cloth cap, inside a Han army tent, sharp-eyed persuasive strategist Kuai Che in plain dark scholar robe and cloth cap gesturing earnestly while speaking to Han Xin in dark lamellar armor, Han Xin shaking his head firmly with calm loyal expression, oil lamp glow, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "項羽、劉邦を広武城に邀えて対峙",
+          "shot_en": "wide ancient battlefield at Guangwu, two fortified ramparts facing each other across a valley, left bearded Liu Bang in dark Han king robe and black g",
+          "scene_ja": "項羽、劉邦を広武城に邀えて対峙",
+          "prompt_en": "wide ancient battlefield at Guangwu, two fortified ramparts facing each other across a valley, left bearded Liu Bang in dark Han king robe and black g",
+          "characters": [
+            "xiang_yu",
+            "liu_bang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "天下が数年騒然たるは、ただ我ら二人のため。一騎打ちで雌雄を決そう！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, wide ancient battlefield at Guangwu, two fortified ramparts facing each other across a valley, left bearded Liu Bang in dark Han king robe and black guan crown standing on the Han rampart, right fierce Xiang Yu in dark lamellar armor and cloak on his rampart raising his hand in challenge, banners and army masses below, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "劉邦、笑って一騎打ちを辞す",
+          "shot_en": "close portrait of bearded Liu Bang in dark Han king robe and tall black guan crown smiling calmly with a hint of mockery, arms folded, wind moving his",
+          "scene_ja": "劉邦、笑って一騎打ちを辞す",
+          "prompt_en": "close portrait of bearded Liu Bang in dark Han king robe and tall black guan crown smiling calmly with a hint of mockery, arms folded, wind moving his",
+          "characters": [
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "我、智では戦うとも、力では戦わじ。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, close portrait of bearded Liu Bang in dark Han king robe and tall black guan crown smiling calmly with a hint of mockery, arms folded, wind moving his robe, distant fortified walls behind him, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "劉邦、項羽の十罪を数え上げる",
+          "shot_en": "Liu Bang in dark Han king robe and guan crown pointing sternly across the valley while proclaiming, Xiang Yu in dark lamellar armor on the opposite ra",
+          "scene_ja": "劉邦、項羽の十罪を数え上げる",
+          "prompt_en": "Liu Bang in dark Han king robe and guan crown pointing sternly across the valley while proclaiming, Xiang Yu in dark lamellar armor on the opposite ra",
+          "characters": [
+            "liu_bang",
+            "xiang_yu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "劉邦は項羽の罪を数え上げた。『懐王の約に背き我を蜀漢に遷した、これ第一の罪である！』",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, Liu Bang in dark Han king robe and guan crown pointing sternly across the valley while proclaiming, Xiang Yu in dark lamellar armor on the opposite rampart blazing with rage and gripping his bow, dramatic diagonal composition of two rival leaders facing off, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "項羽の矢、劉邦の胸を射る",
+          "shot_en": "action shot, fierce Xiang Yu in dark lamellar armor drawing a powerful bow from his rampart and loosing an arrow, across the valley Liu Bang in dark H",
+          "scene_ja": "項羽の矢、劉邦の胸を射る",
+          "prompt_en": "action shot, fierce Xiang Yu in dark lamellar armor drawing a powerful bow from his rampart and loosing an arrow, across the valley Liu Bang in dark H",
+          "characters": [
+            "xiang_yu",
+            "liu_bang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "劉季めが！ 矢でも食らえ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, action shot, fierce Xiang Yu in dark lamellar armor drawing a powerful bow from his rampart and loosing an arrow, across the valley Liu Bang in dark Han king robe and black guan crown recoiling as an arrow strikes his chest, Han guards rushing to shield him, Han dynasty warfare",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "鴻溝を境に天下を中分する",
+          "shot_en": "wide landscape at Hong Canal, a newly dug broad boundary canal dividing the land under dusk sky, Han and Chu emissaries in Han robes and caps meeting ",
+          "scene_ja": "鴻溝を境に天下を中分する",
+          "prompt_en": "wide landscape at Hong Canal, a newly dug broad boundary canal dividing the land under dusk sky, Han and Chu emissaries in Han robes and caps meeting ",
+          "characters": [
+            "liu_bang",
+            "xiang_yu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "漢軍の食糧が尽き、劉邦の傷も癒えぬ中、侯公の仲介で鴻溝を境に天下を中分し、太公と呂后が帰された。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown, towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak, wide landscape at Hong Canal, a newly dug broad boundary canal dividing the land under dusk sky, Han and Chu emissaries in Han robes and caps meeting at a stone boundary marker, distant Chu and Han armies withdrawing, bearded Liu Bang and fierce Xiang Yu standing before their respective banners, solemn truce atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    }
+  ]
+}

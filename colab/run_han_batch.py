@@ -28,6 +28,13 @@ importlib.reload(layouts)
 importlib.reload(style_presets)
 from layouts import get_layout, pick_sdxl_size
 from style_presets import apply_manga_monochrome, build_panel_prompt
+from character_refs import (
+    load_registry as load_char_registry,
+    choose_ip_adapter_input,
+    lora_triggers_for_panel,
+    inject_triggers_into_tags,
+    activate_character_loras,
+)
 
 # ノートブック Cell 4 の Compel（既定 truncate_long_prompts=True）では 77 トークン以降の
 # 場面指定・ネガティブが捨てられるため、長文プロンプトを全文使う Compel を作り直す。
@@ -50,13 +57,15 @@ def encode_long(text):
 VOLS = [f"works/vol{n:02d}" for n in range(10, 15)]
 STYLE_REF_PATH = MANGA_ROOT / "works" / "vol10" / "style_ref.png"
 STYLE_REF_IMG = Image.open(STYLE_REF_PATH).convert("RGB")
+CHAR_REGISTRY = load_char_registry(MANGA_ROOT)
 
 TARGET_PAGES = None          # None: 全ページ / [1, 2]: 指定ページのみ
 SKIP_EXISTING = True         # 生成済みの panels/pXX_kYY.png はスキップ
 NUM_STEPS = 28
 GUIDANCE_SCALE = 6.5
 ENABLE_MONO_POST = True
-IP_ADAPTER_CHAR_SCALE = 0.45
+IP_ADAPTER_CHAR_SCALE = 0.30
+IP_ADAPTER_CHAR_MULTI_SCALE = 0.24
 IP_ADAPTER_SCENERY_SCALE = 0.0
 BASE_SEED = 520000
 
@@ -108,18 +117,28 @@ for vol_rel in VOLS:
                 continue
             _, _, pw, ph = rects[k_idx - 1]
             sdxl_w, sdxl_h = pick_sdxl_size(pw, ph)
-            prompts = build_panel_prompt(script, panel)
-            tags_str = str(panel.get("sdxl_tags", ""))
-            ip_scale = (
-                IP_ADAPTER_SCENERY_SCALE
-                if "no humans" in tags_str
-                else (
-                    0.15
-                    if ("1girl" in tags_str and "1boy" not in tags_str and "2boys" not in tags_str)
-                    else IP_ADAPTER_CHAR_SCALE
-                )
+
+            # キャラクター設定画（sheet.png）とLoRAがあれば自動で適用
+            panel_for_gen = dict(panel)
+            lora_ids, lora_triggers = lora_triggers_for_panel(panel_for_gen, CHAR_REGISTRY, MANGA_ROOT)
+            if lora_triggers:
+                panel_for_gen["sdxl_tags"] = inject_triggers_into_tags(str(panel_for_gen.get("sdxl_tags", "")), lora_triggers)
+                cid_to_trigger = {cid: CHAR_REGISTRY.get(cid, {}).get("trigger", f"zztj_{cid}") for cid in lora_ids}
+                activate_character_loras(pipe, cid_to_trigger, MANGA_ROOT)
+            else:
+                activate_character_loras(pipe, {}, MANGA_ROOT)
+
+            ip_img, ip_scale, ref_cid = choose_ip_adapter_input(
+                panel_for_gen, CHAR_REGISTRY, MANGA_ROOT, STYLE_REF_IMG,
+                style_scale=IP_ADAPTER_CHAR_SCALE,
+                char_scale=IP_ADAPTER_CHAR_SCALE,
+                char_multi_scale=IP_ADAPTER_CHAR_MULTI_SCALE,
             )
+            tags_str = str(panel_for_gen.get("sdxl_tags", ""))
+            if ref_cid is None and "no humans" in tags_str:
+                ip_scale = IP_ADAPTER_SCENERY_SCALE
             pipe.set_ip_adapter_scale(ip_scale)
+            prompts = build_panel_prompt(script, panel_for_gen)
 
             c1, p1 = encode_long(prompts["full_prompt"])
             nc1, np1 = encode_long(prompts["negative"])
@@ -130,14 +149,14 @@ for vol_rel in VOLS:
                 nc1 = torch.nn.functional.pad(nc1, (0, 0, 0, max_len - nc1.shape[1]))
             seed = vol_seed_base + p_num * 100 + k_idx
             t0 = time.time()
-            print(f"[GEN] {script['work_id']} {out_file.name} ({pw}x{ph} -> {sdxl_w}x{sdxl_h}) ip={ip_scale} seed={seed}", flush=True)
+            print(f"[GEN] {script['work_id']} {out_file.name} ({pw}x{ph} -> {sdxl_w}x{sdxl_h}) ip={ip_scale} ref={ref_cid} seed={seed}", flush=True)
             with torch.no_grad():
                 img = pipe(
                     prompt_embeds=c1,
                     pooled_prompt_embeds=p1,
                     negative_prompt_embeds=nc1,
                     negative_pooled_prompt_embeds=np1,
-                    ip_adapter_image=STYLE_REF_IMG,
+                    ip_adapter_image=ip_img,
                     width=sdxl_w,
                     height=sdxl_h,
                     num_inference_steps=NUM_STEPS,

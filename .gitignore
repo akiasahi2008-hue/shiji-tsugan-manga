@@ -7,3 +7,5 @@ works/*/panels_backup*/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+colab/.regen_progress.json

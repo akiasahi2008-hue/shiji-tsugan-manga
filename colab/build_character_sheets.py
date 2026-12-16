@@ -30,10 +30,16 @@ NUM_STEPS = 28
 GUIDANCE_SCALE = 6.5
 BASE_SEED = 760000
 STYLE_REF_SCALE_MALE = 0.45
-STYLE_REF_SCALE_FEMALE = 0.15
+STYLE_REF_SCALE_FEMALE = 0.45
 
-STYLE_REF_PATH = MANGA_ROOT / "works" / "vol10" / "style_ref.png"
-STYLE_REF_IMG = Image.open(STYLE_REF_PATH).convert("RGB")
+# 時代別の画風参照（周紀=巻1、秦紀=巻6、漢紀=巻10。内容は巻1〜5で共通、巻6以降で共通）
+STYLE_REF_PATHS = {
+    "周": MANGA_ROOT / "works" / "vol01" / "style_ref.png",
+    "秦": MANGA_ROOT / "works" / "vol06" / "style_ref.png",
+    "漢": MANGA_ROOT / "works" / "vol10" / "style_ref.png",
+    "宋": MANGA_ROOT / "works" / "vol06" / "style_ref.png",
+}
+STYLE_REF_BY_ERA = {k: Image.open(v).convert("RGB") for k, v in STYLE_REF_PATHS.items()}
 REGISTRY_PATH = MANGA_ROOT / "characters" / "registry.json"
 
 ERA_NEGATIVE = (
@@ -76,6 +82,44 @@ def build_sheet_prompt(cid: str, info: dict) -> dict:
     )
     script = {"era_negative": ERA_NEGATIVE, "cast": {}}
     panel = {"sdxl_tags": tags, "neg_extra": META_NEG}
+    if head == "1girl":
+        # 女性はアニメ顔・複数人被りを避けるため、style_ref の単一人物（右側の人物）を切り出して参照し、
+        # 劇画・青年誌風の顔立ちと太いインク線を明示する。女性用の繊細顔タグは使わない。
+        from style_presets import STYLE_COMPEL_PREFIX, STYLE_COMPEL_SUFFIX_BASE, STYLE_NEGATIVE_BASE
+        if cid == "lv_hou":
+            age_lock = "(mature middle-aged Han Chinese woman around forty-five:1.4), (subtle fine age lines:1.2), (sharp narrow eyes:1.3), (heavy eyebrows:1.25), (stern severe expression:1.35), (firm angular jaw:1.25)"
+            extra_age_neg = ", (young woman)1.4, (youthful face)1.45, (teenager)1.55, (child)1.5, (babysh face)1.4"
+        elif cid == "yu_ji":
+            age_lock = "(tragic beautiful adult Han Chinese woman around thirty:1.35), (sorrowful sharp eyes:1.3), (refined mature angular face:1.3), (elegant stern expression:1.25)"
+            extra_age_neg = ", (teenager)1.55, (child)1.5, (schoolgirl)1.5, (young girl)1.5"
+        else:
+            age_lock = "(mature adult woman:1.3), (sharp defined facial features:1.25), (calm stern eyes:1.2)"
+            extra_age_neg = ", (teenager)1.5, (child)1.5, (young girl)1.5"
+        rest = (
+            f"{age_lock}, {appearance}, single character, solo, alone, one woman only, no other people, "
+            "bust portrait, head and shoulders visible, full head and hair bun in frame, looking at viewer, "
+            "centered composition, plain white background, bust portrait with hands out of frame, hands out of frame, "
+            "ancient Chinese historical gekiga, Han dynasty, harsh black ink brush lineart"
+        )
+        full_prompt = (
+            f"1woman, (monochrome)1.3, (greyscale)1.25, (gekiga:1.6), (seinen manga:1.5), "
+            f"(1980s historical manga:1.45), (realistic facial proportions:1.4), (harsh black ink lineart:1.45), "
+            f"(heavy ink shading:1.35), (detailed folds:1.3), {rest}, "
+            f"(sharp angular mature face:1.35), {STYLE_COMPEL_SUFFIX_BASE}"
+        )
+        negative = ", ".join([
+            STYLE_NEGATIVE_BASE,
+            "(anime)1.8, (bishoujo)1.85, (shoujo)1.8, (manga girl)1.75, (big eyes)1.8, (cute)1.8, "
+            "(moe)1.8, (kawaii)1.8, (young girl)1.7, (teenager)1.65, (child)1.6, (glossy hair)1.6, "
+            "(long eyelashes)1.6, (modern anime)1.8, (pretty face)1.45, (delicate face)1.55, (round face)1.55, "
+            "(small nose)1.3, (blush)1.5, (school uniform)1.5" + extra_age_neg,
+            "(1boy)1.75, (2boys)1.75, (man)1.7, (male)1.7, (old man)1.65, (two people)1.75, (couple)1.65, "
+            "(extra person)1.7, (background character)1.7, (crowd)1.7, (multiple people)1.7, "
+            "(weapon)1.5, (sword)1.55, (staff)1.5, (stick)1.5, (fist)1.45, (raised arm)1.45, (pointing)1.45",
+            ERA_NEGATIVE,
+            META_NEG,
+        ])
+        return {"prompts": {"full_prompt": full_prompt, "negative": negative}, "head": head, "tags": tags}
     prompts = build_panel_prompt(script, panel)
     return {"prompts": prompts, "head": head, "tags": tags}
 
@@ -129,6 +173,12 @@ def main():
         prompts = built["prompts"]
         head = built["head"]
         male = head == "1boy"
+        era = str(info.get("era", "周"))
+        style_ref_img = STYLE_REF_BY_ERA.get(era, STYLE_REF_BY_ERA["周"])
+        if not male:
+            # 複数人物の構図・男性顔を避けるため、右側の単一人物だけを切り出して参照
+            sw, sh = style_ref_img.size
+            style_ref_img = style_ref_img.crop((int(sw * 0.26), 0, sw, sh))
         ip_scale = STYLE_REF_SCALE_MALE if male else STYLE_REF_SCALE_FEMALE
         pipe.set_ip_adapter_scale(ip_scale)
         c1, p1 = compel_long(prompts["full_prompt"])
@@ -140,14 +190,14 @@ def main():
             nc1 = torch.nn.functional.pad(nc1, (0, 0, 0, max_len - nc1.shape[1]))
         seed = BASE_SEED + idx * 100 + sum(ord(ch) for ch in cid) % 100
         t0 = time.time()
-        print(f"[SHEET] {cid} ({info.get('name', '')}) ip={ip_scale} seed={seed}", flush=True)
+        print(f"[SHEET] {cid} ({info.get('name', '')}) era={era} ip={ip_scale} seed={seed}", flush=True)
         with torch.no_grad():
             img = pipe(
                 prompt_embeds=c1,
                 pooled_prompt_embeds=p1,
                 negative_prompt_embeds=nc1,
                 negative_pooled_prompt_embeds=np1,
-                ip_adapter_image=STYLE_REF_IMG,
+                ip_adapter_image=style_ref_img,
                 width=SHEET_SIZE,
                 height=SHEET_SIZE,
                 num_inference_steps=NUM_STEPS,

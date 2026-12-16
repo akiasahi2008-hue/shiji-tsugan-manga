@@ -1,13 +1,12 @@
 # -*- coding: utf-8 -*-
 """人物設定画・キャラクターLoRAをコマ生成へ適用するための共通ヘルパー。
 
-- 監視台帳: manga/characters/registry.json
+- 台帳: manga/characters/registry.json
 - 人物参照画像: manga/characters/<char_id>/sheet.png
 - 人物LoRA: manga/characters/<char_id>/lora.safetensors（任意）
 
-生成スクリプト側は、パネルに登場する人物の中から参照画像がある人物を優先し、
-IP-Adapter にその人物の sheet.png を渡す。LoRA が存在する場合は自動でロードし、
-対応するトリガートークン（例: zztj_liu_bang）をプロンプト先頭へ付与する。
+パネルに登場する人物のうち sheet.png がある人物を優先して IP-Adapter に渡し、
+LoRA が存在する人物はアダプターを有効化して固有トリガーをプロンプトへ挿入する。
 """
 from __future__ import annotations
 
@@ -133,7 +132,6 @@ def inject_triggers_into_tags(tags: str, triggers: List[str]) -> str:
     insert = [t for t in triggers if t not in tags]
     if not insert:
         return tags
-    # 先頭が人数タグならその直後、そうでなければ先頭
     count_like = {"1boy", "1girl", "2boys", "2girls", "3boys", "3girls", "multiple boys", "multiple girls", "no humans"}
     if parts and parts[0].lower() in count_like:
         return ", ".join([parts[0]] + insert + parts[1:])
@@ -144,32 +142,26 @@ def activate_character_loras(pipe: Any, cid_to_trigger: Dict[str, str], manga_ro
     """存在する人物LoRAをロードし、指定人物のアダプターだけを有効化する。"""
     global _LOADED_LORAS
     if not USE_CHARACTER_LORA:
-        if _LOADED_LORAS:
-            try:
-                pipe.disable_lora()
-            except Exception:
-                pass
         return
-    active_adapters: List[str] = []
+    active_adapters: set[str] = set()
     for cid, trigger in cid_to_trigger.items():
         p = Path(manga_root) / "characters" / cid / "lora.safetensors"
         if not p.is_file():
             continue
         adapter_name = trigger
-        try:
-            if adapter_name not in _LOADED_LORAS:
+        if adapter_name not in _LOADED_LORAS:
+            try:
                 pipe.load_lora_weights(str(p.parent), weight_name=p.name, adapter_name=adapter_name)
                 _LOADED_LORAS.add(adapter_name)
-            active_adapters.append(adapter_name)
-        except Exception as e:
-            print(f"[WARN] lora load failed {cid}: {e}", flush=True)
-    if active_adapters:
+            except Exception as e:
+                print(f"[WARN] lora load failed {cid}: {e}", flush=True)
+                continue
+        if adapter_name in _LOADED_LORAS:
+            active_adapters.add(adapter_name)
+    if _LOADED_LORAS:
+        names = list(_LOADED_LORAS)
+        weights = [DEFAULT_CHAR_LORA_WEIGHT if n in active_adapters else 0.0 for n in names]
         try:
-            pipe.set_adapters(active_adapters, adapter_weights=[DEFAULT_CHAR_LORA_WEIGHT] * len(active_adapters))
+            pipe.set_adapters(names, adapter_weights=weights)
         except Exception as e:
             print(f"[WARN] set_adapters failed: {e}", flush=True)
-    elif _LOADED_LORAS:
-        try:
-            pipe.disable_lora()
-        except Exception:
-            pass

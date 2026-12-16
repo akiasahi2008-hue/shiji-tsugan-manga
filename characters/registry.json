@@ -5,15 +5,15 @@
     "era": "周",
     "trigger": "zztj_bai_qi",
     "appearance_en": "fearsome icy-eyed Qin general in heavy dark lamellar armor, neat black beard, ruthless aura",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/bai_qi/sheet.png",
     "lora": "characters/bai_qi/lora.safetensors",
     "source_vols": [
       4,
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 7,
+    "main": true
   },
   "ben_he": {
     "name": "賁赫",
@@ -21,13 +21,13 @@
     "era": "漢",
     "trigger": "zztj_ben_he",
     "appearance_en": "middle-aged bearded Han official Ben He in dark official robe and tall jinxian guan cap with anxious honest face",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
     "sheet": "characters/ben_he/sheet.png",
     "lora": "characters/ben_he/lora.safetensors",
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "bo_taihou": {
@@ -42,7 +42,7 @@
     "source_vols": [
       14
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "bo_zhao": {
@@ -57,7 +57,7 @@
     "source_vols": [
       14
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "cai_ze": {
@@ -66,14 +66,14 @@
     "era": "秦",
     "trigger": "zztj_cai_ze",
     "appearance_en": "bold arrogant sharp-eyed bearded orator in dark travel robe and cloth scholar cap",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/cai_ze/sheet.png",
     "lora": "characters/cai_ze/lora.safetensors",
     "source_vols": [
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "cao_can": {
     "name": "曹參",
@@ -87,7 +87,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "cao_jiu": {
@@ -102,7 +102,7 @@
     "source_vols": [
       10
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "cao_wushang": {
@@ -117,7 +117,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "cao_zhu": {
@@ -132,7 +132,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "chen_ping": {
@@ -151,7 +151,7 @@
       12,
       13
     ],
-    "panel_count_9_14": 18,
+    "panel_count": 18,
     "main": true
   },
   "chen_sheng": {
@@ -160,15 +160,15 @@
     "era": "秦",
     "trigger": "zztj_chen_sheng",
     "appearance_en": "brawny fierce bearded peasant conscript leader in torn coarse overlapping hemp tunic",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/chen_sheng/sheet.png",
     "lora": "characters/chen_sheng/lora.safetensors",
     "source_vols": [
       7,
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "chen_xi": {
     "name": "陳豨",
@@ -182,7 +182,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "chen_ying": {
@@ -191,13 +191,13 @@
     "era": "秦",
     "trigger": "zztj_chen_ying",
     "appearance_en": "honest dignified middle-aged man with short beard in plain dark scholar robe and tall cap",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/chen_ying/sheet.png",
     "lora": "characters/chen_ying/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "chen_ying_mu": {
@@ -206,13 +206,13 @@
     "era": "秦",
     "trigger": "zztj_chen_ying_mu",
     "appearance_en": "wise elderly woman with gray hair in plain bun and deeply wrinkled stern face wearing plain dark ancient Chinese robe",
-    "costume_lock_en": "wearing a dark Han dynasty curved-hem shenyi robe with crossed right-over-left collar and wide sleeves, hair in a high bun with simple jade hairpin",
+    "costume_lock_en": "wearing a Warring States long curved-hem robe with crossed right-over-left collar and wide sleeves, hair in a high bun with jade hairpin",
     "sheet": "characters/chen_ying_mu/sheet.png",
     "lora": "characters/chen_ying_mu/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "chen_yu": {
@@ -228,7 +228,7 @@
       9,
       10
     ],
-    "panel_count_9_14": 7,
+    "panel_count": 7,
     "main": true
   },
   "chen_zhen": {
@@ -237,13 +237,13 @@
     "era": "周",
     "trigger": "zztj_chen_zhen",
     "appearance_en": "worried slim bearded diplomat in court robe, earnest pleading eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/chen_zhen/sheet.png",
     "lora": "characters/chen_zhen/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "chici": {
@@ -252,13 +252,13 @@
     "era": "周",
     "trigger": "zztj_chici",
     "appearance_en": "alert observant ancient Chinese officer, neat mustache, military robe, keen sideways glance",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/chici/sheet.png",
     "lora": "characters/chici/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "chu_huaiwang": {
@@ -267,14 +267,14 @@
     "era": "周",
     "trigger": "zztj_chu_huaiwang",
     "appearance_en": "proud stout bearded king in rich southern court robe, gullible fierce eyes",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/chu_huaiwang/sheet.png",
     "lora": "characters/chu_huaiwang/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 7,
+    "main": true
   },
   "chu_xuanwang": {
     "name": "楚の宣王",
@@ -282,13 +282,13 @@
     "era": "周",
     "trigger": "zztj_chu_xuanwang",
     "appearance_en": "grand bearded southern Chinese king, tall Chu crown, ornate robe, thoughtful expression",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/chu_xuanwang/sheet.png",
     "lora": "characters/chu_xuanwang/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "chulong": {
@@ -297,14 +297,14 @@
     "era": "周",
     "trigger": "zztj_chulong",
     "appearance_en": "gentle frail elderly white-bearded Zhao elder in plain scholar robe, warm wise eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/chulong/sheet.png",
     "lora": "characters/chulong/lora.safetensors",
     "source_vols": [
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "dan": {
     "name": "燕の太子・丹",
@@ -312,14 +312,14 @@
     "era": "秦",
     "trigger": "zztj_dan",
     "appearance_en": "desperate bitter young adult bearded Yan crown prince in dark silk court robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/dan/sheet.png",
     "lora": "characters/dan/lora.safetensors",
     "source_vols": [
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "ding_gong": {
     "name": "丁公",
@@ -333,7 +333,7 @@
     "source_vols": [
       11
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 0,
     "main": false
   },
   "dong_gong": {
@@ -348,7 +348,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "dong_yi": {
@@ -363,7 +363,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "dou_yi": {
@@ -379,24 +379,24 @@
       13,
       14
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 0,
     "main": false
   },
   "fan_ju": {
     "name": "范雎（応侯）",
     "role": "秦の前丞相",
-    "era": "秦",
+    "era": "周",
     "trigger": "zztj_fan_ju",
     "appearance_en": "weary anxious bearded Qin minister in dark overlapping V-neck silk court robe and flat black lacquer cap",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/fan_ju/sheet.png",
     "lora": "characters/fan_ju/lora.safetensors",
     "source_vols": [
       5,
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 16,
+    "main": true
   },
   "fan_kuai": {
     "name": "樊噲",
@@ -412,23 +412,23 @@
       10,
       11
     ],
-    "panel_count_9_14": 10,
+    "panel_count": 10,
     "main": true
   },
   "fan_zeng": {
     "name": "范増",
     "role": "項梁・項羽の参謀",
-    "era": "漢",
+    "era": "秦",
     "trigger": "zztj_fan_zeng",
     "appearance_en": "white-haired white-bearded elderly strategist around seventy in tall scholar cap and plain dark wide-sleeved robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/fan_zeng/sheet.png",
     "lora": "characters/fan_zeng/lora.safetensors",
     "source_vols": [
       8,
       9
     ],
-    "panel_count_9_14": 5,
+    "panel_count": 9,
     "main": true
   },
   "fei_yi": {
@@ -437,14 +437,14 @@
     "era": "周",
     "trigger": "zztj_fei_yi",
     "appearance_en": "upright white-bearded loyal Zhao prime minister in dark scholar robe, steadfast fearless eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/fei_yi/sheet.png",
     "lora": "characters/fei_yi/lora.safetensors",
     "source_vols": [
       4
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "fusu": {
     "name": "扶蘇",
@@ -452,14 +452,14 @@
     "era": "秦",
     "trigger": "zztj_fusu",
     "appearance_en": "upright earnest young adult prince wearing black overlapping V-neck Shenyi robe and simple topknot",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/fusu/sheet.png",
     "lora": "characters/fusu/lora.safetensors",
     "source_vols": [
       7
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "gan_long": {
     "name": "甘龍",
@@ -467,13 +467,13 @@
     "era": "周",
     "trigger": "zztj_gan_long",
     "appearance_en": "stubborn elderly Qin courtier, long white beard, ceremonial cap, traditional heavy robe, frowning gaze",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/gan_long/sheet.png",
     "lora": "characters/gan_long/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "gan_mao": {
@@ -482,14 +482,14 @@
     "era": "周",
     "trigger": "zztj_gan_mao",
     "appearance_en": "steadfast bearded Qin general in dark armor and cloak, calm determined gaze",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/gan_mao/sheet.png",
     "lora": "characters/gan_mao/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "gao_lingjun": {
     "name": "高陵君・顕",
@@ -497,13 +497,13 @@
     "era": "秦",
     "trigger": "zztj_gao_lingjun",
     "appearance_en": "bearded Qi envoy in dark official robe and tall cap",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/gao_lingjun/sheet.png",
     "lora": "characters/gao_lingjun/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "gongshu_cuo": {
@@ -512,13 +512,13 @@
     "era": "周",
     "trigger": "zztj_gongshu_cuo",
     "appearance_en": "frail dying elderly Chinese prime minister, gray beard, lying on silk bedding, pleading earnest eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/gongshu_cuo/sheet.png",
     "lora": "characters/gongshu_cuo/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "gongsun_long": {
@@ -527,14 +527,14 @@
     "era": "周",
     "trigger": "zztj_gongsun_long",
     "appearance_en": "clever slim bearded scholar in black official cap, smug sharp eyes gesturing smoothly",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/gongsun_long/sheet.png",
     "lora": "characters/gongsun_long/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "gongsun_shu": {
     "name": "公孫戌",
@@ -542,13 +542,13 @@
     "era": "周",
     "trigger": "zztj_gongsun_shu",
     "appearance_en": "shrewd eager retainer, scholar cap, plain robe, brisk stride",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/gongsun_shu/sheet.png",
     "lora": "characters/gongsun_shu/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "gongzi_ang": {
@@ -557,13 +557,13 @@
     "era": "周",
     "trigger": "zztj_gongzi_ang",
     "appearance_en": "trusting middle-aged armored Wei nobleman, neat beard, formal banquet armor",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/gongzi_ang/sheet.png",
     "lora": "characters/gongzi_ang/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "gongzi_cheng": {
@@ -572,14 +572,14 @@
     "era": "周",
     "trigger": "zztj_gongzi_cheng",
     "appearance_en": "proud elderly bearded Zhao nobleman in wide traditional sleeves, solemn conservative eyes",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/gongzi_cheng/sheet.png",
     "lora": "characters/gongzi_cheng/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "guan_gao": {
     "name": "貫高",
@@ -593,7 +593,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "guan_ying": {
@@ -609,7 +609,7 @@
       11,
       13
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "guo_wei": {
@@ -618,13 +618,13 @@
     "era": "周",
     "trigger": "zztj_guo_wei",
     "appearance_en": "white-bearded elder scholar in simple Confucian robe, gentle insightful eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/guo_wei/sheet.png",
     "lora": "characters/guo_wei/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "han_cheng": {
@@ -633,13 +633,13 @@
     "era": "秦",
     "trigger": "zztj_han_cheng",
     "appearance_en": "gentle young bearded prince in dark overlapping V-neck Shenyi robe and flat crown",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/han_cheng/sheet.png",
     "lora": "characters/han_cheng/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "han_fei": {
@@ -648,13 +648,13 @@
     "era": "秦",
     "trigger": "zztj_han_fei",
     "appearance_en": "intense brilliant pale bearded legalist thinker in modest overlapping silk scholar robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/han_fei/sheet.png",
     "lora": "characters/han_fei/lora.safetensors",
     "source_vols": [
       6
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "han_qian": {
@@ -663,14 +663,14 @@
     "era": "周",
     "trigger": "zztj_han_qian",
     "appearance_en": "composed Warring States nobleman, ceremonial cap, dark patterned robe, calculating calm eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/han_qian/sheet.png",
     "lora": "characters/han_qian/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "han_wang_xin": {
     "name": "韓王信",
@@ -684,7 +684,7 @@
     "source_vols": [
       11
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "han_xin": {
@@ -702,7 +702,7 @@
       11,
       12
     ],
-    "panel_count_9_14": 36,
+    "panel_count": 36,
     "main": true
   },
   "han_zhaohou": {
@@ -711,14 +711,14 @@
     "era": "周",
     "trigger": "zztj_han_zhaohou",
     "appearance_en": "sharp watchful middle-aged lord, neat beard, royal cap, plain dark court robe, severe calculating eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/han_zhaohou/sheet.png",
     "lora": "characters/han_zhaohou/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "hou_ying": {
     "name": "侯嬴",
@@ -726,14 +726,14 @@
     "era": "周",
     "trigger": "zztj_hou_ying",
     "appearance_en": "frail sharp-eyed elderly bearded gatekeeper in coarse worn robe, calm deep wisdom",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/hou_ying/sheet.png",
     "lora": "characters/hou_ying/lora.safetensors",
     "source_vols": [
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "huai_wang": {
     "name": "懐王・熊心",
@@ -741,14 +741,14 @@
     "era": "秦",
     "trigger": "zztj_huai_wang",
     "appearance_en": "young thin gentle man in black wide-sleeved overlapping V-neck Shenyi robe and flat crown",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/huai_wang/sheet.png",
     "lora": "characters/huai_wang/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "huang_xie": {
     "name": "黄歇（春申君）",
@@ -756,15 +756,15 @@
     "era": "周",
     "trigger": "zztj_huang_xie",
     "appearance_en": "eloquent composed bearded southern diplomat in fine silk robe, determined loyal eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/huang_xie/sheet.png",
     "lora": "characters/huang_xie/lora.safetensors",
     "source_vols": [
       4,
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "huhai": {
     "name": "胡亥（二世皇帝）",
@@ -772,15 +772,15 @@
     "era": "秦",
     "trigger": "zztj_huhai",
     "appearance_en": "hedonistic arrogant young adult ruler wearing black overlapping V-neck silk robe",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/huhai/sheet.png",
     "lora": "characters/huhai/lora.safetensors",
     "source_vols": [
       7,
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 11,
+    "main": true
   },
   "ji_bu": {
     "name": "季布",
@@ -794,7 +794,7 @@
     "source_vols": [
       11
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "ji_xin": {
@@ -809,7 +809,7 @@
     "source_vols": [
       10
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "jia_shan": {
@@ -824,7 +824,7 @@
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "jia_yi": {
@@ -840,7 +840,7 @@
       13,
       14
     ],
-    "panel_count_9_14": 16,
+    "panel_count": 16,
     "main": true
   },
   "jiang_yi": {
@@ -849,13 +849,13 @@
     "era": "周",
     "trigger": "zztj_jiang_yi",
     "appearance_en": "clever slender Chu courtier, thin mustache, scholar cap, calm knowing expression",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/jiang_yi/sheet.png",
     "lora": "characters/jiang_yi/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "jing_ke": {
@@ -864,15 +864,15 @@
     "era": "秦",
     "trigger": "zztj_jing_ke",
     "appearance_en": "fearless rugged bearded assassin in plain coarse overlapping V-neck robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/jing_ke/sheet.png",
     "lora": "characters/jing_ke/lora.safetensors",
     "source_vols": [
       6,
       7
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 10,
+    "main": true
   },
   "king_weilie": {
     "name": "周の威烈王",
@@ -880,13 +880,13 @@
     "era": "周",
     "trigger": "zztj_king_weilie",
     "appearance_en": "aging Zhou dynasty emperor, ceremonial beaded imperial crown (mianguan), ornate dragon robes, tired solemn expression",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/king_weilie/sheet.png",
     "lora": "characters/king_weilie/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "kuai_che": {
@@ -901,7 +901,7 @@
     "source_vols": [
       10
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "laoshang": {
@@ -916,7 +916,7 @@
     "source_vols": [
       14
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "li_dui": {
@@ -925,14 +925,14 @@
     "era": "周",
     "trigger": "zztj_li_dui",
     "appearance_en": "keen calculating bearded Zhao official in court robe, sharp watchful eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/li_dui/sheet.png",
     "lora": "characters/li_dui/lora.safetensors",
     "source_vols": [
       4
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "li_ji": {
     "name": "酈寄",
@@ -946,7 +946,7 @@
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "li_liang": {
@@ -955,14 +955,14 @@
     "era": "秦",
     "trigger": "zztj_li_liang",
     "appearance_en": "proud bearded Zhao general in dark square-plated lamellar armor and tall helmet",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Qin dynasty dark lamellar armor with shoulder guards over a crossed right-over-left collar robe, Qin military cap",
     "sheet": "characters/li_liang/sheet.png",
     "lora": "characters/li_liang/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "li_mu": {
     "name": "李牧（武安君）",
@@ -970,14 +970,14 @@
     "era": "秦",
     "trigger": "zztj_li_mu",
     "appearance_en": "resolute weathered bearded frontier general in tight-sleeved steppe riding coat and leather scale cuirass",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/li_mu/sheet.png",
     "lora": "characters/li_mu/lora.safetensors",
     "source_vols": [
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "li_si": {
     "name": "李斯",
@@ -985,7 +985,7 @@
     "era": "秦",
     "trigger": "zztj_li_si",
     "appearance_en": "keen calculating bearded Qin minister in tall flat black lacquer official cap and black overlapping V-neck silk Shenyi robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/li_si/sheet.png",
     "lora": "characters/li_si/lora.safetensors",
     "source_vols": [
@@ -993,8 +993,8 @@
       7,
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 15,
+    "main": true
   },
   "li_si_son": {
     "name": "李斯の次男",
@@ -1002,13 +1002,13 @@
     "era": "秦",
     "trigger": "zztj_li_si_son",
     "appearance_en": "frightened young adult man with short beard in plain prison robe with bound wrists",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/li_si_son/sheet.png",
     "lora": "characters/li_si_son/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "li_xin": {
@@ -1017,22 +1017,22 @@
     "era": "秦",
     "trigger": "zztj_li_xin",
     "appearance_en": "bold arrogant young adult Qin commander in dark square-plated lamellar armor vest",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Qin dynasty dark lamellar armor with shoulder guards over a crossed right-over-left collar robe, Qin military cap",
     "sheet": "characters/li_xin/sheet.png",
     "lora": "characters/li_xin/lora.safetensors",
     "source_vols": [
       7
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "li_yiji": {
     "name": "酈食其（酈生）",
     "role": "漢の弁士",
-    "era": "漢",
+    "era": "秦",
     "trigger": "zztj_li_yiji",
     "appearance_en": "tall lean white-bearded elderly scholar Li Yiji in plain dark Han robe and tall cloth scholar cap",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/li_yiji/sheet.png",
     "lora": "characters/li_yiji/lora.safetensors",
     "source_vols": [
@@ -1041,8 +1041,8 @@
       10,
       11
     ],
-    "panel_count_9_14": 1,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "li_zuoche": {
     "name": "李左車（広武君）",
@@ -1057,24 +1057,24 @@
       10,
       11
     ],
-    "panel_count_9_14": 6,
+    "panel_count": 6,
     "main": true
   },
   "lian_po": {
     "name": "廉頗",
     "role": "趙の歴戦名将",
-    "era": "秦",
+    "era": "周",
     "trigger": "zztj_lian_po",
     "appearance_en": "brawny white-bearded veteran warrior with scarred brow in battle tunic and lamellar armor",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/lian_po/sheet.png",
     "lora": "characters/lian_po/lora.safetensors",
     "source_vols": [
       4,
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 6,
+    "main": true
   },
   "like": {
     "name": "李克",
@@ -1082,13 +1082,13 @@
     "era": "周",
     "trigger": "zztj_like",
     "appearance_en": "calm intellectual ancient Chinese minister, tall scholar cap, clean beard, composed piercing eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/like/sheet.png",
     "lora": "characters/like/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "lin_xiangru": {
@@ -1097,22 +1097,22 @@
     "era": "周",
     "trigger": "zztj_lin_xiangru",
     "appearance_en": "gallant upright bearded Zhao statesman in court scholar robe, blazing fearless eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/lin_xiangru/sheet.png",
     "lora": "characters/lin_xiangru/lora.safetensors",
     "source_vols": [
       4
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 8,
+    "main": true
   },
   "liu_bang": {
     "name": "劉邦（漢王・高帝）",
     "role": "漢王・皇帝",
-    "era": "漢",
+    "era": "秦",
     "trigger": "zztj_liu_bang",
     "appearance_en": "bearded high-nosed bold-eyed Liu Bang in dark Han king robe with crossed right-over-left collar and tall black Han guan crown",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing a Qin dynasty black imperial robe with crossed right-over-left collar and red trim, tall black Qin guan cap",
     "sheet": "characters/liu_bang/sheet.png",
     "lora": "characters/liu_bang/lora.safetensors",
     "source_vols": [
@@ -1123,7 +1123,7 @@
       11,
       12
     ],
-    "panel_count_9_14": 90,
+    "panel_count": 104,
     "main": true
   },
   "liu_chang": {
@@ -1138,7 +1138,7 @@
     "source_vols": [
       14
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "liu_heng": {
@@ -1154,7 +1154,7 @@
       13,
       14
     ],
-    "panel_count_9_14": 48,
+    "panel_count": 48,
     "main": true
   },
   "liu_ruyi": {
@@ -1169,7 +1169,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "liu_xiang": {
@@ -1184,7 +1184,7 @@
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "liu_ying": {
@@ -1201,7 +1201,7 @@
       12,
       13
     ],
-    "panel_count_9_14": 8,
+    "panel_count": 8,
     "main": true
   },
   "liu_zhang": {
@@ -1216,7 +1216,7 @@
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 9,
+    "panel_count": 9,
     "main": true
   },
   "long_qie": {
@@ -1231,7 +1231,7 @@
     "source_vols": [
       10
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "lou_jing": {
@@ -1247,7 +1247,7 @@
       11,
       12
     ],
-    "panel_count_9_14": 7,
+    "panel_count": 7,
     "main": true
   },
   "loyal_eunuch": {
@@ -1256,30 +1256,30 @@
     "era": "秦",
     "trigger": "zztj_loyal_eunuch",
     "appearance_en": "calm middle-aged beardless eunuch attendant in plain dark court robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/loyal_eunuch/sheet.png",
     "lora": "characters/loyal_eunuch/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "lu_buwei": {
     "name": "呂不韋（文信侯・仲父）",
     "role": "秦の相国",
-    "era": "秦",
+    "era": "周",
     "trigger": "zztj_lu_buwei",
     "appearance_en": "shrewd bearded Qin chancellor in tall black lacquer official cap and dark overlapping V-neck silk Shenyi robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/lu_buwei/sheet.png",
     "lora": "characters/lu_buwei/lora.safetensors",
     "source_vols": [
       5,
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 6,
+    "main": true
   },
   "lu_jia": {
     "name": "陸賈",
@@ -1294,7 +1294,7 @@
       12,
       13
     ],
-    "panel_count_9_14": 9,
+    "panel_count": 9,
     "main": true
   },
   "lu_zhonglian": {
@@ -1303,13 +1303,13 @@
     "era": "周",
     "trigger": "zztj_lu_zhonglian",
     "appearance_en": "unyielding upright bearded scholar in simple coarse robe, piercing incorruptible gaze",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/lu_zhonglian/sheet.png",
     "lora": "characters/lu_zhonglian/lora.safetensors",
     "source_vols": [
       5
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "luan_bu": {
@@ -1324,7 +1324,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "luyuan": {
@@ -1339,7 +1339,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "lv_chan": {
@@ -1354,7 +1354,7 @@
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 6,
+    "panel_count": 6,
     "main": true
   },
   "lv_chen": {
@@ -1363,14 +1363,14 @@
     "era": "秦",
     "trigger": "zztj_lv_chen",
     "appearance_en": "determined bearded Chu general wearing a blue headcloth over dark overlapping robe and lamellar vest",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/lv_chen/sheet.png",
     "lora": "characters/lv_chen/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "lv_hou": {
     "name": "呂后（呂雉）",
@@ -1385,7 +1385,7 @@
       12,
       13
     ],
-    "panel_count_9_14": 11,
+    "panel_count": 11,
     "main": true
   },
   "lv_lu": {
@@ -1400,7 +1400,7 @@
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "lv_xu": {
@@ -1415,7 +1415,7 @@
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "mao_sui": {
@@ -1424,14 +1424,14 @@
     "era": "周",
     "trigger": "zztj_mao_sui",
     "appearance_en": "fierce bold bearded retainer in travel robe with sword at waist, blazing fearless eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/mao_sui/sheet.png",
     "lora": "characters/mao_sui/lora.safetensors",
     "source_vols": [
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "maodun": {
     "name": "冒頓単于",
@@ -1445,7 +1445,7 @@
     "source_vols": [
       11
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "mencius": {
@@ -1454,14 +1454,14 @@
     "era": "周",
     "trigger": "zztj_mencius",
     "appearance_en": "wise elderly Confucian sage, long white beard, plain hemp scholar robe, serene piercing eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/mencius/sheet.png",
     "lora": "characters/mencius/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 6,
+    "main": true
   },
   "meng_tian": {
     "name": "蒙恬",
@@ -1469,14 +1469,14 @@
     "era": "秦",
     "trigger": "zztj_meng_tian",
     "appearance_en": "resolute battle-hardened bearded Qin general in black Terracotta style square-plated lamellar armor and flat military cap",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Qin dynasty dark lamellar armor with shoulder guards over a crossed right-over-left collar robe, Qin military cap",
     "sheet": "characters/meng_tian/sheet.png",
     "lora": "characters/meng_tian/lora.safetensors",
     "source_vols": [
       7
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "mengchangjun": {
     "name": "孟嘗君",
@@ -1484,15 +1484,15 @@
     "era": "周",
     "trigger": "zztj_mengchangjun",
     "appearance_en": "generous charismatic bearded nobleman in fine embroidered silk robe, keen calm eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/mengchangjun/sheet.png",
     "lora": "characters/mengchangjun/lora.safetensors",
     "source_vols": [
       2,
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "nie_ying": {
     "name": "嫈（聶政の姉）",
@@ -1500,13 +1500,13 @@
     "era": "周",
     "trigger": "zztj_nie_ying",
     "appearance_en": "dignified determined ancient Chinese woman, traditional bound hair, flowing mourning robe, tearful courageous eyes",
-    "costume_lock_en": "wearing a dark Han dynasty curved-hem shenyi robe with crossed right-over-left collar and wide sleeves, hair in a high bun with simple jade hairpin",
+    "costume_lock_en": "wearing a Zhou dynasty long curved-hem shenyi robe with crossed right-over-left collar and wide sleeves, hair in a high bun with jade hairpin",
     "sheet": "characters/nie_ying/sheet.png",
     "lora": "characters/nie_ying/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "niezheng": {
@@ -1515,14 +1515,14 @@
     "era": "周",
     "trigger": "zztj_niezheng",
     "appearance_en": "athletic young ancient Chinese swordsman, resolute dark eyebrows, tight martial tunic, holding bronze sword",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/niezheng/sheet.png",
     "lora": "characters/niezheng/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "pang_juan": {
     "name": "龐涓",
@@ -1530,14 +1530,14 @@
     "era": "周",
     "trigger": "zztj_pang_juan",
     "appearance_en": "fierce arrogant Warring States general, heavy brow, dark beard, bronze helmet or topknot, lamellar armor",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/pang_juan/sheet.png",
     "lora": "characters/pang_juan/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "peng_yue": {
     "name": "彭越",
@@ -1552,7 +1552,7 @@
       11,
       12
     ],
-    "panel_count_9_14": 6,
+    "panel_count": 6,
     "main": true
   },
   "pingyuan": {
@@ -1561,14 +1561,14 @@
     "era": "周",
     "trigger": "zztj_pingyuan",
     "appearance_en": "aristocratic handsome bearded Zhao lord in fine patterned silk court robe, noble refined bearing",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/pingyuan/sheet.png",
     "lora": "characters/pingyuan/lora.safetensors",
     "source_vols": [
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "pingyuanjun": {
     "name": "平原君",
@@ -1576,14 +1576,14 @@
     "era": "周",
     "trigger": "zztj_pingyuanjun",
     "appearance_en": "noble dignified bearded Zhao prince in formal court robe, earnest thoughtful gaze",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/pingyuanjun/sheet.png",
     "lora": "characters/pingyuanjun/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "qi_furen": {
     "name": "戚夫人",
@@ -1597,7 +1597,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "qi_weiwang": {
@@ -1606,14 +1606,14 @@
     "era": "周",
     "trigger": "zztj_qi_weiwang",
     "appearance_en": "dignified imposing middle-aged king, thick trimmed beard, regal royal crown, broad shoulders, calm penetrating gaze",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/qi_weiwang/sheet.png",
     "lora": "characters/qi_weiwang/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 6,
+    "main": true
   },
   "qin_huiwen": {
     "name": "秦の恵文王",
@@ -1621,13 +1621,13 @@
     "era": "周",
     "trigger": "zztj_qin_huiwen",
     "appearance_en": "imposing bearded Qin ruler in dark imperial robe and flat beaded chinese crown",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing a Zhou dynasty royal wide-sleeved robe with crossed right-over-left collar and tall Zhou ceremonial guan cap",
     "sheet": "characters/qin_huiwen/sheet.png",
     "lora": "characters/qin_huiwen/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "qin_xiaogong": {
@@ -1636,14 +1636,14 @@
     "era": "周",
     "trigger": "zztj_qin_xiaogong",
     "appearance_en": "resolute young adult Warring States ruler, neat short beard, bronze crown, dark military court robe, burning ambitious eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/qin_xiaogong/sheet.png",
     "lora": "characters/qin_xiaogong/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "qin_zhaoxiang": {
     "name": "秦の昭襄王",
@@ -1651,15 +1651,15 @@
     "era": "周",
     "trigger": "zztj_qin_zhaoxiang",
     "appearance_en": "imposing arrogant bearded Qin king in heavy black imperial robe, cold predatory gaze",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing a Zhou dynasty royal wide-sleeved robe with crossed right-over-left collar and tall Zhou ceremonial guan cap",
     "sheet": "characters/qin_zhaoxiang/sheet.png",
     "lora": "characters/qin_zhaoxiang/lora.safetensors",
     "source_vols": [
       4,
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 10,
+    "main": true
   },
   "qing_bu": {
     "name": "黥布（英布・九江王）",
@@ -1675,7 +1675,7 @@
       11,
       12
     ],
-    "panel_count_9_14": 9,
+    "panel_count": 9,
     "main": true
   },
   "renzuo": {
@@ -1684,13 +1684,13 @@
     "era": "周",
     "trigger": "zztj_renzuo",
     "appearance_en": "blunt outspoken middle-aged official, bristling eyebrows, upright posture, plain court robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/renzuo/sheet.png",
     "lora": "characters/renzuo/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "shang_yang": {
@@ -1699,14 +1699,14 @@
     "era": "周",
     "trigger": "zztj_shang_yang",
     "appearance_en": "sharp-eyed cold Warring States legalist statesman, slender angular jaw, high black scholar cap, neat chin beard, dark severe robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/shang_yang/sheet.png",
     "lora": "characters/shang_yang/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 11,
+    "main": true
   },
   "shen_buhai": {
     "name": "申不害",
@@ -1714,13 +1714,13 @@
     "era": "周",
     "trigger": "zztj_shen_buhai",
     "appearance_en": "humble keen-minded legalist minister, clean dark robe, tall scholar cap, respectful posture",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/shen_buhai/sheet.png",
     "lora": "characters/shen_buhai/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "shu_sun_tong": {
@@ -1735,7 +1735,7 @@
     "source_vols": [
       11
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "sima_cuo": {
@@ -1744,22 +1744,22 @@
     "era": "周",
     "trigger": "zztj_sima_cuo",
     "appearance_en": "stoic square-jawed Qin general in lamellar armor, neat dark beard, resolute gaze",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/sima_cuo/sheet.png",
     "lora": "characters/sima_cuo/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "sima_guang": {
     "name": "司馬光",
     "role": "北宋の編纂者・語り部",
-    "era": "秦",
+    "era": "宋",
     "trigger": "zztj_sima_guang",
     "appearance_en": "solemn elderly bearded official in plain dark scholar robe and plain black cap",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing a Song dynasty dark Confucian scholar robe with wide sleeves and tall scholar cap",
     "sheet": "characters/sima_guang/sheet.png",
     "lora": "characters/sima_guang/lora.safetensors",
     "source_vols": [
@@ -1769,24 +1769,24 @@
       5,
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 14,
+    "main": true
   },
   "sima_xin": {
     "name": "司馬欣",
     "role": "秦の長史",
-    "era": "漢",
+    "era": "秦",
     "trigger": "zztj_sima_xin",
     "appearance_en": "anxious bearded Qin official in black overlapping robe and official cap",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/sima_xin/sheet.png",
     "lora": "characters/sima_xin/lora.safetensors",
     "source_vols": [
       8,
       9
     ],
-    "panel_count_9_14": 2,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "song_chang": {
     "name": "宋昌",
@@ -1794,13 +1794,13 @@
     "era": "漢",
     "trigger": "zztj_song_chang",
     "appearance_en": "loyal stern bearded Han official Song Chang in dark official robe and tall jinxian guan cap",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
     "sheet": "characters/song_chang/sheet.png",
     "lora": "characters/song_chang/lora.safetensors",
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "song_yi": {
@@ -1809,14 +1809,14 @@
     "era": "秦",
     "trigger": "zztj_song_yi",
     "appearance_en": "haughty bearded general in dark lamellar armor and tall cap",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Qin dynasty dark lamellar armor with shoulder guards over a crossed right-over-left collar robe, Qin military cap",
     "sheet": "characters/song_yi/sheet.png",
     "lora": "characters/song_yi/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "su_qin": {
     "name": "蘇秦",
@@ -1824,14 +1824,14 @@
     "era": "周",
     "trigger": "zztj_su_qin",
     "appearance_en": "charismatic eloquent Warring States diplomat, sharp handsome adult features, neat short mustache, flowing silk scholar robe, piercing eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/su_qin/sheet.png",
     "lora": "characters/su_qin/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 6,
+    "main": true
   },
   "sui_he": {
     "name": "随何",
@@ -1845,7 +1845,7 @@
     "source_vols": [
       10
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "sun_bin": {
@@ -1854,14 +1854,14 @@
     "era": "周",
     "trigger": "zztj_sun_bin",
     "appearance_en": "lean pale sharp-eyed Chinese strategist seated inside covered wooden war carriage, cloth-wrapped legs, calm brilliant gaze, feather fan or bamboo strips",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/sun_bin/sheet.png",
     "lora": "characters/sun_bin/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "tian_dan": {
     "name": "田単",
@@ -1869,14 +1869,14 @@
     "era": "周",
     "trigger": "zztj_tian_dan",
     "appearance_en": "resourceful sharp-eyed bearded Qi commander in dusty iron armor and cloak, resolute cunning gaze",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/tian_dan/sheet.png",
     "lora": "characters/tian_dan/lora.safetensors",
     "source_vols": [
       4
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 6,
+    "main": true
   },
   "tian_he": {
     "name": "田和（斉の太公）",
@@ -1884,13 +1884,13 @@
     "era": "周",
     "trigger": "zztj_tian_he",
     "appearance_en": "ambitious middle-aged noble, broad shoulders, heavy dark eyebrows, rich embroidered court robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/tian_he/sheet.png",
     "lora": "characters/tian_he/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "tian_heng": {
@@ -1905,7 +1905,7 @@
     "source_vols": [
       11
     ],
-    "panel_count_9_14": 4,
+    "panel_count": 4,
     "main": true
   },
   "tian_ji": {
@@ -1914,13 +1914,13 @@
     "era": "周",
     "trigger": "zztj_tian_ji",
     "appearance_en": "brave middle-aged armored Chinese general, bearded, iron lamellar shoulder armor, battle cloak",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/tian_ji/sheet.png",
     "lora": "characters/tian_ji/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "tian_rong": {
@@ -1936,7 +1936,7 @@
       9,
       10
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "tian_zang": {
@@ -1945,13 +1945,13 @@
     "era": "秦",
     "trigger": "zztj_tian_zang",
     "appearance_en": "fierce bearded Chu general in dark lamellar vest and headcloth",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/tian_zang/sheet.png",
     "lora": "characters/tian_zang/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "wang_jian": {
@@ -1960,15 +1960,15 @@
     "era": "秦",
     "trigger": "zztj_wang_jian",
     "appearance_en": "shrewd grizzled veteran Qin general in black Terracotta style square-plated lamellar armor vest and flat military cap",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Qin dynasty dark lamellar armor with shoulder guards over a crossed right-over-left collar robe, Qin military cap",
     "sheet": "characters/wang_jian/sheet.png",
     "lora": "characters/wang_jian/lora.safetensors",
     "source_vols": [
       6,
       7
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 10,
+    "main": true
   },
   "wang_ling": {
     "name": "王陵",
@@ -1982,7 +1982,7 @@
     "source_vols": [
       13
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "wei_bao": {
@@ -1997,7 +1997,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "wei_huiwang": {
@@ -2006,14 +2006,14 @@
     "era": "周",
     "trigger": "zztj_wei_huiwang",
     "appearance_en": "proud middle-aged Warring States king, full dark beard, tall royal jade crown, ornate court robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/wei_huiwang/sheet.png",
     "lora": "characters/wei_huiwang/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 6,
+    "main": true
   },
   "wei_wenhou": {
     "name": "魏の文侯（斯）",
@@ -2021,14 +2021,14 @@
     "era": "周",
     "trigger": "zztj_wei_wenhou",
     "appearance_en": "noble middle-aged Warring States lord, neat square beard, jade-pinned topknot cap, dignified benevolent eyes, formal court robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/wei_wenhou/sheet.png",
     "lora": "characters/wei_wenhou/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 10,
+    "main": true
   },
   "wei_wuhou": {
     "name": "魏の武侯",
@@ -2042,7 +2042,7 @@
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "wu_guang": {
@@ -2051,14 +2051,14 @@
     "era": "秦",
     "trigger": "zztj_wu_guang",
     "appearance_en": "sturdy loyal bearded peasant soldier in coarse overlapping tunic",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/wu_guang/sheet.png",
     "lora": "characters/wu_guang/lora.safetensors",
     "source_vols": [
       7,
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "wu_she": {
@@ -2073,7 +2073,7 @@
     "source_vols": [
       10
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 0,
     "main": false
   },
   "wuqi": {
@@ -2082,14 +2082,14 @@
     "era": "周",
     "trigger": "zztj_wuqi",
     "appearance_en": "cold brilliant Warring States general, sharp hawk-like eyes, angular cheekbones, iron lamellar armor and war cloak",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/wuqi/sheet.png",
     "lora": "characters/wuqi/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 11,
+    "main": true
   },
   "xia_wuju": {
     "name": "夏無且",
@@ -2097,13 +2097,13 @@
     "era": "秦",
     "trigger": "zztj_xia_wuju",
     "appearance_en": "alert middle-aged bearded court physician in dark overlapping V-neck Shenyi robe carrying cloth medicine satchel",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/xia_wuju/sheet.png",
     "lora": "characters/xia_wuju/lora.safetensors",
     "source_vols": [
       7
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "xiahou_ying": {
@@ -2118,7 +2118,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "xiang_bo": {
@@ -2133,7 +2133,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 7,
+    "panel_count": 7,
     "main": true
   },
   "xiang_liang": {
@@ -2142,23 +2142,23 @@
     "era": "秦",
     "trigger": "zztj_xiang_liang",
     "appearance_en": "experienced stern bearded Chu aristocrat in black overlapping V-neck robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/xiang_liang/sheet.png",
     "lora": "characters/xiang_liang/lora.safetensors",
     "source_vols": [
       7,
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 10,
+    "main": true
   },
   "xiang_yu": {
     "name": "項羽（項籍）",
     "role": "西楚の覇王",
-    "era": "漢",
+    "era": "秦",
     "trigger": "zztj_xiang_yu",
     "appearance_en": "towering fierce muscular warrior Xiang Yu with intense eyes in dark lamellar armor over crossed-collar robe and dark cloak",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Qin dynasty dark lamellar armor with shoulder guards over a crossed right-over-left collar robe, Qin military cap",
     "sheet": "characters/xiang_yu/sheet.png",
     "lora": "characters/xiang_yu/lora.safetensors",
     "source_vols": [
@@ -2168,7 +2168,7 @@
       10,
       11
     ],
-    "panel_count_9_14": 37,
+    "panel_count": 53,
     "main": true
   },
   "xiang_zhuang": {
@@ -2183,7 +2183,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "xiao_he": {
@@ -2201,40 +2201,40 @@
       11,
       12
     ],
-    "panel_count_9_14": 6,
+    "panel_count": 6,
     "main": true
   },
   "xinling": {
     "name": "信陵君（魏無忌）",
     "role": "魏の上将軍",
-    "era": "秦",
+    "era": "周",
     "trigger": "zztj_xinling",
     "appearance_en": "charismatic noble bearded Wei prince in patterned silk robe and lamellar breastplate",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/xinling/sheet.png",
     "lora": "characters/xinling/lora.safetensors",
     "source_vols": [
       5,
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 11,
+    "main": true
   },
   "xunzi": {
     "name": "荀子（荀況）",
     "role": "蘭陵令・儒家思想家",
-    "era": "秦",
+    "era": "周",
     "trigger": "zztj_xunzi",
     "appearance_en": "upright white-bearded elderly Confucian master in plain wide-sleeved overlapping scholar robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/xunzi/sheet.png",
     "lora": "characters/xunzi/lora.safetensors",
     "source_vols": [
       4,
       6
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "yan_kuai": {
     "name": "燕王噲",
@@ -2242,14 +2242,14 @@
     "era": "周",
     "trigger": "zztj_yan_kuai",
     "appearance_en": "aged indecisive bearded king in ornate court robe, naive earnest expression",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/yan_kuai/sheet.png",
     "lora": "characters/yan_kuai/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "yan_le": {
     "name": "閻楽",
@@ -2257,13 +2257,13 @@
     "era": "秦",
     "trigger": "zztj_yan_le",
     "appearance_en": "ruthless bearded armed official in black lamellar vest and helmet",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/yan_le/sheet.png",
     "lora": "characters/yan_le/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "yan_zhaowang": {
@@ -2272,15 +2272,15 @@
     "era": "周",
     "trigger": "zztj_yan_zhaowang",
     "appearance_en": "resolute bearded adult king in somber court robe, grateful trusting gaze",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/yan_zhaowang/sheet.png",
     "lora": "characters/yan_zhaowang/lora.safetensors",
     "source_vols": [
       3,
       4
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "yi_di": {
     "name": "義帝（懐王・熊心）",
@@ -2294,7 +2294,7 @@
     "source_vols": [
       9
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "yu_ji": {
@@ -2309,7 +2309,7 @@
     "source_vols": [
       11
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "yuan_ang": {
@@ -2326,7 +2326,7 @@
       13,
       14
     ],
-    "panel_count_9_14": 7,
+    "panel_count": 7,
     "main": true
   },
   "yue_yi": {
@@ -2335,14 +2335,14 @@
     "era": "周",
     "trigger": "zztj_yue_yi",
     "appearance_en": "noble composed bearded strategist-general in sleek dark armor and cloak, calm far-seeing eyes",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/yue_yi/sheet.png",
     "lora": "characters/yue_yi/lora.safetensors",
     "source_vols": [
       4
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "yurang": {
     "name": "豫讓",
@@ -2350,13 +2350,13 @@
     "era": "周",
     "trigger": "zztj_yurang",
     "appearance_en": "intense gaunt ancient Chinese swordsman, piercing tragic eyes, rough dark robe, concealed dagger",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/yurang/sheet.png",
     "lora": "characters/yurang/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "yurang_scarred": {
@@ -2365,14 +2365,14 @@
     "era": "周",
     "trigger": "zztj_yurang_scarred",
     "appearance_en": "heavily scarred ragged beggar assassin, blotched skin, wild unkempt hair, burning fierce eyes, tattered cloak",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/yurang_scarred/sheet.png",
     "lora": "characters/yurang_scarred/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "zhaihuang": {
     "name": "翟璜",
@@ -2380,13 +2380,13 @@
     "era": "周",
     "trigger": "zztj_zhaihuang",
     "appearance_en": "experienced elderly courtier, gentle wise smile, formal minister hat and robe",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zhaihuang/sheet.png",
     "lora": "characters/zhaihuang/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "zhang_ao": {
@@ -2401,7 +2401,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 2,
+    "panel_count": 2,
     "main": false
   },
   "zhang_er": {
@@ -2416,16 +2416,16 @@
     "source_vols": [
       10
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 0,
     "main": false
   },
   "zhang_han": {
     "name": "章邯",
     "role": "秦の少府・名将",
-    "era": "漢",
+    "era": "秦",
     "trigger": "zztj_zhang_han",
     "appearance_en": "decisive fierce bearded Qin commander in black square-plated lamellar armor vest",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Qin dynasty dark lamellar armor with shoulder guards over a crossed right-over-left collar robe, Qin military cap",
     "sheet": "characters/zhang_han/sheet.png",
     "lora": "characters/zhang_han/lora.safetensors",
     "source_vols": [
@@ -2433,16 +2433,16 @@
       8,
       9
     ],
-    "panel_count_9_14": 1,
-    "main": false
+    "panel_count": 9,
+    "main": true
   },
   "zhang_liang": {
     "name": "張良（子房）",
     "role": "漢の軍師",
-    "era": "漢",
+    "era": "秦",
     "trigger": "zztj_zhang_liang",
     "appearance_en": "slender refined keen-eyed strategist Zhang Liang with thin beard in dark Han scholar robe and tall jinxian guan cap",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/zhang_liang/sheet.png",
     "lora": "characters/zhang_liang/lora.safetensors",
     "source_vols": [
@@ -2452,7 +2452,7 @@
       10,
       11
     ],
-    "panel_count_9_14": 14,
+    "panel_count": 19,
     "main": true
   },
   "zhang_mengtan": {
@@ -2461,13 +2461,13 @@
     "era": "周",
     "trigger": "zztj_zhang_mengtan",
     "appearance_en": "lean sharp-eyed Warring States strategist, dark hooded cloak, intense persuasive gaze",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zhang_mengtan/sheet.png",
     "lora": "characters/zhang_mengtan/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "zhang_shizhi": {
@@ -2482,7 +2482,7 @@
     "source_vols": [
       14
     ],
-    "panel_count_9_14": 11,
+    "panel_count": 11,
     "main": true
   },
   "zhang_yi": {
@@ -2491,15 +2491,15 @@
     "era": "周",
     "trigger": "zztj_zhang_yi",
     "appearance_en": "sharp-eyed cunning bearded strategist in silk court robe, black topknot, calculating sly eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zhang_yi/sheet.png",
     "lora": "characters/zhang_yi/lora.safetensors",
     "source_vols": [
       2,
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 17,
+    "main": true
   },
   "zhao_gao": {
     "name": "趙高",
@@ -2507,15 +2507,15 @@
     "era": "秦",
     "trigger": "zztj_zhao_gao",
     "appearance_en": "sinister clean-shaven slender eunuch official in tall black court cap and dark overlapping robe with cunning narrow eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/zhao_gao/sheet.png",
     "lora": "characters/zhao_gao/lora.safetensors",
     "source_vols": [
       7,
       8
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 12,
+    "main": true
   },
   "zhao_ji": {
     "name": "趙籍（烈侯）",
@@ -2523,13 +2523,13 @@
     "era": "周",
     "trigger": "zztj_zhao_ji",
     "appearance_en": "sharp-featured Warring States nobleman, high topknot crown, ceremonial court armor and robe, resolute gaze",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/zhao_ji/sheet.png",
     "lora": "characters/zhao_ji/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "zhao_kuo": {
@@ -2538,13 +2538,13 @@
     "era": "周",
     "trigger": "zztj_zhao_kuo",
     "appearance_en": "arrogant young adult bearded Zhao commander in ornate gleaming armor, proud overconfident glare",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/zhao_kuo/sheet.png",
     "lora": "characters/zhao_kuo/lora.safetensors",
     "source_vols": [
       5
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "zhao_liang": {
@@ -2553,13 +2553,13 @@
     "era": "周",
     "trigger": "zztj_zhao_liang",
     "appearance_en": "upright austere elderly Confucian hermit, white beard, plain hemp robe, fearless stern gaze",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zhao_liang/sheet.png",
     "lora": "characters/zhao_liang/lora.safetensors",
     "source_vols": [
       2
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "zhao_she": {
@@ -2568,14 +2568,14 @@
     "era": "周",
     "trigger": "zztj_zhao_she",
     "appearance_en": "stern resolute bearded Zhao commander in crisp lamellar armor and dark cloak, fearless steady eyes",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/zhao_she/sheet.png",
     "lora": "characters/zhao_she/lora.safetensors",
     "source_vols": [
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 7,
+    "main": true
   },
   "zhao_taihou": {
     "name": "趙の恵文太后",
@@ -2583,14 +2583,14 @@
     "era": "周",
     "trigger": "zztj_zhao_taihou",
     "appearance_en": "dignified elderly Chinese empress dowager in formal brocade robe with gray hair in high bun",
-    "costume_lock_en": "wearing a dark Han dynasty curved-hem shenyi robe with crossed right-over-left collar and wide sleeves, hair in a high bun with simple jade hairpin",
+    "costume_lock_en": "wearing a Zhou dynasty long curved-hem shenyi robe with crossed right-over-left collar and wide sleeves, hair in a high bun with jade hairpin",
     "sheet": "characters/zhao_taihou/sheet.png",
     "lora": "characters/zhao_taihou/lora.safetensors",
     "source_vols": [
       5
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "zhao_tuo": {
     "name": "趙佗",
@@ -2605,7 +2605,7 @@
       12,
       13
     ],
-    "panel_count_9_14": 7,
+    "panel_count": 7,
     "main": true
   },
   "zhao_wang_xie": {
@@ -2620,7 +2620,7 @@
     "source_vols": [
       10
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "zhao_wu_chen": {
@@ -2629,13 +2629,13 @@
     "era": "秦",
     "trigger": "zztj_zhao_wu_chen",
     "appearance_en": "sturdy middle-aged bearded king in black wide-sleeved overlapping V-neck Shenyi robe and flat crown",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/zhao_wu_chen/sheet.png",
     "lora": "characters/zhao_wu_chen/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 0,
     "main": false
   },
   "zhao_wuling": {
@@ -2644,14 +2644,14 @@
     "era": "周",
     "trigger": "zztj_zhao_wuling",
     "appearance_en": "heroic sharp-eyed bearded ruler in narrow-sleeved nomad riding tunic and fur trim",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zhao_wuling/sheet.png",
     "lora": "characters/zhao_wuling/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 6,
+    "main": true
   },
   "zhao_xiangzi": {
     "name": "趙襄子（無恤）",
@@ -2659,14 +2659,14 @@
     "era": "周",
     "trigger": "zztj_zhao_xiangzi",
     "appearance_en": "steadfast middle-aged warrior lord, strong jaw, focused determined eyes, lamellar armor under robe",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/zhao_xiangzi/sheet.png",
     "lora": "characters/zhao_xiangzi/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 5,
+    "main": true
   },
   "zheng": {
     "name": "秦王・政（始皇帝）",
@@ -2674,15 +2674,15 @@
     "era": "秦",
     "trigger": "zztj_zheng",
     "appearance_en": "imposing sharp-eyed adult Qin ruler wearing black wide-sleeved overlapping V-neck silk Shenyi robe and wide waist sash",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/zheng/sheet.png",
     "lora": "characters/zheng/lora.safetensors",
     "source_vols": [
       6,
       7
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 22,
+    "main": true
   },
   "zheng_xiu": {
     "name": "鄭袖",
@@ -2690,13 +2690,13 @@
     "era": "周",
     "trigger": "zztj_zheng_xiu",
     "appearance_en": "graceful cunning ancient chinese palace lady in ornate silk hanfu, tearful expressive eyes",
-    "costume_lock_en": "wearing a dark Han dynasty curved-hem shenyi robe with crossed right-over-left collar and wide sleeves, hair in a high bun with simple jade hairpin",
+    "costume_lock_en": "wearing a Zhou dynasty long curved-hem shenyi robe with crossed right-over-left collar and wide sleeves, hair in a high bun with jade hairpin",
     "sheet": "characters/zheng_xiu/sheet.png",
     "lora": "characters/zheng_xiu/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "zhibo": {
@@ -2705,14 +2705,14 @@
     "era": "周",
     "trigger": "zztj_zhibo",
     "appearance_en": "tall imposing warlord, splendid long thick beard, fierce arrogant eyes, ornate ancient Chinese armor with cape",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Warring States leather and lamellar armor with shoulder guards over a crossed right-over-left collar robe, Zhou military cap",
     "sheet": "characters/zhibo/sheet.png",
     "lora": "characters/zhibo/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 4,
+    "main": true
   },
   "zhiguo": {
     "name": "智果",
@@ -2720,13 +2720,13 @@
     "era": "周",
     "trigger": "zztj_zhiguo",
     "appearance_en": "older cautious Chinese advisor, thin beard, plain scholar cap, worried perceptive expression",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zhiguo/sheet.png",
     "lora": "characters/zhiguo/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "zhonghang_shuo": {
@@ -2741,7 +2741,7 @@
     "source_vols": [
       14
     ],
-    "panel_count_9_14": 3,
+    "panel_count": 3,
     "main": true
   },
   "zhongli_mi": {
@@ -2756,7 +2756,7 @@
     "source_vols": [
       11
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 0,
     "main": false
   },
   "zhou_bo": {
@@ -2774,7 +2774,7 @@
       13,
       14
     ],
-    "panel_count_9_14": 14,
+    "panel_count": 14,
     "main": true
   },
   "zhou_chang": {
@@ -2789,7 +2789,7 @@
     "source_vols": [
       12
     ],
-    "panel_count_9_14": 1,
+    "panel_count": 1,
     "main": false
   },
   "zhou_zhang": {
@@ -2798,13 +2798,13 @@
     "era": "秦",
     "trigger": "zztj_zhou_zhang",
     "appearance_en": "weathered grey-bearded rebel commander in worn dark overlapping robe and battered leather armor",
-    "costume_lock_en": "wearing dark Han dynasty lamellar armor with shoulder guards over a crossed right-over-left collar robe, Han military cap",
+    "costume_lock_en": "wearing Qin dynasty dark lamellar armor with shoulder guards over a crossed right-over-left collar robe, Qin military cap",
     "sheet": "characters/zhou_zhang/sheet.png",
     "lora": "characters/zhou_zhang/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "zhuang_jia": {
@@ -2813,13 +2813,13 @@
     "era": "秦",
     "trigger": "zztj_zhuang_jia",
     "appearance_en": "lean sly-eyed charioteer in coarse soaked tunic and headcloth",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/zhuang_jia/sheet.png",
     "lora": "characters/zhuang_jia/lora.safetensors",
     "source_vols": [
       8
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "zhufu": {
@@ -2834,24 +2834,24 @@
     "source_vols": [
       4
     ],
-    "panel_count_9_14": 0,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "zi_ying": {
     "name": "子嬰",
     "role": "秦王",
-    "era": "漢",
+    "era": "秦",
     "trigger": "zztj_zi_ying",
     "appearance_en": "grave middle-aged bearded prince in black wide-sleeved overlapping V-neck Shenyi robe and tall official cap",
-    "costume_lock_en": "wearing a dark Han dynasty royal robe with crossed right-over-left collar and red trim, tall black Han guan cap",
+    "costume_lock_en": "wearing Qin/Warring States dark official robe with crossed right-over-left collar and wide sleeves, tall black Qin guan cap",
     "sheet": "characters/zi_ying/sheet.png",
     "lora": "characters/zi_ying/lora.safetensors",
     "source_vols": [
       8,
       9
     ],
-    "panel_count_9_14": 1,
-    "main": false
+    "panel_count": 3,
+    "main": true
   },
   "zisi": {
     "name": "子思",
@@ -2859,13 +2859,13 @@
     "era": "周",
     "trigger": "zztj_zisi",
     "appearance_en": "venerable white-bearded Confucian sage, bamboo scroll in hand, serene yet stern moral gaze",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zisi/sheet.png",
     "lora": "characters/zisi/lora.safetensors",
     "source_vols": [
       1
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 1,
     "main": false
   },
   "zizhi": {
@@ -2874,13 +2874,13 @@
     "era": "周",
     "trigger": "zztj_zizhi",
     "appearance_en": "ambitious slender bearded minister in grand robe, sly squinting eyes",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zizhi/sheet.png",
     "lora": "characters/zizhi/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   },
   "zou_yan": {
@@ -2889,13 +2889,13 @@
     "era": "周",
     "trigger": "zztj_zou_yan",
     "appearance_en": "dignified white-bearded elder philosopher in wide scholar sleeves, stern upright gaze",
-    "costume_lock_en": "wearing a dark Han dynasty official robe with crossed right-over-left collar and wide sleeves, tall black Han jinxian guan cap",
+    "costume_lock_en": "wearing Zhou dynasty wide-sleeved shenyi robe with crossed right-over-left collar and tall Zhou guan cap",
     "sheet": "characters/zou_yan/sheet.png",
     "lora": "characters/zou_yan/lora.safetensors",
     "source_vols": [
       3
     ],
-    "panel_count_9_14": 0,
+    "panel_count": 2,
     "main": false
   }
 }

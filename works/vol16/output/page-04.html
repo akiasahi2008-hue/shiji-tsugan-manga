@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 04 - 資治通鑑 第十六巻 漢紀八</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p04_k01.png" alt="Page 4 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:552px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">袁盎と晁錯、かねて</span><span class="vcol">相容れず。呉楚の乱</span><span class="vcol">起こるや、錯、盎を</span><span class="vcol">罪せんとす。盎、夜、</span><span class="vcol">竇嬰を訪ね、密かに</span><span class="vcol">帝に謁するを請う。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p04_k02.png" alt="Page 4 Panel 2" style="object-position:center 20%;"><div class="balloon speech" style="left:386px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">山海の利ありて豪傑</span><span class="vcol">を招き、白髪より挙</span><span class="vcol">兵せり。どうして無</span><span class="vcol">能と言えようか。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="balloon speech" style="left:12px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">呉に真の豪傑あらば</span><span class="vcol">乱は起こらじ。誘い</span><span class="vcol">しは皆な亡命無頼の</span><span class="vcol">徒なり。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p04_k03.png" alt="Page 4 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:386px;top:12px;width:150px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">晁錯を斬り、七国を</span><span class="vcol">赦して旧地を復せば、</span><span class="vcol">兵刃に血塗らずして</span><span class="vcol">退きましょう。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">余は一人の人間を惜</span><span class="vcol">しみて、天下に謝せ</span><span class="vcol">ざらんや。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p04_k04.png" alt="Page 4 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:552px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">十余日後、丞相陶青</span><span class="vcol">ら晁錯を弾劾す。『</span><span class="vcol">大逆無道、腰斬、父</span><span class="vcol">母妻子兄弟ことごと</span><span class="vcol">く市に斬るべし』。</span><span class="vcol">詔、可とす。</span></div></div><div class="balloon thought" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">まさか……朝服のま</span><span class="vcol">ま東市へ連れて行か</span><span class="vcol">れるとは……！</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p04_k05.png" alt="Page 4 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">校尉・鄧公、帝に曰</span><span class="vcol">く『晁錯は万世の利</span><span class="vcol">を請うたるに大刑に</span><span class="vcol">処さる。内は忠臣の</span><span class="vcol">口を塞ぎ、外は諸侯</span><span class="vcol">の仇を討てり』と。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">公の言、もっともな</span><span class="vcol">り。余もまたこれを</span><span class="vcol">痛恨に思う。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p04_k06.png" alt="Page 4 Panel 6" style="object-position:center 20%;"><div class="balloon speech" style="left:461px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">我はすでに東方の帝</span><span class="vcol">となれり。今さら誰</span><span class="vcol">に拝礼せん！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">呉王、袁盎を軍中に</span><span class="vcol">留め置き、無理やり</span><span class="vcol">将軍とせんとす。盎、</span><span class="vcol">応ぜず。包囲監視の</span><span class="vcol">隙を窺いて脱走し、</span><span class="vcol">長安に帰還す。</span></div></div></div><div class="folio right">4</div><div class="folio-title">資治通鑑 第十六巻 漢紀八 — 袁盎の策、晁錯の腰斬——朝服のまま東市に斬らる（前154年）</div></div></body></html>

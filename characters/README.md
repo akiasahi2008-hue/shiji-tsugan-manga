@@ -8,9 +8,9 @@
 ```text
 manga/
 ├── characters/
-│   ├── registry.json          # 全人物の台帳（188人・全14巻の登場人物）
+│   ├── registry.json          # 全人物の台帳（290人・全24巻の登場人物）
 │   ├── <char_id>/
-│   │   ├── sheet.png          # 共通の人物参照画像（主要114人に生成済み）
+│   │   ├── sheet.png          # 共通の人物参照画像（主要191人に生成済み）
 │   │   ├── sheet_prompt.txt   # 生成時のプロンプト記録
 │   │   ├── lora.safetensors   # キャラクターLoRA（主要4人に学習済み・fp16）
 │   │   └── train/             # LoRA学習データ（varNN.png + varNN.txt）
@@ -21,14 +21,14 @@ manga/
     ├── generate_female_portraits_sdxl_base.py # 呂后・虞美人用（SDXL baseで歴史画寄りに）
     ├── prepare_character_lora_dataset.py  # 学習用バリエーション生成
     ├── train_character_lora.py            # 軽量LoRA学習（UNet LoRA）
-    ├── regenerate_all_volumes.py          # 巻1〜14の全コマ再生成
+    ├── regenerate_all_volumes.py          # 巻1〜24の全コマ再生成
     ├── run_han_batch.py / retake_panels.py # コマ生成・リテイク（参照・LoRA自動適用）
     └── test_character_refs.py             # 参照効果のテスト生成
 ```
 
 ## registry.json の項目
 
-- `era`: `周`（巻1〜5） / `秦`（巻6〜8） / `漢`（巻9〜14） / `宋`（司馬光のみ）
+- `era`: `周`（巻1〜5） / `秦`（巻6〜8） / `漢`（巻9〜24） / `宋`（司馬光のみ）
 - `trigger`: 固有トリガートークン（例 `zztj_liu_bang`）
 - `appearance_en`: 顔・髪型・年齢などの人物固定記述
 - `costume_lock_en`: 時代・身分に合わせた固定衣装
@@ -38,7 +38,7 @@ manga/
   - 宋：司馬光のみ宋式儒袍
 - `sheet`: `characters/<id>/sheet.png`
 - `lora`: `characters/<id>/lora.safetensors`
-- `main`: 全14巻の登場コマ数 >= 3（設定画一括生成対象・114人）
+- `main`: 全24巻の登場コマ数 >= 3（設定画一括生成対象・191人）
 - `panel_count`, `source_vols`
 
 ## 運用フロー
@@ -77,11 +77,11 @@ exec(open('/content/drive/MyDrive/史書/資治通鑑/manga/colab/train_characte
 - 保存形式は diffusers 読み込み用キーへ正規化し fp16化（約46MB/人）。`train_character_lora.py` はこの形式で保存します。
 - 主要4人（劉邦・文帝・項羽・韓信）に学習済み。他の人物は設定画参照＋固定衣装プロンプトで運用し、必要に応じて追加学習できます。
 
-### 4. 巻1〜14の全コマ再生成
+### 4. 巻1〜24の全コマ再生成
 ```python
 exec(open('/content/drive/MyDrive/史書/資治通鑑/manga/colab/regenerate_all_volumes.py', encoding='utf-8').read(), globals())
 ```
-- 各巻の `style_ref.png` を自動使用し、設定画・LoRAを適用して全881コマを再生成します（20 steps・約2時間40分 on L4）。
+- 各巻の `style_ref.png` を自動使用し、設定画・LoRAを適用して全1421コマを再生成します（20 steps・約4時間30分 on L4）。
 - 進捗は `colab/.regen_progress.json` に記録（gitignore）。中断時は再実行で続きから再開します。
 - 実行後、`python engine/render_manga.py works/volXX` で各巻のページPNG・HTML・PDF・readerを再出力します。
 
@@ -94,4 +94,4 @@ exec(open('/content/drive/MyDrive/史書/資治通鑑/manga/colab/regenerate_all
 ## 注意点
 - 設定画参照・LoRAで大きく揺れは減りますが、同一顔・同一衣装を100%保証するものではありません。設定画自体の品質（正面・顔と冠・衣装）が重要です。
 - 女性2人（呂后・虞美人）は SDXL base 生成のため、他キャラクターよりやや写実的なタッチです。
-- 既存巻1〜14は2026-12-17に新方式で全コマ再生成・再組版済みです。
+- 巻1〜24は2026-12-17に新方式で全コマ再生成・再組版済みです。

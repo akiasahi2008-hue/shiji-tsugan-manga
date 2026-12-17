@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 02 - 資治通鑑 第十六巻 漢紀八</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p02_k01.png" alt="Page 2 Panel 1" style="object-position:center 20%;"><div class="balloon speech" style="left:558px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">今、地を削らば反は</span><span class="vcol">早くして災は小、削</span><span class="vcol">らねば反は遅くして</span><span class="vcol">災は大なり。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p02_k02.png" alt="Page 2 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:380px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">帝、公卿・列侯・宗</span><span class="vcol">室に命じてこれを議</span><span class="vcol">せしむ。あえて反論</span><span class="vcol">する者なし。ただ竇</span><span class="vcol">嬰一人これに反対し、</span><span class="vcol">ここに晁錯と確執す。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p02_k03.png" alt="Page 2 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:380px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">楚王戊、薄太后の喪</span><span class="vcol">中に私室にて淫行す。</span><span class="vcol">死罪を赦し、東海郡</span><span class="vcol">を削る。また趙の常</span><span class="vcol">山郡、膠西の六県を</span><span class="vcol">削り取る。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p02_k04.png" alt="Page 2 Panel 4" style="object-position:center 20%;"><div class="balloon speech" style="left:558px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">諸侯の地を削り骨肉</span><span class="vcol">を離間して、天下の</span><span class="vcol">怨嗟を招く。お前は</span><span class="vcol">何のためだ！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">父、毒薬を飲みて自</span><span class="vcol">殺し『災禍の我が身</span><span class="vcol">に及ぶを見るに忍び</span><span class="vcol">ず』と言う。十余日</span><span class="vcol">後、七国みな挙兵す。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p02_k05.png" alt="Page 2 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:521px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">呉王、応高を遣わし</span><span class="vcol">て膠西王を説く。『</span><span class="vcol">糠をなめ米に及ぶ—</span><span class="vcol">—諸侯の地は尽く削</span><span class="vcol">られん』と。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">今こそ一身を捨てて</span><span class="vcol">天下の患いを除く時</span><span class="vcol">ぞ！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p02_k06.png" alt="Page 2 Panel 6" style="object-position:center center;"><div class="balloon speech" style="left:438px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">寡人年六十二、自ら</span><span class="vcol">軍を率いる。末子年</span><span class="vcol">十四、士卒の先頭に</span><span class="vcol">立つ。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">上は寡人と同齢より、</span><span class="vcol">下は末子と同齢まで、</span><span class="vcol">残らず出陣せよ！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="folio right">2</div><div class="folio-title">資治通鑑 第十六巻 漢紀八 — 晁錯の削藩——削れば反は早くして災は小、削らねば災は大（前154年）</div></div></body></html>

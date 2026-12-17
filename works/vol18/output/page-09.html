@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 09 - 資治通鑑 第十八巻 漢紀十</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p09_k01.png" alt="Page 9 Panel 1" style="object-position:center 20%;"><div class="balloon speech" style="left:1124px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">解は布衣ながら侠気</span><span class="vcol">で権勢を振るい、細</span><span class="vcol">怨で人を殺さしむ。</span><span class="vcol">大逆無道なり！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:93px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">御史大夫・公孫弘の</span><span class="vcol">言により、郭解の一</span><span class="vcol">族は皆殺しとさる。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p09_k02.png" alt="Page 9 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">元朔三年、匈奴の降</span><span class="vcol">伏者、月氏の苦難を</span><span class="vcol">語る。上、月氏と通</span><span class="vcol">ぜんと使者を募る。</span><span class="vcol">漢中の中郎・張騫、</span><span class="vcol">応募す。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">臣、月氏に使し、匈</span><span class="vcol">奴を挟みてこれを撃</span><span class="vcol">たん！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p09_k03.png" alt="Page 9 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:432px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">張騫、堂邑父と百余</span><span class="vcol">人を率い長安を出づ。</span><span class="vcol">匈奴に捕らえられ、</span><span class="vcol">十余年留め置かれ妻</span><span class="vcol">を与えられ子を生む</span><span class="vcol">も、節を手放さず。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p09_k04.png" alt="Page 9 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:231px;top:12px;width:177px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">張騫、大宛・康居を</span><span class="vcol">経て大月氏に至る。</span><span class="vcol">大月氏は大夏を服し</span><span class="vcol">肥沃の地に安住、復</span><span class="vcol">讐の意を失う。一年</span><span class="vcol">余り滞在し帰途に就</span><span class="vcol">く。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p09_k05.png" alt="Page 9 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:226px;top:12px;width:177px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">帰途、再び匈奴に捕</span><span class="vcol">らわる。軍臣単于の</span><span class="vcol">死による混乱に乗じ、</span><span class="vcol">妻と堂邑父と脱出し</span><span class="vcol">て漢に帰還す。百余</span><span class="vcol">人のうち帰るはわず</span><span class="vcol">か二人。</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p09_k06.png" alt="Page 9 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:289px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">天子、張騫を太中大</span><span class="vcol">夫とし、堂邑父を奉</span><span class="vcol">車都尉とす。西域へ</span><span class="vcol">の扉、ここに開かる。</span></div></div></div><div class="folio left">9</div><div class="folio-title">資治通鑑 第十八巻 漢紀十 — 郭解の処刑と張騫の帰還——西域への扉（前126年）</div></div></body></html>

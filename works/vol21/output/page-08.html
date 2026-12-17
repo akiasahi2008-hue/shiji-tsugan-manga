@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 08 - 資治通鑑 第二十一巻 漢紀十三</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p08_k01.png" alt="Page 8 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:533px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">天漢元年、武帝、中</span><span class="vcol">郎将・蘇武を遣わし、</span><span class="vcol">副使・張勝、常恵ら</span><span class="vcol">百余人と共に匈奴へ</span><span class="vcol">赴かしむ。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p08_k02.png" alt="Page 8 Panel 2" style="object-position:center 20%;"><div class="balloon speech" style="left:449px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">衛律を射殺し、漢に</span><span class="vcol">帰順せん！ 副使、</span><span class="vcol">我らに許しを賜れ！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p08_k03.png" alt="Page 8 Panel 3" style="object-position:center 20%;"><div class="shout-box" style="left:255px;top:12px;width:153px;height:258px;font-size:16px;"><svg class="shout-svg" viewBox="0 0 153 258" width="153" height="258" preserveAspectRatio="none" aria-hidden="true"><polygon points="151.0,129.0 138.9,148.0 146.5,172.4 131.3,183.6 133.6,210.6 117.2,212.7 113.8,239.0 98.2,231.6 89.4,254.1 76.5,238.2 63.6,254.1 54.8,231.6 39.3,239.0 35.8,212.7 19.4,210.6 21.7,183.6 6.5,172.4 14.1,148.0 2.0,129.0 14.1,110.0 6.5,85.6 21.7,74.4 19.4,47.4 35.8,45.3 39.2,19.0 54.8,26.4 63.6,3.9 76.5,19.8 89.4,3.9 98.2,26.4 113.7,19.0 117.2,45.3 133.6,47.4 131.3,74.4 146.5,85.6 138.9,110.0" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">節を失い命を屈して、</span><span class="vcol">何の面目あって漢に</span><span class="vcol">帰らん！</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p08_k04.png" alt="Page 8 Panel 4" style="object-position:center 20%;"><div class="balloon speech" style="left:253px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">汝は漢の臣にして主</span><span class="vcol">君と父母を裏切り、</span><span class="vcol">異国の降伏者となっ</span><span class="vcol">た。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="shout-box" style="left:12px;top:12px;width:130px;height:241px;font-size:16px;"><svg class="shout-svg" viewBox="0 0 130 241" width="130" height="241" preserveAspectRatio="none" aria-hidden="true"><polygon points="128.0,120.5 117.7,138.2 124.2,161.0 111.4,171.5 113.3,196.7 99.4,198.6 96.5,223.1 83.3,216.3 75.9,237.2 65.0,222.4 54.1,237.2 46.7,216.3 33.5,223.1 30.6,198.6 16.7,196.7 18.6,171.5 5.8,161.0 12.3,138.2 2.0,120.5 12.3,102.8 5.8,80.0 18.6,69.5 16.7,44.3 30.6,42.4 33.5,17.9 46.7,24.7 54.1,3.8 65.0,18.6 75.9,3.8 83.3,24.7 96.5,17.9 99.4,42.4 113.3,44.3 111.4,69.5 124.2,80.0 117.7,102.8" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">何の面目あって、我</span><span class="vcol">に降伏を迫るか！</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p08_k05.png" alt="Page 8 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">武を地中の大穴に幽</span><span class="vcol">閉し、飲食を絶つ。</span><span class="vcol">武、雪を飲み毛を噛</span><span class="vcol">みて数日死なず。匈</span><span class="vcol">奴、神と驚く。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p08_k06.png" alt="Page 8 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1139px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">武を北海の無人の地</span><span class="vcol">に徙し、雄羊を牧は</span><span class="vcol">す。『雄羊が乳を出</span><span class="vcol">せば帰るを得ん』と</span><span class="vcol">言う。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">雄羊が乳を出したな</span><span class="vcol">らば、漢へ帰してや</span><span class="vcol">ろう！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="folio right">8</div><div class="folio-title">資治通鑑 第二十一巻 漢紀十三 — 蘇武の節——匈奴の地に幽囚され、北海に羊を牧す（前100年）</div></div></body></html>

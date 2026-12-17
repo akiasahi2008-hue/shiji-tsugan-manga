@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 06 - 資治通鑑 第二十巻 漢紀十二</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p06_k01.png" alt="Page 6 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:512px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">南越の明王が薨じ、</span><span class="vcol">太子・興が王となり、</span><span class="vcol">母が太后となった。</span><span class="vcol">太后は漢人で、しば</span><span class="vcol">しば王と群臣を説い</span><span class="vcol">て漢の内属を求めた。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p06_k02.png" alt="Page 6 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:420px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">丞相・呂嘉は三代の</span><span class="vcol">王に仕え、一族で官</span><span class="vcol">に在る者七十余人。</span><span class="vcol">男はみな王女を娶り、</span><span class="vcol">女は王族に嫁ぎ、そ</span><span class="vcol">の勢いは王を凌いだ。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p06_k03.png" alt="Page 6 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:258px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">南越の内属は国家の</span><span class="vcol">利益なるに、相君な</span><span class="vcol">ぜこれを不便として</span><span class="vcol">反対するか。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">太后は使者を激怒さ</span><span class="vcol">せんと図ったが、使</span><span class="vcol">者らは顔を見合わせ</span><span class="vcol">るばかり。呂嘉は席</span><span class="vcol">を立ち、弟の軍に守</span><span class="vcol">られて邸へ帰った。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p06_k04.png" alt="Page 6 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:226px;top:12px;width:177px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">太后は怒り、矛を取</span><span class="vcol">って呂嘉を刺そうと</span><span class="vcol">したが、王が止めた。</span><span class="vcol">呂嘉は脱出し、病と</span><span class="vcol">称して王や使者と会</span><span class="vcol">わず、密かに反を謀</span><span class="vcol">った。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p06_k05.png" alt="Page 6 Panel 5" style="object-position:center 20%;"><div class="balloon speech" style="left:253px;top:12px;width:150px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">太后は漢使と密通し、</span><span class="vcol">宝器を献じて趙氏を</span><span class="vcol">顧みず。我らは奴隷</span><span class="vcol">とされん！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">呂嘉は弟と兵を挙げ、</span><span class="vcol">王・太后・漢使を襲</span><span class="vcol">殺し、趙建徳を王と</span><span class="vcol">立てた。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p06_k06.png" alt="Page 6 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">武帝は韓千秋ら二千</span><span class="vcol">人を遣わしたが、呂</span><span class="vcol">嘉は城を開いて食糧</span><span class="vcol">を与えるふりをし、</span><span class="vcol">番禺の四十里で急襲</span><span class="vcol">して全滅させた。</span></div></div></div><div class="folio right">6</div><div class="folio-title">資治通鑑 第二十巻 漢紀十二 — 南越の呂嘉、反す——太后と漢使、宴に死す（前112年）</div></div></body></html>

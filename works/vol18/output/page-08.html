@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 08 - 資治通鑑 第十八巻 漢紀十</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p08_k01.png" alt="Page 8 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:533px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">主父偃、燕・斉の王</span><span class="vcol">を罪に陥れ、趙王に</span><span class="vcol">賄賂を告発され投獄</span><span class="vcol">さる。偃の一族、皆</span><span class="vcol">殺しとさる。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">斉王自殺は偃の仕業、</span><span class="vcol">偃を誅せずんば天下</span><span class="vcol">に謝すべからず！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p08_k02.png" alt="Page 8 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:420px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">元朔二年、匈奴、上</span><span class="vcol">谷・漁陽に侵入し千</span><span class="vcol">余人を殺害略奪す。</span><span class="vcol">衛青・李息を遣わし、</span><span class="vcol">雲中以西より隴西に</span><span class="vcol">至らしむ。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p08_k03.png" alt="Page 8 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:252px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">衛青ら、河南にて匈</span><span class="vcol">奴の楼煩王・白羊王</span><span class="vcol">を撃ち、首級・捕虜</span><span class="vcol">数千、牛羊百余万頭</span><span class="vcol">を鹵獲す。衛青を長</span><span class="vcol">平侯とす。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p08_k04.png" alt="Page 8 Panel 4" style="object-position:center 20%;"><div class="balloon speech" style="left:253px;top:12px;width:150px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">河南は肥沃、蒙恬が</span><span class="vcol">城を築ける要害なり。</span><span class="vcol">朔方郡を置き、胡を</span><span class="vcol">滅ぼす根本とせん！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">上、之を採り、蘇建</span><span class="vcol">に十余万人を率い朔</span><span class="vcol">方城を築かしめ、民</span><span class="vcol">十万口を移住さす。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p08_k05.png" alt="Page 8 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">元朔二年、主父偃の</span><span class="vcol">建言により、郡国の</span><span class="vcol">豪傑・富豪を茂陵に</span><span class="vcol">移す。郭解も対象と</span><span class="vcol">なる。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">解は布衣にして将軍</span><span class="vcol">に口添えせしむ。こ</span><span class="vcol">れ貧しからざる証な</span><span class="vcol">り！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p08_k06.png" alt="Page 8 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">儒生、郭解を「悪を</span><span class="vcol">もって法を犯す者」</span><span class="vcol">と評す。解の食客、</span><span class="vcol">その舌を切り取る。</span><span class="vcol">官吏、解を追及する</span><span class="vcol">も罪を問えず。</span></div></div></div><div class="folio right">8</div><div class="folio-title">資治通鑑 第十八巻 漢紀十 — 河南奪還と朔方郡、遊侠・郭解（前127年）</div></div></body></html>

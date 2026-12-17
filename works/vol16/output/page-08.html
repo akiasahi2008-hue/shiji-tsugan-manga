@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 08 - 資治通鑑 第十六巻 漢紀八</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p08_k01.png" alt="Page 8 Panel 1" style="object-position:center 20%;"><div class="balloon speech" style="left:1124px;top:12px;width:150px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">高帝の盟約に『功な</span><span class="vcol">き者は侯たるを得ず』</span><span class="vcol">とあり。王信、功な</span><span class="vcol">く何ぞ侯とせん！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p08_k02.png" alt="Page 8 Panel 2" style="object-position:center 20%;"><div class="balloon speech" style="left:506px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">主君を裏切りて降れ</span><span class="vcol">る者を侯とせば、節</span><span class="vcol">義を守れる人臣をい</span><span class="vcol">かに責めんや！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">帝『丞相の議、用い</span><span class="vcol">られず』。ついに徐</span><span class="vcol">廬ら六人を皆列侯と</span><span class="vcol">す。亜夫、病と称し</span><span class="vcol">て辞し、免官となる。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p08_k03.png" alt="Page 8 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:432px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">帝、宮中に周亜夫を</span><span class="vcol">召して食を賜う。た</span><span class="vcol">だ一大肉塊を置くの</span><span class="vcol">みにて、切り分けた</span><span class="vcol">る肉なく、また箸を</span><span class="vcol">置かず。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p08_k04.png" alt="Page 8 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">亜夫、振り返りて尚</span><span class="vcol">席に箸を求め、冠を</span><span class="vcol">脱ぎて謝す。帝『起</span><span class="vcol">て』と言えば、亜夫、</span><span class="vcol">小走りに退出す。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:104px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">これでは君の意に満</span><span class="vcol">たぬと申すのか。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p08_k05.png" alt="Page 8 Panel 5" style="object-position:center 20%;"><div class="balloon speech" style="left:276px;top:12px;width:127px;height:232px;font-size:16px;"><div class="vtext"><span class="vcol">この不満げなる男は、</span><span class="vcol">幼き主の臣下となる</span><span class="vcol">器に非ず。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:177px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">亜夫、小走りに退出</span><span class="vcol">す。帝、その背を見</span><span class="vcol">送りてつぶやく。か</span><span class="vcol">つて栗太子の廃立を</span><span class="vcol">諫めし時より、帝す</span><span class="vcol">でに亜夫を疎んじた</span><span class="vcol">り。</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p08_k06.png" alt="Page 8 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">亜夫の子、葬具の甲</span><span class="vcol">楯五百組を密かに買</span><span class="vcol">う。運搬人、賃金未</span><span class="vcol">払いの恨みより盗買</span><span class="vcol">と密告す。帝、官吏</span><span class="vcol">に取り調べさす。</span></div></div><div class="narration-box" style="left:12px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">役人『君侯、地上に</span><span class="vcol">て反せずとも、地下</span><span class="vcol">にて反せんと欲する</span><span class="vcol">か』。亜夫答えず。</span><span class="vcol">獄中五日絶食し、血</span><span class="vcol">を吐きて死す。</span></div></div></div><div class="folio right">8</div><div class="folio-title">資治通鑑 第十六巻 漢紀八 — 周亜夫の悲劇——箸なき肉塊、地下にて反せんと欲するか（前147〜前143年）</div></div></body></html>

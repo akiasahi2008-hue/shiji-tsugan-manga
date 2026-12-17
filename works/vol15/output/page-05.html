@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 05 - 資治通鑑 第十五巻 漢紀七</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p05_k01.png" alt="Page 5 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">文帝前十五年、趙の</span><span class="vcol">術士・新垣平、望気</span><span class="vcol">の術をもって召し見</span><span class="vcol">え、渭陽に五帝廟を</span><span class="vcol">造営す。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">長安の東北に神気あ</span><span class="vcol">り、五色を成してお</span><span class="vcol">ります。これ五帝の</span><span class="vcol">兆しなり。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p05_k02.png" alt="Page 5 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:380px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">新垣平、人を遣わし</span><span class="vcol">て玉杯を宮門に献じ</span><span class="vcol">さす。『人主延寿』</span><span class="vcol">と刻まれ、文帝大い</span><span class="vcol">に喜び、改元して後</span><span class="vcol">元年とす。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">宮門の壇下に宝玉の</span><span class="vcol">気立ち込め、果たし</span><span class="vcol">て玉杯現れたり！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p05_k03.png" alt="Page 5 Panel 3" style="object-position:center center;"><div class="balloon speech" style="left:409px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">臣が観れば、太陽ま</span><span class="vcol">さに再び中天に昇り</span><span class="vcol">ましょう。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">しばらくして日は退</span><span class="vcol">きて再び中天に昇る。</span><span class="vcol">天下の民、皆これを</span><span class="vcol">祥瑞と信じた。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p05_k04.png" alt="Page 5 Panel 4" style="object-position:center center;"><div class="balloon speech" style="left:581px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">汾陰に金宝の気立ち</span><span class="vcol">上る。周の九鼎、ま</span><span class="vcol">さに現れんとす！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:93px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">文帝、汾陰に廟を造</span><span class="vcol">り、九鼎を迎えんと</span><span class="vcol">す。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p05_k05.png" alt="Page 5 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">後元年冬十月、『新</span><span class="vcol">垣平が言上はことご</span><span class="vcol">とく詐欺なり』と告</span><span class="vcol">発あり。官吏の取り</span><span class="vcol">調べにより、その詐</span><span class="vcol">術ついに露見す。</span></div></div><div class="balloon thought" style="left:12px;top:12px;width:104px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">しまった、すべて露</span><span class="vcol">見した……！</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p05_k06.png" alt="Page 5 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:453px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">以後、文帝は暦法・</span><span class="vcol">朝服の改定や鬼神の</span><span class="vcol">事に熱意を失い、五</span><span class="vcol">帝廟は祠官に管轄さ</span><span class="vcol">せて自ら行幸せず。</span></div></div><div class="narration-box" style="left:12px;top:12px;width:72px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">惑いを経て、なお清</span><span class="vcol">静無為の道に還りぬ。</span></div></div></div><div class="folio left">5</div><div class="folio-title">資治通鑑 第十五巻 漢紀七 — 新垣平の詐欺——玉杯と日影、偽りの祥瑞（前165〜前163年）</div></div></body></html>

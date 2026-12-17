@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 07 - 資治通鑑 第十五巻 漢紀七</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p07_k01.png" alt="Page 7 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">後六年冬、匈奴六万</span><span class="vcol">騎侵入し、烽火は甘</span><span class="vcol">泉宮に達す。周亜夫</span><span class="vcol">を細柳将軍とし、覇</span><span class="vcol">上・棘門にも軍を置</span><span class="vcol">く。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">細柳の陣、武装を解</span><span class="vcol">かず。匈奴、いまだ</span><span class="vcol">去らずと聞く。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p07_k02.png" alt="Page 7 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">文帝、親ら軍を労う。</span><span class="vcol">覇上・棘門に至れば、</span><span class="vcol">直ちに馬を馳せて陣</span><span class="vcol">中に入り、将軍以下</span><span class="vcol">みな馬を駆けて送迎</span><span class="vcol">す。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p07_k03.png" alt="Page 7 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:432px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">細柳の陣営、将兵こ</span><span class="vcol">とごとく鎧を着け刃</span><span class="vcol">を研ぎ、弓弩を満月</span><span class="vcol">に引き絞る。天子の</span><span class="vcol">先導役至るも、入る</span><span class="vcol">を得ず。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">将軍の令に曰く、『</span><span class="vcol">軍中は将軍の令を聞</span><span class="vcol">き、天子の詔を聞か</span><span class="vcol">ず』と！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p07_k04.png" alt="Page 7 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">文帝、節を以て詔し、</span><span class="vcol">陣に入る。門兵『軍</span><span class="vcol">中、馬を馳すべから</span><span class="vcol">ず』と申す。天子、</span><span class="vcol">轡を按じて徐行す。</span></div></div><div class="sfx-box" style="left:12px;top:546px;font-size:22px;transform:rotate(-15deg);"><span class="vcol">しずしず</span></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p07_k05.png" alt="Page 7 Panel 5" style="object-position:center 20%;"><div class="balloon speech" style="left:253px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">甲冑をまとえる士は</span><span class="vcol">拝礼いたしませぬ。</span><span class="vcol">軍礼をもって拝謁せ</span><span class="vcol">んことを願います。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">亜夫、武器を手にし</span><span class="vcol">たまま会釈す。天子、</span><span class="vcol">顔色を改め、車の横</span><span class="vcol">木に手を置いて式し、</span><span class="vcol">人を遣わして謝す。</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p07_k06.png" alt="Page 7 Panel 6" style="object-position:center 20%;"><div class="shout-box" style="left:250px;top:12px;width:153px;height:241px;font-size:16px;"><svg class="shout-svg" viewBox="0 0 153 241" width="153" height="241" preserveAspectRatio="none" aria-hidden="true"><polygon points="151.0,120.5 138.9,138.2 146.5,161.0 131.3,171.5 133.6,196.7 117.2,198.6 113.8,223.1 98.2,216.3 89.4,237.2 76.5,222.4 63.6,237.2 54.8,216.3 39.3,223.1 35.8,198.6 19.4,196.7 21.7,171.5 6.5,161.0 14.1,138.2 2.0,120.5 14.1,102.8 6.5,80.0 21.7,69.5 19.4,44.3 35.8,42.4 39.2,17.9 54.8,24.7 63.6,3.8 76.5,18.6 89.4,3.8 98.2,24.7 113.7,17.9 117.2,42.4 133.6,44.3 131.3,69.5 146.5,80.0 138.9,102.8" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">これこそ真の将軍な</span><span class="vcol">り！覇上・棘門は児</span><span class="vcol">戯のごとし！</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">亜夫のようなる将軍</span><span class="vcol">に、どうして不意打</span><span class="vcol">ちを加え得ようか。</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="folio left">7</div><div class="folio-title">資治通鑑 第十五巻 漢紀七 — 細柳営の周亜夫——軍中は将軍の令を聞き、天子の詔を聞かず（前158年）</div></div></body></html>

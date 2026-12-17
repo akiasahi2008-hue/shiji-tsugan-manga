@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>資治通鑑 第十九巻 漢紀十一 — R2L 漫画リーダー</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #1d1c1a;
+    color: #efeae0;
+    font-family: "BIZ UDGothic", "Yu Gothic", Meiryo, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  header {
+    background: #282520;
+    border-bottom: 1px solid #443e34;
+    padding: 10px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .title-wrap h1 { margin: 0; font-size: 17px; color: #f5e6c4; }
+  .title-wrap p { margin: 2px 0 0; font-size: 12px; color: #b8ae9c; }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  button, select, a.btn {
+    background: #3a352d;
+    color: #f5efe3;
+    border: 1px solid #6b5d47;
+    border-radius: 5px;
+    padding: 7px 13px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  button:hover:not(:disabled), a.btn:hover { background: #52493b; }
+  button:disabled { opacity: 0.4; cursor: default; }
+  button.active { background: #9d7b36; border-color: #c9a24e; color: #fff; font-weight: bold; }
+  .status-pill {
+    font-size: 12px;
+    background: #2f2c26;
+    border: 1px solid #554c3c;
+    padding: 5px 10px;
+    border-radius: 999px;
+    color: #d8cdb8;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .zoom-controls {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .zoom-controls button {
+    padding: 7px 10px;
+    min-width: 36px;
+  }
+  #zoomReset {
+    min-width: 62px;
+    font-variant-numeric: tabular-nums;
+  }
+  #fullscreenBtn {
+    min-width: 82px;
+  }
+  .stage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    max-width: 100%;
+    max-height: calc(100vh - 150px);
+    overflow: auto;
+    padding: 4px;
+    scrollbar-width: thin;
+    scrollbar-color: #6b5d47 #22201d;
+  }
+  .stage.is-zoomed {
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+  /* 日本の漫画と同じ右→左の見開き配置（左要素=次ページ、右要素=前ページ） */
+  .stage img {
+    height: calc(var(--fit-h, calc(100vh - 158px)) * var(--zoom, 1));
+    width: auto;
+    max-width: none;
+    max-height: none;
+    flex: 0 0 auto;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.55);
+    cursor: pointer;
+  }
+  .stage:fullscreen {
+    width: 100vw;
+    height: 100vh;
+    max-width: 100vw;
+    max-height: 100vh;
+    padding: 12px;
+    background: #11100f;
+  }
+  .stage:fullscreen img {
+    box-shadow: 0 0 24px rgba(0,0,0,0.8);
+  }
+  .caption-bar {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #cfc5b4;
+    text-align: center;
+  }
+  footer {
+    text-align: center;
+    padding: 8px 14px 14px;
+    font-size: 12px;
+    color: #9e9585;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="title-wrap">
+    <h1>資治通鑑 第十九巻 漢紀十一 <small style="font-weight:normal;color:#cfc5b4;">公孫弘の丞相抜擢・衛青の大将軍就任と汲黯の揖礼・十八歳霍去病の初陣と冠軍侯・淮南王劉安と衡山王の謀反・河西の戦い・渾邪王の降伏と金日磾の登用・卜式と塩鉄専売算緡告緡・漠北の決戦と狼居胥山の封禅（前124〜前119年）</small></h1>
+    <p>右綴じ・右から左へ読む（←キーで次のページ / →キーで前のページ ／ ＋−で紙面拡大縮小 ／ Fで全画面）</p>
+  </div>
+  <div class="controls">
+    <button id="nextBtn">← 次のページ</button>
+    <span class="status-pill" id="posLabel">1 / 9</span>
+    <button id="prevBtn">前のページ →</button>
+    <select id="pageSelect" aria-label="ページ選択"></select>
+    <button id="modeSingle" class="active">単ページ</button>
+    <button id="modeSpread">見開き（R2L）</button>
+    <span class="zoom-controls" role="group" aria-label="紙面の拡大縮小">
+      <button type="button" id="zoomOut" aria-label="紙面を縮小" title="紙面を縮小（−キー / Ctrl+ホイール下）">−</button>
+      <button type="button" id="zoomReset" aria-label="紙面の表示倍率を100%に戻す" title="表示倍率を100%に戻す（0キー）">100%</button>
+      <button type="button" id="zoomIn" aria-label="紙面を拡大" title="紙面を拡大（＋キー / Ctrl+ホイール上）">＋</button>
+    </span>
+    <button type="button" id="fullscreenBtn" aria-label="紙面だけを全画面表示" aria-pressed="false" title="紙面だけを全画面表示（Fキー / Escで終了）">全画面</button>
+    <a class="btn" href="print.html" target="_blank">全ページ印刷</a>
+    <a class="btn" href="manga.pdf" target="_blank">A4 PDF</a>
+  </div>
+</header>
+<main>
+  <div id="stage" class="stage"></div>
+  <div id="captionBar" class="caption-bar"></div>
+</main>
+<footer>画像左側クリックまたは「←」キーで次へ進みます ／ ＋−ボタン・Ctrl+ホイールで紙面だけ拡大縮小 ／ 「全画面」またはFキーで紙面だけ全画面表示（Escで終了）</footer>
+<script>
+const PAGES = [{"page": 1, "subtitle": "公孫弘の丞相抜擢——儒学者、初めて列侯の丞相となる（前124年）", "png": "page-01.png", "html": "page-01.html", "panelCount": 6, "artCount": 6}, {"page": 2, "subtitle": "衛青、右賢王を夜襲——大将軍に拝さる（前124年）", "png": "page-02.png", "html": "page-02.html", "panelCount": 6, "artCount": 6}, {"page": 3, "subtitle": "汲黯の揖礼と定襄の戦い——媚びぬ士、降る将（前124〜前123年）", "png": "page-03.png", "html": "page-03.html", "panelCount": 6, "artCount": 6}, {"page": 4, "subtitle": "十八歳・霍去病の初陣——八百騎、敵陣を貫く（前123年）", "png": "page-04.png", "html": "page-04.html", "panelCount": 6, "artCount": 6}, {"page": 5, "subtitle": "淮南王・劉安の謀反——文人王、族滅す（前122年）", "png": "page-05.png", "html": "page-05.html", "panelCount": 6, "artCount": 6}, {"page": 6, "subtitle": "河西の戦い——驃騎将軍・霍去病、祁連山に至る（前121年）", "png": "page-06.png", "html": "page-06.html", "panelCount": 6, "artCount": 6}, {"page": 7, "subtitle": "渾邪王の降伏——霍去病、単騎で陣に入る（前121年）", "png": "page-07.png", "html": "page-07.html", "panelCount": 6, "artCount": 6}, {"page": 8, "subtitle": "金日磾の登用、卜式の献財、塩鉄専売と算緡告緡（前121〜前119年）", "png": "page-08.png", "html": "page-08.html", "panelCount": 6, "artCount": 6}, {"page": 9, "subtitle": "漠北の決戦——武剛車の円陣、狼居胥山の封禅（前119年）", "png": "page-09.png", "html": "page-09.html", "panelCount": 6, "artCount": 6}];
+let idx = 0;
+let spread = false;
+
+const stage = document.getElementById('stage');
+const posLabel = document.getElementById('posLabel');
+const captionBar = document.getElementById('captionBar');
+const pageSelect = document.getElementById('pageSelect');
+const nextBtn = document.getElementById('nextBtn');
+const prevBtn = document.getElementById('prevBtn');
+const modeSingle = document.getElementById('modeSingle');
+const modeSpread = document.getElementById('modeSpread');
+const zoomOut = document.getElementById('zoomOut');
+const zoomIn = document.getElementById('zoomIn');
+const zoomReset = document.getElementById('zoomReset');
+const fullscreenBtn = document.getElementById('fullscreenBtn');
+const MIN_ZOOM = 0.5, MAX_ZOOM = 3.0, ZOOM_STEP = 0.25;
+let zoom = 1;
+
+PAGES.forEach((p, i) => {
+  const opt = document.createElement('option');
+  opt.value = i;
+  opt.textContent = `P${p.page}: ${p.subtitle} (${p.artCount}/${p.panelCount}画)`;
+  pageSelect.appendChild(opt);
+});
+
+function render() {
+  stage.innerHTML = '';
+  stage.className = spread ? 'stage spread' : 'stage';
+  if (!spread) {
+    const p = PAGES[idx];
+    const img = document.createElement('img');
+    img.src = p.png;
+    img.alt = `Page ${p.page}`;
+    img.title = '左半分をクリックで次のページ / 右半分をクリックで前のページ';
+    img.onclick = (e) => {
+      const r = img.getBoundingClientRect();
+      if (e.clientX - r.left < r.width / 2) move(1);
+      else move(-1);
+    };
+    stage.appendChild(img);
+    posLabel.textContent = `${p.page} / ${PAGES.length}`;
+    captionBar.textContent = `第${p.page}ページ「${p.subtitle}」（${p.panelCount}コマ / 画像生成済: ${p.artCount}/${p.panelCount}）`;
+    pageSelect.value = String(idx);
+    prevBtn.disabled = idx === 0;
+    nextBtn.disabled = idx >= PAGES.length - 1;
+  } else {
+    // R2L見開き: 右側に若いページ(rightIdx)、左側に次のページ(leftIdx)
+    const rightIdx = idx % 2 === 0 ? idx : idx - 1;
+    const leftIdx = rightIdx + 1;
+    if (leftIdx < PAGES.length) {
+      const pL = PAGES[leftIdx];
+      const imgL = document.createElement('img');
+      imgL.src = pL.png;
+      imgL.alt = `Page ${pL.page}`;
+      imgL.onclick = () => move(2);
+      stage.appendChild(imgL);
+    }
+    const pR = PAGES[rightIdx];
+    const imgR = document.createElement('img');
+    imgR.src = pR.png;
+    imgR.alt = `Page ${pR.page}`;
+    imgR.onclick = () => move(-2);
+    stage.appendChild(imgR);
+
+    const shown = leftIdx < PAGES.length ? `P${pR.page}〜P${PAGES[leftIdx].page}` : `P${pR.page}`;
+    posLabel.textContent = `${shown} / ${PAGES.length}`;
+    captionBar.textContent = leftIdx < PAGES.length
+      ? `見開き（右→左）：P${pR.page}「${pR.subtitle}」 ／ P${PAGES[leftIdx].page}「${PAGES[leftIdx].subtitle}」`
+      : `P${pR.page}「${pR.subtitle}」`;
+    pageSelect.value = String(rightIdx);
+    prevBtn.disabled = rightIdx === 0;
+    nextBtn.disabled = leftIdx >= PAGES.length - 1;
+  }
+  applyZoom();
+}
+
+function pageAspect() {
+  const im = stage.querySelector('img');
+  if (im && im.naturalWidth > 0 && im.naturalHeight > 0) return im.naturalWidth / im.naturalHeight;
+  return 1414 / 2000;
+}
+
+function computeFitHeight() {
+  const fs = document.fullscreenElement === stage;
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const pad = fs ? 24 : 8;
+  const availH = Math.max(120, (fs ? vh : vh - 150) - pad);
+  let availW;
+  if (spread) {
+    const stageW = fs ? vw - 24 : vw - 32;
+    availW = Math.max(80, (stageW - 6) / 2 - pad);
+  } else {
+    availW = Math.max(80, (fs ? vw - 24 : vw - 32) - pad);
+  }
+  const asp = pageAspect();
+  return Math.max(120, Math.min(availH, availW / asp));
+}
+
+function applyZoom() {
+  const fitH = computeFitHeight();
+  stage.style.setProperty('--fit-h', fitH.toFixed(1) + 'px');
+  stage.style.setProperty('--zoom', String(zoom));
+  stage.classList.toggle('is-zoomed', zoom > 1.001);
+  zoomReset.textContent = Math.round(zoom * 100) + '%';
+  zoomOut.disabled = zoom <= MIN_ZOOM + 0.001;
+  zoomIn.disabled = zoom >= MAX_ZOOM - 0.001;
+}
+
+function setZoom(v) {
+  zoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, Math.round(v * 100) / 100));
+  applyZoom();
+}
+function stepZoom(dir) { setZoom(zoom + dir * ZOOM_STEP); }
+
+zoomOut.onclick = () => stepZoom(-1);
+zoomIn.onclick = () => stepZoom(1);
+zoomReset.onclick = () => { setZoom(1); stage.scrollTo(0, 0); };
+
+if (stage.requestFullscreen) {
+  fullscreenBtn.onclick = () => {
+    if (document.fullscreenElement === stage) {
+      document.exitFullscreen();
+    } else {
+      stage.requestFullscreen().catch(() => {});
+    }
+  };
+  document.addEventListener('fullscreenchange', () => {
+    const fs = document.fullscreenElement === stage;
+    fullscreenBtn.textContent = fs ? '全画面終了' : '全画面';
+    fullscreenBtn.setAttribute('aria-pressed', fs ? 'true' : 'false');
+    requestAnimationFrame(() => applyZoom());
+  });
+} else {
+  fullscreenBtn.hidden = true;
+}
+
+stage.addEventListener('load', () => applyZoom(), true);
+window.addEventListener('resize', () => applyZoom());
+
+// Ctrl+ホイール／トラックパッドのピンチはブラウザ拡大を止め、紙面だけを拡大縮小
+document.addEventListener('wheel', (e) => {
+  if (!e.ctrlKey) return;
+  e.preventDefault();
+  stepZoom(e.deltaY < 0 ? 1 : -1);
+}, { passive: false });
+
+function move(delta) {
+  if (spread) {
+    const base = idx % 2 === 0 ? idx : idx - 1;
+    idx = Math.max(0, Math.min(PAGES.length - 1, base + (delta > 0 ? 2 : -2)));
+  } else {
+    idx = Math.max(0, Math.min(PAGES.length - 1, idx + delta));
+  }
+  render();
+  window.scrollTo(0, 0);
+}
+
+nextBtn.onclick = () => move(1);
+prevBtn.onclick = () => move(-1);
+pageSelect.onchange = () => { idx = Number(pageSelect.value); render(); };
+modeSingle.onclick = () => { spread = false; modeSingle.classList.add('active'); modeSpread.classList.remove('active'); stage.scrollTo(0, 0); render(); };
+modeSpread.onclick = () => { spread = true; modeSpread.classList.add('active'); modeSingle.classList.remove('active'); stage.scrollTo(0, 0); render(); };
+
+document.addEventListener('keydown', (e) => {
+  // ブラウザのページ拡大（Ctrl＋＋/−/0）を抑止し、紙面だけを拡大縮小
+  if (e.ctrlKey && (e.key === '+' || e.key === '=' || e.key === '-' || e.key === '_' || e.key === '0')) {
+    e.preventDefault();
+    if (e.key === '0') { setZoom(1); stage.scrollTo(0, 0); }
+    else if (e.key === '+' || e.key === '=') stepZoom(1);
+    else stepZoom(-1);
+    return;
+  }
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === 'ArrowLeft') { e.preventDefault(); move(1); }
+  if (e.key === 'ArrowRight') { e.preventDefault(); move(-1); }
+  if (e.key === '+' || e.key === '=') { e.preventDefault(); stepZoom(1); }
+  if (e.key === '-' || e.key === '_') { e.preventDefault(); stepZoom(-1); }
+  if (e.key === '0') { e.preventDefault(); setZoom(1); stage.scrollTo(0, 0); }
+  if (e.key === 'f' || e.key === 'F') {
+    if (!fullscreenBtn.hidden) { e.preventDefault(); fullscreenBtn.click(); }
+  }
+});
+
+render();
+</script>
+</body>
+</html>

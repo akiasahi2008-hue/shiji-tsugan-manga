@@ -92,6 +92,9 @@ def build_sheet_prompt(cid: str, info: dict) -> dict:
         elif cid == "yu_ji":
             age_lock = "(tragic beautiful adult Han Chinese woman around thirty:1.35), (sorrowful sharp eyes:1.3), (refined mature angular face:1.3), (elegant stern expression:1.25)"
             extra_age_neg = ", (teenager)1.55, (child)1.5, (schoolgirl)1.5, (young girl)1.5"
+        elif cid == "dou_taihou":
+            age_lock = "(elderly Han Chinese woman around seventy:1.45), (weathered aged face:1.35), (deep fine age lines:1.35), (sunken stern sharp eyes:1.3), (heavy grey eyebrows:1.25), (dignified severe expression:1.35), (grey hair in high bun with jade hairpins:1.35)"
+            extra_age_neg = ", (young woman)1.5, (youthful face)1.55, (smooth skin)1.4, (bangs)1.4, (black hair)1.35, (teenager)1.55, (child)1.5, (schoolgirl)1.5, (young girl)1.5"
         else:
             age_lock = "(mature adult woman:1.3), (sharp defined facial features:1.25), (calm stern eyes:1.2)"
             extra_age_neg = ", (teenager)1.5, (child)1.5, (young girl)1.5"

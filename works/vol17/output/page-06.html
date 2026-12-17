@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 06 - 資治通鑑 第十七巻 漢紀九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p06_k01.png" alt="Page 6 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:554px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">衛青、その父は鄭季。</span><span class="vcol">平陽の小吏にして侯</span><span class="vcol">家に仕え、衛媼と通</span><span class="vcol">じて青を生む。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p06_k02.png" alt="Page 6 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:504px;top:12px;width:72px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">青、成長して侯家の</span><span class="vcol">騎従となる。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p06_k03.png" alt="Page 6 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:315px;top:12px;width:93px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">館陶大長公主、青を</span><span class="vcol">逮捕監禁し、殺害せ</span><span class="vcol">んとす。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p06_k04.png" alt="Page 6 Panel 4" style="object-position:center 20%;"><div class="shout-box" style="left:273px;top:12px;width:130px;height:258px;font-size:16px;"><svg class="shout-svg" viewBox="0 0 130 258" width="130" height="258" preserveAspectRatio="none" aria-hidden="true"><polygon points="128.0,129.0 117.7,148.0 124.2,172.4 111.4,183.6 113.3,210.6 99.4,212.7 96.5,239.0 83.3,231.6 75.9,254.1 65.0,238.2 54.1,254.1 46.7,231.6 33.5,239.0 30.6,212.7 16.7,210.6 18.6,183.6 5.8,172.4 12.3,148.0 2.0,129.0 12.3,110.0 5.8,85.6 18.6,74.4 16.7,47.4 30.6,45.3 33.5,19.0 46.7,26.4 54.1,3.9 65.0,19.8 75.9,3.9 83.3,26.4 96.5,19.0 99.4,45.3 113.3,47.4 111.4,74.4 124.2,85.6 117.7,110.0" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">青を殺させはせぬ！</span><span class="vcol"> 同志よ、奪い返せ！</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p06_k05.png" alt="Page 6 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">上、これを聞き青を</span><span class="vcol">召し出し、建章宮の</span><span class="vcol">監・侍中とす。数日</span><span class="vcol">のうちに千金を賜い、</span><span class="vcol">太中大夫に任ず。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p06_k06.png" alt="Page 6 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:1160px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">のち衛子夫は男子（</span><span class="vcol">戻太子・劉拠）を生</span><span class="vcol">み、衛氏は益々尊貴</span><span class="vcol">となる。</span></div></div></div><div class="folio right">6</div><div class="folio-title">資治通鑑 第十七巻 漢紀九 — 衛青の危機——館陶公主の暗殺計画と公孫敖の救出（前139年）</div></div></body></html>

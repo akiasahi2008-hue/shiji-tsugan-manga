@@ -1,0 +1,1413 @@
+{
+  "work_id": "vol23",
+  "title": "資治通鑑 第二十三巻 漢紀十五",
+  "subtitle": "西南夷の反乱・燕王劉旦の野望・霍光と上官桀の権力争い・五歳の上官皇后・塩鉄の論と休養生息・蘇武十九年ぶりの帰還・十四歳昭帝の明断・傅介子の楼蘭王斬殺・昭帝崩御（前86〜前74年）",
+  "author": "司馬光（編）",
+  "source_file": "和訳/巻23.txt",
+  "era_negative": "(katana, curved sword, samurai armor, kabuto)1.4, (standing collar, mandarin collar, high neck collar, qing queue, braided queue)1.4, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie, glasses)1.3, (tang dynasty, song dynasty, ming dynasty, qing dynasty, japanese kimono, japanese clothes, obi)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+  "cast": {
+    "liu_fuling": {
+      "name": "劉弗陵（漢の昭帝）",
+      "role": "皇太子・漢の昭帝",
+      "appearance_en": "young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes"
+    },
+    "huo_guang": {
+      "name": "霍光",
+      "role": "漢の大将軍・大司馬",
+      "appearance_en": "composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes"
+    },
+    "su_wu": {
+      "name": "蘇武",
+      "role": "漢の使節・典属国",
+      "appearance_en": "stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails"
+    },
+    "shang_guan_jie": {
+      "name": "上官桀",
+      "role": "漢の左将軍",
+      "appearance_en": "proud ambitious elderly Han general Shangguan Jie with white beard in dark official robe and tall guan crown"
+    },
+    "shang_guan_an": {
+      "name": "上官安",
+      "role": "漢の車騎将軍",
+      "appearance_en": "arrogant young-middle-aged Han nobleman Shangguan An with neat beard in dark official robe and tall guan crown"
+    },
+    "chang_gongzhu": {
+      "name": "鄂邑長公主（蓋長公主）",
+      "role": "昭帝の姉",
+      "appearance_en": "proud middle-aged Han princess Changyi in ornate dark curved-hem shenyi robe and tall elegant hair bun with gold hairpins"
+    },
+    "liu_dan": {
+      "name": "劉旦（燕王）",
+      "role": "燕王・武帝の子",
+      "appearance_en": "ambitious haughty middle-aged Han King Liu Dan of Yan with neat beard in dark royal robe and tall guan crown"
+    },
+    "sang_hongyang": {
+      "name": "桑弘羊",
+      "role": "漢の大司農・財政家",
+      "appearance_en": "clever sharp-eyed middle-aged Han finance minister Sang Hongyang with neat beard in dark official robe and tall jinxian guan cap"
+    },
+    "jun_buyi": {
+      "name": "雋不疑",
+      "role": "漢の京兆尹",
+      "appearance_en": "sharp upright middle-aged Han official Jun Buyi with neat beard in dark official robe and tall jinxian guan cap"
+    },
+    "du_yannian": {
+      "name": "杜延年",
+      "role": "漢の太僕・御史大夫",
+      "appearance_en": "calm intelligent middle-aged Han official Du Yannian with thin beard in dark official robe and tall jinxian guan cap"
+    },
+    "jin_ridi": {
+      "name": "金日磾",
+      "role": "漢の侍中・匈奴王子",
+      "appearance_en": "loyal upright young Xiongnu prince Jin Ridi with braided hair, tall sturdy figure in dark Han official robe and tall jinxian guan cap"
+    },
+    "li_ling": {
+      "name": "李陵",
+      "role": "漢の騎都尉",
+      "appearance_en": "handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap"
+    },
+    "chang_hui": {
+      "name": "常恵",
+      "role": "漢の校尉・使者",
+      "appearance_en": "brave lean middle-aged Han officer Chang Hui with short beard in dark lamellar armor and military cap"
+    },
+    "yang_chang": {
+      "name": "楊敞",
+      "role": "漢の丞相",
+      "appearance_en": "timid scholarly middle-aged Han chancellor Yang Chang with thin beard in dark official robe and tall guan crown"
+    },
+    "fu_jiezi": {
+      "name": "傅介子",
+      "role": "漢の平楽監",
+      "appearance_en": "bold lean middle-aged Han envoy-assassin Fu Jiezi with short beard in dark official robe and tall jinxian guan cap"
+    },
+    "zhang_anshi": {
+      "name": "張安世",
+      "role": "漢の車騎将軍・衛将軍",
+      "appearance_en": "cautious refined middle-aged Han general Zhang Anshi with neat beard in dark official robe and tall guan crown"
+    },
+    "tian_guangming": {
+      "name": "田広明",
+      "role": "漢の丞相",
+      "appearance_en": "elderly cautious Han chancellor Tian Guangming with white beard in dark official robe and tall guan crown"
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "layout": "6_wide_top",
+      "subtitle": "始元元年——西南夷の反乱と燕王劉旦の疑念（前86年）",
+      "panels": [
+        {
+          "shot_ja": "益州の西南夷、二十四邑三万余人が反乱",
+          "shot_en": "fierce battle in the rugged green mountains of the southwestern Han dynasty frontier, Han soldiers in dark lamellar armor with long spears and crossbo",
+          "scene_ja": "益州の西南夷、二十四邑三万余人が反乱",
+          "prompt_en": "fierce battle in the rugged green mountains of the southwestern Han dynasty frontier, Han soldiers in dark lamellar armor with long spears and crossbo",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "夏、益州の西南夷二十四邑が反乱。水衡都尉・呂辟胡が討伐し、これを大いに撃破した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, fierce battle in the rugged green mountains of the southwestern Han dynasty frontier, Han soldiers in dark lamellar armor with long spears and crossbows routing tribal warriors in feathered headdresses and patterned tunics, Han war banners fluttering, dust and mist, dramatic wide composition, Han dynasty, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4, (horse)1.15"
+        },
+        {
+          "shot_ja": "武帝の遺詔——霍光・金日磾・上官桀の三人輔政",
+          "shot_en": "grand Han dynasty palace hall, young child emperor Liu Fuling in dark imperial robe and tall tongtian crown seated on the throne, three solemn regents",
+          "scene_ja": "武帝の遺詔——霍光・金日磾・上官桀の三人輔政",
+          "prompt_en": "grand Han dynasty palace hall, young child emperor Liu Fuling in dark imperial robe and tall tongtian crown seated on the throne, three solemn regents",
+          "characters": [
+            "huo_guang",
+            "liu_fuling",
+            "jin_ridi",
+            "shang_guan_jie"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "はじめ武帝の遺詔により、霍光・金日磾・上官桀の三人が幼き昭帝を輔けた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "speech",
+              "text": "臣ら、死を以て陛下を輔けん。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "multiple boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes, loyal upright young Xiongnu prince Jin Ridi with braided hair, tall sturdy figure in dark Han official robe and tall jinxian guan cap, proud ambitious elderly Han general Shangguan Jie with white beard in dark official robe and tall guan crown, grand Han dynasty palace hall, young child emperor Liu Fuling in dark imperial robe and tall tongtian crown seated on the throne, three solemn regents standing before him: Huo Guang in dark official robe and tall guan crown, Jin Ridi with braided hair in dark official robe and tall jinxian guan cap, proud elderly general Shangguan Jie in dark official robe and tall guan crown, officials in dark Han robes behind, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "金日磾、病床に秺侯の印綬を受く",
+          "shot_en": "dim Han dynasty sickchamber, loyal Xiongnu-born Jin Ridi with braided hair in dark official robe lying pale on a bed, Huo Guang in dark official robe ",
+          "scene_ja": "金日磾、病床に秺侯の印綬を受く",
+          "prompt_en": "dim Han dynasty sickchamber, loyal Xiongnu-born Jin Ridi with braided hair in dark official robe lying pale on a bed, Huo Guang in dark official robe ",
+          "characters": [
+            "jin_ridi",
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "九月、金日磾が病篤くなり、霍光の上奏で病床に秺侯の印綬を授けられ、まもなく薨去した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, loyal upright young Xiongnu prince Jin Ridi with braided hair, tall sturdy figure in dark Han official robe and tall jinxian guan cap, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, dim Han dynasty sickchamber, loyal Xiongnu-born Jin Ridi with braided hair in dark official robe lying pale on a bed, Huo Guang in dark official robe and tall guan crown bending over him presenting a jade-sealed marquis ribbon and bronze seal, solemn attendants in Han robes, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "燕王劉旦「璽書の封印が小さい」",
+          "shot_en": "inside a northern Han dynasty princely palace, haughty King Liu Dan of Yan in dark royal robe with red trim and tall guan crown holding up a sealed im",
+          "scene_ja": "燕王劉旦「璽書の封印が小さい」",
+          "prompt_en": "inside a northern Han dynasty princely palace, haughty King Liu Dan of Yan in dark royal robe with red trim and tall guan crown holding up a sealed im",
+          "characters": [
+            "liu_dan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "璽書の封印が小さい。京師に変乱があったのではないか？",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1boy, ambitious haughty middle-aged Han King Liu Dan of Yan with neat beard in dark royal robe and tall guan crown, inside a northern Han dynasty princely palace, haughty King Liu Dan of Yan in dark royal robe with red trim and tall guan crown holding up a sealed imperial edict with narrowed suspicious eyes, flickering candlelight, servants in dark robes kneeling at a respectful distance, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "霍光、燕王に封邑三県と銭三千万を加え慰撫",
+          "shot_en": "Chang'an Han dynasty palace hall, composed Huo Guang in dark official robe and tall guan crown standing with a bamboo-slip edict, officials in dark Ha",
+          "scene_ja": "霍光、燕王に封邑三県と銭三千万を加え慰撫",
+          "prompt_en": "Chang'an Han dynasty palace hall, composed Huo Guang in dark official robe and tall guan crown standing with a bamboo-slip edict, officials in dark Ha",
+          "characters": [
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "旦の疑念を鎮めるべく、霍光は封邑三県と銭三千万を加えて慰撫した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, Chang'an Han dynasty palace hall, composed Huo Guang in dark official robe and tall guan crown standing with a bamboo-slip edict, officials in dark Han robes bringing chests of gold coins and bolts of silk as gifts, piles of bronze coins in lacquer boxes, calm stately atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "劉旦激怒し、宗室の劉沢と挙兵を謀る",
+          "shot_en": "secret night meeting in a dark Han dynasty princely study, furious Liu Dan in dark royal robe slamming his hand on a low table, several conspirators i",
+          "scene_ja": "劉旦激怒し、宗室の劉沢と挙兵を謀る",
+          "prompt_en": "secret night meeting in a dark Han dynasty princely study, furious Liu Dan in dark royal robe slamming his hand on a low table, several conspirators i",
+          "characters": [
+            "liu_dan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "だが旦はかえって激怒し、宗室の劉沢らと謀って挙兵を企てた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "shout",
+              "text": "劉沢らと挙兵し、長安を討たん！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "multiple boys, ambitious haughty middle-aged Han King Liu Dan of Yan with neat beard in dark royal robe and tall guan crown, secret night meeting in a dark Han dynasty princely study, furious Liu Dan in dark royal robe slamming his hand on a low table, several conspirators including a middle-aged royal clansman in dark robes leaning in and whispering, candlelight, armor and halberds in the shadows, tense atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "6_classic",
+      "subtitle": "雋不疑の明断——劉沢の謀反と偽衛太子（前86〜前82年）",
+      "panels": [
+        {
+          "shot_ja": "雋不疑、臨淄で劉沢を逮捕",
+          "shot_en": "turbulent courtyard in Linzi, sharp upright official Jun Buyi in dark official robe and tall jinxian guan cap pointing decisively as Han soldiers in d",
+          "scene_ja": "雋不疑、臨淄で劉沢を逮捕",
+          "prompt_en": "turbulent courtyard in Linzi, sharp upright official Jun Buyi in dark official robe and tall jinxian guan cap pointing decisively as Han soldiers in d",
+          "characters": [
+            "jun_buyi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "臨淄で兵を挙げようとした劉沢を、青州刺史・雋不疑がいち早く察知し、逮捕した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, sharp upright middle-aged Han official Jun Buyi with neat beard in dark official robe and tall jinxian guan cap, turbulent courtyard in Linzi, sharp upright official Jun Buyi in dark official robe and tall jinxian guan cap pointing decisively as Han soldiers in dark lamellar armor seize and bind a shocked royal conspirator in dark nobleman robe, weapons scattered on the ground, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "京兆尹に抜擢され、都の民に敬愛さる",
+          "shot_en": "busy Han dynasty Chang'an street, upright Jun Buyi in dark official robe and tall jinxian guan cap walking calmly while commoners in Han tunics and me",
+          "scene_ja": "京兆尹に抜擢され、都の民に敬愛さる",
+          "prompt_en": "busy Han dynasty Chang'an street, upright Jun Buyi in dark official robe and tall jinxian guan cap walking calmly while commoners in Han tunics and me",
+          "characters": [
+            "jun_buyi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "不疑は京兆尹に抜擢され、厳正にして仁愛ある統治で都の民に敬愛された。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, sharp upright middle-aged Han official Jun Buyi with neat beard in dark official robe and tall jinxian guan cap, busy Han dynasty Chang'an street, upright Jun Buyi in dark official robe and tall jinxian guan cap walking calmly while commoners in Han tunics and merchants bow to him with respect, sunlit tiled roofs and market stalls, orderly peaceful atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "母「冤罪を雪いだか？ 何人の命を救ったか？」",
+          "shot_en": "warm courtyard of a Han dynasty official's home, upright Jun Buyi in dark official robe and tall jinxian guan cap sitting respectfully before his dign",
+          "scene_ja": "母「冤罪を雪いだか？ 何人の命を救ったか？」",
+          "prompt_en": "warm courtyard of a Han dynasty official's home, upright Jun Buyi in dark official robe and tall jinxian guan cap sitting respectfully before his dign",
+          "characters": [
+            "jun_buyi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "冤罪を雪いだか？ 何人の命を救ったか？",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            },
+            {
+              "type": "speech",
+              "text": "母上、今日も多くの命を救いました。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "1boy, 1girl, sharp upright middle-aged Han official Jun Buyi with neat beard in dark official robe and tall jinxian guan cap, warm courtyard of a Han dynasty official's home, upright Jun Buyi in dark official robe and tall jinxian guan cap sitting respectfully before his dignified old mother in dark Han noblewoman robe with grey hair bun, she questions him with earnest eyes, tea cups on a low wooden table, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "黄牛の車の男「我こそ衛太子なり」",
+          "shot_en": "Han dynasty Chang'an outside the north palace gate, a scruffy middle-aged man in worn dark Han robe standing on a wooden cart pulled by a yellow ox an",
+          "scene_ja": "黄牛の車の男「我こそ衛太子なり」",
+          "prompt_en": "Han dynasty Chang'an outside the north palace gate, a scruffy middle-aged man in worn dark Han robe standing on a wooden cart pulled by a yellow ox an",
+          "characters": [
+            "jun_buyi"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "始元五年、黄牛の車に乗った男が北闕に至り、『我こそ衛太子なり』と自称した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "narration",
+              "text": "官民数万が集まり、群臣は恐れて誰も真偽を判定できなかった。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, sharp upright middle-aged Han official Jun Buyi with neat beard in dark official robe and tall jinxian guan cap, Han dynasty Chang'an outside the north palace gate, a scruffy middle-aged man in worn dark Han robe standing on a wooden cart pulled by a yellow ox and raising his arms, a huge crowd of Han officials and commoners gathered and buzzing, Jun Buyi arriving in the foreground with sharp eyes, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4, (horse)1.2"
+        },
+        {
+          "shot_ja": "雋不疑「たとえ真の太子なりとも罪人なり」",
+          "shot_en": "dramatic composition at the Han dynasty palace gate, upright Jun Buyi in dark official robe and tall jinxian guan cap ordering arrest with a sweeping ",
+          "scene_ja": "雋不疑「たとえ真の太子なりとも罪人なり」",
+          "prompt_en": "dramatic composition at the Han dynasty palace gate, upright Jun Buyi in dark official robe and tall jinxian guan cap ordering arrest with a sweeping ",
+          "characters": [
+            "jun_buyi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "春秋の義、たとえ真の太子なりとも罪人なり。まして偽りならばなおさらだ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, sharp upright middle-aged Han official Jun Buyi with neat beard in dark official robe and tall jinxian guan cap, dramatic composition at the Han dynasty palace gate, upright Jun Buyi in dark official robe and tall jinxian guan cap ordering arrest with a sweeping hand, the scruffy claimant in worn Han robe recoiling in alarm as palace guards in dark armor seize him, astonished officials around, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "成方遂の腰斬、昭帝「不疑、国家の柱石なり」",
+          "shot_en": "Han dynasty palace hall, young Emperor Liu Fuling in dark imperial robe and tall tongtian crown praising with an admiring smile from the throne, uprig",
+          "scene_ja": "成方遂の腰斬、昭帝「不疑、国家の柱石なり」",
+          "prompt_en": "Han dynasty palace hall, young Emperor Liu Fuling in dark imperial robe and tall tongtian crown praising with an admiring smile from the throne, uprig",
+          "characters": [
+            "jun_buyi",
+            "liu_fuling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "男は成紀の占い師・成方遂と判明し、偽装が露見して市で腰斬に処された。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "speech",
+              "text": "京兆尹・雋不疑、真に国家の柱石なり！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "multiple boys, sharp upright middle-aged Han official Jun Buyi with neat beard in dark official robe and tall jinxian guan cap, young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes, Han dynasty palace hall, young Emperor Liu Fuling in dark imperial robe and tall tongtian crown praising with an admiring smile from the throne, upright Jun Buyi in dark official robe and tall jinxian guan cap bowing deeply, ministers in dark Han robes nodding in admiration, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "6_wide_bottom",
+      "subtitle": "上官父子と五歳の皇后——外戚の驕り（前84〜前82年）",
+      "panels": [
+        {
+          "shot_ja": "霍光と上官桀、協力して政務を執る",
+          "shot_en": "Han dynasty palace office, composed Huo Guang in dark official robe and tall guan crown and proud elderly Shangguan Jie in dark official robe and tall",
+          "scene_ja": "霍光と上官桀、協力して政務を執る",
+          "prompt_en": "Han dynasty palace office, composed Huo Guang in dark official robe and tall guan crown and proud elderly Shangguan Jie in dark official robe and tall",
+          "characters": [
+            "huo_guang",
+            "shang_guan_jie"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "霍光と上官桀はかねて親しく、光が休むたび桀が代わって宮中に入り政務を裁いた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, proud ambitious elderly Han general Shangguan Jie with white beard in dark official robe and tall guan crown, Han dynasty palace office, composed Huo Guang in dark official robe and tall guan crown and proud elderly Shangguan Jie in dark official robe and tall guan crown standing side by side over a low desk of bamboo-slip documents, cooperative atmosphere, attendants in Han robes in background, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "上官安、五歳の娘を後宮に入れんと請う",
+          "shot_en": "inside a Han dynasty statesman's hall, arrogant young nobleman Shangguan An in dark official robe and tall guan crown bowing eagerly with a fawning sm",
+          "scene_ja": "上官安、五歳の娘を後宮に入れんと請う",
+          "prompt_en": "inside a Han dynasty statesman's hall, arrogant young nobleman Shangguan An in dark official robe and tall guan crown bowing eagerly with a fawning sm",
+          "characters": [
+            "shang_guan_an",
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "我が娘は齢五つ。後宮に入れ、皇后にいたしたく。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            },
+            {
+              "type": "speech",
+              "text": "幼すぎる。許さぬ。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "3boys, arrogant young-middle-aged Han nobleman Shangguan An with neat beard in dark official robe and tall guan crown, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, inside a Han dynasty statesman's hall, arrogant young nobleman Shangguan An in dark official robe and tall guan crown bowing eagerly with a fawning smile, Huo Guang in dark official robe and tall guan crown raising his palm firmly in refusal with a cool expression, attendants in Han robes standing by, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "上官安、丁外人に取り入る",
+          "shot_en": "secluded Han dynasty garden pavilion, Shangguan An in dark official robe and tall guan crown ingratiating himself before a smug middle-aged man in fin",
+          "scene_ja": "上官安、丁外人に取り入る",
+          "prompt_en": "secluded Han dynasty garden pavilion, Shangguan An in dark official robe and tall guan crown ingratiating himself before a smug middle-aged man in fin",
+          "characters": [
+            "shang_guan_an"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "安は帝の姉・鄂邑長公主の愛人である丁外人に取り入り、贈り物を重ねて懇請した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, arrogant young-middle-aged Han nobleman Shangguan An with neat beard in dark official robe and tall guan crown, secluded Han dynasty garden pavilion, Shangguan An in dark official robe and tall guan crown ingratiating himself before a smug middle-aged man in fine dark robe with gold ingots and silk bolts offered on a lacquer tray, a proud princess in ornate dark shenyi robe visible in the background, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "長公主、五歳の幼女を宮中に召す",
+          "shot_en": "ornate Han dynasty palace chamber, proud middle-aged princess Changyi in ornate dark curved-hem shenyi robe and tall hair bun with gold hairpins smili",
+          "scene_ja": "長公主、五歳の幼女を宮中に召す",
+          "prompt_en": "ornate Han dynasty palace chamber, proud middle-aged princess Changyi in ornate dark curved-hem shenyi robe and tall hair bun with gold hairpins smili",
+          "characters": [
+            "chang_gongzhu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "公主は大いに喜び、五歳の幼女を宮中に召し入れて倢伃とし、安を騎都尉に任じた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2girls, proud middle-aged Han princess Changyi in ornate dark curved-hem shenyi robe and tall elegant hair bun with gold hairpins, ornate Han dynasty palace chamber, proud middle-aged princess Changyi in ornate dark curved-hem shenyi robe and tall hair bun with gold hairpins smiling and holding the hand of a tiny five-year-old girl in miniature dark Han royal robe with two small hair buns, palace maids in Han dress around them, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "始元四年、上官氏を皇后とす——年わずか五歳",
+          "shot_en": "solemn Han dynasty throne hall, young Emperor Liu Fuling in dark imperial robe and tall tongtian crown seated on the throne glancing sideways at a tin",
+          "scene_ja": "始元四年、上官氏を皇后とす——年わずか五歳",
+          "prompt_en": "solemn Han dynasty throne hall, young Emperor Liu Fuling in dark imperial robe and tall tongtian crown seated on the throne glancing sideways at a tin",
+          "characters": [
+            "liu_fuling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "始元四年三月、上官氏を立てて皇后とした。年わずか五歳、霍光の外孫である。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1boy, 1girl, young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes, solemn Han dynasty throne hall, young Emperor Liu Fuling in dark imperial robe and tall tongtian crown seated on the throne glancing sideways at a tiny five-year-old girl empress in oversized ornate dark royal robe and heavy hairpins seated beside him, ministers in dark Han robes bowing in ceremony, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "上官安「我が婿と酒を飲み、誠に痛快」",
+          "shot_en": "lavish Han dynasty banquet room, haughty flushed Shangguan An in dark official robe and tall guan crown raising a bronze wine cup and boasting loudly ",
+          "scene_ja": "上官安「我が婿と酒を飲み、誠に痛快」",
+          "prompt_en": "lavish Han dynasty banquet room, haughty flushed Shangguan An in dark official robe and tall guan crown raising a bronze wine cup and boasting loudly ",
+          "characters": [
+            "shang_guan_an"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "安は日ごとに驕慢となり、宮中から退出すると客に向かって誇った。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "speech",
+              "text": "我が婿と酒を飲みたが、誠に痛快であったわ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "3boys, arrogant young-middle-aged Han nobleman Shangguan An with neat beard in dark official robe and tall guan crown, lavish Han dynasty banquet room, haughty flushed Shangguan An in dark official robe and tall guan crown raising a bronze wine cup and boasting loudly to seated guests in Han robes, wine jars and dishes on low tables, arrogant atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "6_wide_top",
+      "subtitle": "杜延年の進言と塩鉄の論——休養生息への転換（前81年）",
+      "panels": [
+        {
+          "shot_ja": "杜延年「文帝の政に倣い、民を休ませるべきです」",
+          "shot_en": "Han dynasty palace chamber, calm intelligent official Du Yannian in dark official robe and tall jinxian guan cap speaking earnestly with open hands, H",
+          "scene_ja": "杜延年「文帝の政に倣い、民を休ませるべきです」",
+          "prompt_en": "Han dynasty palace chamber, calm intelligent official Du Yannian in dark official robe and tall jinxian guan cap speaking earnestly with open hands, H",
+          "characters": [
+            "du_yannian",
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "連年の不作で流民は帰らず。文帝の政に倣い、民を休ませるべきです。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "3boys, calm intelligent middle-aged Han official Du Yannian with thin beard in dark official robe and tall jinxian guan cap, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, Han dynasty palace chamber, calm intelligent official Du Yannian in dark official robe and tall jinxian guan cap speaking earnestly with open hands, Huo Guang in dark official robe and tall guan crown listening gravely with folded arms, evening lamplight, bamboo-slip documents on a low desk, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "霍光、寛厚の政へ舵を切る",
+          "shot_en": "Han dynasty palace corridor at dawn, Huo Guang in dark official robe and tall guan crown walking decisively with Du Yannian following and explaining, ",
+          "scene_ja": "霍光、寛厚の政へ舵を切る",
+          "prompt_en": "Han dynasty palace corridor at dawn, Huo Guang in dark official robe and tall guan crown walking decisively with Du Yannian following and explaining, ",
+          "characters": [
+            "huo_guang",
+            "du_yannian"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "霍光はこれを容れ、奢侈と遠征の弊を改め、寛厚の政へと舵を切った。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, calm intelligent middle-aged Han official Du Yannian with thin beard in dark official robe and tall jinxian guan cap, Han dynasty palace corridor at dawn, Huo Guang in dark official robe and tall guan crown walking decisively with Du Yannian following and explaining, officials in dark Han robes bowing as they pass, resolute reforming atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "始元六年、賢良・文学を集め民の疾苦を問う",
+          "shot_en": "grand Han dynasty court debate hall, sharp-eyed finance minister Sang Hongyang in dark official robe and tall jinxian guan cap seated at a desk on the",
+          "scene_ja": "始元六年、賢良・文学を集め民の疾苦を問う",
+          "prompt_en": "grand Han dynasty court debate hall, sharp-eyed finance minister Sang Hongyang in dark official robe and tall jinxian guan cap seated at a desk on the",
+          "characters": [
+            "sang_hongyang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "始元六年二月、詔して郡国推挙の賢良・文学を集め、民の疾苦を問うた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, clever sharp-eyed middle-aged Han finance minister Sang Hongyang with neat beard in dark official robe and tall jinxian guan cap, grand Han dynasty court debate hall, sharp-eyed finance minister Sang Hongyang in dark official robe and tall jinxian guan cap seated at a desk on the right, a row of Confucian scholars in wide-sleeved dark scholar robes and tall caps seated opposite on the left, attendants in Han robes, tense atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "賢良・文学「専売を廃し、民と利を争うな」",
+          "shot_en": "Han dynasty court debate, a passionate young Confucian scholar in wide-sleeved dark scholar robe and tall cap standing and arguing with raised hand be",
+          "scene_ja": "賢良・文学「専売を廃し、民と利を争うな」",
+          "prompt_en": "Han dynasty court debate, a passionate young Confucian scholar in wide-sleeved dark scholar robe and tall cap standing and arguing with raised hand be",
+          "characters": [
+            "sang_hongyang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "塩・鉄・酒の専売と均輸を廃し、民と利を争うことなかれ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, clever sharp-eyed middle-aged Han finance minister Sang Hongyang with neat beard in dark official robe and tall jinxian guan cap, Han dynasty court debate, a passionate young Confucian scholar in wide-sleeved dark scholar robe and tall cap standing and arguing with raised hand before Sang Hongyang in dark official robe and tall jinxian guan cap who scowls at his desk, other scholars nodding, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "桑弘羊「専売は辺境の防備と財政を支える」",
+          "shot_en": "close dramatic composition in Han dynasty court, finance minister Sang Hongyang in dark official robe and tall jinxian guan cap standing and gesturing",
+          "scene_ja": "桑弘羊「専売は辺境の防備と財政を支える」",
+          "prompt_en": "close dramatic composition in Han dynasty court, finance minister Sang Hongyang in dark official robe and tall jinxian guan cap standing and gesturing",
+          "characters": [
+            "sang_hongyang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "専売は辺境の防備と国家の財政を支える。廃すれば軍は飢えよう！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "3boys, clever sharp-eyed middle-aged Han finance minister Sang Hongyang with neat beard in dark official robe and tall jinxian guan cap, close dramatic composition in Han dynasty court, finance minister Sang Hongyang in dark official robe and tall jinxian guan cap standing and gesturing forcefully with a stern sharp expression, Confucian scholars in the background reacting, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "酒の専売廃止、民力蘇り天下安定へ",
+          "shot_en": "bright Han dynasty countryside in recovery, Huo Guang in plain dark official robe and tall guan crown inspecting fields on a simple tour, peasants in ",
+          "scene_ja": "酒の専売廃止、民力蘇り天下安定へ",
+          "prompt_en": "bright Han dynasty countryside in recovery, Huo Guang in plain dark official robe and tall guan crown inspecting fields on a simple tour, peasants in ",
+          "characters": [
+            "huo_guang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "酒の専売官は廃止され、租税と労役は軽減された。民力はしだいに蘇り、天下は安定へ向かった。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, bright Han dynasty countryside in recovery, Huo Guang in plain dark official robe and tall guan crown inspecting fields on a simple tour, peasants in Han tunics happily tending green millet fields and brewing wine beside open jars, peaceful prosperous atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "6_classic",
+      "subtitle": "蘇武、十九年ぶりに帰還す——北海の節、雁書の計（前81年）",
+      "panels": [
+        {
+          "shot_ja": "北海の蘇武、節を手放さず",
+          "shot_en": "vast frozen northern marshland under gray snow sky, weathered bearded Su Wu in ragged travel-worn dark Han robe and tall guan cap kneeling among a few",
+          "scene_ja": "北海の蘇武、節を手放さず",
+          "prompt_en": "vast frozen northern marshland under gray snow sky, weathered bearded Su Wu in ragged travel-worn dark Han robe and tall guan cap kneeling among a few",
+          "characters": [
+            "su_wu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "蘇武は北海に十九年、野鼠を捕らえ草の根を食べ、漢の節を手放さなかった。旄の毛はことごとく抜け落ちた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1boy, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, vast frozen northern marshland under gray snow sky, weathered bearded Su Wu in ragged travel-worn dark Han robe and tall guan cap kneeling among a few thin sheep, clutching a bare Han envoy staff with tattered yak-tail tassels, his breath white in the cold, desolate lonely atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "李陵、酒宴で降伏を勧む",
+          "shot_en": "inside a warm Xiongnu tent lit by an oil lamp, tragic Han general Li Ling in dark lamellar armor and military cap leaning forward over a low table and",
+          "scene_ja": "李陵、酒宴で降伏を勧む",
+          "prompt_en": "inside a warm Xiongnu tent lit by an oil lamp, tragic Han general Li Ling in dark lamellar armor and military cap leaning forward over a low table and",
+          "characters": [
+            "li_ling",
+            "su_wu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "人生は朝露の如し。何ぞ異国の荒野で命を捨てるのか？",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, inside a warm Xiongnu tent lit by an oil lamp, tragic Han general Li Ling in dark lamellar armor and military cap leaning forward over a low table and persuading with wine cups and dishes, stern Su Wu in ragged Han robe sitting upright with his envoy staff across his knees, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "蘇武「強いるならば自決するのみ」",
+          "shot_en": "tense interior of a Xiongnu tent, Su Wu in ragged Han robe rising to his knees and seizing a bronze cup with fierce resolve, Li Ling in dark lamellar ",
+          "scene_ja": "蘇武「強いるならば自決するのみ」",
+          "prompt_en": "tense interior of a Xiongnu tent, Su Wu in ragged Han robe rising to his knees and seizing a bronze cup with fierce resolve, Li Ling in dark lamellar ",
+          "characters": [
+            "su_wu",
+            "li_ling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "武は死をもって国に報いる。これ以上説くな。強いるならば自決する！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap, tense interior of a Xiongnu tent, Su Wu in ragged Han robe rising to his knees and seizing a bronze cup with fierce resolve, Li Ling in dark lamellar armor recoiling with a pained expression, lamp flame flickering, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "李陵、涙しながら立ち去る",
+          "shot_en": "Xiongnu tent doorway open to a cold northern night, Li Ling in dark lamellar armor standing with tears streaming down his face and bowed head, Su Wu i",
+          "scene_ja": "李陵、涙しながら立ち去る",
+          "prompt_en": "Xiongnu tent doorway open to a cold northern night, Li Ling in dark lamellar armor standing with tears streaming down his face and bowed head, Su Wu i",
+          "characters": [
+            "li_ling",
+            "su_wu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "公こそ真の義士なり。陵の罪は天に満ちたり……！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, Xiongnu tent doorway open to a cold northern night, Li Ling in dark lamellar armor standing with tears streaming down his face and bowed head, Su Wu in ragged Han robe sitting still holding his staff, sorrowful farewell atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "常恵の雁書の計",
+          "shot_en": "night outside a Xiongnu yurt camp, loyal lean Han retainer Chang Hui in dark Han robe leaning close to a Han envoy in dark official robe and tall guan",
+          "scene_ja": "常恵の雁書の計",
+          "prompt_en": "night outside a Xiongnu yurt camp, loyal lean Han retainer Chang Hui in dark Han robe leaning close to a Han envoy in dark official robe and tall guan",
+          "characters": [
+            "chang_hui"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "常恵は漢の使者に、『上林苑で射落とした雁の足に、蘇武健在の書が結ばれていた』と単于に告げさせた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, brave lean middle-aged Han officer Chang Hui with short beard in dark lamellar armor and military cap, night outside a Xiongnu yurt camp, loyal lean Han retainer Chang Hui in dark Han robe leaning close to a Han envoy in dark official robe and tall guan cap, whispering a secret plan and gesturing toward a wild goose flying across the moon, yurts and horse herd in the background, tense conspiratorial mood, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "白髪の蘇武、長安に帰還",
+          "shot_en": "gate of Han dynasty Chang'an at dusk, aged Su Wu with completely white hair and beard in worn travel-worn Han robe and tall guan cap walking slowly th",
+          "scene_ja": "白髪の蘇武、長安に帰還",
+          "prompt_en": "gate of Han dynasty Chang'an at dusk, aged Su Wu with completely white hair and beard in worn travel-worn Han robe and tall guan cap walking slowly th",
+          "characters": [
+            "su_wu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "十九年の後、須髪ことごとく白くなって長安に帰り、典属国に任じられ中二千石を与えられた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, gate of Han dynasty Chang'an at dusk, aged Su Wu with completely white hair and beard in worn travel-worn Han robe and tall guan cap walking slowly through the gate holding his bare envoy staff, crowd of Han officials and commoners bowing and weeping with admiration, warm golden light, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "6_wide_bottom",
+      "subtitle": "元鳳元年——偽上書と十四歳の明断（前80年）",
+      "panels": [
+        {
+          "shot_ja": "反霍光の連合——長公主・上官父子・桑弘羊・燕王",
+          "shot_en": "secret night council in a richly furnished Han dynasty hall, conspirators gathered around a low table with wine cups: proud princess Changyi in ornate",
+          "scene_ja": "反霍光の連合——長公主・上官父子・桑弘羊・燕王",
+          "prompt_en": "secret night council in a richly furnished Han dynasty hall, conspirators gathered around a low table with wine cups: proud princess Changyi in ornate",
+          "characters": [
+            "shang_guan_jie",
+            "chang_gongzhu",
+            "shang_guan_an",
+            "sang_hongyang",
+            "liu_dan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "長公主・上官父子・桑弘羊は霍光を怨み、皇位を狙う燕王・劉旦と結託した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "4boys, 1girl, proud ambitious elderly Han general Shangguan Jie with white beard in dark official robe and tall guan crown, proud middle-aged Han princess Changyi in ornate dark curved-hem shenyi robe and tall elegant hair bun with gold hairpins, arrogant young-middle-aged Han nobleman Shangguan An with neat beard in dark official robe and tall guan crown, clever sharp-eyed middle-aged Han finance minister Sang Hongyang with neat beard in dark official robe and tall jinxian guan cap, ambitious haughty middle-aged Han King Liu Dan of Yan with neat beard in dark royal robe and tall guan crown, secret night council in a richly furnished Han dynasty hall, conspirators gathered around a low table with wine cups: proud princess Changyi in ornate dark shenyi robe, elderly Shangguan Jie and arrogant Shangguan An in dark official robes, sharp-eyed Sang Hongyang in tall jinxian guan cap, and haughty King Liu Dan of Yan in dark royal robe, gold gifts and silk piled in a corner, candlelit, sinister atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "燕王名義の偽上書",
+          "shot_en": "dim Han dynasty study at night, cunning Sang Hongyang in dark official robe and tall jinxian guan cap seated at a desk writing a memorial with a brush",
+          "scene_ja": "燕王名義の偽上書",
+          "prompt_en": "dim Han dynasty study at night, cunning Sang Hongyang in dark official robe and tall jinxian guan cap seated at a desk writing a memorial with a brush",
+          "characters": [
+            "sang_hongyang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "桀らは燕王の名を借り、『霍光、天子の儀仗を擅用し専権を振るう』と偽の上書を奏した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, clever sharp-eyed middle-aged Han finance minister Sang Hongyang with neat beard in dark official robe and tall jinxian guan cap, dim Han dynasty study at night, cunning Sang Hongyang in dark official robe and tall jinxian guan cap seated at a desk writing a memorial with a brush on bamboo slips, a messenger in dark Han robe waiting to receive it, candlelight, furtive atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "霍光、画室に留まり待罪",
+          "shot_en": "quiet painted Han dynasty side chamber, Huo Guang in dark official robe kneeling formally on the mat with his tall guan crown set aside before him, ca",
+          "scene_ja": "霍光、画室に留まり待罪",
+          "prompt_en": "quiet painted Han dynasty side chamber, Huo Guang in dark official robe kneeling formally on the mat with his tall guan crown set aside before him, ca",
+          "characters": [
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "翌朝、光はこの偽の告発を聞き、朝堂に入らず画室に留まって処分を待った。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "thought",
+              "text": "身に覚えなき弾劾……いかなる企みか。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "1boy, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, quiet painted Han dynasty side chamber, Huo Guang in dark official robe kneeling formally on the mat with his tall guan crown set aside before him, calm composed eyes, painted wall screens and bronze incense burner, shafts of morning light, restrained tense atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "昭帝「大将軍はどこにおるか」",
+          "shot_en": "grand Han dynasty throne hall, young teenage Emperor Liu Fuling in dark imperial robe and tall black tongtian crown sitting upright on the throne glan",
+          "scene_ja": "昭帝「大将軍はどこにおるか」",
+          "prompt_en": "grand Han dynasty throne hall, young teenage Emperor Liu Fuling in dark imperial robe and tall black tongtian crown sitting upright on the throne glan",
+          "characters": [
+            "liu_fuling",
+            "shang_guan_jie"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "大将軍はどこにおるか。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            },
+            {
+              "type": "speech",
+              "text": "燕王、その罪を告げたれば、恐れて朝堂に入られませぬ。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "2boys, young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes, proud ambitious elderly Han general Shangguan Jie with white beard in dark official robe and tall guan crown, grand Han dynasty throne hall, young teenage Emperor Liu Fuling in dark imperial robe and tall black tongtian crown sitting upright on the throne glancing at the empty place of his minister, Shangguan Jie in dark official robe and tall guan crown bowing with an insidious respectful smile, rows of ministers in tall caps, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "昭帝「将軍、冠を被れ。これは偽書ぞ」",
+          "shot_en": "dramatic Han dynasty throne hall, fourteen-year-old Emperor Liu Fuling in dark imperial robe and tall tongtian crown standing up and pointing decisive",
+          "scene_ja": "昭帝「将軍、冠を被れ。これは偽書ぞ」",
+          "prompt_en": "dramatic Han dynasty throne hall, fourteen-year-old Emperor Liu Fuling in dark imperial robe and tall tongtian crown standing up and pointing decisive",
+          "characters": [
+            "liu_fuling",
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "将軍、冠を被れ。これは偽書ぞ。査閲はつい先日、燕王が知るはずがない！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, dramatic Han dynasty throne hall, fourteen-year-old Emperor Liu Fuling in dark imperial robe and tall tongtian crown standing up and pointing decisively with flashing intelligent eyes, Huo Guang in dark official robe and tall guan crown kneeling with his cap in hand and eyes wide with emotion, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "群臣震撼、桀ら恐れおののく",
+          "shot_en": "wide reaction shot in a Han dynasty throne hall, astonished ministers in dark robes and tall caps whispering and trembling, Shangguan Jie and Sang Hon",
+          "scene_ja": "群臣震撼、桀ら恐れおののく",
+          "prompt_en": "wide reaction shot in a Han dynasty throne hall, astonished ministers in dark robes and tall caps whispering and trembling, Shangguan Jie and Sang Hon",
+          "characters": [
+            "shang_guan_jie",
+            "sang_hongyang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "帝、年わずか十四。その聡明さに群臣は震撼し、桀らは恐れおののいた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, proud ambitious elderly Han general Shangguan Jie with white beard in dark official robe and tall guan crown, clever sharp-eyed middle-aged Han finance minister Sang Hongyang with neat beard in dark official robe and tall jinxian guan cap, wide reaction shot in a Han dynasty throne hall, astonished ministers in dark robes and tall caps whispering and trembling, Shangguan Jie and Sang Hongyang in the foreground pale-faced with cold sweat and averted eyes, young Emperor sitting composed on the throne in the background, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "6_wide_top",
+      "subtitle": "「逐麇の犬、兔を顧みんや」——陰謀露見と一網打尽（前80年）",
+      "panels": [
+        {
+          "shot_ja": "長公主の宴で霍光を刺殺せんと謀る",
+          "shot_en": "candlelit banquet chamber in a Han dynasty princess's mansion, proud princess Changyi in ornate dark shenyi robe pouring wine with a hidden cold smile",
+          "scene_ja": "長公主の宴で霍光を刺殺せんと謀る",
+          "prompt_en": "candlelit banquet chamber in a Han dynasty princess's mansion, proud princess Changyi in ornate dark shenyi robe pouring wine with a hidden cold smile",
+          "characters": [
+            "chang_gongzhu",
+            "shang_guan_jie",
+            "liu_dan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "一計破れた桀らは、長公主の宴に霍光を招いて刺殺し、帝を廃して燕王を迎えんと謀った。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, 1girl, proud middle-aged Han princess Changyi in ornate dark curved-hem shenyi robe and tall elegant hair bun with gold hairpins, proud ambitious elderly Han general Shangguan Jie with white beard in dark official robe and tall guan crown, ambitious haughty middle-aged Han King Liu Dan of Yan with neat beard in dark royal robe and tall guan crown, candlelit banquet chamber in a Han dynasty princess's mansion, proud princess Changyi in ornate dark shenyi robe pouring wine with a hidden cold smile, Shangguan Jie in dark official robe and Liu Dan in dark royal robe seated near her, armed assassins in dark clothes hiding behind a folding screen with drawn daggers, wine jars and dishes on lacquer tables, sinister atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "上官安「大鹿を追う猟犬、何ぞ野兎を顧みんや」",
+          "shot_en": "dark Han dynasty palace corridor, arrogant Shangguan An in dark official robe and tall guan crown smirking coldly and gesturing with a ruthless sweep ",
+          "scene_ja": "上官安「大鹿を追う猟犬、何ぞ野兎を顧みんや」",
+          "prompt_en": "dark Han dynasty palace corridor, arrogant Shangguan An in dark official robe and tall guan crown smirking coldly and gesturing with a ruthless sweep ",
+          "characters": [
+            "shang_guan_an"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "安はさらに燕王をも殺し、父・上官桀を帝に立てんと企てた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "speech",
+              "text": "大鹿を追う猟犬、何ぞ野兎を顧みんや！父こそ天子とならん。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "2boys, arrogant young-middle-aged Han nobleman Shangguan An with neat beard in dark official robe and tall guan crown, dark Han dynasty palace corridor, arrogant Shangguan An in dark official robe and tall guan crown smirking coldly and gesturing with a ruthless sweep of his sleeve while speaking to a henchman in dark robe, torchlight casting harsh shadows, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "燕倉、楊敞に密告",
+          "shot_en": "night courtyard of a Han dynasty ministerial mansion, an anxious old servant in plain Han robe kneeling and reporting urgently with clasped hands, tim",
+          "scene_ja": "燕倉、楊敞に密告",
+          "prompt_en": "night courtyard of a Han dynasty ministerial mansion, an anxious old servant in plain Han robe kneeling and reporting urgently with clasped hands, tim",
+          "characters": [
+            "yang_chang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "長公主の侍女の父・燕倉が陰謀を察知し、大司農・楊敞に密告した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, timid scholarly middle-aged Han chancellor Yang Chang with thin beard in dark official robe and tall guan crown, night courtyard of a Han dynasty ministerial mansion, an anxious old servant in plain Han robe kneeling and reporting urgently with clasped hands, timid scholarly Yang Chang in dark official robe and tall guan crown leaning in with wide frightened eyes, lantern light, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "楊敞、病と称し杜延年に告ぐ",
+          "shot_en": "dim Han dynasty official residence, pale trembling Yang Chang in dark official robe and tall guan crown clutching his sleeve, calm intelligent Du Yann",
+          "scene_ja": "楊敞、病と称し杜延年に告ぐ",
+          "prompt_en": "dim Han dynasty official residence, pale trembling Yang Chang in dark official robe and tall guan crown clutching his sleeve, calm intelligent Du Yann",
+          "characters": [
+            "yang_chang",
+            "du_yannian"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楊敞は恐れて病と称し、配下の杜延年に告げた。延年は直ちに霍光へ急報した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, timid scholarly middle-aged Han chancellor Yang Chang with thin beard in dark official robe and tall guan crown, calm intelligent middle-aged Han official Du Yannian with thin beard in dark official robe and tall jinxian guan cap, dim Han dynasty official residence, pale trembling Yang Chang in dark official robe and tall guan crown clutching his sleeve, calm intelligent Du Yannian in dark official robe and tall jinxian guan cap listening intently and already turning to hurry out, lamp light, urgent atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "霍光、先手を打ち一斉逮捕",
+          "shot_en": "dawn raid on a Han dynasty noble mansion, Huo Guang in dark official robe and tall guan crown standing sternly in the courtyard directing imperial gua",
+          "scene_ja": "霍光、先手を打ち一斉逮捕",
+          "prompt_en": "dawn raid on a Han dynasty noble mansion, Huo Guang in dark official robe and tall guan crown standing sternly in the courtyard directing imperial gua",
+          "characters": [
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "霍光は上奏して先手を打ち、上官桀・上官安・桑弘羊・丁外人らを一斉に逮捕した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, dawn raid on a Han dynasty noble mansion, Huo Guang in dark official robe and tall guan crown standing sternly in the courtyard directing imperial guards in dark lamellar armor who seize bound conspirators and carry seized weapons and gold chests, overturned furniture, dramatic morning light, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "一族皆殺し、長公主と燕王自殺",
+          "shot_en": "tragic moonlit hall in a Han dynasty palace, proud princess Changyi in ornate dark shenyi robe and King Liu Dan of Yan in dark royal robe kneeling apa",
+          "scene_ja": "一族皆殺し、長公主と燕王自殺",
+          "prompt_en": "tragic moonlit hall in a Han dynasty palace, proud princess Changyi in ornate dark shenyi robe and King Liu Dan of Yan in dark royal robe kneeling apa",
+          "characters": [
+            "chang_gongzhu",
+            "liu_dan"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "一族は皆殺し、長公主と燕王旦は自殺した。幼き上官皇后は霍光の外孫ゆえ廃されずに済んだ。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1girl, 1boy, proud middle-aged Han princess Changyi in ornate dark curved-hem shenyi robe and tall elegant hair bun with gold hairpins, ambitious haughty middle-aged Han King Liu Dan of Yan with neat beard in dark royal robe and tall guan crown, tragic moonlit hall in a Han dynasty palace, proud princess Changyi in ornate dark shenyi robe and King Liu Dan of Yan in dark royal robe kneeling apart with a cup of poison and a length of white silk laid before them, soldiers in dark armor standing silently in the shadows, cold blue moonlight, sorrowful stillness, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "6_classic",
+      "subtitle": "元鳳三年〜四年——北方の守りと傅介子の楼蘭王斬殺（前78〜前77年）",
+      "panels": [
+        {
+          "shot_ja": "犁汙王、張掖の伏兵に射殺さる",
+          "shot_en": "ambush in the arid Hexi corridor frontier of Han dynasty, Han archers in dark lamellar armor hidden behind rocks and low earthen walls loosing arrows ",
+          "scene_ja": "犁汙王、張掖の伏兵に射殺さる",
+          "prompt_en": "ambush in the arid Hexi corridor frontier of Han dynasty, Han archers in dark lamellar armor hidden behind rocks and low earthen walls loosing arrows ",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "匈奴の犁汙王が張掖に侵入したが、漢の伏兵が急襲し、これを射殺した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, ambush in the arid Hexi corridor frontier of Han dynasty, Han archers in dark lamellar armor hidden behind rocks and low earthen walls loosing arrows at charging Xiongnu horsemen in fur hats and fur-trimmed caftans, a Xiongnu king falling from his horse, dust and battle cries, Han dynasty, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4, (horse)1.1"
+        },
+        {
+          "shot_ja": "泰山の巨石、上林苑の枯柳と「公孫病已立」",
+          "shot_en": "mysterious symbolic landscape, a huge ancient stone pillar standing upright by itself on Mount Tai and a revived willow tree in the imperial park with",
+          "scene_ja": "泰山の巨石、上林苑の枯柳と「公孫病已立」",
+          "prompt_en": "mysterious symbolic landscape, a huge ancient stone pillar standing upright by itself on Mount Tai and a revived willow tree in the imperial park with",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "泰山で巨石が立ち、上林苑の枯柳が蘇り、葉の虫食いに『公孫病已立』の文字が現れた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "no humans, mysterious symbolic landscape, a huge ancient stone pillar standing upright by itself on Mount Tai and a revived willow tree in the imperial park with fresh green leaves, on one leaf insect-eaten patterns resembling strange characters, eerie twilight, swirling clouds, ominous omen, no people, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "眭弘「平民より新たな天子立つ」——処刑さる",
+          "shot_en": "stern Han dynasty court chamber, Huo Guang in dark official robe and tall guan crown seated with an angry frown and raised hand ordering punishment, a",
+          "scene_ja": "眭弘「平民より新たな天子立つ」——処刑さる",
+          "prompt_en": "stern Han dynasty court chamber, Huo Guang in dark official robe and tall guan crown seated with an angry frown and raised hand ordering punishment, a",
+          "characters": [
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "魯の眭弘は『平民より新たな天子が立つ前兆』と説き、妖言の罪で処刑された。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, stern Han dynasty court chamber, Huo Guang in dark official robe and tall guan crown seated with an angry frown and raised hand ordering punishment, a Confucian scholar in dark scholar robe and tall cap being dragged away by guards while protesting with a bamboo scroll in hand, officials in Han robes alarmed, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "范明友、烏桓を急襲し三王を斬る",
+          "shot_en": "fierce cavalry battle on the northeastern Han dynasty frontier, Han cavalry in dark lamellar armor led by a general charging with halberds into a diso",
+          "scene_ja": "范明友、烏桓を急襲し三王を斬る",
+          "prompt_en": "fierce cavalry battle on the northeastern Han dynasty frontier, Han cavalry in dark lamellar armor led by a general charging with halberds into a diso",
+          "characters": [],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "度遼将軍・范明友は遼東に出撃し、匈奴に敗れた烏桓を急襲して三王を斬り、凱旋した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, fierce cavalry battle on the northeastern Han dynasty frontier, Han cavalry in dark lamellar armor led by a general charging with halberds into a disordered camp of Wuhuan warriors in fur and leather on small horses, yurts and forest in the background, smoke and dust, Han dynasty, no people",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4, (horse)1.1"
+        },
+        {
+          "shot_ja": "傅介子、楼蘭王を刺し斬首す",
+          "shot_en": "inside a richly draped western regions palace chamber in Loulan, bold lean Han envoy Fu Jiezi in dark official robe and tall jinxian guan cap seizing ",
+          "scene_ja": "傅介子、楼蘭王を刺し斬首す",
+          "prompt_en": "inside a richly draped western regions palace chamber in Loulan, bold lean Han envoy Fu Jiezi in dark official robe and tall jinxian guan cap seizing ",
+          "characters": [
+            "fu_jiezi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "傅介子は金幣を携えて楼蘭王を酒宴に誘い、酔わせて背後から刺し、その場で斬首した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, bold lean middle-aged Han envoy-assassin Fu Jiezi with short beard in dark official robe and tall jinxian guan cap, inside a richly draped western regions palace chamber in Loulan, bold lean Han envoy Fu Jiezi in dark official robe and tall jinxian guan cap seizing the drunken Loulan king in ornate exotic royal robe from behind with a dagger, two Han strongmen with drawn short swords beside him, spilled wine cups and gold coins on the carpet, dramatic action, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "尉屠耆を立て鄯善国と改む",
+          "shot_en": "grand Han dynasty throne hall ceremony, bold Fu Jiezi in dark official robe and tall jinxian guan cap kneeling and presenting a sealed lacquer box, yo",
+          "scene_ja": "尉屠耆を立て鄯善国と改む",
+          "prompt_en": "grand Han dynasty throne hall ceremony, bold Fu Jiezi in dark official robe and tall jinxian guan cap kneeling and presenting a sealed lacquer box, yo",
+          "characters": [
+            "fu_jiezi",
+            "liu_fuling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楼蘭の首は長安の北闕に懸けられ、弟の尉屠耆を王とし、国号を鄯善と改めた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "speech",
+              "text": "傅介子、功大なり。義陽侯に封ず！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold lean middle-aged Han envoy-assassin Fu Jiezi with short beard in dark official robe and tall jinxian guan cap, young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes, grand Han dynasty throne hall ceremony, bold Fu Jiezi in dark official robe and tall jinxian guan cap kneeling and presenting a sealed lacquer box, young Emperor Liu Fuling in dark imperial robe and tall tongtian crown on the throne granting honors, ministers in Han robes lined up, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "6_wide_bottom",
+      "subtitle": "霍光の権勢と昭帝の崩御——次巻へ（前77〜前74年）",
+      "panels": [
+        {
+          "shot_ja": "張安世を右将軍とし、霍光の副手とす",
+          "shot_en": "Han dynasty palace office, composed Huo Guang in dark official robe and tall guan crown conferring a seal of office upon cautious refined Zhang Anshi ",
+          "scene_ja": "張安世を右将軍とし、霍光の副手とす",
+          "prompt_en": "Han dynasty palace office, composed Huo Guang in dark official robe and tall guan crown conferring a seal of office upon cautious refined Zhang Anshi ",
+          "characters": [
+            "huo_guang",
+            "zhang_anshi"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "霍光は旧臣を失い、張安世を右将軍として自らの副手とし、国政を補佐させた。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "2boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, cautious refined middle-aged Han general Zhang Anshi with neat beard in dark official robe and tall guan crown, Han dynasty palace office, composed Huo Guang in dark official robe and tall guan crown conferring a seal of office upon cautious refined Zhang Anshi in dark official robe and tall guan crown who bows with both hands, attendants in Han robes, dignified atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "昭帝元服、田千秋薨去",
+          "shot_en": "solemn Han dynasty palace ceremony, teenage Emperor Liu Fuling in dark imperial robe and tall tongtian crown receiving the cap of manhood, Huo Guang s",
+          "scene_ja": "昭帝元服、田千秋薨去",
+          "prompt_en": "solemn Han dynasty palace ceremony, teenage Emperor Liu Fuling in dark imperial robe and tall tongtian crown receiving the cap of manhood, Huo Guang s",
+          "characters": [
+            "liu_fuling",
+            "huo_guang",
+            "tian_guangming"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "元鳳四年、昭帝は元服し、老丞相・田千秋が世を去った。政事はことごとく霍光が決した。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, elderly cautious Han chancellor Tian Guangming with white beard in dark official robe and tall guan crown, solemn Han dynasty palace ceremony, teenage Emperor Liu Fuling in dark imperial robe and tall tongtian crown receiving the cap of manhood, Huo Guang standing at the head of ministers, frail white-bearded chancellor Tian Guangming in dark official robe and tall guan crown beside them, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "霍光の一族、要職を占め権勢並ぶなし",
+          "shot_en": "majestic low-angle view of Han dynasty palace stairs, Huo Guang in dark official robe and tall guan crown standing at the top center with calm authori",
+          "scene_ja": "霍光の一族、要職を占め権勢並ぶなし",
+          "prompt_en": "majestic low-angle view of Han dynasty palace stairs, Huo Guang in dark official robe and tall guan crown standing at the top center with calm authori",
+          "characters": [
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "霍光の一族と女婿は宮廷の要職を占め、その権勢は朝廷に並ぶ者なきに至った。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, majestic low-angle view of Han dynasty palace stairs, Huo Guang in dark official robe and tall guan crown standing at the top center with calm authority, his sons sons-in-law and clan members in dark official robes and tall caps lined up behind him in two rows, banners and vermilion pillars, imposing atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "元平元年四月、昭帝崩御",
+          "shot_en": "tragic dim Han dynasty imperial bedchamber, the young emperor Liu Fuling lying pale and still on the draped dragon bed, Huo Guang in dark official rob",
+          "scene_ja": "元平元年四月、昭帝崩御",
+          "prompt_en": "tragic dim Han dynasty imperial bedchamber, the young emperor Liu Fuling lying pale and still on the draped dragon bed, Huo Guang in dark official rob",
+          "characters": [
+            "huo_guang",
+            "liu_fuling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "元平元年四月、昭帝崩御。年二十一、嗣子なく、後継ぎは定まらなかった。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, young Han emperor Liu Fuling around fourteen in dark imperial robe with crossed collar and tall tongtian crown, intelligent calm eyes, tragic dim Han dynasty imperial bedchamber, the young emperor Liu Fuling lying pale and still on the draped dragon bed, Huo Guang in dark official robe and tall guan crown kneeling beside the bed with bowed head and grief, weeping ministers and attendants in Han robes in the shadows, incense smoke, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "群臣、広陵王を推すも霍光は嫌う",
+          "shot_en": "tense Han dynasty council hall, ministers in dark robes and tall caps all raising their hands toward Huo Guang and urging him to choose King Xu of Gua",
+          "scene_ja": "群臣、広陵王を推すも霍光は嫌う",
+          "prompt_en": "tense Han dynasty council hall, ministers in dark robes and tall caps all raising their hands toward Huo Guang and urging him to choose King Xu of Gua",
+          "characters": [
+            "huo_guang"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "群臣はみな武帝の子・広陵王劉胥を推したが、霍光はその放縦を嫌った。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, tense Han dynasty council hall, ministers in dark robes and tall caps all raising their hands toward Huo Guang and urging him to choose King Xu of Guangling, Huo Guang standing silent with folded arms and a displeased frown, empty throne in the background, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "霍光、昌邑王劉賀を迎えんとす——次巻へ",
+          "shot_en": "Han dynasty palace gate at dusk, Huo Guang in dark official robe and tall guan crown standing alone looking east down the long road toward Changyi, sl",
+          "scene_ja": "霍光、昌邑王劉賀を迎えんとす——次巻へ",
+          "prompt_en": "Han dynasty palace gate at dusk, Huo Guang in dark official robe and tall guan crown standing alone looking east down the long road toward Changyi, sl",
+          "characters": [
+            "huo_guang"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "霍光はついに決断し、昌邑王・劉賀を迎えて帝位に即けんとした。次巻へ続く。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1boy, composed cautious middle-aged Han statesman Huo Guang with neat beard in dark official robe and tall guan crown, calm steady eyes, Han dynasty palace gate at dusk, Huo Guang in dark official robe and tall guan crown standing alone looking east down the long road toward Changyi, sleeves moving in the wind, ominous golden storm clouds over the horizon, determined thoughtful expression, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    }
+  ]
+}

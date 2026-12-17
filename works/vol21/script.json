@@ -1,0 +1,1363 @@
+{
+  "work_id": "vol21",
+  "title": "資治通鑑 第二十一巻 漢紀十三",
+  "subtitle": "瓠子の黄河決壊修復・衛氏朝鮮平定と朝鮮四郡・滇王降伏と益州郡・十三部刺史・烏孫の細君公主と解憂公主・建章宮と太初暦・李夫人と李広利の大宛遠征・公孫賀と酷吏杜周・蘇武の北海牧羊・李陵の孤軍降伏と司馬遷の腐刑（前109〜前99年）",
+  "author": "司馬光（編）",
+  "source_file": "和訳/巻21.txt",
+  "era_negative": "(katana, curved sword, samurai armor, kabuto)1.4, (standing collar, mandarin collar, high neck collar, qing queue, braided queue)1.4, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie, glasses)1.3, (tang dynasty, song dynasty, ming dynasty, qing dynasty, japanese kimono, japanese clothes, obi)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+  "cast": {
+    "liu_che": {
+      "name": "劉徹（漢の武帝）",
+      "role": "若き皇帝・漢の武帝",
+      "appearance_en": "handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes"
+    },
+    "yang_pu": {
+      "name": "楊僕",
+      "role": "漢の楼船将軍",
+      "appearance_en": "bold weathered middle-aged Han naval general Yang Pu in dark lamellar armor and military cap"
+    },
+    "li_guangli": {
+      "name": "李広利",
+      "role": "漢の弐師将軍",
+      "appearance_en": "proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap"
+    },
+    "sima_qian": {
+      "name": "司馬遷",
+      "role": "漢の太史令・史記の著者",
+      "appearance_en": "intense refined middle-aged Han historian Sima Qian with thin beard in dark scholar robe and tall jinxian guan cap"
+    },
+    "su_wu": {
+      "name": "蘇武",
+      "role": "漢の使節・典属国",
+      "appearance_en": "stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails"
+    },
+    "li_ling": {
+      "name": "李陵",
+      "role": "漢の騎都尉",
+      "appearance_en": "handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap"
+    },
+    "wei_lv": {
+      "name": "衛律",
+      "role": "匈奴に降った漢人",
+      "appearance_en": "sly sharp-eyed middle-aged Han renegade Wei Lü in Xiongnu fur-trimmed dark caftan and fur hat"
+    },
+    "du_zhou": {
+      "name": "杜周",
+      "role": "漢の廷尉・御史大夫",
+      "appearance_en": "harsh cold middle-aged Han official Du Zhou with thin beard in dark official robe and tall jinxian guan cap"
+    },
+    "gongsun_he": {
+      "name": "公孫賀",
+      "role": "漢の将軍・丞相",
+      "appearance_en": "capable middle-aged bearded Han general Gongsun He in dark lamellar armor and military cap"
+    },
+    "li_furen": {
+      "name": "李夫人",
+      "role": "武帝の寵姫",
+      "appearance_en": "beautiful fragile young Han noblewoman Li in flowing dark curved-hem shenyi robe with wide sleeves and elegant high hair bun"
+    },
+    "liu_xijun": {
+      "name": "劉細君（江都公主）",
+      "role": "烏孫王の妻",
+      "appearance_en": "beautiful sorrowful young Han princess Liu Xijun in flowing dark curved-hem shenyi robe with wide sleeves and elegant hair bun with jade hairpins"
+    },
+    "zhao_poju": {
+      "name": "趙破奴",
+      "role": "漢の将軍",
+      "appearance_en": "bold veteran middle-aged Han general Zhao Poju in dark lamellar armor and military cap"
+    },
+    "jieyou_gongzhu": {
+      "name": "解憂公主",
+      "role": "烏孫王の妻",
+      "appearance_en": "beautiful resolute young Han princess Jieyou in flowing dark curved-hem shenyi robe with wide sleeves and elegant hair bun with jade hairpins"
+    },
+    "zhang_sheng": {
+      "name": "張勝",
+      "role": "蘇武の副使",
+      "appearance_en": "middle-aged Han deputy envoy Zhang Sheng in dark official robe and tall cap"
+    },
+    "gongsun_qing": {
+      "name": "公孫卿",
+      "role": "漢の方士",
+      "appearance_en": "sly middle-aged Han alchemist Gongsun Qing in dark scholar robe and tall cloth cap"
+    }
+  },
+  "pages": [
+    {
+      "page": 1,
+      "layout": "6_wide_top",
+      "subtitle": "瓠子の黄河決壊——武帝、自ら堵に臨み悲歌す（前109年）",
+      "panels": [
+        {
+          "shot_ja": "瓠子の決壊、二十余年塞がれず梁・楚を苦しむ",
+          "shot_en": "vast flooded Yellow River plain in Liang and Chu seen from a muddy embankment, Emperor Wu in black imperial robe and tall black tongtian crown standin",
+          "scene_ja": "瓠子の決壊、二十余年塞がれず梁・楚を苦しむ",
+          "prompt_en": "vast flooded Yellow River plain in Liang and Chu seen from a muddy embankment, Emperor Wu in black imperial robe and tall black tongtian crown standin",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "初め黄河、瓠子に決壊して二十余年、塞がれず。梁・楚の地、特にその害を被る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, vast flooded Yellow River plain in Liang and Chu seen from a muddy embankment, Emperor Wu in black imperial robe and tall black tongtian crown standing in the foreground gazing over the breached dike at Huzi with torrents engulfing villages and fields, desperate Han peasants in rough tunics fleeing through waist-deep water carrying children, officials in dark Han robes pointing in alarm, overcast sky, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "汲仁・郭昌を遣わし兵卒数万で塞がしむ",
+          "shot_en": "Emperor Wu in black imperial robe and tall black tongtian crown standing on a raised earthen platform directing two Han imperial officials, Ji Ren and",
+          "scene_ja": "汲仁・郭昌を遣わし兵卒数万で塞がしむ",
+          "prompt_en": "Emperor Wu in black imperial robe and tall black tongtian crown standing on a raised earthen platform directing two Han imperial officials, Ji Ren and",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "武帝、汲仁・郭昌の二卿を遣わし、兵卒数万を発して瓠子の決壊を塞がしむ。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Emperor Wu in black imperial robe and tall black tongtian crown standing on a raised earthen platform directing two Han imperial officials, Ji Ren and Guo Chang in dark official robes and tall caps, who command thousands of Han soldiers and conscripted laborers in rough tunics carrying baskets of earth and driving wooden stakes into the raging breach of the Yellow River at Huzi, muddy embankment, chaotic desperate atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "武帝、泰山より帰る途次みずから決壊の現場に臨む",
+          "shot_en": "Emperor Wu of Han in black imperial robe with red trim and tall black tongtian crown standing solemnly on a makeshift earthen altar at the edge of the",
+          "scene_ja": "武帝、泰山より帰る途次みずから決壊の現場に臨む",
+          "prompt_en": "Emperor Wu of Han in black imperial robe with red trim and tall black tongtian crown standing solemnly on a makeshift earthen altar at the edge of the",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "泰山より帰る途次、天子自ら決壊の現場に臨む。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Emperor Wu of Han in black imperial robe with red trim and tall black tongtian crown standing solemnly on a makeshift earthen altar at the edge of the flooded Huzi breach, wind whipping his sleeves, guards in dark lamellar armor and officials in Han robes behind him, vast muddy waters, dramatic sky, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "白馬と玉璧を水神に捧げる",
+          "shot_en": "Emperor Wu in black imperial robe and tall black tongtian crown offering a white horse and a jade bi disc into the swirling Yellow River as a sacrific",
+          "scene_ja": "白馬と玉璧を水神に捧げる",
+          "prompt_en": "Emperor Wu in black imperial robe and tall black tongtian crown offering a white horse and a jade bi disc into the swirling Yellow River as a sacrific",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "薪を河に沈め、白馬と玉璧を水神に捧げて祀る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Emperor Wu in black imperial robe and tall black tongtian crown offering a white horse and a jade bi disc into the swirling Yellow River as a sacrifice to the river god, Han officials in dark robes bowing behind him, soldiers watching from the muddy bank, incense smoke, solemn awe, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4, (horse)1.1"
+        },
+        {
+          "shot_ja": "武帝、悲歌を作り武官以下薪を負うて決壊口を埋む",
+          "shot_en": "Emperor Wu in black imperial robe and tall tongtian crown standing on the dike with arms spread wide singing a lament to the river, crowds of Han sold",
+          "scene_ja": "武帝、悲歌を作り武官以下薪を負うて決壊口を埋む",
+          "prompt_en": "Emperor Wu in black imperial robe and tall tongtian crown standing on the dike with arms spread wide singing a lament to the river, crowds of Han sold",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "天子、悲歌を作りて河を塞ぐ労苦を詠ず。武官以下、皆薪を負いて決壊口を埋む。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "shout",
+              "text": "瓠子よ！ 河よ！ 我が民を救いたまえ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Emperor Wu in black imperial robe and tall tongtian crown standing on the dike with arms spread wide singing a lament to the river, crowds of Han soldiers and officials carrying bundles of firewood and reeds on their backs rushing to fill the breach behind him, splashing waves, heroic tragic atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "決壊塞がり宣房宮を造る——梁・楚再び水害なし",
+          "shot_en": "majestic newly repaired Yellow River dike at Huzi with a grand Han dynasty palace pavilion standing atop the embankment, two newly dug canals branchin",
+          "scene_ja": "決壊塞がり宣房宮を造る——梁・楚再び水害なし",
+          "prompt_en": "majestic newly repaired Yellow River dike at Huzi with a grand Han dynasty palace pavilion standing atop the embankment, two newly dug canals branchin",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "ついに決壊口を塞ぎ、その上に宣房宮を造る。二本の運河を開き、梁・楚の地、再び水害なし。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, majestic newly repaired Yellow River dike at Huzi with a grand Han dynasty palace pavilion standing atop the embankment, two newly dug canals branching north toward the great marsh, golden light after the flood, Han officials and soldiers cheering on the dike, Emperor Wu in black robe and tongtian crown gazing at the restored river, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout": "6_classic",
+      "subtitle": "衛氏朝鮮の乱——楼船将軍と左将軍、功を争う（前109〜前108年）",
+      "panels": [
+        {
+          "shot_ja": "衛満、朝鮮王となり右渠漢に入朝せず",
+          "shot_en": "grand Han dynasty palace hall, Emperor Wu in black imperial robe and tall black tongtian crown seated on the throne frowning at a map of Joseon and th",
+          "scene_ja": "衛満、朝鮮王となり右渠漢に入朝せず",
+          "prompt_en": "grand Han dynasty palace hall, Emperor Wu in black imperial robe and tall black tongtian crown seated on the throne frowning at a map of Joseon and th",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "燕人・衛満、浿水を渡りて朝鮮王となり、王険に都す。孫の右渠に至り、漢に入朝せず。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, grand Han dynasty palace hall, Emperor Wu in black imperial robe and tall black tongtian crown seated on the throne frowning at a map of Joseon and the Salsu river spread on a lacquer table, Han officials in dark robes reporting with scrolls, a distant vision of the fortress of Wanggeom-seong behind them, ambitious tense atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "漢使・渉何、右渠を詰問す",
+          "shot_en": "Han dynasty palace hall, Han envoy She He in dark official robe and tall cap kneeling before Emperor Wu in black imperial robe and tall black tongtian",
+          "scene_ja": "漢使・渉何、右渠を詰問す",
+          "prompt_en": "Han dynasty palace hall, Han envoy She He in dark official robe and tall cap kneeling before Emperor Wu in black imperial robe and tall black tongtian",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "漢使・渉何、右渠を詰問するも聞かれず。帰途に朝鮮の副卒を刺し、『朝鮮の将を殺せり』と偽る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "3boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Han dynasty palace hall, Han envoy She He in dark official robe and tall cap kneeling before Emperor Wu in black imperial robe and tall black tongtian crown, reporting with a hidden sly smirk while gripping a blood-stained dagger behind his back, officials in dark robes listening, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "朝鮮、怨みて渉何を急襲殺害す",
+          "shot_en": "night ambush on the frontier road by the Salsu river, the Han commandant in dark lamellar armor drawing his sword in vain as Joseon soldiers with spea",
+          "scene_ja": "朝鮮、怨みて渉何を急襲殺害す",
+          "prompt_en": "night ambush on the frontier road by the Salsu river, the Han commandant in dark lamellar armor drawing his sword in vain as Joseon soldiers with spea",
+          "characters": [
+            "yang_pu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "武帝、何を遼東東部都尉に任ず。朝鮮、怨みて兵を発し、渉何を急襲して殺す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold weathered middle-aged Han naval general Yang Pu in dark lamellar armor and military cap, night ambush on the frontier road by the Salsu river, the Han commandant in dark lamellar armor drawing his sword in vain as Joseon soldiers with spears and bows surge out of the dark trees around a small Han carriage party, torches and falling Han envoy banners, arrows flying, violent atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "武帝、楼船将軍楊僕と左将軍荀彘を遣わす",
+          "shot_en": "Emperor Wu of Han in black imperial robe and tall black tongtian crown standing in the grand palace hall of Chang'an pointing forward with a commandin",
+          "scene_ja": "武帝、楼船将軍楊僕と左将軍荀彘を遣わす",
+          "prompt_en": "Emperor Wu of Han in black imperial robe and tall black tongtian crown standing in the grand palace hall of Chang'an pointing forward with a commandin",
+          "characters": [
+            "liu_che",
+            "yang_pu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "楊僕よ、渤海を渡れ！ 荀彘よ、遼東より出でよ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "3boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, bold weathered middle-aged Han naval general Yang Pu in dark lamellar armor and military cap, Emperor Wu of Han in black imperial robe and tall black tongtian crown standing in the grand palace hall of Chang'an pointing forward with a commanding gesture, able naval general Yang Pu in dark Han lamellar armor and military cap and stern general Xun Zhi in dark lamellar armor kneeling to receive orders, court officials in dark robes, banners, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "楊僕、先行して大敗し山中に隠る",
+          "shot_en": "routed Han troops fleeing through muddy mountain forest in northern Korea, general Yang Pu in dark Han lamellar armor and military cap crouching hidde",
+          "scene_ja": "楊僕、先行して大敗し山中に隠る",
+          "prompt_en": "routed Han troops fleeing through muddy mountain forest in northern Korea, general Yang Pu in dark Han lamellar armor and military cap crouching hidde",
+          "characters": [
+            "yang_pu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楊僕、斉の兵七千を率い王険に先至す。右渠、兵少なきを見て城を出で攻撃。楼船軍大敗し、楊僕山中に隠る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold weathered middle-aged Han naval general Yang Pu in dark lamellar armor and military cap, routed Han troops fleeing through muddy mountain forest in northern Korea, general Yang Pu in dark Han lamellar armor and military cap crouching hidden among rocks with mud on his face and a torn banner, defeated soldiers gathering, Joseon soldiers with spears pursuing on the ridgeline, fortress walls of Wanggeom-seong in the distance, desperate atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "衛山の説得決裂、太子還る。武帝、衛山を斬る",
+          "shot_en": "bank of the Salsu river, Han envoy Wei Shan in dark official robe and tall cap shouting desperately and waving a bamboo staff toward the Joseon crown ",
+          "scene_ja": "衛山の説得決裂、太子還る。武帝、衛山を斬る",
+          "prompt_en": "bank of the Salsu river, Han envoy Wei Shan in dark official robe and tall cap shouting desperately and waving a bamboo staff toward the Joseon crown ",
+          "characters": [
+            "yang_pu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "右渠、降伏を願い太子を遣わすも、衛山ら武装解除を命じ太子疑いて還る。武帝、衛山を斬る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold weathered middle-aged Han naval general Yang Pu in dark lamellar armor and military cap, bank of the Salsu river, Han envoy Wei Shan in dark official robe and tall cap shouting desperately and waving a bamboo staff toward the Joseon crown prince in dark royal robe and woven crown on horseback who turns his army back in suspicion, the veteran Han general in dark lamellar armor standing tensely beside the envoy, Han and Joseon soldiers facing each other across the ford, banners and spears, tense standoff, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout": "6_wide_bottom",
+      "subtitle": "朝鮮四郡と滇王の降伏・酷吏杜周（前108年）",
+      "panels": [
+        {
+          "shot_ja": "両将軍反目す",
+          "shot_en": "besieged walled city of Wanggeom-seong seen from above, Han army camps encircling the walls, stern general Xun Zhi in dark lamellar armor and military",
+          "scene_ja": "両将軍反目す",
+          "prompt_en": "besieged walled city of Wanggeom-seong seen from above, Han army camps encircling the walls, stern general Xun Zhi in dark lamellar armor and military",
+          "characters": [
+            "yang_pu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "荀彘、城の北西を囲み、楊僕、南に陣す。楼船は和を望み、両将軍互いに反目す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold weathered middle-aged Han naval general Yang Pu in dark lamellar armor and military cap, besieged walled city of Wanggeom-seong seen from above, Han army camps encircling the walls, stern general Xun Zhi in dark lamellar armor and military cap pointing angrily from the northwest camp, naval general Yang Pu in dark lamellar armor standing aloof with arms crossed at the south camp, separate banners, dusty siege lines and siege towers, discordant tense atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "公孫遂、節を用いて楊僕を捕らう",
+          "shot_en": "inside a Han military command tent, envoy Gongsun Sui in dark official robe and tall cap holding an imperial staff of authority while armed guards sei",
+          "scene_ja": "公孫遂、節を用いて楊僕を捕らう",
+          "prompt_en": "inside a Han military command tent, envoy Gongsun Sui in dark official robe and tall cap holding an imperial staff of authority while armed guards sei",
+          "characters": [
+            "yang_pu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "公孫遂、節を用いて楊僕を召し捕り、その軍を荀彘に併す。武帝、遂の独断を怒りて斬る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold weathered middle-aged Han naval general Yang Pu in dark lamellar armor and military cap, inside a Han military command tent, envoy Gongsun Sui in dark official robe and tall cap holding an imperial staff of authority while armed guards seize naval general Yang Pu in dark lamellar armor, stern general Xun Zhi in dark lamellar armor watching with satisfaction, maps and bronze lamps on the table, tense atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "朝鮮の相ら降伏を謀り、参、右渠を刺殺す",
+          "shot_en": "inside the fortress palace of Wanggeom-seong, elderly King Youqu of Joseon in dark royal robe and woven crown collapsing backward as a Joseon minister",
+          "scene_ja": "朝鮮の相ら降伏を謀り、参、右渠を刺殺す",
+          "prompt_en": "inside the fortress palace of Wanggeom-seong, elderly King Youqu of Joseon in dark royal robe and woven crown collapsing backward as a Joseon minister",
+          "characters": [
+            "yang_pu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "戦っても勝ち目なし。降ろう！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            },
+            {
+              "type": "narration",
+              "text": "韓陰・王唊ら降り、尼谿相・参、右渠を刺殺す。成巳再び反すも、最・長降がこれを斬り、朝鮮平定。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold weathered middle-aged Han naval general Yang Pu in dark lamellar armor and military cap, inside the fortress palace of Wanggeom-seong, elderly King Youqu of Joseon in dark royal robe and woven crown collapsing backward as a Joseon minister stabs him with a dagger, Han troops pouring through the broken gate with banners in the background, stunned Joseon nobles, falling scrolls and bronze lamps, dramatic climax, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "四郡を置く。荀彘斬首、楊僕庶人。趙破奴、楼蘭を破る",
+          "shot_en": "wide dramatic montage of the four newly established Han commanderies in the Korean peninsula and Manchuria with walled towns and mountain passes along",
+          "scene_ja": "四郡を置く。荀彘斬首、楊僕庶人。趙破奴、楼蘭を破る",
+          "prompt_en": "wide dramatic montage of the four newly established Han commanderies in the Korean peninsula and Manchuria with walled towns and mountain passes along",
+          "characters": [
+            "zhao_poju"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "楽浪・玄菟・臨屯・真番の四郡を置く。荀彘は市に斬られ、楊僕は贖罪して庶人となる。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "narration",
+              "text": "この冬、趙破奴、七百騎で楼蘭王を捕らえ車師を破り、浞野侯と封ぜらる。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold veteran middle-aged Han general Zhao Poju in dark lamellar armor and military cap, wide dramatic montage of the four newly established Han commanderies in the Korean peninsula and Manchuria with walled towns and mountain passes along the rivers, in the foreground a bold veteran Han general in dark lamellar armor and military cap leading seven hundred cavalry in a headlong raid on a desert oasis town, a captured king and a burning watchtower, dust and banners, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "滇王降伏、益州郡を置き王印を賜う",
+          "shot_en": "lush southwestern Dian kingdom by a great lake, elderly Dian king in ornate patterned royal robe and feathered crown bowing deeply to receive a golden",
+          "scene_ja": "滇王降伏、益州郡を置き王印を賜う",
+          "prompt_en": "lush southwestern Dian kingdom by a great lake, elderly Dian king in ornate patterned royal robe and feathered crown bowing deeply to receive a golden",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "滇王、漢に降伏す。益州郡を置き王印を賜う。王印を賜りしは夜郎と滇のみ。新設十七郡は租税なく、内地の郡は疲弊す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "narration",
+              "text": "昆明に阻まれ使者殺さる。長安に昆明池を掘りて水戦を練る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, lush southwestern Dian kingdom by a great lake, elderly Dian king in ornate patterned royal robe and feathered crown bowing deeply to receive a golden royal seal presented by imperial command, Emperor Wu in black imperial robe and tall black tongtian crown standing above in a grand ceremonial vision, Han officials and tribal chieftains in colorful garments looking on, palm trees and bamboo groves, wooden palisade and boats on the lake, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "酷吏・杜周、廷尉となる",
+          "shot_en": "inside the Han dynasty justice hall, harsh cold-eyed official Du Zhou in dark official robe and tall jinxian guan cap speaking dismissively with an op",
+          "scene_ja": "酷吏・杜周、廷尉となる",
+          "prompt_en": "inside the Han dynasty justice hall, harsh cold-eyed official Du Zhou in dark official robe and tall jinxian guan cap speaking dismissively with an op",
+          "characters": [
+            "du_zhou"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "前主の定むるを律と為し、後主の定むるを令と為す。時宜に適うこそ法なれ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, harsh cold middle-aged Han official Du Zhou with thin beard in dark official robe and tall jinxian guan cap, inside the Han dynasty justice hall, harsh cold-eyed official Du Zhou in dark official robe and tall jinxian guan cap speaking dismissively with an open hand to a guest in a dark scholar robe and tall cloth cap, stacks of bamboo law slips behind him, stern law officers in dark robes, cold severe atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout": "6_wide_top",
+      "subtitle": "十三部刺史と烏孫の細君公主——非常の功は非常の人を待つ（前106〜前105年）",
+      "panels": [
+        {
+          "shot_ja": "大将軍・衛青の薨去",
+          "shot_en": "solemn funeral ceremony for the great general Wei Qing outside Han dynasty Chang'an, a towering earthen tomb shaped like Mount Lu with cypress trees o",
+          "scene_ja": "大将軍・衛青の薨去",
+          "prompt_en": "solemn funeral ceremony for the great general Wei Qing outside Han dynasty Chang'an, a towering earthen tomb shaped like Mount Lu with cypress trees o",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "元封五年、大将軍・衛青薨去す。廬山の形を模した大塚を造る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, solemn funeral ceremony for the great general Wei Qing outside Han dynasty Chang'an, a towering earthen tomb shaped like Mount Lu with cypress trees on its terraced mound, mourners in white mourning robes and officials in dark Han robes bowing with incense, Emperor Wu in black imperial robe and tall tongtian crown standing grief-stricken, overcast sky, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "十三部を置き各々に刺史を置く",
+          "shot_en": "grand Han dynasty palace hall, Emperor Wu in black imperial robe and tall black tongtian crown standing before a massive painted map of the Han empire",
+          "scene_ja": "十三部を置き各々に刺史を置く",
+          "prompt_en": "grand Han dynasty palace hall, Emperor Wu in black imperial robe and tall black tongtian crown standing before a massive painted map of the Han empire",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "交趾・朔方および冀・幽・并ら十一州、計十三部を置き、各々に刺史を置く。六条をもって郡国を監察す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, grand Han dynasty palace hall, Emperor Wu in black imperial robe and tall black tongtian crown standing before a massive painted map of the Han empire divided into thirteen provinces, stern inspectors in dark robes and tall jinxian guan caps kneeling to receive tall bamboo staffs of office, banners and bronze tripods, orderly monumental atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "求賢詔「非常の功は非常の人を待つ」",
+          "shot_en": "Emperor Wu in black imperial robe and tall black tongtian crown standing on the palace dais delivering an impassioned edict with a raised hand, rows o",
+          "scene_ja": "求賢詔「非常の功は非常の人を待つ」",
+          "prompt_en": "Emperor Wu in black imperial robe and tall black tongtian crown standing on the palace dais delivering an impassioned edict with a raised hand, rows o",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "非常の功を立てんには、必ず非常の人を待つ。駻馬・高士、その才を用いよ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Emperor Wu in black imperial robe and tall black tongtian crown standing on the palace dais delivering an impassioned edict with a raised hand, rows of officials in dark Han robes and tall caps listening intently below, sunlight streaming through the hall doors, stirring heroic atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "江都公主・劉細君、烏孫の昆莫に嫁ぐ",
+          "shot_en": "grand wedding ceremony in the felt-tent palace of the Wusun king in the Ili valley, beautiful sorrowful young Han princess Liu Xijun in flowing dark c",
+          "scene_ja": "江都公主・劉細君、烏孫の昆莫に嫁ぐ",
+          "prompt_en": "grand wedding ceremony in the felt-tent palace of the Wusun king in the Ili valley, beautiful sorrowful young Han princess Liu Xijun in flowing dark c",
+          "characters": [
+            "liu_xijun"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "烏孫の昆莫、漢の公主を請う。江都王建の娘・劉細君を公主とし、右夫人として降嫁せしむ。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1girl, beautiful sorrowful young Han princess Liu Xijun in flowing dark curved-hem shenyi robe with wide sleeves and elegant hair bun with jade hairpins, grand wedding ceremony in the felt-tent palace of the Wusun king in the Ili valley, beautiful sorrowful young Han princess Liu Xijun in flowing dark curved-hem shenyi robe with wide sleeves and jade hairpins walking bravely toward the throne, aged white-haired Wusun king Kunmo in fur-trimmed nomadic royal robe and pointed felt hat welcoming her, Han envoys in dark robes presenting silk, snow mountains and yurts in background, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "細君、異郷に悲嘆して詩を作る",
+          "shot_en": "lonely night inside a felt-walled Wusun tent palace, princess Liu Xijun in flowing dark Han shenyi robe sitting alone by a bronze lamp with a mournful",
+          "scene_ja": "細君、異郷に悲嘆して詩を作る",
+          "prompt_en": "lonely night inside a felt-walled Wusun tent palace, princess Liu Xijun in flowing dark Han shenyi robe sitting alone by a bronze lamp with a mournful",
+          "characters": [
+            "liu_xijun"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "thought",
+              "text": "吾が家は漢なり。異郷の地に嫁ぎて、思郷の心、何ぞ耐えんや…",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "1girl, beautiful sorrowful young Han princess Liu Xijun in flowing dark curved-hem shenyi robe with wide sleeves and elegant hair bun with jade hairpins, lonely night inside a felt-walled Wusun tent palace, princess Liu Xijun in flowing dark Han shenyi robe sitting alone by a bronze lamp with a mournful expression, writing a poem with a brush on a bamboo slip, cold moonlight through the tent flap, vast alien steppe and distant snow mountains beyond, homesick sorrowful atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "細君死し、解憂公主降嫁す。安息、大鳥卵と善眩人を献ず",
+          "shot_en": "beautiful resolute Han princess Jieyou in flowing dark curved-hem shenyi robe with wide sleeves and jade hairpins standing gracefully before the young",
+          "scene_ja": "細君死し、解憂公主降嫁す。安息、大鳥卵と善眩人を献ず",
+          "prompt_en": "beautiful resolute Han princess Jieyou in flowing dark curved-hem shenyi robe with wide sleeves and jade hairpins standing gracefully before the young",
+          "characters": [
+            "jieyou_gongzhu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "細君死し、楚王戊の孫娘・解憂を公主とし岑陬に嫁がす。安息、大鳥の卵と善眩人を献ず。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1girl, beautiful resolute young Han princess Jieyou in flowing dark curved-hem shenyi robe with wide sleeves and elegant hair bun with jade hairpins, beautiful resolute Han princess Jieyou in flowing dark curved-hem shenyi robe with wide sleeves and jade hairpins standing gracefully before the young Wusun king Cenzou in a fur-trimmed nomadic royal robe inside a felt tent palace, Han envoys presenting silk, a great ostrich and exotic juggling magicians performing in the background, silk road diplomacy, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout": "6_wide_bottom",
+      "subtitle": "太初元年——建章宮・太初暦、そして李夫人と大宛遠征（前104年）",
+      "panels": [
+        {
+          "shot_ja": "柏梁台焼失、建章宮を造る",
+          "shot_en": "night fire consuming the tall wooden Bailiang Terrace in Han dynasty Chang'an, roaring flames and smoke rising into the dark sky, Emperor Wu in black ",
+          "scene_ja": "柏梁台焼失、建章宮を造る",
+          "prompt_en": "night fire consuming the tall wooden Bailiang Terrace in Han dynasty Chang'an, roaring flames and smoke rising into the dark sky, Emperor Wu in black ",
+          "characters": [
+            "liu_che",
+            "gongsun_qing"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "黄帝の時も青霊台焼け、さらに広大な宮殿を造りてこれを鎮めたり。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "3boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, sly middle-aged Han alchemist Gongsun Qing in dark scholar robe and tall cloth cap, night fire consuming the tall wooden Bailiang Terrace in Han dynasty Chang'an, roaring flames and smoke rising into the dark sky, Emperor Wu in black imperial robe and tongtian crown watching grimly from a palace courtyard, alchemist Gongsun Qing in dark scholar robe and cloth cap pointing at the fire and speaking, Han officials in dark robes rushing with water buckets, dramatic fiery glow, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "建章宮と太液池——千門万戸の壮麗",
+          "shot_en": "colossal newly built Han dynasty Jianzhang Palace complex with thousands of gates and doors, Emperor Wu in black imperial robe and tall black tongtian",
+          "scene_ja": "建章宮と太液池——千門万戸の壮麗",
+          "prompt_en": "colossal newly built Han dynasty Jianzhang Palace complex with thousands of gates and doors, Emperor Wu in black imperial robe and tall black tongtian",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "建章宮を造る。千門万戸、鳳闕二十余丈、太液池に蓬莱・方丈・瀛洲を模し、神明台は五十丈なり。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, colossal newly built Han dynasty Jianzhang Palace complex with thousands of gates and doors, Emperor Wu in black imperial robe and tall black tongtian crown standing on a high terrace gazing proudly over it, towering bronze phoenix watchtowers over twenty zhang high, a vast artificial lake Taiye Pool with islands shaped like the immortal mountains Penglai Fangzhang and Yingzhou, tall Shenming Terrace piercing the clouds, tiny officials and laborers on the terraces, awe-inspiring scale, golden sunset, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "司馬遷ら、太初暦を制定す",
+          "shot_en": "Han dynasty imperial observatory courtyard at night, intense historian Sima Qian in dark scholar robe and tall jinxian guan cap pointing at the stars ",
+          "scene_ja": "司馬遷ら、太初暦を制定す",
+          "prompt_en": "Han dynasty imperial observatory courtyard at night, intense historian Sima Qian in dark scholar robe and tall jinxian guan cap pointing at the stars ",
+          "characters": [
+            "sima_qian",
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "公孫卿・壺遂・司馬遷ら、正朔を改むべしと奏す。夏暦を採り、落下閎・唐都ら太初暦を成す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, intense refined middle-aged Han historian Sima Qian with thin beard in dark scholar robe and tall jinxian guan cap, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Han dynasty imperial observatory courtyard at night, intense historian Sima Qian in dark scholar robe and tall jinxian guan cap pointing at the stars and holding a bamboo calendar scroll, astronomer officials in Han robes adjusting a bronze armillary sphere and gnomon, Emperor Wu in black imperial robe and tongtian crown listening with interest, starry sky, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "大宛、漢使を拒み郁成王に命じて殺さす",
+          "shot_en": "inside the palace hall of Dayuan in the Fergana valley, arrogant king Wugua of Dayuan in rich nomadic royal robe seated on a carpeted dais rejecting a",
+          "scene_ja": "大宛、漢使を拒み郁成王に命じて殺さす",
+          "prompt_en": "inside the palace hall of Dayuan in the Fergana valley, arrogant king Wugua of Dayuan in rich nomadic royal robe seated on a carpeted dais rejecting a",
+          "characters": [
+            "zhang_sheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "大宛、名馬を弐師城に隠す。漢使・車令、金馬を砕きて去る。宛の貴人、郁成王に命じ使者を遮り殺す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, middle-aged Han deputy envoy Zhang Sheng in dark official robe and tall cap, inside the palace hall of Dayuan in the Fergana valley, arrogant king Wugua of Dayuan in rich nomadic royal robe seated on a carpeted dais rejecting a gold horse statue presented by the Han envoy Che Ling in dark Han robe and tall cap, the envoy smashing the golden horse on the floor and shouting, Fergana nobles in felt hats drawing swords in fury, wine vessels and silk, tense violent atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "武帝激怒、李夫人の兄・李広利を弐師将軍に",
+          "shot_en": "intimate chamber of Han dynasty palace, Emperor Wu in black imperial robe and tall tongtian crown seated beside his beloved consort Li Furen, a fragil",
+          "scene_ja": "武帝激怒、李夫人の兄・李広利を弐師将軍に",
+          "prompt_en": "intimate chamber of Han dynasty palace, Emperor Wu in black imperial robe and tall tongtian crown seated beside his beloved consort Li Furen, a fragil",
+          "characters": [
+            "li_furen",
+            "liu_che",
+            "li_guangli"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "李夫人の兄・李広利を弐師将軍とし、大宛の名馬を取らせよ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "3boys, beautiful fragile young Han noblewoman Li in flowing dark curved-hem shenyi robe with wide sleeves and elegant high hair bun, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap, intimate chamber of Han dynasty palace, Emperor Wu in black imperial robe and tall tongtian crown seated beside his beloved consort Li Furen, a fragile beautiful young noblewoman in flowing dark curved-hem shenyi robe with elegant high hair bun, gauze curtains and orchid incense around them, her brother general Li Guangli in dark lamellar armor and military cap kneeling to receive appointment, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "司馬光の批判——私情のための大遠征",
+          "shot_en": "general Li Guangli in proud dark lamellar armor and military cap riding at the head of a motley Han expedition army marching west out of the frontier ",
+          "scene_ja": "司馬光の批判——私情のための大遠征",
+          "prompt_en": "general Li Guangli in proud dark lamellar armor and military cap riding at the head of a motley Han expedition army marching west out of the frontier ",
+          "characters": [
+            "li_guangli"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "司馬光曰く、寵姫の愛のため無謀の大軍を発し、数万の兵を異国の荒野に棄つ。武帝の過失なり。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap, general Li Guangli in proud dark lamellar armor and military cap riding at the head of a motley Han expedition army marching west out of the frontier gate, six thousand foreign auxiliary cavalry and tens of thousands of rough conscripted toughs and convicts with spears and banners, dust clouds, long road toward the western desert, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout": "6_wide_top",
+      "subtitle": "大宛遠征の挫折——公孫賀の涙、趙破奴の全滅（前103〜前102年）",
+      "panels": [
+        {
+          "shot_ja": "李広利、郁成城に大敗し敦煌へ退く",
+          "shot_en": "exhausted starving Han soldiers in ragged dark lamellar armor collapsing on a barren stony road in the western regions, general Li Guangli in dusty ba",
+          "scene_ja": "李広利、郁成城に大敗し敦煌へ退く",
+          "prompt_en": "exhausted starving Han soldiers in ragged dark lamellar armor collapsing on a barren stony road in the western regions, general Li Guangli in dusty ba",
+          "characters": [
+            "li_guangli"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "李広利、郁成城に至る頃には兵わずか数千。大敗し敦煌に退く。生還せる者、十の一二に過ぎず。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap, exhausted starving Han soldiers in ragged dark lamellar armor collapsing on a barren stony road in the western regions, general Li Guangli in dusty battered armor and military cap leaning on his sword with despair, abandoned wagons and dead horses, the walled town of Yucheng and hostile cavalry on the horizon, harsh desert mountains, tragic atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "武帝激怒「玉門関を越ゆる者は斬れ」",
+          "shot_en": "Emperor Wu of Han in black imperial robe with red trim and tall black tongtian crown standing in a palace hall in furious rage slamming his hand on a ",
+          "scene_ja": "武帝激怒「玉門関を越ゆる者は斬れ」",
+          "prompt_en": "Emperor Wu of Han in black imperial robe with red trim and tall black tongtian crown standing in a palace hall in furious rage slamming his hand on a ",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "敢えて玉門関を越え入る者は、その場で斬れ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "3boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Emperor Wu of Han in black imperial robe with red trim and tall black tongtian crown standing in a palace hall in furious rage slamming his hand on a lacquered desk, an envoy in dark official robe and tall cap bowing low to receive the order, bamboo scrolls and bronze lamps on the desk, officials in dark robes cowering, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "公孫賀、丞相の印綬を受けず地に伏して涙す",
+          "shot_en": "Emperor Wu in black imperial robe and tall tongtian crown seated in the grand palace hall, capable middle-aged general Gongsun He in dark lamellar arm",
+          "scene_ja": "公孫賀、丞相の印綬を受けず地に伏して涙す",
+          "prompt_en": "Emperor Wu in black imperial robe and tall tongtian crown seated in the grand palace hall, capable middle-aged general Gongsun He in dark lamellar arm",
+          "characters": [
+            "liu_che",
+            "gongsun_he"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "この印綬は受けられませぬ！ 丞相の位は災いの種にございます！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "3boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, capable middle-aged bearded Han general Gongsun He in dark lamellar armor and military cap, Emperor Wu in black imperial robe and tall tongtian crown seated in the grand palace hall, capable middle-aged general Gongsun He in dark lamellar armor and military cap lying prostrate on the floor weeping and refusing the chancellor's seal and ribbon held out on a lacquered tray by an official, Han courtiers in dark robes watching tensely, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "賀、退出して「我が身は災厄を免れまい」と嘆く",
+          "shot_en": "dim corridor outside the Han palace hall, newly appointed aged chancellor Gongsun He in dark official robe and tall guan crown walking away trembling ",
+          "scene_ja": "賀、退出して「我が身は災厄を免れまい」と嘆く",
+          "prompt_en": "dim corridor outside the Han palace hall, newly appointed aged chancellor Gongsun He in dark official robe and tall guan crown walking away trembling ",
+          "characters": [
+            "gongsun_he"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "thought",
+              "text": "我が身はこれより災厄を免れまい…",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "2boys, capable middle-aged bearded Han general Gongsun He in dark lamellar armor and military cap, dim corridor outside the Han palace hall, newly appointed aged chancellor Gongsun He in dark official robe and tall guan crown walking away trembling with sweat and a bitter resigned face, holding the chancellor's seal box, turning to whisper to his close attendant, gloomy shadows, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "趙破奴、浚稽山にて全軍降伏す",
+          "shot_en": "night scene on the northern desert steppe by a shallow stream, veteran Han general Zhao Poju in dark lamellar armor and military cap captured and boun",
+          "scene_ja": "趙破奴、浚稽山にて全軍降伏す",
+          "prompt_en": "night scene on the northern desert steppe by a shallow stream, veteran Han general Zhao Poju in dark lamellar armor and military cap captured and boun",
+          "characters": [
+            "zhao_poju"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "趙破奴、二万余騎を率い浚稽山に至り、匈奴八万騎に囲まる。夜、水を探して捕らわれ、全軍降伏す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, bold veteran middle-aged Han general Zhao Poju in dark lamellar armor and military cap, night scene on the northern desert steppe by a shallow stream, veteran Han general Zhao Poju in dark lamellar armor and military cap captured and bound by Xiongnu horsemen in fur hats and caftans, thousands of Xiongnu cavalry surrounding disarmed Han soldiers in the moonlight, horses and halberds, desperate gloom, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "武帝、六万の大軍を発して大宛を再征",
+          "shot_en": "Emperor Wu in black imperial robe and tall black tongtian crown standing before a grand map of the western regions in the palace war room, pointing de",
+          "scene_ja": "武帝、六万の大軍を発して大宛を再征",
+          "prompt_en": "Emperor Wu in black imperial robe and tall black tongtian crown standing before a grand map of the western regions in the palace war room, pointing de",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "大宛ごとき小国に屈せば、西域諸国いずれも漢を軽んぜん。六万の大軍を発す！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Emperor Wu in black imperial robe and tall black tongtian crown standing before a grand map of the western regions in the palace war room, pointing decisively at Dayuan, generals and officials in dark robes bowing, bronze lamps and bundled bamboo slips, resolute fiery atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout": "6_classic",
+      "subtitle": "大宛再征と汗血馬——西域に屯田・宿駅を置く（前102〜前101年）",
+      "panels": [
+        {
+          "shot_ja": "李広利、輪台を攻め落とし屠る",
+          "shot_en": "grim Han army surrounding the oasis town of Luntai in the western desert, general Li Guangli in dark lamellar armor and military cap on horseback poin",
+          "scene_ja": "李広利、輪台を攻め落とし屠る",
+          "prompt_en": "grim Han army surrounding the oasis town of Luntai in the western desert, general Li Guangli in dark lamellar armor and military cap on horseback poin",
+          "characters": [
+            "li_guangli"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "李広利、再び出撃す。途上の小国みな城門を開き軍を饗す。輪台、降らず、数日攻め落として屠る。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap, grim Han army surrounding the oasis town of Luntai in the western desert, general Li Guangli in dark lamellar armor and military cap on horseback pointing his sword forward, Han soldiers in dark lamellar armor storming mudbrick walls with ladders and crossbows, smoke and flames rising from the town, siege banners, harsh warfare, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "大宛城を包囲、水路を断ち四十余日攻む",
+          "shot_en": "Han army of thirty thousand besieging the walled capital of Dayuan, cutting off the river and filling the moat, general Li Guangli in dark lamellar ar",
+          "scene_ja": "大宛城を包囲、水路を断ち四十余日攻む",
+          "prompt_en": "Han army of thirty thousand besieging the walled capital of Dayuan, cutting off the river and filling the moat, general Li Guangli in dark lamellar ar",
+          "characters": [
+            "li_guangli"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "大宛城を囲み水路を断ち、四十余日攻む。外城を破り、勇将・煎靡を捕らう。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap, Han army of thirty thousand besieging the walled capital of Dayuan, cutting off the river and filling the moat, general Li Guangli in dark lamellar armor and military cap commanding from horseback, massed Han crossbowmen shooting volleys that darken the sky, wooden siege towers and ditches, dust and smoke, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "大宛の貴人、王・毋寡を刺殺し首を献ず",
+          "shot_en": "inside the council hall of Dayuan, a group of Fergana nobles in embroidered felt robes and pointed hats stabbing their king Wugua with daggers, the ki",
+          "scene_ja": "大宛の貴人、王・毋寡を刺殺し首を献ず",
+          "prompt_en": "inside the council hall of Dayuan, a group of Fergana nobles in embroidered felt robes and pointed hats stabbing their king Wugua with daggers, the ki",
+          "characters": [
+            "li_guangli"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "王の首を斬り名馬を出せば、包囲は解けん！ 我が国を救う道はこれしかない！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap, inside the council hall of Dayuan, a group of Fergana nobles in embroidered felt robes and pointed hats stabbing their king Wugua with daggers, the king collapsing in shock, elders holding up the severed head wrapped in cloth to present to the Han commander in dark lamellar armor and military cap standing at the doorway, blood spatter, dramatic betrayal in candlelight, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "昧蔡を宛王に立て凱旋、李広利を海西侯とす",
+          "shot_en": "triumphant Han army returning east through the desert with captured blood-sweating Fergana horses, general Li Guangli in resplendent dark lamellar arm",
+          "scene_ja": "昧蔡を宛王に立て凱旋、李広利を海西侯とす",
+          "prompt_en": "triumphant Han army returning east through the desert with captured blood-sweating Fergana horses, general Li Guangli in resplendent dark lamellar arm",
+          "characters": [
+            "li_guangli"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "昧蔡を宛王に立て、名馬数十頭・中下馬三千余頭を得て凱旋す。李広利、海西侯に封ぜらる。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap, triumphant Han army returning east through the desert with captured blood-sweating Fergana horses, general Li Guangli in resplendent dark lamellar armor and military cap riding proudly at the front, fine bay horses with gleaming reddish sweat led by handlers, silk banners, envoys of western kingdoms following, Han officials welcoming at the frontier gate, golden light, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4, (horse)1.1"
+        },
+        {
+          "shot_ja": "西域に宿駅と屯田を置き、葡萄・苜蓿を伝う",
+          "shot_en": "Han dynasty frontier garrison and agricultural colony at Luntai and Quli along the Silk Road, the victorious Han commander in dark lamellar armor and ",
+          "scene_ja": "西域に宿駅と屯田を置き、葡萄・苜蓿を伝う",
+          "prompt_en": "Han dynasty frontier garrison and agricultural colony at Luntai and Quli along the Silk Road, the victorious Han commander in dark lamellar armor and ",
+          "characters": [
+            "li_guangli"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "敦煌より西、塩沢に至るまで宿駅を置き、輪台・渠犁に屯田兵数百を置く。葡萄・苜蓿の種を伝う。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, proud mediocre middle-aged Han general Li Guangli with neat beard in dark lamellar armor and military cap, Han dynasty frontier garrison and agricultural colony at Luntai and Quli along the Silk Road, the victorious Han commander in dark lamellar armor and military cap surveying the new settlement from an earthen rampart, Han soldiers in dark lamellar armor and tunics tilling fields and guarding a walled post station, travelers and envoys with camels resting, newly planted grape vines and alfalfa fields, watchtowers stretching westward toward the salt desert, hopeful reconstruction atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "武帝「平城の恥を雪がん」——匈奴へ",
+          "shot_en": "Emperor Wu in black imperial robe with red trim and tall black tongtian crown standing on a high palace terrace with a resolute vengeful expression lo",
+          "scene_ja": "武帝「平城の恥を雪がん」——匈奴へ",
+          "prompt_en": "Emperor Wu in black imperial robe with red trim and tall black tongtian crown standing on a high palace terrace with a resolute vengeful expression lo",
+          "characters": [
+            "liu_che"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "大宛の王の首は北闕に懸かれり。朕、匈奴を討ち、平城の恥を雪がん！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, Emperor Wu in black imperial robe with red trim and tall black tongtian crown standing on a high palace terrace with a resolute vengeful expression looking north, the severed head of the Dayuan king hanging from the northern gate tower in the background, Han officials in dark robes behind him, cold wind, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout": "6_wide_bottom",
+      "subtitle": "蘇武の節——匈奴の地に幽囚され、北海に羊を牧す（前100年）",
+      "panels": [
+        {
+          "shot_ja": "蘇武、張勝・常恵ら百余人を率いて匈奴へ",
+          "shot_en": "Han diplomacy mission riding across the northern frontier into the Xiongnu steppe, loyal middle-aged envoy Su Wu in travel-worn dark Han robe and tall",
+          "scene_ja": "蘇武、張勝・常恵ら百余人を率いて匈奴へ",
+          "prompt_en": "Han diplomacy mission riding across the northern frontier into the Xiongnu steppe, loyal middle-aged envoy Su Wu in travel-worn dark Han robe and tall",
+          "characters": [
+            "su_wu",
+            "zhang_sheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "天漢元年、武帝、中郎将・蘇武を遣わし、副使・張勝、常恵ら百余人と共に匈奴へ赴かしむ。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, middle-aged Han deputy envoy Zhang Sheng in dark official robe and tall cap, Han diplomacy mission riding across the northern frontier into the Xiongnu steppe, loyal middle-aged envoy Su Wu in travel-worn dark Han robe and tall guan cap holding high a Han envoy staff with yak tails, deputy Zhang Sheng in dark official robe and tall cap beside him, followers and horse-drawn carts with silk gifts, vast grassland and yurts ahead, banners fluttering, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "緱王・虞常の密謀、張勝これを許す",
+          "shot_en": "secret night meeting inside a Xiongnu yurt, deputy Han envoy Zhang Sheng in dark official robe and tall cap leaning close to a conspirator, Xiongnu pr",
+          "scene_ja": "緱王・虞常の密謀、張勝これを許す",
+          "prompt_en": "secret night meeting inside a Xiongnu yurt, deputy Han envoy Zhang Sheng in dark official robe and tall cap leaning close to a conspirator, Xiongnu pr",
+          "characters": [
+            "zhang_sheng"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "衛律を射殺し、漢に帰順せん！ 副使、我らに許しを賜れ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "3boys, middle-aged Han deputy envoy Zhang Sheng in dark official robe and tall cap, secret night meeting inside a Xiongnu yurt, deputy Han envoy Zhang Sheng in dark official robe and tall cap leaning close to a conspirator, Xiongnu prince Gouwang and Han defector Yu Chang in fur-trimmed caftans whispering and gesturing toward a map spread on felt, sacks of gold and silk on the floor, a single oil lamp casting uneasy shadows, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "密謀発覚、蘇武みずから胸を刺す",
+          "shot_en": "inside a Xiongnu tent, Su Wu in travel-worn dark Han robe and tall guan cap plunging a short sword into his own chest with a resolute expression, bloo",
+          "scene_ja": "密謀発覚、蘇武みずから胸を刺す",
+          "prompt_en": "inside a Xiongnu tent, Su Wu in travel-worn dark Han robe and tall guan cap plunging a short sword into his own chest with a resolute expression, bloo",
+          "characters": [
+            "su_wu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "節を失い命を屈して、何の面目あって漢に帰らん！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, inside a Xiongnu tent, Su Wu in travel-worn dark Han robe and tall guan cap plunging a short sword into his own chest with a resolute expression, blood staining his robe, horrified Zhang Sheng and officials lunging to stop him, a Xiongnu guard rushing in, dramatic tragic climax, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "衛律の誘降を拒み、蘇武これを罵る",
+          "shot_en": "inside a Xiongnu tent, renegade Wei Lü in fur-trimmed dark caftan and fur hat thrusting a sword toward the wounded Su Wu who glares back defiantly whi",
+          "scene_ja": "衛律の誘降を拒み、蘇武これを罵る",
+          "prompt_en": "inside a Xiongnu tent, renegade Wei Lü in fur-trimmed dark caftan and fur hat thrusting a sword toward the wounded Su Wu who glares back defiantly whi",
+          "characters": [
+            "su_wu",
+            "wei_lv"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "汝は漢の臣にして主君と父母を裏切り、異国の降伏者となった。",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            },
+            {
+              "type": "shout",
+              "text": "何の面目あって、我に降伏を迫るか！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "3boys, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, sly sharp-eyed middle-aged Han renegade Wei Lü in Xiongnu fur-trimmed dark caftan and fur hat, inside a Xiongnu tent, renegade Wei Lü in fur-trimmed dark caftan and fur hat thrusting a sword toward the wounded Su Wu who glares back defiantly while bound, a beheaded conspirator lying on a mat, Xiongnu guards with swords, tense violent standoff, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "地中の大穴に幽閉、雪を飲み毛を噛む",
+          "shot_en": "Su Wu in torn travel-worn dark Han robe and tall guan cap lying in a deep dark earthen pit prison, snow falling from the opening above, holding snow i",
+          "scene_ja": "地中の大穴に幽閉、雪を飲み毛を噛む",
+          "prompt_en": "Su Wu in torn travel-worn dark Han robe and tall guan cap lying in a deep dark earthen pit prison, snow falling from the opening above, holding snow i",
+          "characters": [
+            "su_wu"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "武を地中の大穴に幽閉し、飲食を絶つ。武、雪を飲み毛を噛みて数日死なず。匈奴、神と驚く。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "1boy, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, Su Wu in torn travel-worn dark Han robe and tall guan cap lying in a deep dark earthen pit prison, snow falling from the opening above, holding snow in his hands to drink and gnawing on a piece of felt cloth, gaunt but unbroken expression, cold blue darkness, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4, (food)1.0"
+        },
+        {
+          "shot_ja": "北海の牧羊——漢節を片時も離さず",
+          "shot_en": "vast desolate snowy shore of Lake Baikal, lonely Su Wu in tattered travel-worn dark Han robe and tall guan cap leaning on the Han envoy staff with yak",
+          "scene_ja": "北海の牧羊——漢節を片時も離さず",
+          "prompt_en": "vast desolate snowy shore of Lake Baikal, lonely Su Wu in tattered travel-worn dark Han robe and tall guan cap leaning on the Han envoy staff with yak",
+          "characters": [
+            "su_wu"
+          ],
+          "crop_pos": "center center",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "武を北海の無人の地に徙し、雄羊を牧はす。『雄羊が乳を出せば帰るを得ん』と言う。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            },
+            {
+              "type": "speech",
+              "text": "雄羊が乳を出したならば、漢へ帰してやろう！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tl",
+              "tail": "br"
+            }
+          ],
+          "sdxl_tags": "1boy, stern loyal middle-aged Han envoy Su Wu with short beard in travel-worn dark Han robe and tall guan cap, holding a Han envoy staff with yak tails, vast desolate snowy shore of Lake Baikal, lonely Su Wu in tattered travel-worn dark Han robe and tall guan cap leaning on the Han envoy staff with yak tails that never leaves his hand, a flock of rams grazing on frozen grass, endless white wilderness and gray sky, gaunt but unyielding dignity, desolate bitter atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout": "6_wide_top",
+      "subtitle": "李陵の孤軍と司馬遷の腐刑——史記、屈辱のうちに執筆さる（前99年）",
+      "panels": [
+        {
+          "shot_ja": "李陵、歩兵五千で浚稽山へ",
+          "shot_en": "handsome young-middle-aged Han general Li Ling in dark lamellar armor and military cap standing at the head of five thousand Han foot soldiers marchin",
+          "scene_ja": "李陵、歩兵五千で浚稽山へ",
+          "prompt_en": "handsome young-middle-aged Han general Li Ling in dark lamellar armor and military cap standing at the head of five thousand Han foot soldiers marchin",
+          "characters": [
+            "li_ling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "李陵、歩兵五千で浚稽山に至る。路博徳、援軍を恥じて春を待てと上奏。武帝怒り、九月出陣を命ず。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap, handsome young-middle-aged Han general Li Ling in dark lamellar armor and military cap standing at the head of five thousand Han foot soldiers marching out of the Great Wall into the vast northern desert, halberds and crossbows bristling, dust rising underfoot, distant Junji mountain on the horizon, autumn wind, resolute brave atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "千弩斉射、匈奴数千人を倒す",
+          "shot_en": "Han foot soldiers in dark lamellar armor formed in a tight defensive ring of war wagons between two hills, front ranks kneeling with halberds and shie",
+          "scene_ja": "千弩斉射、匈奴数千人を倒す",
+          "prompt_en": "Han foot soldiers in dark lamellar armor formed in a tight defensive ring of war wagons between two hills, front ranks kneeling with halberds and shie",
+          "characters": [
+            "li_ling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "匈奴三万騎、陵の軍を囲む。漢軍千弩を斉射し、匈奴数千人倒る。単于驚き、八万騎を集めて猛攻す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap, Han foot soldiers in dark lamellar armor formed in a tight defensive ring of war wagons between two hills, front ranks kneeling with halberds and shields, rear ranks aiming crossbows, a volley of a thousand bolts cutting down charging Xiongnu horsemen in fur caftans, general Li Ling in dark lamellar armor and military cap commanding from a war wagon, dust and chaos, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "矢尽き死傷過半、なお力戦す",
+          "shot_en": "exhausted Han soldiers hand-to-hand fighting on a narrow valley floor at dusk, broken crossbows and spent arrows scattered, general Li Ling in torn da",
+          "scene_ja": "矢尽き死傷過半、なお力戦す",
+          "prompt_en": "exhausted Han soldiers hand-to-hand fighting on a narrow valley floor at dusk, broken crossbows and spent arrows scattered, general Li Ling in torn da",
+          "characters": [
+            "li_ling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "連日の激戦、矢尽き、士卒の死傷過半。されどなお力を尽くして戦う。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap, exhausted Han soldiers hand-to-hand fighting on a narrow valley floor at dusk, broken crossbows and spent arrows scattered, general Li Ling in torn dark lamellar armor and military cap bloodied and fierce wielding a sword, wounded men still struggling against waves of Xiongnu cavalry, arrows raining down, desperate valiant atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "管敢の密告、単于全軍をもって猛攻す",
+          "shot_en": "night in a dark ravine, wounded Han general Li Ling in battered dark lamellar armor and military cap shouting orders to his surviving soldiers, a form",
+          "scene_ja": "管敢の密告、単于全軍をもって猛攻す",
+          "prompt_en": "night in a dark ravine, wounded Han general Li Ling in battered dark lamellar armor and military cap shouting orders to his surviving soldiers, a form",
+          "characters": [
+            "li_ling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "shout",
+              "text": "各々自ら活路を開き、長城へ逃げ帰れ！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap, night in a dark ravine, wounded Han general Li Ling in battered dark lamellar armor and military cap shouting orders to his surviving soldiers, a former Han defector officer Guan Gan in Xiongnu fur robe pointing out the Han positions to Xiongnu chieftains on a ridge, thousands of Xiongnu archers drawing bows all around, torches burning, despairing tragic atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "李陵ついに降伏、生還わずか四百人",
+          "shot_en": "final collapse of Li Ling's army in a narrow valley, wounded general Li Ling in battered dark lamellar armor and military cap laying down his sword wi",
+          "scene_ja": "李陵ついに降伏、生還わずか四百人",
+          "prompt_en": "final collapse of Li Ling's army in a narrow valley, wounded general Li Ling in battered dark lamellar armor and military cap laying down his sword wi",
+          "characters": [
+            "li_ling"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "narration",
+              "text": "陵、十余騎と共に囲みを破らんとするも、数千騎に追われ、ついに匈奴に降る。長城に生還せし者わずか四百人。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tr"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome tragic young-middle-aged Han general Li Ling with short beard in dark lamellar armor and military cap, final collapse of Li Ling's army in a narrow valley, wounded general Li Ling in battered dark lamellar armor and military cap laying down his sword with a bitter expression, only a handful of loyal horsemen beside him, thousands of Xiongnu cavalry surrounding them with spears leveled, abandoned banner and broken arrows on the ground, gray dawn sky, tragic bitter atmosphere, Han dynasty era",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        },
+        {
+          "shot_ja": "司馬遷、李陵を弁護し腐刑に処せらる",
+          "shot_en": "Emperor Wu of Han in black imperial robe and tall black tongtian crown leaning forward in fury on the palace throne pointing at historian Sima Qian wh",
+          "scene_ja": "司馬遷、李陵を弁護し腐刑に処せらる",
+          "prompt_en": "Emperor Wu of Han in black imperial robe and tall black tongtian crown leaning forward in fury on the palace throne pointing at historian Sima Qian wh",
+          "characters": [
+            "liu_che",
+            "sima_qian"
+          ],
+          "crop_pos": "center 20%",
+          "dialogue": [
+            {
+              "type": "speech",
+              "text": "陵は死を惜しんだのではない。後日、漢に報いる機を窺うておるのです！",
+              "max_chars": 9,
+              "font_size": 16,
+              "pos": "tr",
+              "tail": "bl"
+            },
+            {
+              "type": "narration",
+              "text": "武帝、遷を投獄し腐刑に処す。遷、屈辱を忍び、父の遺志を継ぎて『史記』を執筆す。",
+              "max_chars": 9,
+              "font_size": 15,
+              "pos": "tl"
+            }
+          ],
+          "sdxl_tags": "multiple boys, handsome ambitious young Han emperor Liu Che in black imperial robe with red trim and tall black tongtian crown, sharp confident eyes, intense refined middle-aged Han historian Sima Qian with thin beard in dark scholar robe and tall jinxian guan cap, Emperor Wu of Han in black imperial robe and tall black tongtian crown leaning forward in fury on the palace throne pointing at historian Sima Qian who kneels earnestly pleading with open hands, court officials in dark robes recoiling in fear, grand Han palace hall, tense dramatic atmosphere, Han dynasty",
+          "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+        }
+      ]
+    }
+  ]
+}

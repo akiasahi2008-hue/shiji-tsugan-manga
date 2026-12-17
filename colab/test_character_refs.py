@@ -12,7 +12,7 @@ ENGINE_DIR = Path(globals().get("ENGINE_DIR", MANGA_ROOT / "engine"))
 if str(ENGINE_DIR) not in sys.path:
     sys.path.insert(0, str(ENGINE_DIR))
 from layouts import get_layout, pick_sdxl_size
-from style_presets import build_panel_prompt, apply_manga_monochrome
+from style_presets import build_panel_prompt, apply_manga_monochrome, PROMPT_TOKEN_BUDGET
 from character_refs import (
     load_registry, choose_ip_adapter_input,
     lora_triggers_for_panel, inject_triggers_into_tags, activate_character_loras,
@@ -64,7 +64,7 @@ for vol, pnum, kidx in TESTS:
         activate_character_loras(pipe, {}, MANGA_ROOT)
     ip_img, ip_scale, ref_cid = choose_ip_adapter_input(panel_for_gen, REG, MANGA_ROOT, STYLE_REF_IMG, style_scale=0.45, char_scale=0.30, char_multi_scale=0.24)
     pipe.set_ip_adapter_scale(ip_scale)
-    prompts = build_panel_prompt(s, panel_for_gen)
+    prompts = build_panel_prompt(s, panel_for_gen, tokenizers=[pipe.tokenizer, pipe.tokenizer_2], max_tokens=PROMPT_TOKEN_BUDGET)
     c1, p1 = compel_long(prompts["full_prompt"])
     nc1, np1 = compel_long(prompts["negative"])
     m = max(c1.shape[1], nc1.shape[1])

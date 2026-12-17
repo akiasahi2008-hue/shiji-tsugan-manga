@@ -12,7 +12,7 @@
 | **variant 指定** | なし（`None`） | `Animagine XL 3.1` リポジトリに `.fp16.safetensors` が存在しないため `variant='fp16'` を渡すとエラーになる |
 | **スケジューラ** | `EulerAncestralDiscreteScheduler` | `Animagine XL 3.1` 公式推奨（epsilon予測モデル） |
 | **ステップ / CFG** | `NUM_STEPS = 28`, `GUIDANCE_SCALE = 6.5` | 線がシャープで黒潰れ・焼き付きが起きないスイートスポット |
-| **長文処理** | `compel` (`ReturnedEmbeddingsType.PENULTIMATE_HIDDEN_STATES_NON_NORMALIZED`, `requires_pooled=[False, True]`) | CLIP 77トークン上限による後半タグ切り捨てを完全に解消 |
+| **長文処理** | `compel` (`ReturnedEmbeddingsType.PENULTIMATE_HIDDEN_STATES_NON_NORMALIZED`, `requires_pooled=[False, True]`, `truncate_long_prompts=False`) | CLIP 77トークン上限をチャンク分割で解消。1プロンプトの上限は **150トークン（75×2チャンク）** に設定（`PROMPT_TOKEN_BUDGET = 150`） |
 | **スタイル参照** | `h94/IP-Adapter` (`sdxl_models/ip-adapter_sdxl.safetensors`) + `works/<id>/style_ref.png` | 1ページ目〜最終ページまでGペンタッチと白黒階調の統一感を担保 |
 | **モノクロ後処理** | `apply_manga_monochrome(black_point=0, white_point=216, gamma=0.80)` | 黒付近（0）を潰さずに背景白地だけを飛ばし、衣服の折り目や暗部ペンタッチの明暗を残す |
 
@@ -70,6 +70,15 @@
 ### ルール⑥：Compel + CPUオフロード環境での必須パッチ（`colab/generate_panels_sdxl.ipynb` 実装済み）
 - Diffusers で `pipe.enable_model_cpu_offload()` を有効にした状態で重み付き `(word)1.25` を Compel に渡すと、`empty_z` 周りで `CPU tensor vs CUDA tensor` エラーが出る。
 - 対策として `compel.conditioning_provider` の各プロバイダ（`embedding_providers` または `text_encoder.providers`）の `_encode_token_ids_to_embeddings` を `.to('cuda')` にラップするパッチを必ず当てる。
+
+### ルール⑦：150トークン上限の設定（`PROMPT_TOKEN_BUDGET = 150`）
+- Animagine XL 3.1 の CLIP テキストエンコーダは `max_position_embeddings = 77`（HF 設定）なので、1回の CLIP 呼び出しは 77 トークン（内容 75）まで。**`tokenizer.model_max_length` や `Compel(model_max_length=150)` を 150 にしても CLIP 側が 77 埋め込みしか持たずエラー／破綻する**。
+- 150 トークンまで使う正攻法は **チャンク分割（Compel `truncate_long_prompts=False`）**。75 トークン×2チャンク = 150 トークンが 1 プロンプトの実用上限（Animagine XL 3.x の学習設定は kohya `max_token_length = 225` = 3 チャンク）。
+- `engine/style_presets.py` の `build_panel_prompt(script, panel, tokenizers=[pipe.tokenizer, pipe.tokenizer_2], max_tokens=PROMPT_TOKEN_BUDGET)` が、Compel が実際にエンコードする内容トークン数（`count_clip_tokens`）を測り、150 を超える分を自動で切り詰める：
+  - **positive**：人数タグ・`STYLE_COMPEL_PREFIX`・顔タグ・`STYLE_COMPEL_SUFFIX_BASE` を残し、情景タグ列（`sdxl_tags` の人数タグ以降）の末尾から落とす。
+  - **negative**：圧縮ベースネガ（`STYLE_NEGATIVE_COMPACT`）＋人数系ネガ＋`era_negative`（先頭優先）＋`neg_extra`（吹き出し・テキスト抑止を優先）の順で 150 以内に収める。
+- 固定オーバーヘッドは positive 側だけで約 72 トークン（prefix 30・face 25・suffix 14 ほか）。情景タグに使えるのは約 78 トークンなので、脚本側の `sdxl_tags` は情景・動作を先に簡潔に書くこと。
+- 既定は 150。225 に変えたい場合は Notebook の `PROMPT_TOKEN_BUDGET_OVERRIDE = 225`（再生成スクリプトは globals の同名変数を読む）を設定する。
 - また `pipe.load_ip_adapter()` 併用時に **`pipe.enable_attention_slicing()` は絶対に呼ばないこと**（`IPAdapterAttnProcessor` が上書きされ `AttributeError: 'tuple' object has no attribute 'shape'` でクラッシュする）。VRAM節約には `pipe.vae.enable_slicing()` と `pipe.vae.enable_tiling()` のみを使用する。
 
 ---

@@ -20,7 +20,7 @@ ENGINE_DIR = Path(globals().get("ENGINE_DIR", MANGA_ROOT / "engine"))
 if str(ENGINE_DIR) not in sys.path:
     sys.path.insert(0, str(ENGINE_DIR))
 from layouts import get_layout, pick_sdxl_size
-from style_presets import build_panel_prompt, apply_manga_monochrome
+from style_presets import build_panel_prompt, apply_manga_monochrome, PROMPT_TOKEN_BUDGET, count_clip_tokens
 from character_refs import (
     load_registry,
     choose_ip_adapter_input,
@@ -32,6 +32,8 @@ from character_refs import (
 START_VOL = int(globals().get("REGEN_START_OVERRIDE", 1))
 END_VOL = int(globals().get("REGEN_END_OVERRIDE", 14))
 NUM_STEPS = int(globals().get("REGEN_STEPS_OVERRIDE", 20))
+# 1プロンプトの内容トークン上限（150 = CLIP 75×2チャンク。Compel truncate_long_prompts=False で全チャンクをUNetへ渡す）
+TOKEN_BUDGET = int(globals().get("PROMPT_TOKEN_BUDGET_OVERRIDE", PROMPT_TOKEN_BUDGET))
 GUIDANCE_SCALE = 6.5
 BASE_SEED = 910000
 STYLE_IP_SCALE = 0.45
@@ -136,7 +138,9 @@ for vol_num in range(START_VOL, END_VOL + 1):
             if ref_cid is None and "no humans" in tags_str:
                 ip_scale = 0.0
             pipe.set_ip_adapter_scale(ip_scale)
-            prompts = build_panel_prompt(script, panel_for_gen)
+            prompts = build_panel_prompt(script, panel_for_gen, tokenizers=[pipe.tokenizer, pipe.tokenizer_2], max_tokens=TOKEN_BUDGET)
+            pos_tok = count_clip_tokens(prompts["full_prompt"], [pipe.tokenizer, pipe.tokenizer_2])
+            neg_tok = count_clip_tokens(prompts["negative"], [pipe.tokenizer, pipe.tokenizer_2])
 
             c1, p1 = compel_long(prompts["full_prompt"])
             nc1, np1 = compel_long(prompts["negative"])
@@ -147,7 +151,7 @@ for vol_num in range(START_VOL, END_VOL + 1):
                 nc1 = torch.nn.functional.pad(nc1, (0, 0, 0, max_len - nc1.shape[1]))
             seed = BASE_SEED + vol_num * 10000 + p_num * 100 + k_idx
             t0 = time.time()
-            print(f"[REGEN] {vol} p{p_num:02d}_k{k_idx:02d} ({pw}x{ph}->{sdxl_w}x{sdxl_h}) ref={ref_cid} ip={ip_scale} lora={lora_triggers} seed={seed}", flush=True)
+            print(f"[REGEN] {vol} p{p_num:02d}_k{k_idx:02d} ({pw}x{ph}->{sdxl_w}x{sdxl_h}) ref={ref_cid} ip={ip_scale} lora={lora_triggers} tok={pos_tok}/{neg_tok} seed={seed}", flush=True)
             with torch.no_grad():
                 img = pipe(
                     prompt_embeds=c1, pooled_prompt_embeds=p1,

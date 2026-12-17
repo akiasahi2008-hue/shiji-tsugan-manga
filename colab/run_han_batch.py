@@ -27,7 +27,7 @@ import style_presets
 importlib.reload(layouts)
 importlib.reload(style_presets)
 from layouts import get_layout, pick_sdxl_size
-from style_presets import apply_manga_monochrome, build_panel_prompt
+from style_presets import apply_manga_monochrome, build_panel_prompt, PROMPT_TOKEN_BUDGET
 from character_refs import (
     load_registry as load_char_registry,
     choose_ip_adapter_input,
@@ -138,7 +138,7 @@ for vol_rel in VOLS:
             if ref_cid is None and "no humans" in tags_str:
                 ip_scale = IP_ADAPTER_SCENERY_SCALE
             pipe.set_ip_adapter_scale(ip_scale)
-            prompts = build_panel_prompt(script, panel_for_gen)
+            prompts = build_panel_prompt(script, panel_for_gen, tokenizers=[pipe.tokenizer, pipe.tokenizer_2], max_tokens=PROMPT_TOKEN_BUDGET)
 
             c1, p1 = encode_long(prompts["full_prompt"])
             nc1, np1 = encode_long(prompts["negative"])

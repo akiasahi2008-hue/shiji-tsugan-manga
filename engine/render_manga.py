@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import io
 import json
@@ -572,7 +573,16 @@ def build_reader_html(
     pages_meta: List[Dict[str, Any]],
 ) -> str:
     """右→左（R2L）めくり・単ページ/見開き切替付きの Web 漫画リーダー HTML を生成する。"""
-    pages_json = json.dumps(pages_meta, ensure_ascii=False)
+    # ページ画像の更新がブラウザキャッシュ（max-age）で反映されないよう、
+    # リーダー内の画像URLには内容ハッシュ由来のキャッシュバスターを付ける。
+    reader_pages = []
+    for p in pages_meta:
+        q = dict(p)
+        ver = q.pop("ver", "")
+        if ver:
+            q["png"] = f'{q["png"]}?v={ver}'
+        reader_pages.append(q)
+    pages_json = json.dumps(reader_pages, ensure_ascii=False)
     title = html.escape(str(script.get("title", "資治通鑑 漫画")))
     subtitle = html.escape(str(script.get("subtitle", "")))
     return f"""<!doctype html>
@@ -1069,6 +1079,7 @@ def build_work(work_dir: Path, apply_mono: bool = False) -> None:
             "html": html_file.name,
             "panelCount": panel_count,
             "artCount": art_count,
+            "ver": hashlib.md5(png_file.read_bytes()).hexdigest()[:10],
         })
         png_paths.append(png_file)
         print(f"Rendered Page {p_num:02d} ({panel_count} panels, art {art_count}/{panel_count}) -> {png_file.name}")

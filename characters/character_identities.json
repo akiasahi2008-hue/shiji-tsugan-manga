@@ -198,5 +198,85 @@
     "name_ja": "公孫戌",
     "name_en": "Gongsun Shu",
     "identity_en": "shrewd eager retainer about 30 years old, alert narrow eyes, clean-shaven lean face, quick clever expression; simple black scholar cap; plain dark gray robe with neat sash"
+  },
+  "mencius": {
+    "name_ja": "孟子（孟軻）",
+    "name_en": "Mencius",
+    "identity_en": "elderly Confucian sage about 70 years old, tall sturdy frame slightly stooped, broad lined face, thick white eyebrows, warm yet piercing eyes, long full white beard and flowing white mustache; plain black scholar headcloth over a small topknot; simple pale gray-brown hemp scholar robe with wide sleeves and a dark sash"
+  },
+  "sima_cuo": {
+    "name_ja": "司馬錯",
+    "name_en": "Sima Cuo",
+    "identity_en": "stoic Qin general about 40 years old, solid square-jawed face, strong cheekbones, thick dark eyebrows, calm resolute eyes, short cropped black beard and neat mustache; black hair in a topknot bound with a plain bronze band; dark lamellar armor over a black padded robe, sword at his belt, no helmet"
+  },
+  "qin_huiwen": {
+    "name_ja": "秦の恵文王",
+    "name_en": "King Huiwen of Qin",
+    "identity_en": "imposing Qin ruler in his mid 40s, tall broad-shouldered build, heavy brow, deep-set commanding eyes, full black beard and thick mustache; tall black-and-gold royal crown with hanging bead strings; ornate dark crimson-and-black court robe with gold geometric patterns and a black fur collar"
+  },
+  "yan_kuai": {
+    "name_ja": "燕王噲",
+    "name_en": "King Kuai of Yan",
+    "identity_en": "aged indecisive Yan king about 60 years old, thin frail frame, narrow lined face, drooping gray eyebrows, weak wavering eyes, wispy gray beard and mustache; tall tarnished bronze crown with jade beads; faded deep blue-black Yan court robe with wide sleeves and worn gold trim"
+  },
+  "zizhi": {
+    "name_ja": "子之",
+    "name_en": "Zizhi",
+    "identity_en": "ambitious slender Yan minister about 45 years old, tall lean frame, narrow ascetic face, hooded sly squinting eyes, thin black mustache and narrow pointed goatee; tall black gauze minister cap with a gold pin; grand dark purple-black embroidered robe with broad sleeves and a proud bearing"
+  },
+  "yan_zhaowang": {
+    "name_ja": "燕の昭王",
+    "name_en": "King Zhao of Yan",
+    "identity_en": "resolute Yan ruler about 35 years old, lean strong frame, gaunt determined face with high cheekbones, thick straight eyebrows, burning earnest eyes, short black beard and mustache; plain bronze crown on a black topknot; simple somber dark mourning robe with rough hemp sash and a plain dark fur collar, no ostentatious ornament"
+  },
+  "guo_wei": {
+    "name_ja": "郭隗",
+    "name_en": "Guo Wei",
+    "identity_en": "white-bearded elder scholar-statesman about 65 years old, thin frame, long kindly lined face, bushy white eyebrows, gentle insightful eyes, long white beard and mustache; plain black scholar cap; simple dark gray Confucian robe with wide sleeves and a modest sash"
+  },
+  "chu_huaiwang": {
+    "name_ja": "楚の懐王",
+    "name_en": "King Huai of Chu",
+    "identity_en": "proud stout Chu king about 50 years old, heavy fleshy frame, round face with full cheeks, thick dark eyebrows, gullible fierce eyes, heavy black beard and elaborate curled mustache; tall gold-and-jade southern crown with dangling beads; rich dark red-and-green Chu court robe with gold phoenix patterns and wide sleeves"
+  },
+  "chen_zhen": {
+    "name_ja": "陳軫",
+    "name_en": "Chen Zhen",
+    "identity_en": "worried slim Chu diplomat about 40 years old, thin scholarly build, narrow anxious face, earnest pleading eyes, neat thin mustache and short goatee; black scholar cap; plain dark blue-gray court robe with a white inner collar and slim sash"
+  },
+  "zheng_xiu": {
+    "name_ja": "鄭袖",
+    "name_en": "Zheng Xiu",
+    "identity_en": "graceful cunning Chu palace lady about 28 years old, slim elegant figure, oval face, long arched eyebrows, liquid tearful expressive eyes, small red lips; elaborate high coiled black hair with gold hairpins and pearl ornaments; flowing layered crimson-and-rose silk hanfu with wide trailing sleeves and a long embroidered sash"
+  },
+  "gan_mao": {
+    "name_ja": "甘茂",
+    "name_en": "Gan Mao",
+    "identity_en": "steadfast Qin general about 50 years old, lean weathered frame, angular lined face, heavy brows, calm determined eyes, trimmed black beard with a longer narrow chin beard and mustache; dark iron helmet with cheek guards over a black topknot; dark lamellar armor under a heavy dark blue-black cloak, sword at his belt"
+  },
+  "zhao_wuling": {
+    "name_ja": "趙の武霊王",
+    "name_en": "King Wuling of Zhao",
+    "identity_en": "heroic Zhao ruler about 35 years old, tall vigorous build, sharp handsome face, thick eyebrows, keen hawk-like eyes, short black beard and mustache; small gold-and-bronze war crown on a black topknot; narrow-sleeved nomad riding tunic with dark fur trim, bronze-plated belt, trousers and riding boots, short dark cloak"
+  },
+  "gongzi_cheng": {
+    "name_ja": "公子成",
+    "name_en": "Gongzi Cheng",
+    "identity_en": "proud elderly Zhao nobleman about 60 years old, portly dignified build, round wrinkled face, white eyebrows, solemn conservative eyes, full gray-white beard and mustache; tall black-and-gold nobleman cap; wide-sleeved dark green-gray traditional Zhao court robe with layered collars and a jade pendant"
+  },
+  "pingyuanjun": {
+    "name_ja": "平原君（趙勝）",
+    "name_en": "Pingyuanjun",
+    "identity_en": "noble dignified Zhao prince about 35 years old, refined oval face, calm earnest eyes, neat black beard and mustache; tall silver-and-jade prince crown; formal dark blue embroidered court robe with wide sleeves and a jade belt"
+  },
+  "gongsun_long": {
+    "name_ja": "公孫龍",
+    "name_en": "Gongsun Long",
+    "identity_en": "clever slim scholar about 40 years old, narrow sharp face, thin arched eyebrows, smug sharp eyes, wispy mustache and pointed chin beard; tall black official scholar cap; plain dark gray-black scholar robe with broad sleeves, elegant expressive hands"
+  },
+  "zou_yan": {
+    "name_ja": "鄒衍",
+    "name_en": "Zou Yan",
+    "identity_en": "dignified elder philosopher about 65 years old, tall upright lean frame, long deeply lined face, white eyebrows, stern upright eyes, long white beard and mustache; simple black scholar cap; wide-sleeved plain gray-blue scholar robe with a dark sash, rigid dignified posture"
   }
 }

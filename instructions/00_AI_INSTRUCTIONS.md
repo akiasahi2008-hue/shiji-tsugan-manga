@@ -7,10 +7,11 @@
 ## 0. 別AIへ作業を依頼するときのコピペ用プロンプト
 
 ```text
-このリポジトリの `instructions/00_AI_INSTRUCTIONS.md`、`01_SCRIPT_SCHEMA_AND_LAYOUTS.md`、`02_SDXL_STYLE_AND_COLAB_GUIDE.md` をすべて読み、
+このリポジトリの `instructions/00_AI_INSTRUCTIONS.md`、`01_SCRIPT_SCHEMA_AND_LAYOUTS.md`、`02_SDXL_STYLE_AND_COLAB_GUIDE.md`、`03_QWEN_IMAGE_PIPELINE.md` をすべて読み、
 `和訳/巻X.txt`（および解説があれば `解説/巻X.html`）を原作として `works/volXX/` に漫画を制作してください。
 設計思想・A4規格・逆Z字進行（5〜8コマ/ページ、右→左ページ進行）・横山光輝ふう白黒Gペン劇画スタイル・
 時代考証（深衣・高冠・秦甲冑・`era_negative`）および Animagine XL 3.1 + IP-Adapter + Compel（必要に応じ難関コマは `image-generator` ハイブリッド併用）+ `render_manga.py` のパイプラインは既存巻（`works/vol01`〜`works/vol07`）と完全に揃えてください。
+Qwen-Image で生成する場合は `instructions/03_QWEN_IMAGE_PIPELINE.md` に従い、**顔アップは 1 巻あたり 2 コマ程度（最大 2 コマ）まで**、上半身ポートレートは不可、引き・全景・全身＋豊かな背景を主体にしてください。
 まず `works/volXX/script.json` を作成して `python engine/render_manga.py works/volXX` でネーム確認を行い、
 その後 Colab（T4 High-RAM）等で画像を生成・全コマ目視検品（必要に応じピンポイントリテイク）してから最終PDFまで出力してください。
 ```

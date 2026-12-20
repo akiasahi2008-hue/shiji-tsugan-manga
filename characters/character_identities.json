@@ -278,5 +278,115 @@
     "name_ja": "鄒衍",
     "name_en": "Zou Yan",
     "identity_en": "dignified elder philosopher about 65 years old, tall upright lean frame, long deeply lined face, white eyebrows, stern upright eyes, long white beard and mustache; simple black scholar cap; wide-sleeved plain gray-blue scholar robe with a dark sash, rigid dignified posture"
+  },
+  "zhufu": {
+    "name_ja": "主父（趙の武霊王）",
+    "name_en": "Zhufu",
+    "identity_en": "aging former Zhao ruler about 48 years old, tall gaunt weathered frame, sharp handsome face grown hollow-cheeked and careworn, thick eyebrows, keen hawk-like eyes shadowed by sorrow, short black beard and mustache streaked with gray; small gold-and-bronze war crown on a black topknot; narrow-sleeved nomad riding tunic with dark fur trim, bronze-plated belt and short dark cloak"
+  },
+  "fei_yi": {
+    "name_ja": "肥義",
+    "name_en": "Fei Yi",
+    "identity_en": "upright elderly Zhao prime minister about 65 years old, lean upright frame, long lined face, calm steadfast fearless eyes, long white beard and white mustache; tall black official cap with a plain bronze pin; dark charcoal scholar court robe with wide sleeves and a simple black sash"
+  },
+  "li_dui": {
+    "name_ja": "李兌",
+    "name_en": "Li Dui",
+    "identity_en": "keen calculating Zhao noble official about 45 years old, lean narrow face with high cheekbones, thin arched eyebrows, sharp watchful eyes, thin black beard and mustache; tall black official cap; dark brown-black court robe with wide sleeves and a bronze belt clasp"
+  },
+  "bai_qi": {
+    "name_ja": "白起（武安君）",
+    "name_en": "Bai Qi",
+    "identity_en": "fearsome Qin general about 45 years old, tall broad-shouldered muscular build, lean angular face, heavy straight brows, icy narrow ruthless eyes, neat black beard and mustache; dark iron lamellar armor with bronze fittings over a black tunic, dark cloak, black topknot under a low dark iron helmet with bronze brow band"
+  },
+  "xunzi": {
+    "name_ja": "荀子（荀卿）",
+    "name_en": "Xunzi",
+    "identity_en": "stern upright Confucian master about 70 years old, tall thin frame, long gaunt deeply lined face, high cheekbones, piercing wise eyes, long white beard and white mustache; plain black cloth scholar cap; wide-sleeved plain dark gray scholar robe with a simple dark sash"
+  },
+  "yue_yi": {
+    "name_ja": "楽毅",
+    "name_en": "Yue Yi",
+    "identity_en": "noble composed strategist-general about 45 years old, tall well-proportioned frame, refined angular face, calm far-seeing eyes, neat black beard and mustache; sleek dark lamellar armor over a dark blue-black robe, heavy dark traveling cloak, bronze-banded topknot with a small bronze general's cap"
+  },
+  "tian_dan": {
+    "name_ja": "田単",
+    "name_en": "Tian Dan",
+    "identity_en": "resourceful sharp-eyed Qi commander about 40 years old, lean wiry build, narrow clever face, quick cunning eyes, short black beard and mustache; dusty iron lamellar armor with worn leather straps, dark red-brown cloak, plain leather-and-bronze headband over a black topknot"
+  },
+  "lin_xiangru": {
+    "name_ja": "藺相如",
+    "name_en": "Lin Xiangru",
+    "identity_en": "gallant upright Zhao statesman about 40 years old, lean upright frame, clear handsome face, blazing fearless eyes, neat black beard and mustache; tall black official cap with a jade pin; dark blue-gray scholar court robe with wide sleeves and a pale jade belt"
+  },
+  "lian_po": {
+    "name_ja": "廉頗",
+    "name_en": "Lian Po",
+    "identity_en": "veteran Zhao general about 60 years old, muscular broad-shouldered heavy build, square weathered face with a scarred brow and deep lines, thick graying beard and mustache, fierce proud eyes; worn heavy iron lamellar armor with leather straps, dark crimson cloak, bronze-banded dark helmet"
+  },
+  "qin_zhaoxiang": {
+    "name_ja": "秦の昭襄王",
+    "name_en": "King Zhaoxiang of Qin",
+    "identity_en": "imposing Qin king about 50 years old, tall broad frame, hard square face with high cheekbones, heavy brows, cold predatory eyes, full black beard and mustache streaked with gray at the temples; tall flat-topped black-and-gold royal crown with hanging bead strings; heavy black imperial robe with dark gold geometric patterns and a black fur collar"
+  },
+  "huang_xie": {
+    "name_ja": "黄歇（春申君）",
+    "name_en": "Huang Xie",
+    "identity_en": "eloquent composed Chu diplomat about 35 years old, tall elegant frame, refined oval face, clear bright persuasive eyes, neat black beard and mustache; tall black scholar cap with a jade ornament; fine dark teal-blue silk court robe with subtle embroidered patterns and a dark sash"
+  },
+  "zhao_she": {
+    "name_ja": "趙奢（馬服君）",
+    "name_en": "Zhao She",
+    "identity_en": "stern resolute Zhao commander about 45 years old, strong upright frame, square determined face, thick straight brows, fearless steady eyes, short black beard and mustache; crisp iron lamellar armor over a dark tunic, dark cloak, plain bronze-banded dark cap over a black topknot"
+  },
+  "fan_ju": {
+    "name_ja": "范雎（張禄・応侯）",
+    "name_en": "Fan Ju",
+    "identity_en": "calculating sharp-eyed strategist about 45 years old, lean angular frame, sharp high-cheekboned face, piercing cold eyes, thin black beard and mustache; tall black official cap; dark charcoal silk minister robe with subtle dark patterns and a bronze belt"
+  },
+  "chulong": {
+    "name_ja": "触龍",
+    "name_en": "Chu Long",
+    "identity_en": "gentle frail elderly Zhao minister about 75 years old, thin slightly stooped frame, kindly deeply wrinkled face, warm wise eyes, long wispy white beard and mustache; simple black cloth scholar cap; plain dark gray-brown scholar robe with wide sleeves"
+  },
+  "zhao_taihou": {
+    "name_ja": "趙の恵文太后",
+    "name_en": "Empress Dowager Zhao",
+    "identity_en": "dignified elderly Chinese empress dowager about 60 years old, stately upright frame, oval wrinkled face, sharp commanding eyes, gray hair in a high bun with gold hairpins; formal dark crimson-and-gold brocade court robe with wide sleeves and a heavy embroidered sash"
+  },
+  "zhao_kuo": {
+    "name_ja": "趙括",
+    "name_en": "Zhao Kuo",
+    "identity_en": "arrogant young Zhao commander about 28 years old, tall lean athletic frame, handsome proud face, light young black beard and mustache, overconfident gleaming eyes; ornate gilded lamellar armor with bright red cloak and a polished helmet with gold ornament"
+  },
+  "mao_sui": {
+    "name_ja": "毛遂",
+    "name_en": "Mao Sui",
+    "identity_en": "fierce bold retainer about 35 years old, wiry strong frame, square determined face, bristling black beard and mustache, blazing fearless eyes; plain dark brown travel robe with a leather belt and a sheathed sword at the waist, black cloth headwrap over a topknot"
+  },
+  "lu_zhonglian": {
+    "name_ja": "魯仲連",
+    "name_en": "Lu Zhonglian",
+    "identity_en": "unyielding upright Qi scholar about 40 years old, lean straight frame, long sharp face, neat black beard and mustache, piercing incorruptible eyes; plain black cloth scholar cap; simple coarse gray-white scholar robe with wide sleeves and a rough dark sash"
+  },
+  "xinling": {
+    "name_ja": "信陵君（魏無忌）",
+    "name_en": "Xinlingjun",
+    "identity_en": "noble charismatic Wei prince about 35 years old, tall elegant strong frame, refined handsome face, calm compassionate resolute eyes, neat black beard and mustache; tall silver-and-jade prince crown; dark blue-black embroidered silk robe under light dark lamellar armor with a flowing dark cloak"
+  },
+  "hou_ying": {
+    "name_ja": "侯嬴",
+    "name_en": "Hou Ying",
+    "identity_en": "frail sharp-eyed elderly gatekeeper about 70 years old, thin slightly stooped frame, deeply lined narrow face, calm deep wise eyes, long thin white beard and mustache; simple dark cloth headwrap; coarse worn brown-gray hemp robe with a patched sash"
+  },
+  "lu_buwei": {
+    "name_ja": "呂不韋",
+    "name_en": "Lu Buwei",
+    "identity_en": "shrewd wealthy merchant about 40 years old, sturdy medium frame, broad smooth face with calculating gleaming eyes, neatly trimmed black beard and mustache; tall black silk cap with a gold band; rich dark green-and-gold brocade robe with wide sleeves and a jade belt"
+  },
+  "pingyuan": {
+    "name_ja": "平原君（趙勝）",
+    "name_en": "Pingyuanjun",
+    "identity_en": "noble dignified Zhao prince about 35 years old, refined oval face, calm earnest eyes, neat black beard and mustache; tall silver-and-jade prince crown; formal dark blue embroidered court robe with wide sleeves and a jade belt"
   }
 }

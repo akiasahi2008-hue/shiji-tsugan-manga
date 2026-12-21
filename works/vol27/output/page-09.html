@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 09 - 資治通鑑 第二十七巻 漢紀十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p09_k01.png" alt="Page 9 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:533px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">甘露四年、呼韓邪と</span><span class="vcol">郅支はともに使者を</span><span class="vcol">送って朝貢したが、</span><span class="vcol">漢は呼韓邪の使者を</span><span class="vcol">より手厚く遇した。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p09_k02.png" alt="Page 9 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:441px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">黄龍元年、郅支は伊</span><span class="vcol">利目単于を殺し、烏</span><span class="vcol">孫を撃破、烏掲・堅</span><span class="vcol">昆・丁令を併合して</span><span class="vcol">堅昆に都を置いた。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p09_k03.png" alt="Page 9 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">黄龍元年三月、彗星</span><span class="vcol">が王良・閣道に現れ、</span><span class="vcol">紫微宮に入った。や</span><span class="vcol">がて帝は病に臥され</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p09_k04.png" alt="Page 9 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">帝は史高・蕭望之・</span><span class="vcol">周堪を招き、遺詔を</span><span class="vcol">託した。史高を大司</span><span class="vcol">馬・車騎将軍、蕭望</span><span class="vcol">之を前将軍として政</span><span class="vcol">を輔弼させた。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p09_k05.png" alt="Page 9 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">冬十二月甲戌、宣帝、</span><span class="vcol">未央宮に崩御。信賞</span><span class="vcol">必罰と王覇雑用をも</span><span class="vcol">って漢の中興を成し</span><span class="vcol">遂げた名君であった。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p09_k06.png" alt="Page 9 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1139px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">癸巳、皇太子劉奭が</span><span class="vcol">皇帝の位に即き、高</span><span class="vcol">祖廟に謁した。宣帝</span><span class="vcol">の治世ここに終わり、</span><span class="vcol">元帝の時代が始まる。</span></div></div></div><div class="folio left">9</div><div class="folio-title">資治通鑑 第二十七巻 漢紀十九 — 甘露四年〜黄龍元年——郅支の西走、彗星、宣帝崩御、元帝即位（前50〜前49年）</div></div></body></html>

@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 04 - 資治通鑑 第二十九巻 漢紀二十一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p04_k01.png" alt="Page 4 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:1139px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">御史中丞・陳咸ら、</span><span class="vcol">石顕を弾劾ししばし</span><span class="vcol">ば攻撃したが、逆に</span><span class="vcol">投獄され髠鉗の刑に</span><span class="vcol">処された。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p04_k02.png" alt="Page 4 Panel 2" style="object-position:center center;"><div class="shout-box" style="left:497px;top:12px;width:159px;height:259px;font-size:18px;"><svg class="shout-svg" viewBox="0 0 159 259" width="159" height="259" preserveAspectRatio="none" aria-hidden="true"><polygon points="157.0,129.5 144.4,148.5 152.3,173.1 136.5,184.3 138.9,211.5 121.8,213.5 118.2,239.9 102.0,232.5 93.0,255.1 79.5,239.1 66.0,255.1 57.0,232.5 40.8,239.9 37.2,213.5 20.1,211.5 22.5,184.3 6.7,173.1 14.6,148.5 2.0,129.5 14.6,110.5 6.7,85.9 22.5,74.7 20.1,47.5 37.2,45.5 40.7,19.1 57.0,26.5 66.0,3.9 79.5,19.9 93.0,3.9 102.0,26.5 118.2,19.1 121.8,45.5 138.9,47.5 136.5,74.7 152.3,85.9 144.4,110.5" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">牢よ！石よ！五鹿客</span><span class="vcol">よ！印は累々、綬は</span><span class="vcol">若若たり！</span></div></div><div class="narration-box" style="left:563px;top:12px;width:93px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">阿諛追従する者はみ</span><span class="vcol">な寵愛を蒙り、高位</span><span class="vcol">を得た。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p04_k03.png" alt="Page 4 Panel 3" style="object-position:center 20%;"><div class="balloon speech" style="left:461px;top:12px;width:127px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">臣、夜間に宮門を開</span><span class="vcol">けば、弾劾する者が</span><span class="vcol">出ましょう。</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:453px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">果たして門吏が上書</span><span class="vcol">して石顕を告発す。</span><span class="vcol">帝は笑いて石顕にこ</span><span class="vcol">れを見せ、いよいよ</span><span class="vcol">信任す。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p04_k04.png" alt="Page 4 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">郅支単于、康居に赴</span><span class="vcol">き都頼水のほとりに</span><span class="vcol">城を築く。五百人を</span><span class="vcol">動員し、二年にして</span><span class="vcol">完成す。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p04_k05.png" alt="Page 4 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:289px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">郅支、次第に傲慢と</span><span class="vcol">なり康居王の娘を殺</span><span class="vcol">し、大宛・闔蘇ら諸</span><span class="vcol">国に貢物を強要した。</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p04_k06.png" alt="Page 4 Panel 6" style="object-position:center 20%;"><div class="balloon speech" style="left:253px;top:12px;width:150px;height:215px;font-size:16px;"><div class="vtext"><span class="vcol">郅支は遠方にありて</span><span class="vcol">堅城なし。長駆して</span><span class="vcol">進撃すれば必ず破る</span><span class="vcol">べし！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:310px;top:12px;width:93px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">建昭三年、陳湯と甘</span><span class="vcol">延寿、郅支単于を討</span><span class="vcol">たんと謀る。</span></div></div></div><div class="folio right">4</div><div class="folio-title">資治通鑑 第二十九巻 漢紀二十一 — 石顕の専横と長安の民謡——そして郅支単于、都頼水に城を築く（前37〜前36年）</div></div></body></html>

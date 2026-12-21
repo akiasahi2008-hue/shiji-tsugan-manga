@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 06 - 資治通鑑 第二十九巻 漢紀二十一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p06_k01.png" alt="Page 6 Panel 1" style="object-position:center 20%;"><div class="shout-box" style="left:509px;top:12px;width:159px;height:278px;font-size:18px;"><svg class="shout-svg" viewBox="0 0 159 278" width="159" height="278" preserveAspectRatio="none" aria-hidden="true"><polygon points="157.0,139.0 144.4,159.5 152.3,185.9 136.5,197.9 138.9,227.1 121.8,229.3 118.2,257.6 102.0,249.7 93.0,273.9 79.5,256.8 66.0,273.9 57.0,249.7 40.8,257.6 37.2,229.3 20.1,227.1 22.5,197.9 6.7,185.9 14.6,159.5 2.0,139.0 14.6,118.5 6.7,92.1 22.5,80.1 20.1,50.9 37.2,48.7 40.7,20.4 57.0,28.3 66.0,4.1 79.5,21.2 93.0,4.1 102.0,28.3 118.2,20.4 121.8,48.7 138.9,50.9 136.5,80.1 152.3,92.1 144.4,118.5" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">堅守せよ！ 漢軍は</span><span class="vcol">遠方より来たり、長</span><span class="vcol">く補給を続けられぬ！</span></div></div><div class="narration-box" style="left:533px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">単于みずから甲冑を</span><span class="vcol">着け弓を引く。妃嬪</span><span class="vcol">数十人もまた弓を引</span><span class="vcol">き、漢軍の矢、単于</span><span class="vcol">の鼻に中る。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p06_k02.png" alt="Page 6 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:441px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">夜半、漢軍外城を破</span><span class="vcol">る。康居の騎兵万余、</span><span class="vcol">夜襲するも、漢軍堅</span><span class="vcol">く守りて矢を乱射し</span><span class="vcol">撃退す。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p06_k03.png" alt="Page 6 Panel 3" style="object-position:center center;"><div class="shout-box" style="left:240px;top:12px;width:168px;height:277px;font-size:20px;"><svg class="shout-svg" viewBox="0 0 168 277" width="168" height="277" preserveAspectRatio="none" aria-hidden="true"><polygon points="166.0,138.5 152.6,158.9 161.1,185.2 144.4,197.2 146.8,226.2 128.8,228.4 125.0,256.7 107.8,248.8 98.2,272.9 84.0,255.9 69.8,272.9 60.2,248.8 43.0,256.7 39.2,228.4 21.2,226.2 23.6,197.2 6.9,185.2 15.4,158.9 2.0,138.5 15.4,118.1 6.9,91.8 23.6,79.8 21.2,50.8 39.2,48.6 43.0,20.3 60.2,28.2 69.8,4.1 84.0,21.1 98.2,4.1 107.8,28.2 125.0,20.3 128.8,48.6 146.8,50.8 144.4,79.8 161.1,91.8 152.6,118.1" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">四方より火を放て！</span><span class="vcol"> 城壁を登れ！ 討</span><span class="vcol">てェ！</span></div></div><div class="narration-box" style="left:273px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">夜明け、漢軍四方よ</span><span class="vcol">り火を放ち、喚声を</span><span class="vcol">上げて城壁をよじ登</span><span class="vcol">り、ついに内城に突</span><span class="vcol">入した。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p06_k04.png" alt="Page 6 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">単于重傷を負いて戦</span><span class="vcol">死。軍候・杜勲、そ</span><span class="vcol">の首を斬る。斬首千</span><span class="vcol">五百余級、生け捕り</span><span class="vcol">百四十五人、降伏千</span><span class="vcol">余人。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p06_k05.png" alt="Page 6 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:310px;top:12px;width:93px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">建昭四年春正月、郅</span><span class="vcol">支単于の首級、京師</span><span class="vcol">に到着す。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p06_k06.png" alt="Page 6 Panel 6" style="object-position:center center;"><div class="shout-box" style="left:1082px;top:12px;width:192px;height:268px;font-size:19px;"><svg class="shout-svg" viewBox="0 0 192 268" width="192" height="268" preserveAspectRatio="none" aria-hidden="true"><polygon points="190.0,134.0 174.7,153.7 184.3,179.1 165.2,190.8 168.0,218.8 147.4,221.0 143.0,248.3 123.3,240.7 112.3,264.0 96.0,247.5 79.7,264.0 68.7,240.7 49.0,248.3 44.6,221.0 24.0,218.8 26.8,190.8 7.7,179.1 17.3,153.7 2.0,134.0 17.3,114.3 7.7,88.9 26.8,77.2 24.0,49.2 44.6,47.0 49.0,19.7 68.7,27.3 79.7,4.0 96.0,20.5 112.3,4.0 123.3,27.3 143.0,19.7 147.4,47.0 168.0,49.2 165.2,77.2 184.3,88.9 174.7,114.3" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">明犯強漢者、雖遠必</span><span class="vcol">誅！ 首級を藁街に</span><span class="vcol">懸け、万里の外に示</span><span class="vcol">さん！</span></div></div><div class="narration-box" style="left:1139px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">甘延寿・陳湯、上疏</span><span class="vcol">して首級を藁街に掲</span><span class="vcol">げ、強漢を犯す者は</span><span class="vcol">遠くとも必ず誅すと</span><span class="vcol">宣言す。</span></div></div></div><div class="folio right">6</div><div class="folio-title">資治通鑑 第二十九巻 漢紀二十一 — 建昭三年〜四年——郅支城落城、単于斬首、首級長安に至る（前36〜前35年）</div></div></body></html>

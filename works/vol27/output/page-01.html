@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 01 - 資治通鑑 第二十七巻 漢紀十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p01_k01.png" alt="Page 1 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:1160px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">神爵四年二月、鳳凰</span><span class="vcol">と甘露が京師に降り</span><span class="vcol">集まり、天下に大赦</span><span class="vcol">を行った。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p01_k02.png" alt="Page 1 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">潁川太守・黄覇は在</span><span class="vcol">任八年、農民は畦を</span><span class="vcol">譲り合い、道に落ち</span><span class="vcol">た物を拾う者もなく、</span><span class="vcol">獄に重罪犯は一人も</span><span class="vcol">いなかった。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p01_k03.png" alt="Page 1 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:453px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">詔して黄覇を関内侯</span><span class="vcol">とし金百斤・中二千</span><span class="vcol">石を賜い、孝子・悌</span><span class="vcol">弟・三老らにも爵と</span><span class="vcol">絹帛を賜った。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p01_k04.png" alt="Page 1 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">河南太守・厳延年は</span><span class="vcol">刑罰を弄び、流血数</span><span class="vcol">里に及んだ。人々は</span><span class="vcol">彼を「屠伯」と呼ん</span><span class="vcol">で震え上がった。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p01_k05.png" alt="Page 1 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">母は東海より来たり、</span><span class="vcol">処刑の報告を見て都</span><span class="vcol">亭に留まり、門を閉</span><span class="vcol">ざして会おうとしな</span><span class="vcol">かった。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:139px;height:242px;font-size:19px;"><div class="vtext"><span class="vcol">刑罰を弄して威を立</span><span class="vcol">てるとは、民の父母</span><span class="vcol">の心か！</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p01_k06.png" alt="Page 1 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">母は「老いて壮年の</span><span class="vcol">子が刑戮されるのを</span><span class="vcol">見るとは」と東海へ</span><span class="vcol">帰った。一年余り後、</span><span class="vcol">厳延年は果たして棄</span><span class="vcol">市に処された。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:139px;height:242px;font-size:19px;"><div class="vtext"><span class="vcol">天道は神明なり。独</span><span class="vcol">り人を殺し続けるこ</span><span class="vcol">とはできぬ。</span></div></div></div><div class="folio left">1</div><div class="folio-title">資治通鑑 第二十七巻 漢紀十九 — 神爵四年——鳳凰降る京師、黄覇の善政と酷吏・厳延年の最期（前58年）</div></div></body></html>

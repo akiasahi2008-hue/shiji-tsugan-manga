@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 05 - 資治通鑑 第二十七巻 漢紀十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p05_k01.png" alt="Page 5 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">楊惲の親友・張敞は</span><span class="vcol">罷免を噂され、部下</span><span class="vcol">の絮舜は「五日間の</span><span class="vcol">京兆尹が何を裁けよ</span><span class="vcol">うか」と職を放り出</span><span class="vcol">した。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:112px;height:262px;font-size:19px;"><div class="vtext"><span class="vcol">どうせ五日間の京兆</span><span class="vcol">尹、何を裁けようか。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p05_k02.png" alt="Page 5 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:521px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">張敞は激怒して絮舜</span><span class="vcol">を投獄処刑。数日後</span><span class="vcol">自らも免官されたが、</span><span class="vcol">のち冀州刺史となり</span><span class="vcol">盗賊を平定した。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p05_k03.png" alt="Page 5 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:432px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">皇太子劉奭は柔仁に</span><span class="vcol">して儒教を好み、歓</span><span class="vcol">談の席で「刑罰が厳</span><span class="vcol">しすぎます。儒生を</span><span class="vcol">登用すべきです」と</span><span class="vcol">進言した。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:139px;height:242px;font-size:19px;"><div class="vtext"><span class="vcol">陛下、刑を執行する</span><span class="vcol">は厳に過ぎます。儒</span><span class="vcol">生を用いませ。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p05_k04.png" alt="Page 5 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">帝は色をなして怒り、</span><span class="vcol">漢家には自ずから制</span><span class="vcol">度があり、覇道と王</span><span class="vcol">道とを混用している</span><span class="vcol">のだと一喝した。</span></div></div><div class="shout-box" style="left:12px;top:12px;width:183px;height:304px;font-size:23px;"><svg class="shout-svg" viewBox="0 0 183 304" width="183" height="304" preserveAspectRatio="none" aria-hidden="true"><polygon points="181.0,152.0 166.4,174.4 175.6,203.3 157.4,216.5 160.1,248.4 140.4,250.8 136.2,281.9 117.5,273.2 107.0,299.7 91.5,281.0 76.0,299.7 65.5,273.2 46.8,281.9 42.6,250.8 22.9,248.4 25.6,216.5 7.4,203.3 16.6,174.4 2.0,152.0 16.6,129.6 7.4,100.7 25.6,87.5 22.9,55.6 42.6,53.2 46.7,22.1 65.5,30.8 76.0,4.3 91.5,23.0 107.0,4.3 117.5,30.8 136.2,22.1 140.4,53.2 160.1,55.6 157.4,87.5 175.6,100.7 166.4,129.6" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">漢家に自ずから制度</span><span class="vcol">あり！覇道と王道を</span><span class="vcol">混用す！</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p05_k05.png" alt="Page 5 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:310px;top:12px;width:93px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">帝はため息をつき、</span><span class="vcol">太子の柔仁を深く憂</span><span class="vcol">えて呟いた。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:112px;height:262px;font-size:19px;"><div class="vtext"><span class="vcol">我が家を乱す者は、</span><span class="vcol">必ずや太子であろう！</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p05_k06.png" alt="Page 5 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">敗れた呼韓邪は、左</span><span class="vcol">伊秩訾王の「漢に称</span><span class="vcol">臣し援助を請うべし」</span><span class="vcol">との献策を容れ、諸</span><span class="vcol">大臣の反対を押し切</span><span class="vcol">った。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:139px;height:242px;font-size:19px;"><div class="vtext"><span class="vcol">強弱は時にあり。漢</span><span class="vcol">に仕えねば国は滅び</span><span class="vcol">ん。</span></div></div></div><div class="folio left">5</div><div class="folio-title">資治通鑑 第二十七巻 漢紀十九 — 甘露元年——「五日間の京兆尹」張敞、皇太子の諫言と「我が家を乱す者は太子」（前53年）</div></div></body></html>

@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 07 - 資治通鑑 第二十七巻 漢紀十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p07_k01.png" alt="Page 7 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">甘露二年、老将・趙</span><span class="vcol">充国が薨去した。老</span><span class="vcol">齢で骸骨を乞い、四</span><span class="vcol">夷の大議あるごとに</span><span class="vcol">軍謀を諮問された名</span><span class="vcol">将であった。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p07_k02.png" alt="Page 7 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">呼韓邪が翌春の来朝</span><span class="vcol">を請うと、丞相らは</span><span class="vcol">諸侯王の上に置くべ</span><span class="vcol">きとし、蕭望之は客</span><span class="vcol">礼をもって遇すべき</span><span class="vcol">と説いた。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:139px;height:242px;font-size:19px;"><div class="vtext"><span class="vcol">夷狄は羈縻をもって</span><span class="vcol">遇し、客礼をもって</span><span class="vcol">迎うべし。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p07_k03.png" alt="Page 7 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:453px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">詔して車騎都尉・韓</span><span class="vcol">昌に単于を出迎えさ</span><span class="vcol">せ、通過する七郡の</span><span class="vcol">騎兵二千を街道に整</span><span class="vcol">列させた。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p07_k04.png" alt="Page 7 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">甘露三年正月、呼韓</span><span class="vcol">邪単于が来朝。謁見</span><span class="vcol">では「藩臣」と称し、</span><span class="vcol">名を呼ばれぬ客礼が</span><span class="vcol">とられた。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p07_k05.png" alt="Page 7 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:289px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">帝が渭橋に登ると、</span><span class="vcol">諸蛮夷の君長数万人</span><span class="vcol">と騎兵が道を夾み、</span><span class="vcol">みな万歳を唱えた。</span></div></div><div class="shout-box" style="left:12px;top:12px;width:146px;height:295px;font-size:22px;"><svg class="shout-svg" viewBox="0 0 146 295" width="146" height="295" preserveAspectRatio="none" aria-hidden="true"><polygon points="144.0,147.5 132.4,169.2 139.7,197.3 125.3,210.1 127.4,241.0 111.8,243.4 108.5,273.5 93.6,265.1 85.3,290.8 73.0,272.6 60.7,290.8 52.4,265.1 37.5,273.5 34.2,243.4 18.6,241.0 20.7,210.1 6.3,197.3 13.6,169.2 2.0,147.5 13.6,125.8 6.3,97.7 20.7,84.9 18.6,54.0 34.2,51.6 37.5,21.5 52.4,29.9 60.7,4.2 73.0,22.4 85.3,4.2 93.6,29.9 108.5,21.5 111.8,51.6 127.4,54.0 125.3,84.9 139.7,97.7 132.4,125.8" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">万歳！ 万歳！ 万</span><span class="vcol">歳！</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p07_k06.png" alt="Page 7 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">建章宮で宴が開かれ、</span><span class="vcol">珍宝と莫大な金帛が</span><span class="vcol">賜られた。単于は「</span><span class="vcol">光禄塞の下に留まり、</span><span class="vcol">漢の受降城を守りた</span><span class="vcol">い」と願った。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:139px;height:242px;font-size:19px;"><div class="vtext"><span class="vcol">願わくは漠南に留ま</span><span class="vcol">り、急あらば漢の受</span><span class="vcol">降城を守らん。</span></div></div></div><div class="folio left">7</div><div class="folio-title">資治通鑑 第二十七巻 漢紀十九 — 甘露二〜三年——呼韓邪単于、長安に来朝し渭橋に万歳の声響く（前52〜前51年）</div></div></body></html>

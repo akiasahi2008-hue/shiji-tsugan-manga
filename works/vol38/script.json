@@ -1,0 +1,1394 @@
+{
+ "work_id": "vol38",
+ "title": "資治通鑑 第三十八巻 漢紀三十",
+ "subtitle": "王莽の迷走と六筦の苛政・呂母と緑林の蜂起・赤眉の誕生と廉丹の戦死・劉縯と劉秀の舂陵挙兵から藍郷夜襲へ（15〜22年）",
+ "author": "司馬光（編）",
+ "source_file": "和訳/巻38.txt",
+ "era_negative": "(katana, curved sword, samurai armor, kabuto)1.4, (standing collar, mandarin collar, high neck collar, qing queue, braided queue)1.4, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie, glasses)1.3, (tang dynasty, song dynasty, ming dynasty, qing dynasty, japanese kimono, japanese clothes, obi)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+ "cast": {
+  "wang_mang": {
+   "name": "王莽",
+   "role": "新王朝の皇帝・制度改変と呪術政治に迷走",
+   "appearance_en": "stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes"
+  },
+  "wang_lin": {
+   "name": "王臨",
+   "role": "王莽の太子・のち統義陽王",
+   "appearance_en": "anxious pale young Han prince Wang Lin with neat hair bun in dark curved-hem shenyi robe with wide sleeves and tall guan crown"
+  },
+  "wang_yi": {
+   "name": "王邑",
+   "role": "大司空・のち三公を兼ねる",
+   "appearance_en": "dignified middle-aged Han chancellor Wang Yi with neat beard in dark official robe and tall jinxian guan cap"
+  },
+  "han_bo": {
+   "name": "韓博",
+   "role": "夙夜連率・巨毋覊を献じ風刺した官吏",
+   "appearance_en": "earnest nervous middle-aged Han governor Han Bo with thin beard in dark official robe and tall cloth cap"
+  },
+  "yan_you": {
+   "name": "厳尤",
+   "role": "納言大将軍・知略に長けた将",
+   "appearance_en": "shrewd weathered middle-aged Han general Yan You with short beard in dark lamellar armor and military cap"
+  },
+  "tian_kuang": {
+   "name": "田況",
+   "role": "翼平連率・果敢に民を率いた地方官",
+   "appearance_en": "bold resolute middle-aged Han militia leader Tian Kuang with short beard in dark lamellar armor and military cap"
+  },
+  "taishi_wangkuang": {
+   "name": "王匡（太師）",
+   "role": "新王朝の太師・東方討伐の総帥",
+   "appearance_en": "arrogant burly middle-aged Han grand marshal Wang Kuang with heavy beard in ornate dark lamellar armor and tall general's helmet"
+  },
+  "lian_dan": {
+   "name": "廉丹",
+   "role": "更始将軍・成昌で壮烈に戦死",
+   "appearance_en": "brave stern middle-aged Han general Lian Dan with short beard in dark lamellar armor and military cap"
+  },
+  "fan_chong": {
+   "name": "樊崇",
+   "role": "山東の群盗の頭領・のち赤眉を率いる",
+   "appearance_en": "fierce sturdy middle-aged Shandong rebel leader Fan Chong with short beard in rough dark Han tunic and cloth headband"
+  },
+  "lv_mu": {
+   "name": "呂母",
+   "role": "琅邪の老女・海曲の県宰を討ち海賊となる",
+   "appearance_en": "gaunt determined elderly Han woman Lu Mu with grey hair in plain dark Han robe and headcloth"
+  },
+  "wang_kuang": {
+   "name": "王匡（緑林）",
+   "role": "新市の民・緑林軍の頭領",
+   "appearance_en": "vigorous young-middle-aged Han rebel leader Wang Kuang with short beard in rough dark Han tunic and cloth headband"
+  },
+  "wang_feng": {
+   "name": "王鳳（緑林）",
+   "role": "緑林軍の頭領・王匡の盟友",
+   "appearance_en": "steady sturdy Han rebel leader Wang Feng with short beard in rough dark Han tunic and cloth headband"
+  },
+  "wang_chang": {
+   "name": "王常",
+   "role": "下江兵の将・劉氏を真主と決断",
+   "appearance_en": "upright capable Han rebel general Wang Chang with neat beard in dark lamellar armor and military cap"
+  },
+  "chen_mu": {
+   "name": "陳牧",
+   "role": "平林兵の頭領",
+   "appearance_en": "calm middle-aged Han rebel leader Chen Mu with short beard in rough dark Han tunic and cloth headband"
+  },
+  "liu_yan": {
+   "name": "劉縯",
+   "role": "舂陵漢軍の総帥・劉秀の兄（伯升）",
+   "appearance_en": "heroic resolute young Han nobleman Liu Yan with short beard in dark scholar robe and tall guan crown, bold piercing eyes"
+  },
+  "liu_xiu": {
+   "name": "劉秀",
+   "role": "劉縯の弟・のちの光武帝",
+   "appearance_en": "handsome dignified young Han nobleman Liu Xiu around twenty-eight with high nose bridge and prominent forehead in dark curved-hem shenyi robe with wide sleeves and tall guan crown"
+  },
+  "liu_yuan": {
+   "name": "劉元",
+   "role": "劉秀の姉・鄧晨の妻",
+   "appearance_en": "gentle brave young Han noblewoman Liu Yuan in dark curved-hem shenyi robe with wide sleeves and neat hair bun with jade hairpins"
+  },
+  "li_tong": {
+   "name": "李通",
+   "role": "宛の豪族・讖記を好む王莽の宗卿師",
+   "appearance_en": "keen astute middle-aged Han official Li Tong with neat beard in dark official robe and tall jinxian guan cap"
+  }
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": "6_wide_top",
+   "subtitle": "天鳳二年〜三年——深夜の政務、黄龍の流言、匈奴の改称と大地震（15〜16年）",
+   "panels": [
+    {
+     "shot_ja": "天鳳二年、未央宮の深夜——王莽が灯下で竹簡の山に埋もれ、宦官が封事を運び込む",
+     "shot_en": "Wide night view of the Weiyang Palace in Chang'an, aging Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown bent over a low desk piled with bamboo scrolls under flickering lamps, while silent eunuchs carry in more sealed memorials through the vast dim hall.",
+     "scene_ja": "天鳳二年、未央宮の深夜——王莽が灯下で竹簡の山に埋もれ、宦官が封事を運び込む",
+     "prompt_en": "Wide night view of the Weiyang Palace in Chang'an, aging Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown bent over a low desk piled with bamboo scrolls under flickering lamps, while silent eunuchs carry in more sealed memorials through the vast dim hall.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "天鳳二年（15年）、王莽は制度の改変に没頭し、夜明けまで灯下で政務を執ったが、処理は追いつかなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Wide night view of the Weiyang Palace in Chang'an, aging Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown bent over a low desk piled with bamboo scrolls under flickering lamps, while silent eunuchs carry in more sealed memorials through the vast dim hall.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "「黄龍、黄山宮に墜ち死す」の流言——数万の民が押し寄せ、衛兵が押し返す",
+     "shot_en": "Crowds of Han commoners in dark robes and cloth caps gathering on a hillside before the Huangshan Palace, pointing and craning their necks toward a fallen yellow dragon lying on the ground, mounted Han guards holding back the surging onlookers under a pale sky.",
+     "scene_ja": "「黄龍、黄山宮に墜ち死す」の流言——数万の民が押し寄せ、衛兵が押し返す",
+     "prompt_en": "Crowds of Han commoners in dark robes and cloth caps gathering on a hillside before the Huangshan Palace, pointing and craning their necks toward a fallen yellow dragon lying on the ground, mounted Han guards holding back the surging onlookers under a pale sky.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "民間に「黄龍が黄山宮に墜ちて死んだ」との流言が広がり、見物の民数万人が殺到した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Crowds of Han commoners in dark robes and cloth caps gathering on a hillside before the Huangshan Palace, pointing and craning their necks toward a fallen yellow dragon lying on the ground, mounted Han guards holding back the surging onlookers under a pale sky.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、匈奴を「恭奴」、単于を「善于」と改称させ印綬を賜う",
+     "shot_en": "Court ceremony in the Weiyang Palace, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown handing a golden seal and silk ribbons to an envoy departing for the Xiongnu steppe, officials in tall caps standing in rows, chests of gold and silk piled beside the throne.",
+     "scene_ja": "王莽、匈奴を「恭奴」、単于を「善于」と改称させ印綬を賜う",
+     "prompt_en": "Court ceremony in the Weiyang Palace, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown handing a golden seal and silk ribbons to an envoy departing for the Xiongnu steppe, officials in tall caps standing in rows, chests of gold and silk piled beside the throne.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は匈奴を「恭奴」、単于を「善于」と改称させ、金幣と印綬を贈ったが、略奪はやまなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Court ceremony in the Weiyang Palace, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown handing a golden seal and silk ribbons to an envoy departing for the Xiongnu steppe, officials in tall caps standing in rows, chests of gold and silk piled beside the throne.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "官吏は無給で賄賂に走り、宮闕には訴えの民が長蛇の列をなす",
+     "shot_en": "Busy Han dynasty government office in Chang'an overcrowded with clerks, bamboo account slips and sealed chests, corrupt officials in dark robes exchanging strings of coins and silk behind their desks, while outside the palace gate a long queue of petitioners waits in the heat.",
+     "scene_ja": "官吏は無給で賄賂に走り、宮闕には訴えの民が長蛇の列をなす",
+     "prompt_en": "Busy Han dynasty government office in Chang'an overcrowded with clerks, bamboo account slips and sealed chests, corrupt officials in dark robes exchanging strings of coins and silk behind their desks, while outside the palace gate a long queue of petitioners waits in the heat.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "制度は定まらず官吏は俸禄を得られず、賄賂が横行。訴えを抱えた民が宮闕に溢れた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Busy Han dynasty government office in Chang'an overcrowded with clerks, bamboo account slips and sealed chests, corrupt officials in dark robes exchanging strings of coins and silk behind their desks, while outside the palace gate a long queue of petitioners waits in the heat.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "天鳳三年、大地震と大雪——王邑が辞職を願い出るが王莽は『易経』を引いて退ける",
+     "shot_en": "Snow-covered courtyard of the Weiyang Palace after a great earthquake, Chancellor Wang Yi in dark official robe and tall jinxian guan cap kneeling with a resignation memorial, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown standing on the steps and waving the petition aside, snow piled to the eaves.",
+     "scene_ja": "天鳳三年、大地震と大雪——王邑が辞職を願い出るが王莽は『易経』を引いて退ける",
+     "prompt_en": "Snow-covered courtyard of the Weiyang Palace after a great earthquake, Chancellor Wang Yi in dark official robe and tall jinxian guan cap kneeling with a resignation memorial, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown standing on the steps and waving the petition aside, snow piled to the eaves.",
+     "characters": [
+      "wang_mang",
+      "wang_yi"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "天鳳三年（16年）、地震と大雪。王邑が辞職を願うと、王莽は「震は害あり、動は害なし」と退けた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "震は害あり、動は害なし。辞めるには及ばぬ。",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "multiple characters, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, dignified middle-aged Han chancellor Wang Yi with neat beard in dark official robe and tall jinxian guan cap, Snow-covered courtyard of the Weiyang Palace after a great earthquake, Chancellor Wang Yi in dark official robe and tall jinxian guan cap kneeling with a resignation memorial, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown standing on the steps and waving the petition aside, snow piled to the eaves.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "長平館の西岸崩壊で涇水が北へ——群臣は匈奴滅亡の吉兆と賀し、兵を北へ送る",
+     "shot_en": "Wide view of the collapsed western bank of Changping Lodge, the Jing River suddenly blocked and forced north through a broken dike, while Han officials in dark robes point and congratulate one another and columns of soldiers under banners march north toward the Xiongnu frontier.",
+     "scene_ja": "長平館の西岸崩壊で涇水が北へ——群臣は匈奴滅亡の吉兆と賀し、兵を北へ送る",
+     "prompt_en": "Wide view of the collapsed western bank of Changping Lodge, the Jing River suddenly blocked and forced north through a broken dike, while Han officials in dark robes point and congratulate one another and columns of soldiers under banners march north toward the Xiongnu frontier.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "長平館の西岸が崩れ涇水が北へ流れ、群臣は匈奴滅亡の吉兆と賀した。王莽は并州牧らに出兵を命じた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Wide view of the collapsed western bank of Changping Lodge, the Jing River suddenly blocked and forced north through a broken dike, while Han officials in dark robes point and congratulate one another and columns of soldiers under banners march north toward the Xiongnu frontier.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "layout": "6_classic",
+   "subtitle": "天鳳三年〜四年——句町遠征の疲弊、西域焉耆の全滅、明堂の茅土と威斗（16〜17年）",
+   "panels": [
+    {
+     "shot_ja": "西南の山道、句町征伐の兵站は尽き、廉丹ら二十万の軍が飢疫に苦しむ",
+     "shot_en": "Muddy mountain road in the southwest, exhausted Han soldiers and starving porters dragging supply carts toward distant peaks, sick men lying by the roadside, while in the foreground General Lian Dan in dark lamellar armor and military cap rides past with a grim face and an imperial order scroll in his hand.",
+     "scene_ja": "西南の山道、句町征伐の兵站は尽き、廉丹ら二十万の軍が飢疫に苦しむ",
+     "prompt_en": "Muddy mountain road in the southwest, exhausted Han soldiers and starving porters dragging supply carts toward distant peaks, sick men lying by the roadside, while in the foreground General Lian Dan in dark lamellar armor and military cap rides past with a grim face and an imperial order scroll in his hand.",
+     "characters": [
+      "lian_dan"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "句町征伐で益州は疲弊し、馮茂は獄死。廉丹ら二十万の軍も飢疫に苦しみ、諫めた馮英は罷免された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, brave stern middle-aged Han general Lian Dan with short beard in dark lamellar armor and military cap, Muddy mountain road in the southwest, exhausted Han soldiers and starving porters dragging supply carts toward distant peaks, sick men lying by the roadside, while in the foreground General Lian Dan in dark lamellar armor and military cap rides past with a grim face and an imperial order scroll in his hand.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "太医ら、捕らえた王孫慶の生体を検分し臓腑と血管を竹べらで調べる",
+     "shot_en": "Dim chamber of the imperial physicians, Han doctors in dark robes and cloth caps bending over a bound prisoner on a wooden table, holding bamboo probes and bronze instruments under lamplight, a physician noting findings on bamboo slips, the scene lit by a single oil lamp.",
+     "scene_ja": "太医ら、捕らえた王孫慶の生体を検分し臓腑と血管を竹べらで調べる",
+     "prompt_en": "Dim chamber of the imperial physicians, Han doctors in dark robes and cloth caps bending over a bound prisoner on a wooden table, holding bamboo probes and bronze instruments under lamplight, a physician noting findings on bamboo slips, the scene lit by a single oil lamp.",
+     "characters": [],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "翟義の残党・王孫慶は捕らえられ、太医らが生きたまま臓腑を検し、竹べらで血管を調べた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Dim chamber of the imperial physicians, Han doctors in dark robes and cloth caps bending over a bound prisoner on a wooden table, holding bamboo probes and bronze instruments under lamplight, a physician noting findings on bamboo slips, the scene lit by a single oil lamp.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "西域焉耆の峡谷——王駿らは伏兵に囲まれ全滅、郭欽は車師へ退く",
+     "shot_en": "Arid oasis canyon at Yanqi in the Western Regions, Han envoy-general Wang Jun and his troops ambushed by archers and horsemen pouring from the cliffs, banners falling, while in the foreground Guo Qin in dark lamellar armor and military cap charges back through the dust with a rear guard.",
+     "scene_ja": "西域焉耆の峡谷——王駿らは伏兵に囲まれ全滅、郭欽は車師へ退く",
+     "prompt_en": "Arid oasis canyon at Yanqi in the Western Regions, Han envoy-general Wang Jun and his troops ambushed by archers and horsemen pouring from the cliffs, banners falling, while in the foreground Guo Qin in dark lamellar armor and military cap charges back through the dust with a rear guard.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "西域では王駿らが焉耆の伏兵に囲まれ全滅。李崇は亀茲に退き、西域との交通が絶えた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Arid oasis canyon at Yanqi in the Western Regions, Han envoy-general Wang Jun and his troops ambushed by archers and horsemen pouring from the cliffs, banners falling, while in the foreground Guo Qin in dark lamellar armor and military cap charges back through the dust with a rear guard.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "天鳳四年、明堂に諸侯が集い、王莽は五色の土と菁茅を授けるが実封はなし",
+     "shot_en": "Grand ceremony in the brightly lit Mingtang hall, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown standing behind a low stone altar arranged with five-colored earth and bundles of sacred cogon grass, princes in dark robes and tall guan crowns kneeling to receive small symbolic packets, while golden chests remain closed in the background.",
+     "scene_ja": "天鳳四年、明堂に諸侯が集い、王莽は五色の土と菁茅を授けるが実封はなし",
+     "prompt_en": "Grand ceremony in the brightly lit Mingtang hall, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown standing behind a low stone altar arranged with five-colored earth and bundles of sacred cogon grass, princes in dark robes and tall guan crowns kneeling to receive small symbolic packets, while golden chests remain closed in the background.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "天鳳四年（17年）、王莽は明堂で諸侯に五色の土と菁茅を授けたが、実封は与えなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Grand ceremony in the brightly lit Mingtang hall, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown standing behind a low stone altar arranged with five-colored earth and bundles of sacred cogon grass, princes in dark robes and tall guan crowns kneeling to receive small symbolic packets, while golden chests remain closed in the background.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、五石の銅で北斗七星の「威斗」を鋳造させ、行幸の先頭に背負わせる",
+     "shot_en": "Dawn ritual on the southern outskirts of Chang'an, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown raising a bronze seven-star Big Dipper scepter, its long handle held high, while a ritual officer carries it on his back before the procession and courtiers bow around a smoking bronze furnace.",
+     "scene_ja": "王莽、五石の銅で北斗七星の「威斗」を鋳造させ、行幸の先頭に背負わせる",
+     "prompt_en": "Dawn ritual on the southern outskirts of Chang'an, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown raising a bronze seven-star Big Dipper scepter, its long handle held high, while a ritual officer carries it on his back before the procession and courtiers bow around a smoking bronze furnace.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は五石の銅で北斗七星の「威斗」を鋳造させ、常に側に置き、これで敵軍を呪った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Dawn ritual on the southern outskirts of Chang'an, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown raising a bronze seven-star Big Dipper scepter, its long handle held high, while a ritual officer carries it on his back before the procession and courtiers bow around a smoking bronze furnace.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "六筦の厳罰と奴婢税——市場の取締りに家族が連行され、民は生業を失う",
+     "shot_en": "Harsh Han dynasty market checkpoint, tax collectors in dark official robes seizing goods and chaining a weeping family for illegal salt selling, empty grain baskets and shuttered stalls, impoverished townspeople in dark Han clothes watching in despair.",
+     "scene_ja": "六筦の厳罰と奴婢税——市場の取締りに家族が連行され、民は生業を失う",
+     "prompt_en": "Harsh Han dynasty market checkpoint, tax collectors in dark official robes seizing goods and chaining a weeping family for illegal salt selling, empty grain baskets and shuttered stalls, impoverished townspeople in dark Han clothes watching in despair.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "六筦の違反は死罪とし、奴婢一人に三千六百銭を課した。民は安心して暮らせず、不満が沸騰した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Harsh Han dynasty market checkpoint, tax collectors in dark official robes seizing goods and chaining a weeping family for illegal salt selling, empty grain baskets and shuttered stalls, impoverished townspeople in dark Han clothes watching in despair.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "layout": "6_wide_bottom",
+   "subtitle": "天鳳四年〜五年——呂母の海賊挙兵、緑林の誕生、費興の罷免と揚雄の死（17〜18年）",
+   "panels": [
+    {
+     "shot_ja": "琅邪の海岸——老女・呂母が刃を掲げ、数千の党を率いて海賊となる",
+     "shot_en": "Rocky Shandong coast at dusk, gaunt determined elderly woman Lu Mu in plain dark Han robe and headcloth standing at the bow of a fishing boat, raising a short blade as thousands of armed fishermen and rebels crowd the shore behind her, a burning government office glowing in the distance.",
+     "scene_ja": "琅邪の海岸——老女・呂母が刃を掲げ、数千の党を率いて海賊となる",
+     "prompt_en": "Rocky Shandong coast at dusk, gaunt determined elderly woman Lu Mu in plain dark Han robe and headcloth standing at the bow of a fishing boat, raising a short blade as thousands of armed fishermen and rebels crowd the shore behind her, a burning government office glowing in the distance.",
+     "characters": [
+      "lv_mu"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "琅邪の呂母は子の仇を討つべく数千人を集め、海曲の県宰を殺して海上の海賊となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1girl, gaunt determined elderly Han woman Lu Mu with grey hair in plain dark Han robe and headcloth, Rocky Shandong coast at dusk, gaunt determined elderly woman Lu Mu in plain dark Han robe and headcloth standing at the bow of a fishing boat, raising a short blade as thousands of armed fishermen and rebels crowd the shore behind her, a burning government office glowing in the distance.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "荊州の大飢饉——野茨を争う民を王匡・王鳳が調停し、頭領に推される",
+     "shot_en": "Crowded marshland during a famine in Jingzhou, emaciated peasants in patched Han clothes digging water-chestnut bulbs in the mud and quarreling over a basket, while two sturdy men, Wang Kuang and Wang Feng, in rough dark Han tunics and cloth headbands step between them and raise their hands to restore order.",
+     "scene_ja": "荊州の大飢饉——野茨を争う民を王匡・王鳳が調停し、頭領に推される",
+     "prompt_en": "Crowded marshland during a famine in Jingzhou, emaciated peasants in patched Han clothes digging water-chestnut bulbs in the mud and quarreling over a basket, while two sturdy men, Wang Kuang and Wang Feng, in rough dark Han tunics and cloth headbands step between them and raise their hands to restore order.",
+     "characters": [
+      "wang_kuang",
+      "wang_feng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "荊州の大飢饉で民が野茨を争い、王匡・王鳳が調停して推され、頭領となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple characters, vigorous young-middle-aged Han rebel leader Wang Kuang with short beard in rough dark Han tunic and cloth headband, steady sturdy Han rebel leader Wang Feng with short beard in rough dark Han tunic and cloth headband, Crowded marshland during a famine in Jingzhou, emaciated peasants in patched Han clothes digging water-chestnut bulbs in the mud and quarreling over a basket, while two sturdy men, Wang Kuang and Wang Feng, in rough dark Han tunics and cloth headbands step between them and raise their hands to restore order.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "緑林山の密営——王匡らに逃亡者や王常らが集い、数ヵ月で七八千人に",
+     "shot_en": "Dense green mountain forest of Lulin Mountain, hidden rebel camp with thatched shelters and cooking fires among the trees, Wang Kuang, Wang Feng and Wang Chang in rough Han tunics and headbands standing on a rock before hundreds of newly arrived fugitives carrying spears and farm tools.",
+     "scene_ja": "緑林山の密営——王匡らに逃亡者や王常らが集い、数ヵ月で七八千人に",
+     "prompt_en": "Dense green mountain forest of Lulin Mountain, hidden rebel camp with thatched shelters and cooking fires among the trees, Wang Kuang, Wang Feng and Wang Chang in rough Han tunics and headbands standing on a rock before hundreds of newly arrived fugitives carrying spears and farm tools.",
+     "characters": [
+      "wang_kuang",
+      "wang_feng",
+      "wang_chang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王匡らは離郷を攻めて緑林山に拠り、馬武・王常らも加わり数ヵ月で七八千人となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple characters, vigorous young-middle-aged Han rebel leader Wang Kuang with short beard in rough dark Han tunic and cloth headband, steady sturdy Han rebel leader Wang Feng with short beard in rough dark Han tunic and cloth headband, upright capable Han rebel general Wang Chang with neat beard in dark lamellar armor and military cap, Dense green mountain forest of Lulin Mountain, hidden rebel camp with thatched shelters and cooking fires among the trees, Wang Kuang, Wang Feng and Wang Chang in rough Han tunics and headbands standing on a rock before hundreds of newly arrived fugitives carrying spears and farm tools.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "赦令の使者が帰還し「民は貧苦のため盗賊となった」と報告、王莽激怒",
+     "shot_en": "Tense audience in the Weiyang Palace, an imperial pardon envoy in dark official robe kneeling and reporting, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown rising in fury from the throne and pointing at the envoy, stunned officials in tall caps shrinking back on both sides.",
+     "scene_ja": "赦令の使者が帰還し「民は貧苦のため盗賊となった」と報告、王莽激怒",
+     "prompt_en": "Tense audience in the Weiyang Palace, an imperial pardon envoy in dark official robe kneeling and reporting, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown rising in fury from the throne and pointing at the envoy, stunned officials in tall caps shrinking back on both sides.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "赦令の使者は「民は禁令と貧困のため、やむなく盗賊となった」と報じ、王莽は激怒した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "民は貧苦のあまり、盗賊となったのです！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Tense audience in the Weiyang Palace, an imperial pardon envoy in dark official robe kneeling and reporting, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown rising in fury from the throne and pointing at the envoy, stunned officials in tall caps shrinking back on both sides.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "天鳳五年、荊州牧・費興が山沢の税の廃止を説き、王莽は激怒して罷免",
+     "shot_en": "Han dynasty court hall, Governor Fei Xing in plain dark official robe and tall jinxian guan cap standing calmly and speaking with open hands, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown glaring in anger and waving his sleeve in dismissal, the court silent around them.",
+     "scene_ja": "天鳳五年、荊州牧・費興が山沢の税の廃止を説き、王莽は激怒して罷免",
+     "prompt_en": "Han dynasty court hall, Governor Fei Xing in plain dark official robe and tall jinxian guan cap standing calmly and speaking with open hands, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown glaring in anger and waving his sleeve in dismissal, the court silent around them.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "荊州牧・費興は「山沢の税をやめ、民に田と種を貸すべし」と説いたが、王莽は罷免した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Han dynasty court hall, Governor Fei Xing in plain dark official robe and tall jinxian guan cap standing calmly and speaking with open hands, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown glaring in anger and waving his sleeve in dismissal, the court silent around them.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "揚雄の没後——残された竹簡を手に、桓譚が「子雲の書は必ず伝わらん」と惜しむ",
+     "shot_en": "Quiet scholar's study at dusk, a thick bundle of newly copied bamboo scrolls tied with cords on a low desk beside a dying lamp, an elderly Han official in dark scholar robe and tall cloth cap holding the scrolls with both hands and eyes lowered in grief, an empty mat where the old scholar once sat.",
+     "scene_ja": "揚雄の没後——残された竹簡を手に、桓譚が「子雲の書は必ず伝わらん」と惜しむ",
+     "prompt_en": "Quiet scholar's study at dusk, a thick bundle of newly copied bamboo scrolls tied with cords on a low desk beside a dying lamp, an elderly Han official in dark scholar robe and tall cloth cap holding the scrolls with both hands and eyes lowered in grief, an empty mat where the old scholar once sat.",
+     "characters": [],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "この年、揚雄が没した。桓譚は「子雲の書は必ず後世に伝わらん」とその不遇を惜しんだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Quiet scholar's study at dusk, a thick bundle of newly copied bamboo scrolls tied with cords on a low desk beside a dying lamp, an elderly Han official in dark scholar robe and tall cloth cap holding the scrolls with both hands and eyes lowered in grief, an empty mat where the old scholar once sat.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "layout": "6_wide_top",
+   "subtitle": "天鳳五年〜六年——樊崇の挙兵、須卜当の連行、三万六千年の暦と飛行実験（18〜19年）",
+   "panels": [
+    {
+     "shot_ja": "琅邪の樊崇、莒で挙兵し太山へ——群盗が慕って従い一年で一万余人",
+     "shot_en": "Rugged slope of Mount Tai in Shandong, fierce sturdy Fan Chong in rough dark Han tunic and cloth headband standing on a rock with a raised sword, a hundred followers behind him, and long lines of armed peasants winding up the mountain path to join his banner under a wide sky.",
+     "scene_ja": "琅邪の樊崇、莒で挙兵し太山へ——群盗が慕って従い一年で一万余人",
+     "prompt_en": "Rugged slope of Mount Tai in Shandong, fierce sturdy Fan Chong in rough dark Han tunic and cloth headband standing on a rock with a raised sword, a hundred followers behind him, and long lines of armed peasants winding up the mountain path to join his banner under a wide sky.",
+     "characters": [
+      "fan_chong"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "琅邪の樊崇が莒で挙兵し太山に入ると、群盗が武勇を慕って集まり一年で一万余人となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, fierce sturdy middle-aged Shandong rebel leader Fan Chong with short beard in rough dark Han tunic and cloth headband, Rugged slope of Mount Tai in Shandong, fierce sturdy Fan Chong in rough dark Han tunic and cloth headband standing on a rock with a raised sword, a hundred followers behind him, and long lines of armed peasants winding up the mountain path to join his banner under a wide sky.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "国境の塞——王莽の使者が匈奴の須卜当を脅して長安へ連行する",
+     "shot_en": "Frontier fort north of the Great Wall, Xiongnu elder Xubu Dang in a fur-trimmed caftan and fur hat stepping into a Han official carriage under the watchful eyes of armed Han soldiers, a Han envoy in dark official robe and tall cap gesturing toward the road to Chang'an, Xiongnu riders watching from a distant ridge.",
+     "scene_ja": "国境の塞——王莽の使者が匈奴の須卜当を脅して長安へ連行する",
+     "prompt_en": "Frontier fort north of the Great Wall, Xiongnu elder Xubu Dang in a fur-trimmed caftan and fur hat stepping into a Han official carriage under the watchful eyes of armed Han soldiers, a Han envoy in dark official robe and tall cap gesturing toward the road to Chang'an, Xiongnu riders watching from a distant ridge.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "烏累単于の死後、王莽は須卜当を長安へ迎えて須卜単于に立てんとし、匈奴の怒りを買った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Frontier fort north of the Great Wall, Xiongnu elder Xubu Dang in a fur-trimmed caftan and fur hat stepping into a Han official carriage under the watchful eyes of armed Han soldiers, a Han envoy in dark official robe and tall cap gesturing toward the road to Chang'an, Xiongnu riders watching from a distant ridge.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "天鳳六年、王莽は三万六千年の暦を布告し「自ら仙人となり昇天す」と宣言、民は失笑",
+     "shot_en": "High terrace of the Weiyang Palace at dawn, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown lifting his arms toward the heavens like an immortal, courtiers in tall caps bowing stiffly below, while a cluster of townspeople outside the palace wall in dark Han clothes laugh and point at the posted proclamation.",
+     "scene_ja": "天鳳六年、王莽は三万六千年の暦を布告し「自ら仙人となり昇天す」と宣言、民は失笑",
+     "prompt_en": "High terrace of the Weiyang Palace at dawn, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown lifting his arms toward the heavens like an immortal, courtiers in tall caps bowing stiffly below, while a cluster of townspeople outside the palace wall in dark Han clothes laugh and point at the posted proclamation.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "天鳳六年（19年）、王莽は三万六千年の暦を推算し「自ら仙人となり昇天す」と布告し、民はあざ笑った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, High terrace of the Weiyang Palace at dawn, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown lifting his arms toward the heavens like an immortal, courtiers in tall caps bowing stiffly below, while a cluster of townspeople outside the palace wall in dark Han clothes laugh and point at the posted proclamation.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "空を飛ぶ術士——大鳥の羽の翼で数百歩飛び墜落するも「理軍」に任じられる",
+     "shot_en": "Open courtyard inside Chang'an, an ambitious Han artisan in dark cloth tunic with two great wings of bird feathers strapped to his arms and feathers pasted on his head and body gliding a short distance before crashing into the dust, watching officials and soldiers in dark robes and armor, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown observing from a raised platform.",
+     "scene_ja": "空を飛ぶ術士——大鳥の羽の翼で数百歩飛び墜落するも「理軍」に任じられる",
+     "prompt_en": "Open courtyard inside Chang'an, an ambitious Han artisan in dark cloth tunic with two great wings of bird feathers strapped to his arms and feathers pasted on his head and body gliding a short distance before crashing into the dust, watching officials and soldiers in dark robes and armor, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown observing from a raised platform.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "「空を飛んで一日千里」の術を試させると、羽の翼で数百歩飛んで墜落。王莽は理軍に任じた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Open courtyard inside Chang'an, an ambitious Han artisan in dark cloth tunic with two great wings of bird feathers strapped to his arms and feathers pasted on his head and body gliding a short distance before crashing into the dust, watching officials and soldiers in dark robes and armor, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown observing from a raised platform.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "厳尤・廉丹を「二征将軍」とす——厳尤「まず山東の盗賊を憂うべし」、王莽激怒",
+     "shot_en": "Tense court council in the Weiyang Palace, General Yan You in dark lamellar armor and military cap arguing forcefully with an outstretched arm, General Lian Dan in dark lamellar armor standing grimly beside him, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown rising in anger and pointing Yan You toward the door, officials in tall caps frozen in fear.",
+     "scene_ja": "厳尤・廉丹を「二征将軍」とす——厳尤「まず山東の盗賊を憂うべし」、王莽激怒",
+     "prompt_en": "Tense court council in the Weiyang Palace, General Yan You in dark lamellar armor and military cap arguing forcefully with an outstretched arm, General Lian Dan in dark lamellar armor standing grimly beside him, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown rising in anger and pointing Yan You toward the door, officials in tall caps frozen in fear.",
+     "characters": [
+      "wang_mang",
+      "yan_you",
+      "lian_dan"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は厳尤・廉丹を「二征将軍」としたが、厳尤が匈奴討伐に反対すると策免した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "匈奴より先に、山東の盗賊を憂うべきです！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "multiple characters, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, shrewd weathered middle-aged Han general Yan You with short beard in dark lamellar armor and military cap, brave stern middle-aged Han general Lian Dan with short beard in dark lamellar armor and military cap, Tense court council in the Weiyang Palace, General Yan You in dark lamellar armor and military cap arguing forcefully with an outstretched arm, General Lian Dan in dark lamellar armor standing grimly beside him, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown rising in anger and pointing Yan You toward the door, officials in tall caps frozen in fear.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "田況の奏上で再び三十分の一の臨時税——民は田況を罵倒する",
+     "shot_en": "Harsh tax collection in a northern Han village, tax officials in dark robes seizing grain and measuring a farmer's meager property, impoverished villagers in patched Han clothes glaring toward a newly decorated official Tian Kuang in dark lamellar armor and military cap receiving a noble's seal, the mood bitter and hateful.",
+     "scene_ja": "田況の奏上で再び三十分の一の臨時税——民は田況を罵倒する",
+     "prompt_en": "Harsh tax collection in a northern Han village, tax officials in dark robes seizing grain and measuring a farmer's meager property, impoverished villagers in patched Han clothes glaring toward a newly decorated official Tian Kuang in dark lamellar armor and military cap receiving a noble's seal, the mood bitter and hateful.",
+     "characters": [
+      "tian_kuang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "田況の奏上で王莽は再び財産の三十分の一を課し、田況に爵位を与えたため、民は田況を罵倒した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, bold resolute middle-aged Han militia leader Tian Kuang with short beard in dark lamellar armor and military cap, Harsh tax collection in a northern Han village, tax officials in dark robes seizing grain and measuring a farmer's meager property, impoverished villagers in patched Han clothes glaring toward a newly decorated official Tian Kuang in dark lamellar armor and military cap receiving a noble's seal, the mood bitter and hateful.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "layout": "6_classic",
+   "subtitle": "天鳳六年〜地皇元年——巨人・巨毋覊、即決処刑、九廟の大造営と馬適求の乱（19〜20年）",
+   "panels": [
+    {
+     "shot_ja": "夙夜連率・韓博、身長一丈の巨人「巨毋覊」を献ず——王莽は姓を巨母氏に改め、韓博を棄市",
+     "shot_en": "Court presentation in the Weiyang Palace courtyard, a towering giant of a man in an enormous plain robe standing beside a huge four-horse cart with tiger banners, dwarfing the officials around him, Governor Han Bo in dark official robe and tall cloth cap presenting him proudly, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown on the terrace looking displeased.",
+     "scene_ja": "夙夜連率・韓博、身長一丈の巨人「巨毋覊」を献ず——王莽は姓を巨母氏に改め、韓博を棄市",
+     "prompt_en": "Court presentation in the Weiyang Palace courtyard, a towering giant of a man in an enormous plain robe standing beside a huge four-horse cart with tiger banners, dwarfing the officials around him, Governor Han Bo in dark official robe and tall cloth cap presenting him proudly, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown on the terrace looking displeased.",
+     "characters": [
+      "wang_mang",
+      "han_bo"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "韓博は身長一丈の巨人「巨毋覊」を献じた。王莽は姓を巨母氏と改め、韓博を棄市した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple characters, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, earnest nervous middle-aged Han governor Han Bo with thin beard in dark official robe and tall cloth cap, Court presentation in the Weiyang Palace courtyard, a towering giant of a man in an enormous plain robe standing beside a huge four-horse cart with tiger banners, dwarfing the officials around him, Governor Han Bo in dark official robe and tall cloth cap presenting him proudly, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown on the terrace looking displeased.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "地皇元年、市場の即決処刑——道ゆく人は言葉を交わさず目配せだけ",
+     "shot_en": "Grim Han dynasty execution ground in a Chang'an market, guards in dark armor standing beside a bloodstained block with swords lowered, townspeople in dark Han clothes walking past with heads down and exchanging only sidelong glances, no one daring to speak, cold morning light over the stalls.",
+     "scene_ja": "地皇元年、市場の即決処刑——道ゆく人は言葉を交わさず目配せだけ",
+     "prompt_en": "Grim Han dynasty execution ground in a Chang'an market, guards in dark armor standing beside a bloodstained block with swords lowered, townspeople in dark Han clothes walking past with heads down and exchanging only sidelong glances, no one daring to speak, cold morning light over the stalls.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "地皇元年（20年）、王莽は「季節を待たず斬殺せよ」と命じ、道ゆく人は目配せだけで言葉を交わさなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Grim Han dynasty execution ground in a Chang'an market, guards in dark armor standing beside a bloodstained block with swords lowered, townspeople in dark Han clothes walking past with heads down and exchanging only sidelong glances, no one daring to speak, cold morning light over the stalls.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "長安の南に九廟の造営開始——天下の工匠を動員、労役で死ぬ者は数万",
+     "shot_en": "Vast construction site south of Han dynasty Chang'an, nine enormous temple compounds rising inside towering timber scaffolds, tens of thousands of laborers and convicts hauling logs and stones under whips, dust and smoke filling the air, exhausted workers collapsing beside half-built earthen walls.",
+     "scene_ja": "長安の南に九廟の造営開始——天下の工匠を動員、労役で死ぬ者は数万",
+     "prompt_en": "Vast construction site south of Han dynasty Chang'an, nine enormous temple compounds rising inside towering timber scaffolds, tens of thousands of laborers and convicts hauling logs and stones under whips, dust and smoke filling the air, exhausted workers collapsing beside half-built earthen walls.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "長安の南に九廟の造営が始まり、天下の工匠を集め、労役で死ぬ兵卒や囚人は数万に及んだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Vast construction site south of Han dynasty Chang'an, nine enormous temple compounds rising inside towering timber scaffolds, tens of thousands of laborers and convicts hauling logs and stones under whips, dust and smoke filling the air, exhausted workers collapsing beside half-built earthen walls.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "巨鹿の馬適求ら挙兵を謀り発覚——燕趙の豪傑数千人が連座して処刑",
+     "shot_en": "Night arrest in a wealthy Han estate in Julu, armored soldiers with torches bursting through the gate and seizing a wealthy young man, Ma Shiqiu, while other notables in dark robes are bound in a long line in the courtyard, servants kneeling in terror and scattered bamboo conspiracy documents on the ground.",
+     "scene_ja": "巨鹿の馬適求ら挙兵を謀り発覚——燕趙の豪傑数千人が連座して処刑",
+     "prompt_en": "Night arrest in a wealthy Han estate in Julu, armored soldiers with torches bursting through the gate and seizing a wealthy young man, Ma Shiqiu, while other notables in dark robes are bound in a long line in the courtyard, servants kneeling in terror and scattered bamboo conspiracy documents on the ground.",
+     "characters": [],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "巨鹿の馬適求らが燕趙の兵を挙げて王莽を討たんとし、発覚して豪傑数千人が処刑された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Night arrest in a wealthy Han estate in Julu, armored soldiers with torches bursting through the gate and seizing a wealthy young man, Ma Shiqiu, while other notables in dark robes are bound in a long line in the courtyard, servants kneeling in terror and scattered bamboo conspiracy documents on the ground.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "太傅・唐尊、粗衣と柴車に土器——道で男女の別れぬ者を赤旗で戒める",
+     "shot_en": "Plain Han dynasty official, Grand Tutor Tang Zun in a short coarse dark robe and small cloth cap, riding a wooden cart pulled by a thin mare with straw matting and earthenware vessels, holding a long red flag and marking the clothes of a startled young couple standing too close together on a dusty road.",
+     "scene_ja": "太傅・唐尊、粗衣と柴車に土器——道で男女の別れぬ者を赤旗で戒める",
+     "prompt_en": "Plain Han dynasty official, Grand Tutor Tang Zun in a short coarse dark robe and small cloth cap, riding a wooden cart pulled by a thin mare with straw matting and earthenware vessels, holding a long red flag and marking the clothes of a startled young couple standing too close together on a dusty road.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "太傅・唐尊は粗末な短衣と柴車に土器を用い、道で男女が分かれて歩かぬ者を赤旗で戒めた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Plain Han dynasty official, Grand Tutor Tang Zun in a short coarse dark robe and small cloth cap, riding a wooden cart pulled by a thin mare with straw matting and earthenware vessels, holding a long red flag and marking the clothes of a startled young couple standing too close together on a dusty road.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "汝南の郅惲「天の得たる所を天に還せ」と上書——王莽激怒し投獄",
+     "shot_en": "Weiyang Palace audience hall, the scholar Zhi Yun in dark scholar robe and tall cloth cap kneeling and offering a bamboo memorial with calm resolve, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown pointing at him in fury while guards in dark armor step forward to seize him.",
+     "scene_ja": "汝南の郅惲「天の得たる所を天に還せ」と上書——王莽激怒し投獄",
+     "prompt_en": "Weiyang Palace audience hall, the scholar Zhi Yun in dark scholar robe and tall cloth cap kneeling and offering a bamboo memorial with calm resolve, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown pointing at him in fury while guards in dark armor step forward to seize him.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "汝南の郅惲は漢の天命を返すよう上書し、王莽の怒りを買って獄に繋がれたが、大赦で出獄した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "天の得たる所を、天に還し給え！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Weiyang Palace audience hall, the scholar Zhi Yun in dark scholar robe and tall cloth cap kneeling and offering a bamboo memorial with calm resolve, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown pointing at him in fury while guards in dark armor step forward to seize him.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "layout": "6_wide_bottom",
+   "subtitle": "地皇二年——王臨の悲劇、鍾官への連行、高廟の呪術と公孫禄の弾劾（21年）",
+   "panels": [
+    {
+     "shot_ja": "地皇二年、失明した皇后の病床——王臨は侍女・原碧と密通し父の暗殺を謀る",
+     "shot_en": "Dim imperial bedchamber in the Weiyang Palace, the blind elderly Empress Wang lying pale on her sickbed, Crown Prince Wang Lin in dark curved-hem shenyi robe and tall guan crown whispering tensely with a beautiful palace maid in the shadows, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown entering through the doorway and watching them with suspicion.",
+     "scene_ja": "地皇二年、失明した皇后の病床——王臨は侍女・原碧と密通し父の暗殺を謀る",
+     "prompt_en": "Dim imperial bedchamber in the Weiyang Palace, the blind elderly Empress Wang lying pale on her sickbed, Crown Prince Wang Lin in dark curved-hem shenyi robe and tall guan crown whispering tensely with a beautiful palace maid in the shadows, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown entering through the doorway and watching them with suspicion.",
+     "characters": [
+      "wang_mang",
+      "wang_lin"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "地皇二年（21年）、失明した皇后が病死。太子・王臨は侍女・原碧と密通し、王莽の暗殺を謀った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple characters, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, anxious pale young Han prince Wang Lin with neat hair bun in dark curved-hem shenyi robe with wide sleeves and tall guan crown, Dim imperial bedchamber in the Weiyang Palace, the blind elderly Empress Wang lying pale on her sickbed, Crown Prince Wang Lin in dark curved-hem shenyi robe and tall guan crown whispering tensely with a beautiful palace maid in the shadows, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown entering through the doorway and watching them with suspicion.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王臨の手紙「臣も今年三十、死ぬのが恐ろしい」——王莽激怒し葬儀を許さず",
+     "shot_en": "Palace chamber at night, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown holding a crumpled bamboo letter in trembling hands, his face twisted in rage, while Wang Lin in dark curved-hem shenyi robe and tall guan crown kneels outside the barred door in cold moonlight, guards standing between them.",
+     "scene_ja": "王臨の手紙「臣も今年三十、死ぬのが恐ろしい」——王莽激怒し葬儀を許さず",
+     "prompt_en": "Palace chamber at night, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown holding a crumpled bamboo letter in trembling hands, his face twisted in rage, while Wang Lin in dark curved-hem shenyi robe and tall guan crown kneels outside the barred door in cold moonlight, guards standing between them.",
+     "characters": [
+      "wang_mang",
+      "wang_lin"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "母の葬儀に参らぬ王臨の手紙を見た王莽は激怒し、王臨を母の葬列から遠ざけた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "臣も今年三十、いつ死ぬか分からず恐ろしいのです！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "multiple characters, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, anxious pale young Han prince Wang Lin with neat hair bun in dark curved-hem shenyi robe with wide sleeves and tall guan crown, Palace chamber at night, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown holding a crumpled bamboo letter in trembling hands, his face twisted in rage, while Wang Lin in dark curved-hem shenyi robe and tall guan crown kneels outside the barred door in cold moonlight, guards standing between them.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "密通と暗殺計画が露見——王臨は毒薬を拒み自刃し、取り調べの使者も埋められる",
+     "shot_en": "Silent palace room lit by one lamp, a bronze cup of poison overturned on the floor and a bloody sword beside the fallen Wang Lin in dark curved-hem shenyi robe, palace guards in dark armor and eunuchs standing motionless at the door, a white mourning cloth hanging from the beam, deep shadows everywhere.",
+     "scene_ja": "密通と暗殺計画が露見——王臨は毒薬を拒み自刃し、取り調べの使者も埋められる",
+     "prompt_en": "Silent palace room lit by one lamp, a bronze cup of poison overturned on the floor and a bloody sword beside the fallen Wang Lin in dark curved-hem shenyi robe, palace guards in dark armor and eunuchs standing motionless at the door, a white mourning cloth hanging from the beam, deep shadows everywhere.",
+     "characters": [
+      "wang_lin"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "密通と暗殺計画が露見し、王臨は毒薬を拒んで自刃した。取り調べた使者も口封じに埋められた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, anxious pale young Han prince Wang Lin with neat hair bun in dark curved-hem shenyi robe with wide sleeves and tall guan crown, Silent palace room lit by one lamp, a bronze cup of poison overturned on the floor and a bloody sword beside the fallen Wang Lin in dark curved-hem shenyi robe, palace guards in dark armor and eunuchs standing motionless at the door, a white mourning cloth hanging from the beam, deep shadows everywhere.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "密造銭の連座——数十万人が鉄鎖をかけられ、夫婦を引き裂かれ鍾官へ",
+     "shot_en": "Long dusty road leading toward Chang'an, an endless column of chained prisoners, men crammed in wooden cage carts and women with iron collars around their necks, escorted by guards in dark armor toward the distant imperial mint, families torn apart and weeping, autumn dust hanging over the plain.",
+     "scene_ja": "密造銭の連座——数十万人が鉄鎖をかけられ、夫婦を引き裂かれ鍾官へ",
+     "prompt_en": "Long dusty road leading toward Chang'an, an endless column of chained prisoners, men crammed in wooden cage carts and women with iron collars around their necks, escorted by guards in dark armor toward the distant imperial mint, families torn apart and weeping, autumn dust hanging over the plain.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "密造銭の連座で数十万人が首に鉄鎖をかけ鍾官へ護送され、夫婦を引き裂かれ六七割が死んだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Long dusty road leading toward Chang'an, an endless column of chained prisoners, men crammed in wooden cage carts and women with iron collars around their necks, escorted by guards in dark armor toward the distant imperial mint, families torn apart and weeping, autumn dust hanging over the plain.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、高廟の神霊を恐れ——虎賁に剣で四方を斬らせ、桃湯を撒き赤い鞭で壁を打つ",
+     "shot_en": "Interior of the Han ancestral temple of Emperor Gaozu at night, soldiers in dark armor slashing at walls and doors with drawn swords and axes, smashing windows, splashing peach liquid from bronze vessels and striking the roof with red whips, torches smoking among the ancestral tablets and dust swirling in the beams.",
+     "scene_ja": "王莽、高廟の神霊を恐れ——虎賁に剣で四方を斬らせ、桃湯を撒き赤い鞭で壁を打つ",
+     "prompt_en": "Interior of the Han ancestral temple of Emperor Gaozu at night, soldiers in dark armor slashing at walls and doors with drawn swords and axes, smashing windows, splashing peach liquid from bronze vessels and striking the roof with red whips, torches smoking among the ancestral tablets and dust swirling in the beams.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は高廟の神霊を恐れ、虎賁に廟内で剣を振るわせ、桃湯を撒き赤い鞭で屋根や壁を打たせた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Interior of the Han ancestral temple of Emperor Gaozu at night, soldiers in dark armor slashing at walls and doors with drawn swords and axes, smashing windows, splashing peach liquid from bronze vessels and striking the roof with red whips, torches smoking among the ancestral tablets and dust swirling in the beams.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "公孫禄、群臣の前で劉歆・唐尊らを弾劾——「憂患は匈奴に非ず、国内にあり」",
+     "shot_en": "Tense court before the throne, the old retired general Gongsun Lu in dark official robe and tall jinxian guan cap standing upright and pointing at a row of ministers, while Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown gestures in rage to armored guards who seize the old general under the arms and drag him out, ministers trembling.",
+     "scene_ja": "公孫禄、群臣の前で劉歆・唐尊らを弾劾——「憂患は匈奴に非ず、国内にあり」",
+     "prompt_en": "Tense court before the throne, the old retired general Gongsun Lu in dark official robe and tall jinxian guan cap standing upright and pointing at a row of ministers, while Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown gestures in rage to armored guards who seize the old general under the arms and drag him out, ministers trembling.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "もと左将軍・公孫禄は劉歆・唐尊らを弾劾し「憂いは国内にあり」と諫めたが、王莽は激怒した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "憂患は匈奴に非ず、国内にあり！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Tense court before the throne, the old retired general Gongsun Lu in dark official robe and tall jinxian guan cap standing upright and pointing at a row of ministers, while Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown gestures in rage to armored guards who seize the old general under the arms and drag him out, ministers trembling.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "layout": "6_wide_top",
+   "subtitle": "地皇二年——緑林、雲杜に官軍を破る・田況の奮戦と召還（21年）",
+   "panels": [
+    {
+     "shot_ja": "雲杜の湿地——王匡・王鳳の緑林軍、荊州牧の二万を迎え撃ち大破",
+     "shot_en": "Fierce battle at Yundu in the Jingzhou marshland, rebel soldiers led by Wang Kuang and Wang Feng in rough dark Han tunics and headbands ambushing a government army among reeds and water channels, banners falling into the mud, governor's troops routed and fleeing, plundered supply carts scattered in the shallows.",
+     "scene_ja": "雲杜の湿地——王匡・王鳳の緑林軍、荊州牧の二万を迎え撃ち大破",
+     "prompt_en": "Fierce battle at Yundu in the Jingzhou marshland, rebel soldiers led by Wang Kuang and Wang Feng in rough dark Han tunics and headbands ambushing a government army among reeds and water channels, banners falling into the mud, governor's troops routed and fleeing, plundered supply carts scattered in the shallows.",
+     "characters": [
+      "wang_kuang",
+      "wang_feng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "荊州牧は二万の兵で緑林を討ったが、王匡らは雲杜で迎え撃ち官軍を大破した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple characters, vigorous young-middle-aged Han rebel leader Wang Kuang with short beard in rough dark Han tunic and cloth headband, steady sturdy Han rebel leader Wang Feng with short beard in rough dark Han tunic and cloth headband, Fierce battle at Yundu in the Jingzhou marshland, rebel soldiers led by Wang Kuang and Wang Feng in rough dark Han tunics and headbands ambushing a government army among reeds and water channels, banners falling into the mud, governor's troops routed and fleeing, plundered supply carts scattered in the shallows.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "敗走する州牧の車に馬武が熊手を掛け、護衛を刺すが州牧は殺さず",
+     "shot_en": "Muddy country road after the battle, a rebel fighter with a rake hooking the mudguard of the governor's fleeing carriage while thrusting at a guard, the governor in dark official robe and tall cap whipping his horse in terror, reeds and abandoned shields around the road.",
+     "scene_ja": "敗走する州牧の車に馬武が熊手を掛け、護衛を刺すが州牧は殺さず",
+     "prompt_en": "Muddy country road after the battle, a rebel fighter with a rake hooking the mudguard of the governor's fleeing carriage while thrusting at a guard, the governor in dark official robe and tall cap whipping his horse in terror, reeds and abandoned shields around the road.",
+     "characters": [],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "敗走する州牧の車に賊の馬武が熊手を掛け、護衛を刺したが、州牧を殺そうとはしなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Muddy country road after the battle, a rebel fighter with a rake hooking the mudguard of the governor's fleeing carriage while thrusting at a guard, the governor in dark official robe and tall cap whipping his horse in terror, reeds and abandoned shields around the road.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "賊は竟陵を落とし、婦女を略奪して緑林山へ——五万余口に膨れ上がる",
+     "shot_en": "Captured town of Jingling in flames, victorious rebels in rough Han tunics and headbands carrying captured goods and bundles, driving weeping women and families back along the road toward Lulin Mountain, smoke rising from the open gate and scattered government banners trampled in the dust.",
+     "scene_ja": "賊は竟陵を落とし、婦女を略奪して緑林山へ——五万余口に膨れ上がる",
+     "prompt_en": "Captured town of Jingling in flames, victorious rebels in rough Han tunics and headbands carrying captured goods and bundles, driving weeping women and families back along the road toward Lulin Mountain, smoke rising from the open gate and scattered government banners trampled in the dust.",
+     "characters": [
+      "wang_kuang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "賊は竟陵を落とし雲杜・安陸を攻め、婦女を略奪して緑林山に帰り五万余口となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, vigorous young-middle-aged Han rebel leader Wang Kuang with short beard in rough dark Han tunic and cloth headband, Captured town of Jingling in flames, victorious rebels in rough Han tunics and headbands carrying captured goods and bundles, driving weeping women and families back along the road toward Lulin Mountain, smoke rising from the open gate and scattered government banners trampled in the dust.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "翼平連率・田況、十八歳以上四万を集め石に盟約を刻む——樊崇ら寄せつけず",
+     "shot_en": "Earthen fort at Yiping, bold Tian Kuang in dark lamellar armor and military cap standing before a great stone tablet carved with an oath, his right hand raised, while four thousand militia men in rough Han clothes, many still carrying farm tools, raise their spears and farm implements in unison behind him.",
+     "scene_ja": "翼平連率・田況、十八歳以上四万を集め石に盟約を刻む——樊崇ら寄せつけず",
+     "prompt_en": "Earthen fort at Yiping, bold Tian Kuang in dark lamellar armor and military cap standing before a great stone tablet carved with an oath, his right hand raised, while four thousand militia men in rough Han clothes, many still carrying farm tools, raise their spears and farm implements in unison behind him.",
+     "characters": [
+      "tian_kuang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "翼平連率・田況は十八歳以上の民四万を集め、石に盟約を刻んで団結し、樊崇らを寄せつけなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, bold resolute middle-aged Han militia leader Tian Kuang with short beard in dark lamellar armor and military cap, Earthen fort at Yiping, bold Tian Kuang in dark lamellar armor and military cap standing before a great stone tablet carved with an oath, his right hand raised, while four thousand militia men in rough Han clothes, many still carrying farm tools, raise their spears and farm implements in unison behind him.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "田況「県は郡を欺き、郡は朝廷を欺く」と訴えるが、王莽は恐れて召還",
+     "shot_en": "Han dynasty court hall, Tian Kuang in dark lamellar armor and military cap holding up a bamboo memorial and speaking bluntly, while Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown sits rigid and suspicious, a secret messenger standing ready at the side of the throne, officials in tall caps averting their eyes.",
+     "scene_ja": "田況「県は郡を欺き、郡は朝廷を欺く」と訴えるが、王莽は恐れて召還",
+     "prompt_en": "Han dynasty court hall, Tian Kuang in dark lamellar armor and military cap holding up a bamboo memorial and speaking bluntly, while Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown sits rigid and suspicious, a secret messenger standing ready at the side of the throne, officials in tall caps averting their eyes.",
+     "characters": [
+      "wang_mang",
+      "tian_kuang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "田況は実情を隠す官吏を弾劾し二州の討伐を請うたが、王莽はその才を恐れて召還した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "県は郡を欺き、郡は朝廷を欺きました！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "multiple characters, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, bold resolute middle-aged Han militia leader Tian Kuang with short beard in dark lamellar armor and military cap, Han dynasty court hall, Tian Kuang in dark lamellar armor and military cap holding up a bamboo memorial and speaking bluntly, while Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown sits rigid and suspicious, a secret messenger standing ready at the side of the throne, officials in tall caps averting their eyes.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "田況が長安へ去り、斉の地は崩壊——東方の群盗は六、七万人に膨れ上がる",
+     "shot_en": "Wide Shandong plain at sunset, burning villages and a huge swelling rebel camp with hundreds of ragged banners stretching to the horizon, while a lone official carriage carrying Tian Kuang in dark lamellar armor and military cap drives away west toward Chang'an, smoke and dust glowing red under the darkening sky.",
+     "scene_ja": "田況が長安へ去り、斉の地は崩壊——東方の群盗は六、七万人に膨れ上がる",
+     "prompt_en": "Wide Shandong plain at sunset, burning villages and a huge swelling rebel camp with hundreds of ragged banners stretching to the horizon, while a lone official carriage carrying Tian Kuang in dark lamellar armor and military cap drives away west toward Chang'an, smoke and dust glowing red under the darkening sky.",
+     "characters": [
+      "tian_kuang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "田況が長安へ去ると斉の地は崩壊し、東方の群盗は六、七万人に膨れ上がった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, bold resolute middle-aged Han militia leader Tian Kuang with short beard in dark lamellar armor and military cap, Wide Shandong plain at sunset, burning villages and a huge swelling rebel camp with hundreds of ragged banners stretching to the horizon, while a lone official carriage carrying Tian Kuang in dark lamellar armor and military cap drives away west toward Chang'an, smoke and dust glowing red under the darkening sky.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "layout": "6_classic",
+   "subtitle": "地皇三年——九廟完成、赤眉の誕生と廉丹の戦死、舂陵の劉縯・劉秀挙兵（22年）",
+   "panels": [
+    {
+     "shot_ja": "地皇三年、九廟完成——王莽の六頭立ての御車に従者が「登仙！」と叫び、百官は「葬儀の車のようだ」と囁く",
+     "shot_en": "Grand procession at the newly completed Nine Temples in Chang'an, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown riding a six-horse chariot beneath a towering nine-tiered canopy, attendants around him shouting and raising their arms, while officials in tall caps whisper behind their sleeves under a grey spring sky.",
+     "scene_ja": "地皇三年、九廟完成——王莽の六頭立ての御車に従者が「登仙！」と叫び、百官は「葬儀の車のようだ」と囁く",
+     "prompt_en": "Grand procession at the newly completed Nine Temples in Chang'an, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown riding a six-horse chariot beneath a towering nine-tiered canopy, attendants around him shouting and raising their arms, while officials in tall caps whisper behind their sleeves under a grey spring sky.",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "地皇三年（22年）、九廟が完成。六頭立ての御車を従者が「登仙！」と叫び、百官は「葬儀の車のようだ」と囁いた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, stern aging Han emperor Wang Mang with gray-streaked beard in dark imperial robe with red trim and tall tongtian crown, suspicious sharp eyes, Grand procession at the newly completed Nine Temples in Chang'an, Emperor Wang Mang in dark imperial robe with red trim and tall tongtian crown riding a six-horse chariot beneath a towering nine-tiered canopy, attendants around him shouting and raising their arms, while officials in tall caps whisper behind their sleeves under a grey spring sky.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "樊崇ら盟約を結び、眉を赤く染めて「赤眉」と号す",
+     "shot_en": "Rebel camp in Shandong, fierce Fan Chong in rough dark Han tunic and cloth headband kneeling with his commanders as they swear an oath around a bronze basin, rebel soldiers lining up to smear red pigment across their eyebrows with their fingers, red-stained brows turning toward the plain.",
+     "scene_ja": "樊崇ら盟約を結び、眉を赤く染めて「赤眉」と号す",
+     "prompt_en": "Rebel camp in Shandong, fierce Fan Chong in rough dark Han tunic and cloth headband kneeling with his commanders as they swear an oath around a bronze basin, rebel soldiers lining up to smear red pigment across their eyebrows with their fingers, red-stained brows turning toward the plain.",
+     "characters": [
+      "fan_chong"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "樊崇らは「人を殺せば死罪、傷つければ償え」と盟約し、眉を赤く染めて「赤眉」と号した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, fierce sturdy middle-aged Shandong rebel leader Fan Chong with short beard in rough dark Han tunic and cloth headband, Rebel camp in Shandong, fierce Fan Chong in rough dark Han tunic and cloth headband kneeling with his commanders as they swear an oath around a bronze basin, rebel soldiers lining up to smear red pigment across their eyebrows with their fingers, red-stained brows turning toward the plain.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王匡・廉丹の官軍、沿道で略奪——民は「寧ろ赤眉に逢うとも、太師に逢うなかれ」と嘆く",
+     "shot_en": "Burning village in Shandong, government soldiers in dark lamellar armor looting grain and driving off livestock while their commanders, Grand Marshal Wang Kuang with heavy beard in ornate dark armor and tall general's helmet and General Lian Dan in dark lamellar armor, ride past indifferently, villagers kneeling in the road in despair.",
+     "scene_ja": "王匡・廉丹の官軍、沿道で略奪——民は「寧ろ赤眉に逢うとも、太師に逢うなかれ」と嘆く",
+     "prompt_en": "Burning village in Shandong, government soldiers in dark lamellar armor looting grain and driving off livestock while their commanders, Grand Marshal Wang Kuang with heavy beard in ornate dark armor and tall general's helmet and General Lian Dan in dark lamellar armor, ride past indifferently, villagers kneeling in the road in despair.",
+     "characters": [
+      "taishi_wangkuang",
+      "lian_dan"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王匡・廉丹の十余万は沿道で略奪し、民は「寧ろ赤眉に逢うとも、太師に逢うなかれ」と嘆いた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "寧ろ赤眉に逢うとも、太師に逢うなかれ！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "multiple characters, arrogant burly middle-aged Han grand marshal Wang Kuang with heavy beard in ornate dark lamellar armor and tall general's helmet, brave stern middle-aged Han general Lian Dan with short beard in dark lamellar armor and military cap, Burning village in Shandong, government soldiers in dark lamellar armor looting grain and driving off livestock while their commanders, Grand Marshal Wang Kuang with heavy beard in ornate dark armor and tall general's helmet and General Lian Dan in dark lamellar armor, ride past indifferently, villagers kneeling in the road in despair.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "成昌の戦い——官軍大敗、王匡は逃亡。廉丹は印璽を届けさせ踏みとどまり戦死",
+     "shot_en": "Battlefield at Chengchang, broken Han banners and fallen soldiers, the triumphant red-browed rebels in rough tunics closing in, while General Lian Dan in battered dark lamellar armor and military cap stands alone, calmly handing his seal cord and staff to a weeping aide and drawing his sword, ready to die.",
+     "scene_ja": "成昌の戦い——官軍大敗、王匡は逃亡。廉丹は印璽を届けさせ踏みとどまり戦死",
+     "prompt_en": "Battlefield at Chengchang, broken Han banners and fallen soldiers, the triumphant red-browed rebels in rough tunics closing in, while General Lian Dan in battered dark lamellar armor and military cap stands alone, calmly handing his seal cord and staff to a weeping aide and drawing his sword, ready to die.",
+     "characters": [
+      "lian_dan"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "成昌で官軍は大敗し王匡は逃亡。廉丹は印璽を届けさせ、踏みとどまって戦死した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "小児は走るも、我は走らぬ！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "1boy, brave stern middle-aged Han general Lian Dan with short beard in dark lamellar armor and military cap, Battlefield at Chengchang, broken Han banners and fallen soldiers, the triumphant red-browed rebels in rough tunics closing in, while General Lian Dan in battered dark lamellar armor and military cap stands alone, calmly handing his seal cord and staff to a weeping aide and drawing his sword, ready to die.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "舂陵——劉縯が挙兵を呼びかけると一族は恐れ、深紅の衣と冠の劉秀を見て安心す",
+     "shot_en": "Village gathering at Chongling in Nanyang, heroic Liu Yan with short beard in dark scholar robe and tall guan crown standing on a wooden platform raising his arm before a crowd of clansmen, while beside him Liu Xiu, tall and dignified in a crimson formal robe and impressive guan crown, stands calm and steady, young men staring at him in amazement.",
+     "scene_ja": "舂陵——劉縯が挙兵を呼びかけると一族は恐れ、深紅の衣と冠の劉秀を見て安心す",
+     "prompt_en": "Village gathering at Chongling in Nanyang, heroic Liu Yan with short beard in dark scholar robe and tall guan crown standing on a wooden platform raising his arm before a crowd of clansmen, while beside him Liu Xiu, tall and dignified in a crimson formal robe and impressive guan crown, stands calm and steady, young men staring at him in amazement.",
+     "characters": [
+      "liu_yan",
+      "liu_xiu"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "劉縯が舂陵の子弟を挙げんとすると一族は恐れたが、深紅の衣と冠の劉秀を見て安心した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "あの謹直な劉秀まで挙兵するとは！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "multiple characters, heroic resolute young Han nobleman Liu Yan with short beard in dark scholar robe and tall guan crown, bold piercing eyes, handsome dignified young Han nobleman Liu Xiu around twenty-eight with high nose bridge and prominent forehead in dark curved-hem shenyi robe with wide sleeves and tall guan crown, Village gathering at Chongling in Nanyang, heroic Liu Yan with short beard in dark scholar robe and tall guan crown standing on a wooden platform raising his arm before a crowd of clansmen, while beside him Liu Xiu, tall and dignified in a crimson formal robe and impressive guan crown, stands calm and steady, young men staring at him in amazement.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "李通の計画発覚——父・李守ら一族六十四人が死に、李通は逃亡する",
+     "shot_en": "Night raid on the Li family compound in Nanyang, Han soldiers with torches arresting the family of Li Tong, old father Li Shou and kinsmen bound together in the courtyard, while Li Tong in dark official robe and tall jinxian guan cap slips over a back wall into the darkness, flames lighting the roof.",
+     "scene_ja": "李通の計画発覚——父・李守ら一族六十四人が死に、李通は逃亡する",
+     "prompt_en": "Night raid on the Li family compound in Nanyang, Han soldiers with torches arresting the family of Li Tong, old father Li Shou and kinsmen bound together in the courtyard, while Li Tong in dark official robe and tall jinxian guan cap slips over a back wall into the darkness, flames lighting the roof.",
+     "characters": [
+      "li_tong"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "李通は立秋の観兵式で甄阜らを襲う計画を立てたが発覚し、父・李守ら一族六十四人が死んだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, keen astute middle-aged Han official Li Tong with neat beard in dark official robe and tall jinxian guan cap, Night raid on the Li family compound in Nanyang, Han soldiers with torches arresting the family of Li Tong, old father Li Shou and kinsmen bound together in the courtyard, while Li Tong in dark official robe and tall jinxian guan cap slips over a back wall into the darkness, flames lighting the roof.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "layout": "6_wide_bottom",
+   "subtitle": "地皇三年——新市・平林との合流、小長安聚の敗戦、王常の盟約と藍郷夜襲（22年）",
+   "panels": [
+    {
+     "shot_ja": "劉縯、新市・平林兵と合流——劉秀、一族の戦利品を兵らに与えて怒りを和らげる",
+     "shot_en": "Rebel camp in Nanyang after a victory, Liu Yan and Liu Xiu in dark robes and tall guan crowns alongside rebel leaders Wang Feng and Chen Mu in rough Han tunics handing out bolts of silk, grain and goods to cheering soldiers, bundles of plunder heaped on a mat, warm evening light.",
+     "scene_ja": "劉縯、新市・平林兵と合流——劉秀、一族の戦利品を兵らに与えて怒りを和らげる",
+     "prompt_en": "Rebel camp in Nanyang after a victory, Liu Yan and Liu Xiu in dark robes and tall guan crowns alongside rebel leaders Wang Feng and Chen Mu in rough Han tunics handing out bolts of silk, grain and goods to cheering soldiers, bundles of plunder heaped on a mat, warm evening light.",
+     "characters": [
+      "liu_yan",
+      "liu_xiu",
+      "wang_feng",
+      "chen_mu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "劉縯は新市・平林兵と合流。戦利品の分配に兵が怒ると、劉秀は一族の分を全て与えて喜ばせた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple characters, heroic resolute young Han nobleman Liu Yan with short beard in dark scholar robe and tall guan crown, bold piercing eyes, handsome dignified young Han nobleman Liu Xiu around twenty-eight with high nose bridge and prominent forehead in dark curved-hem shenyi robe with wide sleeves and tall guan crown, steady sturdy Han rebel leader Wang Feng with short beard in rough dark Han tunic and cloth headband, calm middle-aged Han rebel leader Chen Mu with short beard in rough dark Han tunic and cloth headband, Rebel camp in Nanyang after a victory, Liu Yan and Liu Xiu in dark robes and tall guan crowns alongside rebel leaders Wang Feng and Chen Mu in rough Han tunics handing out bolts of silk, grain and goods to cheering soldiers, bundles of plunder heaped on a mat, warm evening light.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "小長安聚の濃霧——漢軍大敗。劉秀は姉・劉元を馬に招くが、劉元は留まり殺される",
+     "shot_en": "Thick fog on a battlefield at Xiaochangan, routed Han soldiers fleeing through the mist, Liu Xiu in dark curved-hem shenyi robe on a single horse pulling his sister Liu Yuan in dark shenyi robe toward the saddle, while she pulls her hand free and points back toward her daughters in the fog.",
+     "scene_ja": "小長安聚の濃霧——漢軍大敗。劉秀は姉・劉元を馬に招くが、劉元は留まり殺される",
+     "prompt_en": "Thick fog on a battlefield at Xiaochangan, routed Han soldiers fleeing through the mist, Liu Xiu in dark curved-hem shenyi robe on a single horse pulling his sister Liu Yuan in dark shenyi robe toward the saddle, while she pulls her hand free and points back toward her daughters in the fog.",
+     "characters": [
+      "liu_xiu",
+      "liu_yuan"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "小長安聚で濃霧の中、漢軍は大敗。劉秀は姉・劉元を馬に招いたが、劉元は留まり殺された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "行きなさい！私を救えば共倒れになります！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "multiple characters, handsome dignified young Han nobleman Liu Xiu around twenty-eight with high nose bridge and prominent forehead in dark curved-hem shenyi robe with wide sleeves and tall guan crown, gentle brave young Han noblewoman Liu Yuan in dark curved-hem shenyi robe with wide sleeves and neat hair bun with jade hairpins, Thick fog on a battlefield at Xiaochangan, routed Han soldiers fleeing through the mist, Liu Xiu in dark curved-hem shenyi robe on a single horse pulling his sister Liu Yuan in dark shenyi robe toward the saddle, while she pulls her hand free and points back toward her daughters in the fog.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "甄阜・梁丘賜、十万の精兵を沘水の北に陣し帰橋を断つ——新市・平林兵は動揺",
+     "shot_en": "Vast government encampment between two rivers, a hundred thousand Han banners of Zhen Fu and Liangqiu Ci filling the plain, a broken bridge behind the camp, soldiers in dark lamellar armor forming dense ranks, while in the far distance the rebel camps of the Xinshi and Pinglin troops look small and shaken in the evening light.",
+     "scene_ja": "甄阜・梁丘賜、十万の精兵を沘水の北に陣し帰橋を断つ——新市・平林兵は動揺",
+     "prompt_en": "Vast government encampment between two rivers, a hundred thousand Han banners of Zhen Fu and Liangqiu Ci filling the plain, a broken bridge behind the camp, soldiers in dark lamellar armor forming dense ranks, while in the far distance the rebel camps of the Xinshi and Pinglin troops look small and shaken in the evening light.",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "甄阜らは十万の精兵を沘水の北に陣し、帰橋を断って決戦を誇示。新市・平林兵は離散を図った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Vast government encampment between two rivers, a hundred thousand Han banners of Zhen Fu and Liangqiu Ci filling the plain, a broken bridge behind the camp, soldiers in dark lamellar armor forming dense ranks, while in the far distance the rebel camps of the Xinshi and Pinglin troops look small and shaken in the evening light.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "宜秋の下江兵陣営——劉縯・劉秀・李通、王常と対面し盟約を結ぶ",
+     "shot_en": "Rebel camp at Yiqiu at dusk, the upright Wang Chang in dark lamellar armor and military cap clasping Liu Yan by the hands in warm alliance, Liu Xiu in dark shenyi robe and Li Tong in dark official robe standing behind, rebel soldiers and campfires surrounding them, the setting sun gilding the banners.",
+     "scene_ja": "宜秋の下江兵陣営——劉縯・劉秀・李通、王常と対面し盟約を結ぶ",
+     "prompt_en": "Rebel camp at Yiqiu at dusk, the upright Wang Chang in dark lamellar armor and military cap clasping Liu Yan by the hands in warm alliance, Liu Xiu in dark shenyi robe and Li Tong in dark official robe standing behind, rebel soldiers and campfires surrounding them, the setting sun gilding the banners.",
+     "characters": [
+      "liu_yan",
+      "liu_xiu",
+      "li_tong",
+      "wang_chang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "劉縯らは宜秋の下江兵を訪ね、王常は「劉氏こそ真の主」と悟って盟約を結んだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "劉氏こそ真の主君。身を捧げて仕えましょう！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "multiple characters, heroic resolute young Han nobleman Liu Yan with short beard in dark scholar robe and tall guan crown, bold piercing eyes, handsome dignified young Han nobleman Liu Xiu around twenty-eight with high nose bridge and prominent forehead in dark curved-hem shenyi robe with wide sleeves and tall guan crown, keen astute middle-aged Han official Li Tong with neat beard in dark official robe and tall jinxian guan cap, upright capable Han rebel general Wang Chang with neat beard in dark lamellar armor and military cap, Rebel camp at Yiqiu at dusk, the upright Wang Chang in dark lamellar armor and military cap clasping Liu Yan by the hands in warm alliance, Liu Xiu in dark shenyi robe and Li Tong in dark official robe standing behind, rebel soldiers and campfires surrounding them, the setting sun gilding the banners.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王常、成丹・張卬を説得——「民の怨む所は天の捨つる所なり」",
+     "shot_en": "Around a campfire at Yiqiu, Wang Chang in dark lamellar armor and military cap speaking earnestly with both hands raised, while skeptical rebel commanders Cheng Dan and Zhang Ang in rough Han tunics sit listening and finally bow and apologize, other officers nodding around the fire.",
+     "scene_ja": "王常、成丹・張卬を説得——「民の怨む所は天の捨つる所なり」",
+     "prompt_en": "Around a campfire at Yiqiu, Wang Chang in dark lamellar armor and military cap speaking earnestly with both hands raised, while skeptical rebel commanders Cheng Dan and Zhang Ang in rough Han tunics sit listening and finally bow and apologize, other officers nodding around the fire.",
+     "characters": [
+      "wang_chang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王常は「民が怨む所は天が捨て、民が慕う所は天が与える」と説き、下江の諸将を合流させた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "民の怨む所は、天の捨つる所なり！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "1boy, upright capable Han rebel general Wang Chang with neat beard in dark lamellar armor and military cap, Around a campfire at Yiqiu, Wang Chang in dark lamellar armor and military cap speaking earnestly with both hands raised, while skeptical rebel commanders Cheng Dan and Zhang Ang in rough Han tunics sit listening and finally bow and apologize, other officers nodding around the fire.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "十二月晦の夜、劉縯ら連合軍が藍郷を急襲し敵の輜重を奪う——新の滅亡へ",
+     "shot_en": "Night assault on the supply depot at Lanxiang, Liu Yan and Liu Xiu leading torch-bearing troops with Wang Chang and Wang Kuang through a broken palisade, government wagons and grain sacks seized, fires leaping from the storehouses, the joint banners of the rebel armies flooding into the enclosure under a dark winter sky.",
+     "scene_ja": "十二月晦の夜、劉縯ら連合軍が藍郷を急襲し敵の輜重を奪う——新の滅亡へ",
+     "prompt_en": "Night assault on the supply depot at Lanxiang, Liu Yan and Liu Xiu leading torch-bearing troops with Wang Chang and Wang Kuang through a broken palisade, government wagons and grain sacks seized, fires leaping from the storehouses, the joint banners of the rebel armies flooding into the enclosure under a dark winter sky.",
+     "characters": [
+      "liu_yan",
+      "liu_xiu",
+      "wang_chang",
+      "wang_kuang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "十二月晦の夜、連合軍は密かに藍郷を奇襲し、敵の輜重を尽く奪い取った。新の滅亡への扉が開く。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple characters, heroic resolute young Han nobleman Liu Yan with short beard in dark scholar robe and tall guan crown, bold piercing eyes, handsome dignified young Han nobleman Liu Xiu around twenty-eight with high nose bridge and prominent forehead in dark curved-hem shenyi robe with wide sleeves and tall guan crown, upright capable Han rebel general Wang Chang with neat beard in dark lamellar armor and military cap, vigorous young-middle-aged Han rebel leader Wang Kuang with short beard in rough dark Han tunic and cloth headband, Night assault on the supply depot at Lanxiang, Liu Yan and Liu Xiu leading torch-bearing troops with Wang Chang and Wang Kuang through a broken palisade, government wagons and grain sacks seized, fires leaping from the storehouses, the joint banners of the rebel armies flooding into the enclosure under a dark winter sky.",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 02 - 資治通鑑 第三十一巻 漢紀二十三</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p02_k01.png" alt="Page 2 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:206px;font-size:15px;"><div class="vtext"><span class="vcol">烏孫の小昆弥・拊離が</span><span class="vcol">弟の日弐に殺されると、</span><span class="vcol">漢は子の安日を立て、</span><span class="vcol">段会宗を再び西域都護</span><span class="vcol">に任じた。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p02_k02.png" alt="Page 2 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:401px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">谷永は政務に通じた</span><span class="vcol">薛宣を推挙し、正月</span><span class="vcol">に御史大夫、四月に</span><span class="vcol">は丞相・高陽侯とし</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p02_k03.png" alt="Page 2 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:422px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">二月、成帝は初陵に</span><span class="vcol">行幸して労役の囚人</span><span class="vcol">を赦し、新豊の戯郷</span><span class="vcol">を昌陵県とした。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p02_k04.png" alt="Page 2 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">三月、張禹が老病を</span><span class="vcol">理由に引退。列侯・</span><span class="vcol">特進として丞相に準</span><span class="vcol">じる礼遇を受け、賞</span><span class="vcol">賜は数千万に及んだ。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p02_k05.png" alt="Page 2 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:521px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">六月、王音は将軍と</span><span class="vcol">なりながら封爵がな</span><span class="vcol">かったため、成帝は</span><span class="vcol">王音を安陽侯に封じ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p02_k06.png" alt="Page 2 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:453px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">この年、匈奴の復株</span><span class="vcol">累単于が死に、弟の</span><span class="vcol">且糜胥が捜諧若鞮単</span><span class="vcol">于となって子を漢に</span><span class="vcol">入侍させた。</span></div></div></div><div class="folio right">2</div><div class="folio-title">資治通鑑 第三十一巻 漢紀二十三 — 陽朔四年〜鴻嘉元年——西域の段会宗復帰、張禹の引退、匈奴単于の交代（前21〜前20年）</div></div></body></html>

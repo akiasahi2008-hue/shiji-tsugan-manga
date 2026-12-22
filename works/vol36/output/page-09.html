@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 09 - 資治通鑑 第三十六巻 漢紀二十八</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p09_k01.png" alt="Page 9 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:554px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">梓潼の哀章は黄衣を</span><span class="vcol">まとい、偽の銅匱を</span><span class="vcol">高廟に捧げて天命を</span><span class="vcol">説いた。</span></div></div><div class="balloon speech" style="left:12px;top:316px;width:108px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">天帝の金匱、ここに至</span><span class="vcol">れり！</span></div><svg class="tail tail-b" viewBox="0 0 24 26"><path d="M6,0 Q10,14 14,24 Q16,14 19,0 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><rect x="5" y="-2" width="15" height="4" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p09_k02.png" alt="Page 9 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:462px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">戊辰の日、王莽は高</span><span class="vcol">廟で金匱を拝受し、</span><span class="vcol">国号を『新』と定め</span><span class="vcol">て天子に即位した。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p09_k03.png" alt="Page 9 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:294px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">王莽は伝国璽を求め、</span><span class="vcol">安陽侯・王舜を長楽</span><span class="vcol">宮の太后のもとへ遣</span><span class="vcol">わした。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p09_k04.png" alt="Page 9 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:310px;top:12px;width:93px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">太后は激怒し、王莽</span><span class="vcol">一族の忘恩を面罵し</span><span class="vcol">て涙を流した。</span></div></div><div class="shout-box" style="left:12px;top:326px;width:174px;height:286px;font-size:21px;"><svg class="shout-svg" viewBox="0 0 174 286" width="174" height="286" preserveAspectRatio="none" aria-hidden="true"><polygon points="172.0,143.0 158.2,164.1 166.9,191.2 149.6,203.6 152.1,233.6 133.4,235.9 129.5,265.1 111.7,256.9 101.8,281.9 87.0,264.3 72.2,281.9 62.3,256.9 44.5,265.1 40.6,235.9 21.9,233.6 24.4,203.6 7.1,191.2 15.8,164.1 2.0,143.0 15.8,121.9 7.1,94.8 24.4,82.4 21.9,52.4 40.6,50.1 44.5,20.9 62.3,29.1 72.2,4.1 87.0,21.7 101.8,4.1 111.7,29.1 129.5,20.9 133.4,50.1 152.1,52.4 149.6,82.4 166.9,94.8 158.2,121.9" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">犬や豚すら、お前た</span><span class="vcol">ちの残り物は食わぬ</span><span class="vcol">わ！</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p09_k05.png" alt="Page 9 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:289px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">太后は伝国璽を床に</span><span class="vcol">投げつけ、王舜に渡</span><span class="vcol">して一族の滅亡を予</span><span class="vcol">言した。</span></div></div><div class="shout-box" style="left:12px;top:304px;width:174px;height:308px;font-size:21px;"><svg class="shout-svg" viewBox="0 0 174 308" width="174" height="308" preserveAspectRatio="none" aria-hidden="true"><polygon points="172.0,154.0 158.2,176.7 166.9,206.0 149.6,219.4 152.1,251.7 133.4,254.1 129.5,285.6 111.7,276.8 101.8,303.7 87.0,284.7 72.2,303.7 62.3,276.8 44.5,285.6 40.6,254.1 21.9,251.7 24.4,219.4 7.1,206.0 15.8,176.7 2.0,154.0 15.8,131.3 7.1,102.0 24.4,88.6 21.9,56.3 40.6,53.9 44.5,22.4 62.3,31.2 72.2,4.3 87.0,23.3 101.8,4.3 111.7,31.2 129.5,22.4 133.4,53.9 152.1,56.3 149.6,88.6 166.9,102.0 158.2,131.3" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">お前たちの家も、いつ</span><span class="vcol">か皆殺しになるであろ</span><span class="vcol">う！</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p09_k06.png" alt="Page 9 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1139px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">王莽は漸台で酒宴を</span><span class="vcol">開き、太后は漢の老</span><span class="vcol">いた未亡人として涙</span><span class="vcol">した。前漢二百年の</span><span class="vcol">幕が下りる。</span></div></div></div><div class="folio left">9</div><div class="folio-title">資治通鑑 第三十六巻 漢紀二十八 — 初始元年——哀章の銅匱、王莽の即位、そして太后の伝国璽（8年）</div></div></body></html>

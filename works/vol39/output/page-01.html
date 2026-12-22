@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 01 - 資治通鑑 第三十九巻 漢紀三十一</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p01_k01.png" alt="Page 1 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:1139px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">更始元年（23年）</span><span class="vcol">二月、淯水のほとり</span><span class="vcol">の砂州に壇を築き、</span><span class="vcol">劉玄が皇帝の位に即</span><span class="vcol">いた。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p01_k02.png" alt="Page 1 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:542px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">劉玄は恥じ入って汗</span><span class="vcol">を流し、手を挙げる</span><span class="vcol">ばかりで言葉も出ず、</span><span class="vcol">豪傑たちは失望した。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p01_k03.png" alt="Page 1 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:474px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">王莽は髭や髪を黒く</span><span class="vcol">染め、史諶の娘を皇</span><span class="vcol">后に立てて、外には</span><span class="vcol">平穏を装おうとした。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p01_k04.png" alt="Page 1 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:294px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">王邑・王尋は洛陽で</span><span class="vcol">四十二万の大軍を集</span><span class="vcol">め、虎豹や犀象まで</span><span class="vcol">従えて南へ進んだ。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p01_k05.png" alt="Page 1 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">新軍は昆陽を数十重</span><span class="vcol">に囲み、矢は雨のよ</span><span class="vcol">うに降り注いだ。城</span><span class="vcol">内の漢兵はわずか八、</span><span class="vcol">九千人。</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p01_k06.png" alt="Page 1 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">当時、昆陽の城下に</span><span class="vcol">は新軍十万近くが迫</span><span class="vcol">り、劉秀は十三騎で</span><span class="vcol">夜陰に南門を抜け出</span><span class="vcol">した。</span></div></div></div><div class="folio left">1</div><div class="folio-title">資治通鑑 第三十九巻 漢紀三十一 — 更始元年――淯水の即位と昆陽を包む百万の大軍（23年）</div></div></body></html>

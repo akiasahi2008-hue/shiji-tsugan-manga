@@ -1,0 +1,1407 @@
+{
+ "work_id": "vol36",
+ "title": "資治通鑑 第三十六巻 漢紀二十八",
+ "subtitle": "王莽の娘の皇后冊立と王宇の毒殺・宰衡と九錫の受領・明堂辟雍の造営・平帝毒殺と白石の符命・孺子嬰の擁立と翟義の乱・哀章の銅匱と新王朝建国・王政君の伝国璽投げつけ（前3〜8年）",
+ "author": "司馬光（編）",
+ "source_file": "和訳/巻36.txt",
+ "era_negative": "(katana, curved sword, samurai armor, kabuto)1.4, (standing collar, mandarin collar, high neck collar, qing queue, braided queue)1.4, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie, glasses)1.3, (tang dynasty, song dynasty, ming dynasty, qing dynasty, japanese kimono, japanese clothes, obi)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+ "cast": {
+  "wang_mang": {
+   "name": "王莽",
+   "role": "安漢公・宰衡・仮皇帝、のち新の皇帝",
+   "appearance_en": "composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes"
+  },
+  "wang_zhengjun": {
+   "name": "王政君（太皇太后）",
+   "role": "元帝の皇后・王莽の叔母・漢の太皇太后",
+   "appearance_en": "venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes"
+  },
+  "ping_di": {
+   "name": "劉衎（漢の平帝）",
+   "role": "前漢第14代皇帝・平帝",
+   "appearance_en": "frail young teenage Han emperor Liu Kan (Emperor Ping) with clean youthful face in dark imperial robe with red trim and tall tongtian crown, melancholy uneasy eyes"
+  },
+  "wang_yu": {
+   "name": "王宇",
+   "role": "王莽の長男",
+   "appearance_en": "earnest young Han nobleman Wang Yu with neat short beard in dark scholar robe and tall cloth cap, worried compassionate eyes"
+  },
+  "wu_zhang": {
+   "name": "呉章",
+   "role": "王宇の師・当代の名儒",
+   "appearance_en": "venerable renowned Han Confucian scholar Wu Zhang with grey beard in dark scholar robe and tall cloth cap, dignified gentle eyes"
+  },
+  "lu_kuan": {
+   "name": "呂寛",
+   "role": "王宇の妻の兄",
+   "appearance_en": "nervous young Han nobleman Lu Kuan with thin mustache in dark robe and tall cloth cap, furtive restless eyes"
+  },
+  "wang_shun": {
+   "name": "王舜",
+   "role": "太保・安陽侯",
+   "appearance_en": "prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes"
+  },
+  "zhen_feng": {
+   "name": "甄豊",
+   "role": "大司空・王莽の腹心",
+   "appearance_en": "stern forceful middle-aged Han minister Zhen Feng with neat beard in dark official robe and tall jinxian guan cap, cold ambitious eyes"
+  },
+  "kong_guang": {
+   "name": "孔光",
+   "role": "太師・博山簡列侯",
+   "appearance_en": "venerable elderly Han grand tutor Kong Guang with white beard in dark official robe and tall guan crown, weary dignified eyes"
+  },
+  "feng_meng": {
+   "name": "逢萌",
+   "role": "北海の士・冠を東都門に掛けた人物",
+   "appearance_en": "resolute lean middle-aged Han scholar Feng Meng with short beard in dark scholar robe and tall cloth cap, indignant fearless eyes"
+  },
+  "ru_zi": {
+   "name": "劉嬰（孺子）",
+   "role": "宣帝の玄孫・皇太子「孺子」",
+   "appearance_en": "tiny Han toddler prince Liu Ying (Ruzi) around two years old with round innocent face, hair in two small topknots, tiny dark red-trimmed princely robe"
+  },
+  "zhai_yi": {
+   "name": "翟義",
+   "role": "東郡太守・大司馬柱天大将軍",
+   "appearance_en": "fierce righteous middle-aged Han governor Zhai Yi with short beard in dark official robe over dark lamellar armor and military cap, burning loyal eyes"
+  },
+  "chen_feng": {
+   "name": "陳豊",
+   "role": "翟義の甥・十八歳の武勇",
+   "appearance_en": "brave vigorous young Han warrior Chen Feng around eighteen with youthful face in dark lamellar armor and military cap, fearless eyes"
+  },
+  "liu_xin": {
+   "name": "劉信",
+   "role": "厳郷侯・翟義が擁立した天子",
+   "appearance_en": "proud middle-aged Han nobleman Liu Xin with neat beard in dark princely robe with red trim and tall guan crown, ambitious restless eyes"
+  },
+  "wang_yi": {
+   "name": "王邑",
+   "role": "虎牙将軍・成都侯",
+   "appearance_en": "burly capable middle-aged Han general Wang Yi with short beard in dark lamellar armor and military cap, confident loyal eyes"
+  },
+  "sun_jian": {
+   "name": "孫建",
+   "role": "奮武将軍・成武侯",
+   "appearance_en": "veteran stern middle-aged Han general Sun Jian with grizzled beard in dark lamellar armor and military cap, disciplined eyes"
+  },
+  "zhao_ming": {
+   "name": "趙明",
+   "role": "三輔蜂起の首領",
+   "appearance_en": "rough bold middle-aged Han rebel leader Zhao Ming with unkempt short beard and cloth headband in dark coarse robe over leather armor, defiant eyes"
+  },
+  "ai_zhang": {
+   "name": "哀章",
+   "role": "梓潼の士・銅匱を献じた人物",
+   "appearance_en": "sly ambitious middle-aged Han commoner Ai Zhang with thin mustache in bright yellow cloth robe and black cloth cap, shrewd boastful eyes"
+  }
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": "6_wide_top",
+   "subtitle": "元始三年——皇后の父・王莽、長男・王宇に毒を飲ませる（前3年）",
+   "panels": [
+    {
+     "shot_ja": "元始三年の春、未央宮から王莽の娘を皇后に迎える納采の使者が発つ",
+     "shot_en": "grand dawn over the Weiyang Palace in Chang'an in early spring, Empress Dowager Wang Zhengjun in ornate dark robe with red trim standing on the high palace terrace watching a long procession of imperial envoys in dark official robes and tall caps carrying silk and jade gifts toward the mansion of Wang Mang, crimson banners, palace roofs and distant city walls",
+     "scene_ja": "元始三年の春、未央宮から王莽の娘を皇后に迎える納采の使者が発つ",
+     "prompt_en": "grand dawn over the Weiyang Palace in Chang'an in early spring, Empress Dowager Wang Zhengjun in ornate dark robe with red trim standing on the high palace terrace watching a long procession of imperial envoys in dark official robes and tall caps carrying silk and jade gifts toward the mansion of Wang Mang, crimson banners, palace roofs and distant city walls",
+     "characters": [
+      "wang_zhengjun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "元始三年（前3年）、太后は使者を遣わし、安漢公・王莽の娘を皇后に迎えさせた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1girl, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, grand dawn over the Weiyang Palace in Chang'an in early spring, Empress Dowager Wang Zhengjun in ornate dark robe with red trim standing on the high palace terrace watching a long procession of imperial envoys in dark official robes and tall caps carrying silk and jade gifts toward the mansion of Wang Mang, crimson banners, palace roofs and distant city walls, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽の邸宅で卜筮が行われ、『康強の占、逢吉の符』と吉兆が告げられる",
+     "shot_en": "solemn divination rite in the courtyard of Wang Mang's mansion, officials in dark official robes and tall caps kneeling around a turtle shell and yarrow stalks on a lacquered table, Wang Mang in dark official robe with red trim and tall guan crown bowing beside his daughter in a dark curved-hem shenyi robe, bronze tripods of sacrifice and rising incense smoke",
+     "scene_ja": "王莽の邸宅で卜筮が行われ、『康強の占、逢吉の符』と吉兆が告げられる",
+     "prompt_en": "solemn divination rite in the courtyard of Wang Mang's mansion, officials in dark official robes and tall caps kneeling around a turtle shell and yarrow stalks on a lacquered table, Wang Mang in dark official robe with red trim and tall guan crown bowing beside his daughter in a dark curved-hem shenyi robe, bronze tripods of sacrifice and rising incense smoke",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "卜筮はみな『康強の占、逢吉の符』と告げ、王莽の娘が皇后に定まった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, solemn divination rite in the courtyard of Wang Mang's mansion, officials in dark official robes and tall caps kneeling around a turtle shell and yarrow stalks on a lacquered table, Wang Mang in dark official robe with red trim and tall guan crown bowing beside his daughter in a dark curved-hem shenyi robe, bronze tripods of sacrifice and rising incense smoke, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、二万斤の聘金を固く辞退し、受け取った一部を貧しい親族に分け与える",
+     "shot_en": "wealthy hall of Wang Mang's mansion, Wang Mang in dark official robe with red trim and tall guan crown pushing away overflowing lacquer chests of gold and silk with a humble gesture, poor relatives in plain dark robes bowing as servants hand them bundles of cloth and strings of coins",
+     "scene_ja": "王莽、二万斤の聘金を固く辞退し、受け取った一部を貧しい親族に分け与える",
+     "prompt_en": "wealthy hall of Wang Mang's mansion, Wang Mang in dark official robe with red trim and tall guan crown pushing away overflowing lacquer chests of gold and silk with a humble gesture, poor relatives in plain dark robes bowing as servants hand them bundles of cloth and strings of coins",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は二万斤の聘金を固辞し、六千三百万だけを受け取って貧しい親族に分けた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, wealthy hall of Wang Mang's mansion, Wang Mang in dark official robe with red trim and tall guan crown pushing away overflowing lacquer chests of gold and silk with a humble gesture, poor relatives in plain dark robes bowing as servants hand them bundles of cloth and strings of coins, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王宇、父が隔絶する平帝の生母・衛氏を憂え、灯下で衛宝への密書を認める",
+     "shot_en": "dim Han nobleman's study at night, earnest young Wang Yu in dark scholar robe and tall cloth cap writing a secret message by an oil lamp, a sealed bamboo scroll half hidden on the desk, anxious eyes and trembling brush, shadows of the mansion courtyard beyond the lattice window",
+     "scene_ja": "王宇、父が隔絶する平帝の生母・衛氏を憂え、灯下で衛宝への密書を認める",
+     "prompt_en": "dim Han nobleman's study at night, earnest young Wang Yu in dark scholar robe and tall cloth cap writing a secret message by an oil lamp, a sealed bamboo scroll half hidden on the desk, anxious eyes and trembling brush, shadows of the mansion courtyard beyond the lattice window",
+     "characters": [
+      "wang_yu"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "長男・王宇は、父が帝の生母・衛氏を隔絶するのを憂え、衛宝と密書を交わした。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, earnest young Han nobleman Wang Yu with neat short beard in dark scholar robe and tall cloth cap, worried compassionate eyes, dim Han nobleman's study at night, earnest young Wang Yu in dark scholar robe and tall cloth cap writing a secret message by an oil lamp, a sealed bamboo scroll half hidden on the desk, anxious eyes and trembling brush, shadows of the mansion courtyard beyond the lattice window, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "呉章の策に従い、呂寛が夜陰に王莽の邸門へ血を撒く",
+     "shot_en": "eerie moonlit night at the great gate of Wang Mang's mansion, nervous young Lu Kuan in dark robe and tall cloth cap crouching and flinging blood from a vessel across the gate steps, dark red splashes on the threshold, elderly scholar Wu Zhang in dark scholar robe and tall cloth cap watching from the wall's shadow with Wang Yu half hidden beside him",
+     "scene_ja": "呉章の策に従い、呂寛が夜陰に王莽の邸門へ血を撒く",
+     "prompt_en": "eerie moonlit night at the great gate of Wang Mang's mansion, nervous young Lu Kuan in dark robe and tall cloth cap crouching and flinging blood from a vessel across the gate steps, dark red splashes on the threshold, elderly scholar Wu Zhang in dark scholar robe and tall cloth cap watching from the wall's shadow with Wang Yu half hidden beside him",
+     "characters": [
+      "wang_yu",
+      "wu_zhang",
+      "lu_kuan"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王宇は師・呉章と謀り、呂寛に命じて夜陰に王莽の邸門へ血を撒かせた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "3boys, earnest young Han nobleman Wang Yu with neat short beard in dark scholar robe and tall cloth cap, worried compassionate eyes, venerable renowned Han Confucian scholar Wu Zhang with grey beard in dark scholar robe and tall cloth cap, dignified gentle eyes, nervous young Han nobleman Lu Kuan with thin mustache in dark robe and tall cloth cap, furtive restless eyes, eerie moonlit night at the great gate of Wang Mang's mansion, nervous young Lu Kuan in dark robe and tall cloth cap crouching and flinging blood from a vessel across the gate steps, dark red splashes on the threshold, elderly scholar Wu Zhang in dark scholar robe and tall cloth cap watching from the wall's shadow with Wang Yu half hidden beside him, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "事は露見——王莽、獄の長男・王宇に毒薬を飲ませる",
+     "shot_en": "cold dim prison chamber, Wang Mang in dark official robe with red trim and tall guan crown standing tall and unyielding with a stony face, young Wang Yu in dark scholar robe kneeling on the stone floor holding a small poison cup in both hands with tears on his face, a single pale shaft of light between father and son",
+     "scene_ja": "事は露見——王莽、獄の長男・王宇に毒薬を飲ませる",
+     "prompt_en": "cold dim prison chamber, Wang Mang in dark official robe with red trim and tall guan crown standing tall and unyielding with a stony face, young Wang Yu in dark scholar robe kneeling on the stone floor holding a small poison cup in both hands with tears on his face, a single pale shaft of light between father and son",
+     "characters": [
+      "wang_mang",
+      "wang_yu"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "事は露見し、王莽は実の長男・王宇に毒薬を飲ませ、嫁も出産後に殺した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, earnest young Han nobleman Wang Yu with neat short beard in dark scholar robe and tall cloth cap, worried compassionate eyes, cold dim prison chamber, Wang Mang in dark official robe with red trim and tall guan crown standing tall and unyielding with a stony face, young Wang Yu in dark scholar robe kneeling on the stone floor holding a small poison cup in both hands with tears on his face, a single pale shaft of light between father and son, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "layout": "6_classic",
+   "subtitle": "元始三年——太后の詔、東市の腰斬、そして逢萌の掛冠（前3年）",
+   "panels": [
+    {
+     "shot_ja": "太后、詔を下し王宇誅殺を周公の管叔・蔡叔誅戮にたとえて称賛する",
+     "shot_en": "grand Han palace hall, elderly Empress Dowager Wang Zhengjun in ornate dark robe with red trim seated behind a low lacquer table unrolling a silk edict with a solemn satisfied expression, rows of ministers in dark official robes and tall caps bowing their heads, bronze incense burners and cold formal atmosphere",
+     "scene_ja": "太后、詔を下し王宇誅殺を周公の管叔・蔡叔誅戮にたとえて称賛する",
+     "prompt_en": "grand Han palace hall, elderly Empress Dowager Wang Zhengjun in ornate dark robe with red trim seated behind a low lacquer table unrolling a silk edict with a solemn satisfied expression, rows of ministers in dark official robes and tall caps bowing their heads, bronze incense burners and cold formal atmosphere",
+     "characters": [
+      "wang_zhengjun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "太后は詔を下し、王莽の行いを周公の管叔・蔡叔誅戮にたとえて称賛した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "親愛の私情を捨て、大義を全うした！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "tl",
+       "tail": "br"
+      }
+     ],
+     "sdxl_tags": "1girl, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, grand Han palace hall, elderly Empress Dowager Wang Zhengjun in ornate dark robe with red trim seated behind a low lacquer table unrolling a silk edict with a solemn satisfied expression, rows of ministers in dark official robes and tall caps bowing their heads, bronze incense burners and cold formal atmosphere, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "名儒・呉章、東市の門で腰斬され、門人・雲敞が遺骸を収めて葬る",
+     "shot_en": "grim execution site at the East Market gate of Chang'an, elderly scholar Wu Zhang in dark scholar robe kneeling among silent onlookers, a brave young disciple in dark scholar robe and tall cloth cap weeping as he cradles the fallen scholar's body and lays it into a plain wooden coffin, market stalls and grey overcast sky",
+     "scene_ja": "名儒・呉章、東市の門で腰斬され、門人・雲敞が遺骸を収めて葬る",
+     "prompt_en": "grim execution site at the East Market gate of Chang'an, elderly scholar Wu Zhang in dark scholar robe kneeling among silent onlookers, a brave young disciple in dark scholar robe and tall cloth cap weeping as he cradles the fallen scholar's body and lays it into a plain wooden coffin, market stalls and grey overcast sky",
+     "characters": [
+      "wu_zhang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "呉章は腰斬され、門人・雲敞は官を棄てて遺骸を棺に納め、葬った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, venerable renowned Han Confucian scholar Wu Zhang with grey beard in dark scholar robe and tall cloth cap, dignified gentle eyes, grim execution site at the East Market gate of Chang'an, elderly scholar Wu Zhang in dark scholar robe kneeling among silent onlookers, a brave young disciple in dark scholar robe and tall cloth cap weeping as he cradles the fallen scholar's body and lays it into a plain wooden coffin, market stalls and grey overcast sky, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、呂寛の獄に連座させ敬武長公主・王立・王仁らに自殺を命じる",
+     "shot_en": "tense night at a noble mansion surrounded by imperial guards holding torches, Wang Mang in dark official robe with red trim and tall guan crown standing before the gate holding up a yellow silk edict, an elderly princess in ornate dark robe and two dignified noblemen in dark official robes standing rigid inside the courtyard, white mourning cloth fluttering",
+     "scene_ja": "王莽、呂寛の獄に連座させ敬武長公主・王立・王仁らに自殺を命じる",
+     "prompt_en": "tense night at a noble mansion surrounded by imperial guards holding torches, Wang Mang in dark official robe with red trim and tall guan crown standing before the gate holding up a yellow silk edict, an elderly princess in ornate dark robe and two dignified noblemen in dark official robes standing rigid inside the courtyard, white mourning cloth fluttering",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は衛氏を根絶やしにし、敬武長公主や王立・王仁らにも自殺を迫った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, tense night at a noble mansion surrounded by imperial guards holding torches, Wang Mang in dark official robe with red trim and tall guan crown standing before the gate holding up a yellow silk edict, an elderly princess in ornate dark robe and two dignified noblemen in dark official robes standing rigid inside the courtyard, white mourning cloth fluttering, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "何武・鮑宣ら忠臣数百人が連座して処刑され、天下は震撼する",
+     "shot_en": "vast somber execution ground outside Chang'an, long rows of Han officials in dark official robes and tall caps kneeling with bound hands before armored soldiers, discarded official caps on the dusty ground, heavy grey clouds over distant city walls and a silent crowd of commoners watching in grief and terror",
+     "scene_ja": "何武・鮑宣ら忠臣数百人が連座して処刑され、天下は震撼する",
+     "prompt_en": "vast somber execution ground outside Chang'an, long rows of Han officials in dark official robes and tall caps kneeling with bound hands before armored soldiers, discarded official caps on the dusty ground, heavy grey clouds over distant city walls and a silent crowd of commoners watching in grief and terror",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "何武・鮑宣ら漢の忠臣や豪傑も連座し、死んだ者は数百人に及んだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, vast somber execution ground outside Chang'an, long rows of Han officials in dark official robes and tall caps kneeling with bound hands before armored soldiers, discarded official caps on the dusty ground, heavy grey clouds over distant city walls and a silent crowd of commoners watching in grief and terror, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "北海の逢萌『三綱絶たれたり』——冠を東都門に掛け、家族と遼東へ逃れる",
+     "shot_en": "lonely eastern city gate of Chang'an at dusk, resolute lean scholar Feng Meng in dark scholar robe and tall cloth cap hanging his official cap on the wooden gate beam, his wife and children with bundles waiting beside a small cart, a misty coastline and a tiny boat on the distant sea, resolute farewell mood",
+     "scene_ja": "北海の逢萌『三綱絶たれたり』——冠を東都門に掛け、家族と遼東へ逃れる",
+     "prompt_en": "lonely eastern city gate of Chang'an at dusk, resolute lean scholar Feng Meng in dark scholar robe and tall cloth cap hanging his official cap on the wooden gate beam, his wife and children with bundles waiting beside a small cart, a misty coastline and a tiny boat on the distant sea, resolute farewell mood",
+     "characters": [
+      "feng_meng"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "北海の逢萌は『三綱絶たれたり』と冠を東都門に掛け、家族と遼東へ逃れた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "shout",
+       "text": "三綱絶たれたり！ 去らねば禍及ばん！",
+       "max_chars": 9,
+       "font_size": 21,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, resolute lean middle-aged Han scholar Feng Meng with short beard in dark scholar robe and tall cloth cap, indignant fearless eyes, lonely eastern city gate of Chang'an at dusk, resolute lean scholar Feng Meng in dark scholar robe and tall cloth cap hanging his official cap on the wooden gate beam, his wife and children with bundles waiting beside a small cart, a misty coastline and a tiny boat on the distant sea, resolute farewell mood, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、車服の制度と郡国・県邑の学官設置を奏上する",
+     "shot_en": "wide view of a newly established Han academy courtyard, rows of students in dark scholar robes and tall cloth caps bowing before a fresh timber lecture hall, officials in dark official robes carrying bundles of bamboo slips, Wang Mang in dark official robe with red trim and tall guan crown standing on the steps directing them, autumn sunlight",
+     "scene_ja": "王莽、車服の制度と郡国・県邑の学官設置を奏上する",
+     "prompt_en": "wide view of a newly established Han academy courtyard, rows of students in dark scholar robes and tall cloth caps bowing before a fresh timber lecture hall, officials in dark official robes carrying bundles of bamboo slips, Wang Mang in dark official robe with red trim and tall guan crown standing on the steps directing them, autumn sunlight",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "夏、王莽は車服の制度を定め、郡国・県邑のすべてに学官を置くよう奏上した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, wide view of a newly established Han academy courtyard, rows of students in dark scholar robes and tall cloth caps bowing before a fresh timber lecture hall, officials in dark official robes carrying bundles of bamboo slips, Wang Mang in dark official robe with red trim and tall guan crown standing on the steps directing them, autumn sunlight, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "layout": "6_wide_bottom",
+   "subtitle": "元始四年——皇后冊立、宰衡の号、明堂・辟雍の大造営（4年）",
+   "panels": [
+    {
+     "shot_ja": "二月、王莽の娘が皇后の璽綬を受け、未央宮に入る",
+     "shot_en": "magnificent gate of the Weiyang Palace, the new young empress in ornate dark curved-hem shenyi robe with wide sleeves and elaborate hair bun with jade hairpins stepping down from an imperial carriage, Empress Dowager Wang Zhengjun in ornate dark robe beside her, Wang Mang in dark official robe and tall guan crown bowing before them, crimson carpet, guards and maids in formation, festive spring light",
+     "scene_ja": "二月、王莽の娘が皇后の璽綬を受け、未央宮に入る",
+     "prompt_en": "magnificent gate of the Weiyang Palace, the new young empress in ornate dark curved-hem shenyi robe with wide sleeves and elaborate hair bun with jade hairpins stepping down from an imperial carriage, Empress Dowager Wang Zhengjun in ornate dark robe beside her, Wang Mang in dark official robe and tall guan crown bowing before them, crimson carpet, guards and maids in formation, festive spring light",
+     "characters": [
+      "wang_mang",
+      "wang_zhengjun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "元始四年（4年）二月、王莽の娘が皇后の璽綬を受け、未央宮に入った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, magnificent gate of the Weiyang Palace, the new young empress in ornate dark curved-hem shenyi robe with wide sleeves and elaborate hair bun with jade hairpins stepping down from an imperial carriage, Empress Dowager Wang Zhengjun in ornate dark robe beside her, Wang Mang in dark official robe and tall guan crown bowing before them, crimson carpet, guards and maids in formation, festive spring light, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "吏民八千人余りの上書——安漢公に『宰衡』の号をと請う",
+     "shot_en": "immense crowd of Han officials, scholars and commoners filling the palace avenue before the Weiyang Palace, thousands raising bamboo memorial slips and petition scrolls toward the gate, Wang Shun in dark official robe and tall guan crown presenting a great bundle of memorials, Wang Mang standing calmly in the foreground, banners in the wind, grand scale",
+     "scene_ja": "吏民八千人余りの上書——安漢公に『宰衡』の号をと請う",
+     "prompt_en": "immense crowd of Han officials, scholars and commoners filling the palace avenue before the Weiyang Palace, thousands raising bamboo memorial slips and petition scrolls toward the gate, Wang Shun in dark official robe and tall guan crown presenting a great bundle of memorials, Wang Mang standing calmly in the foreground, banners in the wind, grand scale",
+     "characters": [
+      "wang_mang",
+      "wang_shun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "吏民八千人余りが上書し、王莽に伊尹・周公に倣う『宰衡』の号を請うた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes, immense crowd of Han officials, scholars and commoners filling the palace avenue before the Weiyang Palace, thousands raising bamboo memorial slips and petition scrolls toward the gate, Wang Shun in dark official robe and tall guan crown presenting a great bundle of memorials, Wang Mang standing calmly in the foreground, banners in the wind, grand scale, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、平伏して辞退するも、孔光ら『謙譲は公の常の節なり』と留保",
+     "shot_en": "Han dynasty court hall, Wang Mang in dark official robe with red trim and tall guan crown prostrating himself low on the floor with a humble memorial held above his head, elderly grand tutor Kong Guang in dark official robe and tall guan crown leaning forward to persuade him, ministers in tall caps nodding, red pillars and bronze lamps",
+     "scene_ja": "王莽、平伏して辞退するも、孔光ら『謙譲は公の常の節なり』と留保",
+     "prompt_en": "Han dynasty court hall, Wang Mang in dark official robe with red trim and tall guan crown prostrating himself low on the floor with a humble memorial held above his head, elderly grand tutor Kong Guang in dark official robe and tall guan crown leaning forward to persuade him, ministers in tall caps nodding, red pillars and bronze lamps",
+     "characters": [
+      "wang_mang",
+      "kong_guang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は平伏して辞退したが、孔光らは『謙譲は公の常の節なり』と留めた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, venerable elderly Han grand tutor Kong Guang with white beard in dark official robe and tall guan crown, weary dignified eyes, Han dynasty court hall, Wang Mang in dark official robe with red trim and tall guan crown prostrating himself low on the floor with a humble memorial held above his head, elderly grand tutor Kong Guang in dark official robe and tall guan crown leaning forward to persuade him, ministers in tall caps nodding, red pillars and bronze lamps, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、太后を四季の郊外巡幸に伴い、孤児や寡婦を見舞って金帛を施す",
+     "shot_en": "lively spring excursion outside Chang'an, Empress Dowager Wang Zhengjun in ornate dark robe riding in an open imperial carriage with a joyful expression, Wang Mang in dark official robe and tall guan crown walking humbly beside the carriage, court ladies handing baskets of silk and coins to poor orphans and widows kneeling by a village lane, blossoming trees and warm sunlight",
+     "scene_ja": "王莽、太后を四季の郊外巡幸に伴い、孤児や寡婦を見舞って金帛を施す",
+     "prompt_en": "lively spring excursion outside Chang'an, Empress Dowager Wang Zhengjun in ornate dark robe riding in an open imperial carriage with a joyful expression, Wang Mang in dark official robe and tall guan crown walking humbly beside the carriage, court ladies handing baskets of silk and coins to poor orphans and widows kneeling by a village lane, blossoming trees and warm sunlight",
+     "characters": [
+      "wang_zhengjun",
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は太后を四季の郊外巡幸に伴い、孤児や寡婦を見舞って金帛を施した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, lively spring excursion outside Chang'an, Empress Dowager Wang Zhengjun in ornate dark robe riding in an open imperial carriage with a joyful expression, Wang Mang in dark official robe and tall guan crown walking humbly beside the carriage, court ladies handing baskets of silk and coins to poor orphans and widows kneeling by a village lane, blossoming trees and warm sunlight, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "明堂・辟雍・霊台の造営——学者のための舎宅一万区",
+     "shot_en": "vast construction site of the Han ritual complex, grand timber halls of the Mingtang and Biyong rising on stone platforms with bamboo scaffolding and wooden cranes, thousands of laborers in coarse Han clothes carrying beams and earth, rows of new scholar residences stretching to the horizon, Wang Mang in dark official robe and tall guan crown inspecting plans with officials under a bright sky",
+     "scene_ja": "明堂・辟雍・霊台の造営——学者のための舎宅一万区",
+     "prompt_en": "vast construction site of the Han ritual complex, grand timber halls of the Mingtang and Biyong rising on stone platforms with bamboo scaffolding and wooden cranes, thousands of laborers in coarse Han clothes carrying beams and earth, rows of new scholar residences stretching to the horizon, Wang Mang in dark official robe and tall guan crown inspecting plans with officials under a bright sky",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "明堂・辟雍・霊台を建て、学者のための舎宅一万区を築いた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, vast construction site of the Han ritual complex, grand timber halls of the Mingtang and Biyong rising on stone platforms with bamboo scaffolding and wooden cranes, thousands of laborers in coarse Han clothes carrying beams and earth, rows of new scholar residences stretching to the horizon, Wang Mang in dark official robe and tall guan crown inspecting plans with officials under a bright sky, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "天下の学者千人と黄河治水論——王莽は空論を尊ぶのみ",
+     "shot_en": "Han dynasty lecture hall crowded with scholars in dark scholar robes and tall cloth caps arguing over a large silk river map spread across the floor, one scholar pointing at the river bends while others gesture toward diagrams of channels, Wang Mang in dark official robe and tall guan crown seated above them listening with distant indifferent eyes, scrolls and water diagrams around",
+     "scene_ja": "天下の学者千人と黄河治水論——王莽は空論を尊ぶのみ",
+     "prompt_en": "Han dynasty lecture hall crowded with scholars in dark scholar robes and tall cloth caps arguing over a large silk river map spread across the floor, one scholar pointing at the river bends while others gesture toward diagrams of channels, Wang Mang in dark official robe and tall guan crown seated above them listening with distant indifferent eyes, scrolls and water diagrams around",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "学者千人と治水の策が集まったが、王莽は空論を尊ぶだけで実行しなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, Han dynasty lecture hall crowded with scholars in dark scholar robes and tall cloth caps arguing over a large silk river map spread across the floor, one scholar pointing at the river bends while others gesture toward diagrams of channels, Wang Mang in dark official robe and tall guan crown seated above them listening with distant indifferent eyes, scrolls and water diagrams around, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "layout": "6_wide_top",
+   "subtitle": "元始四年〜五年——西海郡の設置、明堂の大祭、そして九錫（4〜5年）",
+   "panels": [
+    {
+     "shot_ja": "金帛で羌を誘い、西海の地を献じさせて西海郡を置く",
+     "shot_en": "highland frontier beside a vast blue salt lake, a Qiang chieftain in fur-trimmed caftan and fur hat bowing and presenting a bundle of knotted map cords to a Han envoy in dark official robe and tall jinxian guan cap, piles of gold and silk bolts laid on felt blankets, grazing horses and snow-capped mountains under a wide sky",
+     "scene_ja": "金帛で羌を誘い、西海の地を献じさせて西海郡を置く",
+     "prompt_en": "highland frontier beside a vast blue salt lake, a Qiang chieftain in fur-trimmed caftan and fur hat bowing and presenting a bundle of knotted map cords to a Han envoy in dark official robe and tall jinxian guan cap, piles of gold and silk bolts laid on felt blankets, grazing horses and snow-capped mountains under a wide sky",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "金帛で羌を誘い、西海の地を献じさせて西海郡を置いた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, highland frontier beside a vast blue salt lake, a Qiang chieftain in fur-trimmed caftan and fur hat bowing and presenting a bundle of knotted map cords to a Han envoy in dark official robe and tall jinxian guan cap, piles of gold and silk bolts laid on felt blankets, grazing horses and snow-capped mountains under a wide sky, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "新法五十条に違反した者を西海郡へ移住させる——民怨が募る",
+     "shot_en": "long miserable column of displaced Han peasants in patched dark robes trudging westward along a dusty frontier road with carts, furniture and crying children, armored guards with spears driving them on, a distant lonely fortress gate on the frontier horizon, dry wind and barren hills, sorrowful atmosphere",
+     "scene_ja": "新法五十条に違反した者を西海郡へ移住させる——民怨が募る",
+     "prompt_en": "long miserable column of displaced Han peasants in patched dark robes trudging westward along a dusty frontier road with carts, furniture and crying children, armored guards with spears driving them on, a distant lonely fortress gate on the frontier horizon, dry wind and barren hills, sorrowful atmosphere",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "新法五十条に違反した者を西海郡へ移住させ、民は怨みの声を上げ始めた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, long miserable column of displaced Han peasants in patched dark robes trudging westward along a dusty frontier road with carts, furniture and crying children, armored guards with spears driving them on, a distant lonely fortress gate on the frontier horizon, dry wind and barren hills, sorrowful atmosphere, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "元始五年正月、明堂で祫祭——諸侯王・列侯・宗室九百人が参列",
+     "shot_en": "solemn grand sacrifice at the Mingtang, Emperor Ping in dark imperial robe with red trim and tall tongtian crown offering a jade cup before the great ancestral altar, Wang Mang in dark official robe and tall guan crown kneeling close behind, hundreds of Han princes and clan members in ceremonial robes filling the vast hall, bronze vessels and rising incense",
+     "scene_ja": "元始五年正月、明堂で祫祭——諸侯王・列侯・宗室九百人が参列",
+     "prompt_en": "solemn grand sacrifice at the Mingtang, Emperor Ping in dark imperial robe with red trim and tall tongtian crown offering a jade cup before the great ancestral altar, Wang Mang in dark official robe and tall guan crown kneeling close behind, hundreds of Han princes and clan members in ceremonial robes filling the vast hall, bronze vessels and rising incense",
+     "characters": [
+      "ping_di",
+      "wang_mang",
+      "kong_guang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "元始五年（5年）正月、明堂で大祭を行い、宗室九百人余りが参列した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "3boys, frail young teenage Han emperor Liu Kan (Emperor Ping) with clean youthful face in dark imperial robe with red trim and tall tongtian crown, melancholy uneasy eyes, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, venerable elderly Han grand tutor Kong Guang with white beard in dark official robe and tall guan crown, weary dignified eyes, solemn grand sacrifice at the Mingtang, Emperor Ping in dark imperial robe with red trim and tall tongtian crown offering a jade cup before the great ancestral altar, Wang Mang in dark official robe and tall guan crown kneeling close behind, hundreds of Han princes and clan members in ceremonial robes filling the vast hall, bronze vessels and rising incense, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "太師・孔光の薨去——会葬の車一万両",
+     "shot_en": "enormous Han funeral procession for the grand tutor Kong Guang, a massive lacquered coffin carried on a great bier draped in white silk, thousands of mourning carriages and officials in white mourning sashes stretching along the road toward the tomb, white funeral banners, a grief-stricken crowd, monumental sense of scale, grey spring sky",
+     "scene_ja": "太師・孔光の薨去——会葬の車一万両",
+     "prompt_en": "enormous Han funeral procession for the grand tutor Kong Guang, a massive lacquered coffin carried on a great bier draped in white silk, thousands of mourning carriages and officials in white mourning sashes stretching along the road toward the tomb, white funeral banners, a grief-stricken crowd, monumental sense of scale, grey spring sky",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "四月、太師・孔光が薨じ、会葬の車は一万両余りに達した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, enormous Han funeral procession for the grand tutor Kong Guang, a massive lacquered coffin carried on a great bier draped in white silk, thousands of mourning carriages and officials in white mourning sashes stretching along the road toward the tomb, white funeral banners, a grief-stricken crowd, monumental sense of scale, grey spring sky, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "四十八万七千人の上書——王莽は涙を流し、新野の田畑を辞退する",
+     "shot_en": "Han palace audience hall, Wang Mang in dark official robe with red trim and tall guan crown kneeling and weeping with tears streaming down his face while holding up a memorial of refusal, Empress Dowager Wang Zhengjun seated on the dais looking moved, heaps of bamboo memorial slips piled high on both sides of the hall, attendants carrying in more bundles",
+     "scene_ja": "四十八万七千人の上書——王莽は涙を流し、新野の田畑を辞退する",
+     "prompt_en": "Han palace audience hall, Wang Mang in dark official robe with red trim and tall guan crown kneeling and weeping with tears streaming down his face while holding up a memorial of refusal, Empress Dowager Wang Zhengjun seated on the dais looking moved, heaps of bamboo memorial slips piled high on both sides of the hall, attendants carrying in more bundles",
+     "characters": [
+      "wang_mang",
+      "wang_zhengjun"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽が新野の田畑を辞すと、称賛の上書は四十八万七千余人に達した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "礼楽成らば、骸骨を賜い家に帰らん！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, Han palace audience hall, Wang Mang in dark official robe with red trim and tall guan crown kneeling and weeping with tears streaming down his face while holding up a memorial of refusal, Empress Dowager Wang Zhengjun seated on the dais looking moved, heaps of bamboo memorial slips piled high on both sides of the hall, attendants carrying in more bundles, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "五月、王莽に九錫を授く——鸞路・九旒の旗・弓矢・斧鉞・虎賁三百人",
+     "shot_en": "lavish Han investiture ceremony in the palace courtyard, Wang Mang in dark official robe with red trim and tall guan crown bowing deeply to receive the nine bestowals, displayed before him a four-horse ceremonial chariot, nine-tasseled dragon banners, red and black bows and arrows, a crimson axe and golden battle-axe, two wine vessels and three hundred tiger-guard attendants in dark lamellar armor, rows of ministers, golden sunlight",
+     "scene_ja": "五月、王莽に九錫を授く——鸞路・九旒の旗・弓矢・斧鉞・虎賁三百人",
+     "prompt_en": "lavish Han investiture ceremony in the palace courtyard, Wang Mang in dark official robe with red trim and tall guan crown bowing deeply to receive the nine bestowals, displayed before him a four-horse ceremonial chariot, nine-tasseled dragon banners, red and black bows and arrows, a crimson axe and golden battle-axe, two wine vessels and three hundred tiger-guard attendants in dark lamellar armor, rows of ministers, golden sunlight",
+     "characters": [
+      "wang_mang",
+      "wang_shun",
+      "zhen_feng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "五月、王莽に九錫が授けられ、鸞路・九旒の旗・弓矢・斧鉞・虎賁三百人が賜われた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "3boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes, stern forceful middle-aged Han minister Zhen Feng with neat beard in dark official robe and tall jinxian guan cap, cold ambitious eyes, lavish Han investiture ceremony in the palace courtyard, Wang Mang in dark official robe with red trim and tall guan crown bowing deeply to receive the nine bestowals, displayed before him a four-horse ceremonial chariot, nine-tasseled dragon banners, red and black bows and arrows, a crimson axe and golden battle-axe, two wine vessels and three hundred tiger-guard attendants in dark lamellar armor, rows of ministers, golden sunlight, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "layout": "6_classic",
+   "subtitle": "元始五年——偽りの歌謡三万言、傅太后の墓暴き、そして平帝の不満（5年）",
+   "panels": [
+    {
+     "shot_ja": "風俗視察使・王惲ら帰還し、王莽を讃える歌謡三万言を献じる",
+     "shot_en": "Han dynasty court hall, eight travel-worn imperial inspectors in dark official robes and tall caps kneeling in a row, their leader presenting a towering pile of bamboo slips and silk scrolls of fabricated folk songs to the throne, Wang Mang in dark official robe with red trim and tall guan crown standing modestly to the side, ministers applauding",
+     "scene_ja": "風俗視察使・王惲ら帰還し、王莽を讃える歌謡三万言を献じる",
+     "prompt_en": "Han dynasty court hall, eight travel-worn imperial inspectors in dark official robes and tall caps kneeling in a row, their leader presenting a towering pile of bamboo slips and silk scrolls of fabricated folk songs to the throne, Wang Mang in dark official robe with red trim and tall guan crown standing modestly to the side, ministers applauding",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王惲ら八人の視察使は帰還し、王莽を讃える歌謡三万言を献じた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, Han dynasty court hall, eight travel-worn imperial inspectors in dark official robes and tall caps kneeling in a row, their leader presenting a towering pile of bamboo slips and silk scrolls of fabricated folk songs to the throne, Wang Mang in dark official robe with red trim and tall guan crown standing modestly to the side, ministers applauding, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "瑞祥を献じなかった班稚は官を辞し、災害を報じた公孫閎は獄に下る",
+     "shot_en": "plain Han provincial office, middle-aged governor Ban Zhi in dark official robe and tall jinxian guan cap calmly laying down his seal and official cap on the table and bowing in farewell, while through the shadowy background a prison door closes on the upright governor Gongsun Hong being led away in chains, stark contrast of quiet resignation and grim punishment",
+     "scene_ja": "瑞祥を献じなかった班稚は官を辞し、災害を報じた公孫閎は獄に下る",
+     "prompt_en": "plain Han provincial office, middle-aged governor Ban Zhi in dark official robe and tall jinxian guan cap calmly laying down his seal and official cap on the table and bowing in farewell, while through the shadowy background a prison door closes on the upright governor Gongsun Hong being led away in chains, stark contrast of quiet resignation and grim punishment",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "瑞祥を献じなかった班稚は官を辞し、災害を報じた公孫閎は獄に下った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, plain Han provincial office, middle-aged governor Ban Zhi in dark official robe and tall jinxian guan cap calmly laying down his seal and official cap on the table and bowing in farewell, while through the shadowy background a prison door closes on the upright governor Gongsun Hong being led away in chains, stark contrast of quiet resignation and grim punishment, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、傅太后と丁姫の墓を暴く——玉衣を剥ぎ、二十日で平地に均す",
+     "shot_en": "massive grim exhumation of a grand imperial tomb outside Chang'an, hundreds of laborers in coarse Han clothes tearing down the huge burial mound with picks and baskets, rich lacquered coffins smashed open, pearl-and-jade burial garments stripped away and tossed aside, Wang Mang in dark official robe with red trim and tall guan crown standing on a litter overlooking the leveled ground with a cold face, dust filling the air",
+     "scene_ja": "王莽、傅太后と丁姫の墓を暴く——玉衣を剥ぎ、二十日で平地に均す",
+     "prompt_en": "massive grim exhumation of a grand imperial tomb outside Chang'an, hundreds of laborers in coarse Han clothes tearing down the huge burial mound with picks and baskets, rich lacquered coffins smashed open, pearl-and-jade burial garments stripped away and tossed aside, Wang Mang in dark official robe with red trim and tall guan crown standing on a litter overlooking the leveled ground with a cold face, dust filling the air",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は傅太后と丁姫の墓を暴き、天子の玉衣を剥いで二十日で平地に均した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, massive grim exhumation of a grand imperial tomb outside Chang'an, hundreds of laborers in coarse Han clothes tearing down the huge burial mound with picks and baskets, rich lacquered coffins smashed open, pearl-and-jade burial garments stripped away and tossed aside, Wang Mang in dark official robe with red trim and tall guan crown standing on a litter overlooking the leveled ground with a cold face, dust filling the air, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "成長した平帝、生母・衛后を隔絶した王莽への不満を募らせる",
+     "shot_en": "lonely moonlit chamber inside the Weiyang Palace, young teenage Emperor Ping in dark imperial robe with red trim and tall tongtian crown sitting alone by a lattice window holding a small keepsake close to his chest, an untouched meal on a low table, his thin face bitter and resentful, long dark shadows of palace attendants beyond the screen",
+     "scene_ja": "成長した平帝、生母・衛后を隔絶した王莽への不満を募らせる",
+     "prompt_en": "lonely moonlit chamber inside the Weiyang Palace, young teenage Emperor Ping in dark imperial robe with red trim and tall tongtian crown sitting alone by a lattice window holding a small keepsake close to his chest, an untouched meal on a low table, his thin face bitter and resentful, long dark shadows of palace attendants beyond the screen",
+     "characters": [
+      "ping_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "平帝は年長となるにつれ、生母・衛后を隔絶した王莽を恨んで喜ばなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, frail young teenage Han emperor Liu Kan (Emperor Ping) with clean youthful face in dark imperial robe with red trim and tall tongtian crown, melancholy uneasy eyes, lonely moonlit chamber inside the Weiyang Palace, young teenage Emperor Ping in dark imperial robe with red trim and tall tongtian crown sitting alone by a lattice window holding a small keepsake close to his chest, an untouched meal on a low table, his thin face bitter and resentful, long dark shadows of palace attendants beyond the screen, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "十二月、臘日——王莽、椒酒に毒を仕込んで平帝に献ずる",
+     "shot_en": "tense dim palace chamber during the winter la festival, Wang Mang in dark official robe with red trim and tall guan crown kneeling with a respectful smile and offering a lacquered cup of pepper wine on a tray to young Emperor Ping seated on a couch, a faint dark ripple in the wine, the emperor reaching out with hesitation, candlelight and long sinister shadows",
+     "scene_ja": "十二月、臘日——王莽、椒酒に毒を仕込んで平帝に献ずる",
+     "prompt_en": "tense dim palace chamber during the winter la festival, Wang Mang in dark official robe with red trim and tall guan crown kneeling with a respectful smile and offering a lacquered cup of pepper wine on a tray to young Emperor Ping seated on a couch, a faint dark ripple in the wine, the emperor reaching out with hesitation, candlelight and long sinister shadows",
+     "characters": [
+      "wang_mang",
+      "ping_di"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "十二月の臘日、王莽は椒酒に毒を仕込み、平帝に献上した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "陛下、歳の無事を祝してこの一杯を。",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, frail young teenage Han emperor Liu Kan (Emperor Ping) with clean youthful face in dark imperial robe with red trim and tall tongtian crown, melancholy uneasy eyes, tense dim palace chamber during the winter la festival, Wang Mang in dark official robe with red trim and tall guan crown kneeling with a respectful smile and offering a lacquered cup of pepper wine on a tray to young Emperor Ping seated on a couch, a faint dark ripple in the wine, the emperor reaching out with hesitation, candlelight and long sinister shadows, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "平帝の発病——王莽は金滕に『身代わり』の祈願文を納める芝居",
+     "shot_en": "deep palace hall, young Emperor Ping lying pale and unconscious behind a gauze curtain, Wang Mang in dark official robe with red trim and tall guan crown kneeling before the ancestral altar with a prayer tablet and solemnly sealing it inside a gold-bound box on the front hall, tearful theatrical expression, ministers watching in respectful silence, incense smoke",
+     "scene_ja": "平帝の発病——王莽は金滕に『身代わり』の祈願文を納める芝居",
+     "prompt_en": "deep palace hall, young Emperor Ping lying pale and unconscious behind a gauze curtain, Wang Mang in dark official robe with red trim and tall guan crown kneeling before the ancestral altar with a prayer tablet and solemnly sealing it inside a gold-bound box on the front hall, tearful theatrical expression, ministers watching in respectful silence, incense smoke",
+     "characters": [
+      "wang_mang",
+      "ping_di"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は泰畤に身代わりを祈り、その冊文を金滕に封じて前殿に置いた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, frail young teenage Han emperor Liu Kan (Emperor Ping) with clean youthful face in dark imperial robe with red trim and tall tongtian crown, melancholy uneasy eyes, deep palace hall, young Emperor Ping lying pale and unconscious behind a gauze curtain, Wang Mang in dark official robe with red trim and tall guan crown kneeling before the ancestral altar with a prayer tablet and solemnly sealing it inside a gold-bound box on the front hall, tearful theatrical expression, ministers watching in respectful silence, incense smoke, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "layout": "6_wide_bottom",
+   "subtitle": "元始五年十二月〜居摂元年——平帝崩御、白石の符命、そして孺子の擁立（5〜6年）",
+   "panels": [
+    {
+     "shot_ja": "平帝崩御——未央宮に喪が満ち、王莽は百官に三年の喪を命じる",
+     "shot_en": "vast mourning hall of the Weiyang Palace, white mourning banners and curtains hanging from the rafters, the covered imperial coffin resting on a high dais before a long line of weeping Han officials in white mourning sashes, Wang Mang in dark official robe with red trim and tall guan crown standing before the coffin reading an edict with a grave face, cold winter light",
+     "scene_ja": "平帝崩御——未央宮に喪が満ち、王莽は百官に三年の喪を命じる",
+     "prompt_en": "vast mourning hall of the Weiyang Palace, white mourning banners and curtains hanging from the rafters, the covered imperial coffin resting on a high dais before a long line of weeping Han officials in white mourning sashes, Wang Mang in dark official robe with red trim and tall guan crown standing before the coffin reading an edict with a grave face, cold winter light",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "十二月、平帝が未央宮で崩御し、王莽は天下に大赦を下して三年の喪を服させた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, vast mourning hall of the Weiyang Palace, white mourning banners and curtains hanging from the rafters, the covered imperial coffin resting on a high dais before a long line of weeping Han officials in white mourning sashes, Wang Mang in dark official robe with red trim and tall guan crown standing before the coffin reading an edict with a grave face, cold winter light, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "太后と群臣、後継ぎを議す——王莽『兄弟は後継ぎとなれず』",
+     "shot_en": "long Han palace council hall, Empress Dowager Wang Zhengjun in ornate dark robe seated behind a curtain, Wang Mang in dark official robe with red trim and tall guan crown standing commandingly before a crowd of Han princes and ministers in dark robes and tall caps debating among rows of bamboo registers, several young royal youths standing in the background, tense political atmosphere",
+     "scene_ja": "太后と群臣、後継ぎを議す——王莽『兄弟は後継ぎとなれず』",
+     "prompt_en": "long Han palace council hall, Empress Dowager Wang Zhengjun in ornate dark robe seated behind a curtain, Wang Mang in dark official robe with red trim and tall guan crown standing commandingly before a crowd of Han princes and ministers in dark robes and tall caps debating among rows of bamboo registers, several young royal youths standing in the background, tense political atmosphere",
+     "characters": [
+      "wang_zhengjun",
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "太后と群臣が後継ぎを議し、王莽は『兄弟は後継ぎとなれず』と玄孫二十三人を集めさせた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, long Han palace council hall, Empress Dowager Wang Zhengjun in ornate dark robe seated behind a curtain, Wang Mang in dark official robe with red trim and tall guan crown standing commandingly before a crowd of Han princes and ministers in dark robes and tall caps debating among rows of bamboo registers, several young royal youths standing in the background, tense political atmosphere, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "武功県の井戸から白石が出現——『安漢公莽に告ぐ、皇帝となれ』の丹書",
+     "shot_en": "chilly dawn in a small Han county village, a village elder and the county chief in dark official robe and tall cloth cap leaning over a stone well where a round white stone with faint red markings is lifted on a rope, a crowd of villagers in coarse Han clothes kneeling in awe, thatched roofs and bare trees, eerie pale light",
+     "scene_ja": "武功県の井戸から白石が出現——『安漢公莽に告ぐ、皇帝となれ』の丹書",
+     "prompt_en": "chilly dawn in a small Han county village, a village elder and the county chief in dark official robe and tall cloth cap leaning over a stone well where a round white stone with faint red markings is lifted on a rope, a crowd of villagers in coarse Han clothes kneeling in awe, thatched roofs and bare trees, eerie pale light",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "武功県の井戸から、『安漢公莽に告ぐ、皇帝となれ』と丹書された白石が現れた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, chilly dawn in a small Han county village, a village elder and the county chief in dark official robe and tall cloth cap leaning over a stone well where a round white stone with faint red markings is lifted on a rope, a crowd of villagers in coarse Han clothes kneeling in awe, thatched roofs and bare trees, eerie pale light, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "太后『これは天下を欺くものなり！』——王舜『事すでにここに至る』",
+     "shot_en": "tense palace chamber in Changle Palace, Empress Dowager Wang Zhengjun in ornate dark robe striking the armrest of her seat in anger and pointing at a white stone and memorial scroll on the floor, Wang Shun in dark official robe and tall guan crown bowing low with a pained determined face, attendants shrinking back, dramatic confrontation",
+     "scene_ja": "太后『これは天下を欺くものなり！』——王舜『事すでにここに至る』",
+     "prompt_en": "tense palace chamber in Changle Palace, Empress Dowager Wang Zhengjun in ornate dark robe striking the armrest of her seat in anger and pointing at a white stone and memorial scroll on the floor, Wang Shun in dark official robe and tall guan crown bowing low with a pained determined face, attendants shrinking back, dramatic confrontation",
+     "characters": [
+      "wang_zhengjun",
+      "wang_shun"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は群公に白石を太后へ奏上させたが、太后は激怒して拒んだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "これは天下を欺くものなり！ 実行してはならぬ！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes, tense palace chamber in Changle Palace, Empress Dowager Wang Zhengjun in ornate dark robe striking the armrest of her seat in anger and pointing at a white stone and memorial scroll on the floor, Wang Shun in dark official robe and tall guan crown bowing low with a pained determined face, attendants shrinking back, dramatic confrontation, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、天子の袞冕・斧依の前に南面して『仮皇帝』と称する",
+     "shot_en": "majestic throne hall of the Weiyang Palace, Wang Mang in full ceremonial imperial robe and beaded crown standing before a great screen painted with a crimson axe pattern, facing south upon the dais as rows of Han ministers in dark robes and tall caps kneel and bow to him, Wang Shun and Zhen Feng leading the homage, crimson banners and incense burners, tense usurping grandeur",
+     "scene_ja": "王莽、天子の袞冕・斧依の前に南面して『仮皇帝』と称する",
+     "prompt_en": "majestic throne hall of the Weiyang Palace, Wang Mang in full ceremonial imperial robe and beaded crown standing before a great screen painted with a crimson axe pattern, facing south upon the dais as rows of Han ministers in dark robes and tall caps kneel and bow to him, Wang Shun and Zhen Feng leading the homage, crimson banners and incense burners, tense usurping grandeur",
+     "characters": [
+      "wang_mang",
+      "wang_shun",
+      "zhen_feng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "泉陵侯・劉慶の上書を容れ、王莽は天子の袞冕を着て南面し、『仮皇帝』と称した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "3boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes, stern forceful middle-aged Han minister Zhen Feng with neat beard in dark official robe and tall jinxian guan cap, cold ambitious eyes, majestic throne hall of the Weiyang Palace, Wang Mang in full ceremonial imperial robe and beaded crown standing before a great screen painted with a crimson axe pattern, facing south upon the dais as rows of Han ministers in dark robes and tall caps kneel and bow to him, Wang Shun and Zhen Feng leading the homage, crimson banners and incense burners, tense usurping grandeur, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "居摂元年三月、二歳の劉嬰を皇太子『孺子』と号する",
+     "shot_en": "solemn hall of the Weiyang Palace, tiny toddler Liu Ying in a small dark red-trimmed princely robe with two little topknots held on the lap of a nurse before the throne, Wang Mang in dark official robe with red trim and tall guan crown standing over the child with a paternal smile and resting a hand on his small shoulder, ministers bowing low beneath them, golden palace lamps",
+     "scene_ja": "居摂元年三月、二歳の劉嬰を皇太子『孺子』と号する",
+     "prompt_en": "solemn hall of the Weiyang Palace, tiny toddler Liu Ying in a small dark red-trimmed princely robe with two little topknots held on the lap of a nurse before the throne, Wang Mang in dark official robe with red trim and tall guan crown standing over the child with a paternal smile and resting a hand on his small shoulder, ministers bowing low beneath them, golden palace lamps",
+     "characters": [
+      "wang_mang",
+      "ru_zi"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "居摂元年（6年）三月、わずか二歳の劉嬰を『孺子』と号し、皇太子とした。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, tiny Han toddler prince Liu Ying (Ruzi) around two years old with round innocent face, hair in two small topknots, tiny dark red-trimmed princely robe, solemn hall of the Weiyang Palace, tiny toddler Liu Ying in a small dark red-trimmed princely robe with two little topknots held on the lap of a nurse before the throne, Wang Mang in dark official robe with red trim and tall guan crown standing over the child with a paternal smile and resting a hand on his small shoulder, ministers bowing low beneath them, golden palace lamps, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "layout": "6_wide_top",
+   "subtitle": "居摂元年〜二年——劉崇の挙兵、改鋳、そして翟義の檄文（6〜7年）",
+   "panels": [
+    {
+     "shot_ja": "劉崇、宛に敗死——張竦の名文で劉嘉が列侯に封じられる",
+     "shot_en": "bustling Chang'an street before a government notice wall, dignified nobleman Liu Jia in dark princely robe with red trim receiving a marquis seal from an official, sly scholar Zhang Song in dark scholar robe and tall cloth cap holding a brush and a long newly written memorial, citizens crowding around reading the posted document and whispering ironically, a distant glimpse of smoke rising over the city of Wan",
+     "scene_ja": "劉崇、宛に敗死——張竦の名文で劉嘉が列侯に封じられる",
+     "prompt_en": "bustling Chang'an street before a government notice wall, dignified nobleman Liu Jia in dark princely robe with red trim receiving a marquis seal from an official, sly scholar Zhang Song in dark scholar robe and tall cloth cap holding a brush and a long newly written memorial, citizens crowding around reading the posted document and whispering ironically, a distant glimpse of smoke rising over the city of Wan",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "劉崇は宛に敗れ、親族の劉嘉は張竦の名文で逆に列侯に封じられた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "封爵を望むなら張伯松を訪ねよ！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, bustling Chang'an street before a government notice wall, dignified nobleman Liu Jia in dark princely robe with red trim receiving a marquis seal from an official, sly scholar Zhang Song in dark scholar robe and tall cloth cap holding a brush and a long newly written memorial, citizens crowding around reading the posted document and whispering ironically, a distant glimpse of smoke rising over the city of Wan, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "居摂二年、錯刀・契刀・大銭を鋳造——私鋳が横行し、黄金私蔵を禁ず",
+     "shot_en": "dark Han dynasty mint workshop, bronze molds and cutting tools scattered on wooden benches, craftsmen in coarse dark clothes pouring molten bronze into knife-shaped and round coin molds, a stern official in dark official robe and tall jinxian guan cap inspecting, worried citizens handing over gold ingots at a government counter in the background, smoky torchlight",
+     "scene_ja": "居摂二年、錯刀・契刀・大銭を鋳造——私鋳が横行し、黄金私蔵を禁ず",
+     "prompt_en": "dark Han dynasty mint workshop, bronze molds and cutting tools scattered on wooden benches, craftsmen in coarse dark clothes pouring molten bronze into knife-shaped and round coin molds, a stern official in dark official robe and tall jinxian guan cap inspecting, worried citizens handing over gold ingots at a government counter in the background, smoky torchlight",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "居摂二年（7年）、錯刀・契刀・大銭を鋳て五銖銭と併用し、私鋳が続出した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, dark Han dynasty mint workshop, bronze molds and cutting tools scattered on wooden benches, craftsmen in coarse dark clothes pouring molten bronze into knife-shaped and round coin molds, a stern official in dark official robe and tall jinxian guan cap inspecting, worried citizens handing over gold ingots at a government counter in the background, smoky torchlight, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "東郡太守・翟義、甥の陳豊と謀り『義として国に殉じん』と決起する",
+     "shot_en": "inside a dim Eastern Commandery official hall, fierce governor Zhai Yi in dark official robe over dark lamellar armor pointing at a map on the wall as he addresses his nephew, brave young warrior Chen Feng in dark lamellar armor kneeling with a clenched fist and blazing eyes, a sword and a bundle of bamboo slips on the table, candlelight, resolute atmosphere",
+     "scene_ja": "東郡太守・翟義、甥の陳豊と謀り『義として国に殉じん』と決起する",
+     "prompt_en": "inside a dim Eastern Commandery official hall, fierce governor Zhai Yi in dark official robe over dark lamellar armor pointing at a map on the wall as he addresses his nephew, brave young warrior Chen Feng in dark lamellar armor kneeling with a clenched fist and blazing eyes, a sword and a bundle of bamboo slips on the table, candlelight, resolute atmosphere",
+     "characters": [
+      "zhai_yi",
+      "chen_feng"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "東郡太守・翟義は甥の陳豊と謀り、王莽討伐の旗を挙げた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "義として国のために逆賊を討ち、社稷を安んぜん！",
+       "max_chars": 10,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, fierce righteous middle-aged Han governor Zhai Yi with short beard in dark official robe over dark lamellar armor and military cap, burning loyal eyes, brave vigorous young Han warrior Chen Feng around eighteen with youthful face in dark lamellar armor and military cap, fearless eyes, inside a dim Eastern Commandery official hall, fierce governor Zhai Yi in dark official robe over dark lamellar armor pointing at a map on the wall as he addresses his nephew, brave young warrior Chen Feng in dark lamellar armor kneeling with a clenched fist and blazing eyes, a sword and a bundle of bamboo slips on the table, candlelight, resolute atmosphere, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "都試の日、都観県令を斬り、劉信を天子に立てて檄文を飛ばす",
+     "shot_en": "dramatic uprising at the Eastern Commandery military review ground, fierce Zhai Yi in dark lamellar armor raising a bloodied sword atop a wooden platform, young Chen Feng beside him holding up a tall rebel banner, nobleman Liu Xin in dark princely robe with red trim standing beneath it as newly proclaimed emperor, armored soldiers raising spears and shouting, autumn dust and fluttering proclamation sheets",
+     "scene_ja": "都試の日、都観県令を斬り、劉信を天子に立てて檄文を飛ばす",
+     "prompt_en": "dramatic uprising at the Eastern Commandery military review ground, fierce Zhai Yi in dark lamellar armor raising a bloodied sword atop a wooden platform, young Chen Feng beside him holding up a tall rebel banner, nobleman Liu Xin in dark princely robe with red trim standing beneath it as newly proclaimed emperor, armored soldiers raising spears and shouting, autumn dust and fluttering proclamation sheets",
+     "characters": [
+      "zhai_yi",
+      "chen_feng",
+      "liu_xin"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "翟義は劉信を天子に擁立し、『王莽、平帝を毒殺せり』と檄を飛ばした。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "3boys, fierce righteous middle-aged Han governor Zhai Yi with short beard in dark official robe over dark lamellar armor and military cap, burning loyal eyes, brave vigorous young Han warrior Chen Feng around eighteen with youthful face in dark lamellar armor and military cap, fearless eyes, proud middle-aged Han nobleman Liu Xin with neat beard in dark princely robe with red trim and tall guan crown, ambitious restless eyes, dramatic uprising at the Eastern Commandery military review ground, fierce Zhai Yi in dark lamellar armor raising a bloodied sword atop a wooden platform, young Chen Feng beside him holding up a tall rebel banner, nobleman Liu Xin in dark princely robe with red trim standing beneath it as newly proclaimed emperor, armored soldiers raising spears and shouting, autumn dust and fluttering proclamation sheets, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "山陽に至るまで軍勢十数万——群国は震撼する",
+     "shot_en": "vast rebel army of over a hundred thousand marching westward along a broad plain, dense forest of spears and banners with Zhai Yi, Chen Feng and Liu Xin riding at the head in armor and princely robe, villages and townsfolk watching from the roadside, distant hills and huge dust clouds under a dramatic sky, epic scale",
+     "scene_ja": "山陽に至るまで軍勢十数万——群国は震撼する",
+     "prompt_en": "vast rebel army of over a hundred thousand marching westward along a broad plain, dense forest of spears and banners with Zhai Yi, Chen Feng and Liu Xin riding at the head in armor and princely robe, villages and townsfolk watching from the roadside, distant hills and huge dust clouds under a dramatic sky, epic scale",
+     "characters": [
+      "zhai_yi",
+      "chen_feng",
+      "liu_xin"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "群国は震撼し、山陽に至る頃には軍勢は十数万に膨れ上がった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "3boys, fierce righteous middle-aged Han governor Zhai Yi with short beard in dark official robe over dark lamellar armor and military cap, burning loyal eyes, brave vigorous young Han warrior Chen Feng around eighteen with youthful face in dark lamellar armor and military cap, fearless eyes, proud middle-aged Han nobleman Liu Xin with neat beard in dark princely robe with red trim and tall guan crown, ambitious restless eyes, vast rebel army of over a hundred thousand marching westward along a broad plain, dense forest of spears and banners with Zhai Yi, Chen Feng and Liu Xin riding at the head in armor and princely robe, villages and townsfolk watching from the roadside, distant hills and huge dust clouds under a dramatic sky, epic scale, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、震え上がり食事も喉を通らぬ——太后『王莽も自らの危うさを悟った』",
+     "shot_en": "dim chamber in the Weiyang Palace, Wang Mang in dark official robe with red trim and tall guan crown slumped over a low table covered with untouched dishes of food, his face pale and shaken, hands gripping the table edge, while Empress Dowager Wang Zhengjun in ornate dark robe stands at the side with a cold knowing look, attendants silent in the shadows",
+     "scene_ja": "王莽、震え上がり食事も喉を通らぬ——太后『王莽も自らの危うさを悟った』",
+     "prompt_en": "dim chamber in the Weiyang Palace, Wang Mang in dark official robe with red trim and tall guan crown slumped over a low table covered with untouched dishes of food, his face pale and shaken, hands gripping the table edge, while Empress Dowager Wang Zhengjun in ornate dark robe stands at the side with a cold knowing look, attendants silent in the shadows",
+     "characters": [
+      "wang_mang",
+      "wang_zhengjun"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は震え上がり、食事も喉を通らなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "人の心は隔たらぬ。王莽も自らの危うさを悟ったのだ。",
+       "max_chars": 10,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, dim chamber in the Weiyang Palace, Wang Mang in dark official robe with red trim and tall guan crown slumped over a low table covered with untouched dishes of food, his face pale and shaken, hands gripping the table edge, while Empress Dowager Wang Zhengjun in ornate dark robe stands at the side with a cold knowing look, attendants silent in the shadows, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "layout": "6_classic",
+   "subtitle": "居摂二年〜初始元年——三輔の炎、翟義の敗死、五等爵の封（7〜8年）",
+   "panels": [
+    {
+     "shot_ja": "王莽、王邑・孫建ら七将軍を東へ、王級らを西へ遣わす",
+     "shot_en": "grand Han military review in the palace courtyard, seven generals in dark lamellar armor and military caps standing in a row before the palace steps, bold Wang Yi and veteran Sun Jian stepping forward to receive tall feathered command batons from Wang Mang in dark official robe with red trim and tall guan crown, ranks of armored cavalry behind them, crimson banners and drums, urgent mobilization",
+     "scene_ja": "王莽、王邑・孫建ら七将軍を東へ、王級らを西へ遣わす",
+     "prompt_en": "grand Han military review in the palace courtyard, seven generals in dark lamellar armor and military caps standing in a row before the palace steps, bold Wang Yi and veteran Sun Jian stepping forward to receive tall feathered command batons from Wang Mang in dark official robe with red trim and tall guan crown, ranks of armored cavalry behind them, crimson banners and drums, urgent mobilization",
+     "characters": [
+      "wang_mang",
+      "wang_yi",
+      "sun_jian"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は王邑・孫建ら七将軍を東へ、王級らを西へ遣わした。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "3boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, burly capable middle-aged Han general Wang Yi with short beard in dark lamellar armor and military cap, confident loyal eyes, veteran stern middle-aged Han general Sun Jian with grizzled beard in dark lamellar armor and military cap, disciplined eyes, grand Han military review in the palace courtyard, seven generals in dark lamellar armor and military caps standing in a row before the palace steps, bold Wang Yi and veteran Sun Jian stepping forward to receive tall feathered command batons from Wang Mang in dark official robe with red trim and tall guan crown, ranks of armored cavalry behind them, crimson banners and drums, urgent mobilization, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "三輔の趙明・霍鴻ら二十三県で蜂起——火煙、未央宮からも見ゆ",
+     "shot_en": "nightmarish night view from the high terrace of the Weiyang Palace, flames and thick smoke rising from burning government offices across the capital region, rough rebel leader Zhao Ming in dark coarse robe and cloth headband raising a sword on a distant hill among a surging crowd of rebels, dark silhouettes of Chang'an watchtowers in the foreground, orange firelight against a black sky, epic chaos",
+     "scene_ja": "三輔の趙明・霍鴻ら二十三県で蜂起——火煙、未央宮からも見ゆ",
+     "prompt_en": "nightmarish night view from the high terrace of the Weiyang Palace, flames and thick smoke rising from burning government offices across the capital region, rough rebel leader Zhao Ming in dark coarse robe and cloth headband raising a sword on a distant hill among a surging crowd of rebels, dark silhouettes of Chang'an watchtowers in the foreground, orange firelight against a black sky, epic chaos",
+     "characters": [
+      "zhao_ming"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "三輔の趙明・霍鴻らが二十三県で蜂起し、火煙は未央宮からも見えた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, rough bold middle-aged Han rebel leader Zhao Ming with unkempt short beard and cloth headband in dark coarse robe over leather armor, defiant eyes, nightmarish night view from the high terrace of the Weiyang Palace, flames and thick smoke rising from burning government offices across the capital region, rough rebel leader Zhao Ming in dark coarse robe and cloth headband raising a sword on a distant hill among a surging crowd of rebels, dark silhouettes of Chang'an watchtowers in the foreground, orange firelight against a black sky, epic chaos, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、孺子を抱いて郊廟に祈る——『大誥』を布告し『周公の故事』を説く",
+     "shot_en": "solemn ancestral altar in the palace courtyard at dawn, Wang Mang in dark official robe with red trim and tall guan crown holding tiny toddler Ruzi Liu Ying in his arms before the smoking incense altar and bowing his head in fervent prayer, rows of ministers in dark official robes and tall caps kneeling behind him, a long unrolled bamboo scroll of the Great Proclamation displayed on a stand, tense religious atmosphere",
+     "scene_ja": "王莽、孺子を抱いて郊廟に祈る——『大誥』を布告し『周公の故事』を説く",
+     "prompt_en": "solemn ancestral altar in the palace courtyard at dawn, Wang Mang in dark official robe with red trim and tall guan crown holding tiny toddler Ruzi Liu Ying in his arms before the smoking incense altar and bowing his head in fervent prayer, rows of ministers in dark official robes and tall caps kneeling behind him, a long unrolled bamboo scroll of the Great Proclamation displayed on a stand, tense religious atmosphere",
+     "characters": [
+      "wang_mang",
+      "ru_zi"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は毎日孺子を抱いて郊廟に祈り、『大誥』を布告して周公の故事を説いた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, tiny Han toddler prince Liu Ying (Ruzi) around two years old with round innocent face, hair in two small topknots, tiny dark red-trimmed princely robe, solemn ancestral altar in the palace courtyard at dawn, Wang Mang in dark official robe with red trim and tall guan crown holding tiny toddler Ruzi Liu Ying in his arms before the smoking incense altar and bowing his head in fervent prayer, rows of ministers in dark official robes and tall caps kneeling behind him, a long unrolled bamboo scroll of the Great Proclamation displayed on a stand, tense religious atmosphere, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "菑の戦いで劉璜斬られ、十二月、翟義は圉城で敗れ陳の市に晒される",
+     "shot_en": "fierce battle climax at the walled town of Yu, government cavalry in dark lamellar armor under Wang Yi's banner overrunning the last rebel barricades, smoke and fallen banners, Zhai Yi in armor fighting on foot with a broken spear, defiant to the last, while in the foreground the severed head of rebel Marquis Liu Huang is displayed on a pole, dramatic tragic battle scene",
+     "scene_ja": "菑の戦いで劉璜斬られ、十二月、翟義は圉城で敗れ陳の市に晒される",
+     "prompt_en": "fierce battle climax at the walled town of Yu, government cavalry in dark lamellar armor under Wang Yi's banner overrunning the last rebel barricades, smoke and fallen banners, Zhai Yi in armor fighting on foot with a broken spear, defiant to the last, while in the foreground the severed head of rebel Marquis Liu Huang is displayed on a pole, dramatic tragic battle scene",
+     "characters": [
+      "zhai_yi",
+      "wang_yi"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "菑で劉璜が斬られ、十二月、翟義は圉城に敗れ、陳の市で遺骸を晒された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, fierce righteous middle-aged Han governor Zhai Yi with short beard in dark official robe over dark lamellar armor and military cap, burning loyal eyes, burly capable middle-aged Han general Wang Yi with short beard in dark lamellar armor and military cap, confident loyal eyes, fierce battle climax at the walled town of Yu, government cavalry in dark lamellar armor under Wang Yi's banner overrunning the last rebel barricades, smoke and fallen banners, Zhai Yi in armor fighting on foot with a broken spear, defiant to the last, while in the foreground the severed head of rebel Marquis Liu Huang is displayed on a pole, dramatic tragic battle scene, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王邑ら帰還、趙明らを滅ぼす——白虎殿の酒宴と功臣三百九十五人の五等爵",
+     "shot_en": "grand banquet in the White Tiger Hall of the Weiyang Palace, Wang Mang in dark official robe with red trim and tall guan crown seated on a raised dais raising a wine cup, generals Wang Yi and Sun Jian and rows of triumphant officers in dark official robes and armor feasting at low tables, red lacquer wine cups, musicians and dancers, golden lamplight, joyful victorious atmosphere",
+     "scene_ja": "王邑ら帰還、趙明らを滅ぼす——白虎殿の酒宴と功臣三百九十五人の五等爵",
+     "prompt_en": "grand banquet in the White Tiger Hall of the Weiyang Palace, Wang Mang in dark official robe with red trim and tall guan crown seated on a raised dais raising a wine cup, generals Wang Yi and Sun Jian and rows of triumphant officers in dark official robes and armor feasting at low tables, red lacquer wine cups, musicians and dancers, golden lamplight, joyful victorious atmosphere",
+     "characters": [
+      "wang_mang",
+      "wang_yi",
+      "sun_jian"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "八年二月、趙明らも滅び、王莽は白虎殿で将帥を労い、功臣三百九十五人を封じた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "3boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, burly capable middle-aged Han general Wang Yi with short beard in dark lamellar armor and military cap, confident loyal eyes, veteran stern middle-aged Han general Sun Jian with grizzled beard in dark lamellar armor and military cap, disciplined eyes, grand banquet in the White Tiger Hall of the Weiyang Palace, Wang Mang in dark official robe with red trim and tall guan crown seated on a raised dais raising a wine cup, generals Wang Yi and Sun Jian and rows of triumphant officers in dark official robes and armor feasting at low tables, red lacquer wine cups, musicians and dancers, golden lamplight, joyful victorious atmosphere, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "翟方進の墓を暴き棺を焼く——翟義らの遺骸を五カ所に埋め木標を建てる",
+     "shot_en": "grim desolate night at the ruined ancestral tomb of Zhai Fangjin, soldiers in dark lamellar armor smashing the stone tomb gate and dragging a lacquered coffin out to burn, flames leaping from the coffin, a row of shallow mass graves in the foreground with rough wooden stakes driven into the earth, Wang Mang in dark official robe with red trim and tall guan crown watching coldly from horseback, black smoke and cold moonlight",
+     "scene_ja": "翟方進の墓を暴き棺を焼く——翟義らの遺骸を五カ所に埋め木標を建てる",
+     "prompt_en": "grim desolate night at the ruined ancestral tomb of Zhai Fangjin, soldiers in dark lamellar armor smashing the stone tomb gate and dragging a lacquered coffin out to burn, flames leaping from the coffin, a row of shallow mass graves in the foreground with rough wooden stakes driven into the earth, Wang Mang in dark official robe with red trim and tall guan crown watching coldly from horseback, black smoke and cold moonlight",
+     "characters": [
+      "wang_mang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は翟方進の墓を暴き棺を焼き、翟義らの遺骸を五カ所に埋めて『反逆凶賊の鯨鯢』と木標を建てた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, grim desolate night at the ruined ancestral tomb of Zhai Fangjin, soldiers in dark lamellar armor smashing the stone tomb gate and dragging a lacquered coffin out to burn, flames leaping from the coffin, a row of shallow mass graves in the foreground with rough wooden stakes driven into the earth, Wang Mang in dark official robe with red trim and tall guan crown watching coldly from horseback, black smoke and cold moonlight, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "layout": "6_wide_bottom",
+   "subtitle": "初始元年——哀章の銅匱、王莽の即位、そして太后の伝国璽（8年）",
+   "panels": [
+    {
+     "shot_ja": "梓潼の哀章、黄衣をまとい銅匱を高廟に捧げる",
+     "shot_en": "dusk at the imposing Gaozu Temple in Chang'an, sly middle-aged commoner Ai Zhang in a bright yellow cloth robe and black cloth cap holding up a bronze casket with two tablets and a triumphant boastful grin, climbing the temple steps toward a startled temple official in dark official robe, long shadows and torchlight, conspiratorial dramatic mood",
+     "scene_ja": "梓潼の哀章、黄衣をまとい銅匱を高廟に捧げる",
+     "prompt_en": "dusk at the imposing Gaozu Temple in Chang'an, sly middle-aged commoner Ai Zhang in a bright yellow cloth robe and black cloth cap holding up a bronze casket with two tablets and a triumphant boastful grin, climbing the temple steps toward a startled temple official in dark official robe, long shadows and torchlight, conspiratorial dramatic mood",
+     "characters": [
+      "ai_zhang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "梓潼の哀章は黄衣をまとい、偽の銅匱を高廟に捧げて天命を説いた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "speech",
+       "text": "天帝の金匱、ここに至れり！",
+       "max_chars": 10,
+       "font_size": 18,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "1boys, sly ambitious middle-aged Han commoner Ai Zhang with thin mustache in bright yellow cloth robe and black cloth cap, shrewd boastful eyes, dusk at the imposing Gaozu Temple in Chang'an, sly middle-aged commoner Ai Zhang in a bright yellow cloth robe and black cloth cap holding up a bronze casket with two tablets and a triumphant boastful grin, climbing the temple steps toward a startled temple official in dark official robe, long shadows and torchlight, conspiratorial dramatic mood, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "戊辰の日、王莽、高廟で金匱を拝受し、国号を『新』と定めて即位する",
+     "shot_en": "majestic enthronement ceremony in the Weiyang Palace, Wang Mang in dark imperial robe with yellow trim and tall black tongtian crown holding the bronze casket aloft on the dais as rows of ministers in dark official robes and tall caps prostrate themselves, yellow banners unfurling across the hall, bright golden light, triumphant usurpation",
+     "scene_ja": "戊辰の日、王莽、高廟で金匱を拝受し、国号を『新』と定めて即位する",
+     "prompt_en": "majestic enthronement ceremony in the Weiyang Palace, Wang Mang in dark imperial robe with yellow trim and tall black tongtian crown holding the bronze casket aloft on the dais as rows of ministers in dark official robes and tall caps prostrate themselves, yellow banners unfurling across the hall, bright golden light, triumphant usurpation",
+     "characters": [
+      "wang_mang",
+      "wang_shun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "戊辰の日、王莽は高廟で金匱を拝受し、国号を『新』と定めて天子に即位した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes, majestic enthronement ceremony in the Weiyang Palace, Wang Mang in dark imperial robe with yellow trim and tall black tongtian crown holding the bronze casket aloft on the dais as rows of ministers in dark official robes and tall caps prostrate themselves, yellow banners unfurling across the hall, bright golden light, triumphant usurpation, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、伝国璽を求めて王舜を長楽宮へ遣わす",
+     "shot_en": "quiet corridor of Changle Palace, Wang Shun in dark official robe and tall guan crown walking with a grim troubled face toward the inner apartments guarded by anxious palace maids, holding a formal imperial request, elderly Empress Dowager Wang Zhengjun visible through the open doorway seated beside an ornate lacquer seal box, soft afternoon light, tense premonition",
+     "scene_ja": "王莽、伝国璽を求めて王舜を長楽宮へ遣わす",
+     "prompt_en": "quiet corridor of Changle Palace, Wang Shun in dark official robe and tall guan crown walking with a grim troubled face toward the inner apartments guarded by anxious palace maids, holding a formal imperial request, elderly Empress Dowager Wang Zhengjun visible through the open doorway seated beside an ornate lacquer seal box, soft afternoon light, tense premonition",
+     "characters": [
+      "wang_shun",
+      "wang_zhengjun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は伝国璽を求め、安陽侯・王舜を長楽宮の太后のもとへ遣わした。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, quiet corridor of Changle Palace, Wang Shun in dark official robe and tall guan crown walking with a grim troubled face toward the inner apartments guarded by anxious palace maids, holding a formal imperial request, elderly Empress Dowager Wang Zhengjun visible through the open doorway seated beside an ornate lacquer seal box, soft afternoon light, tense premonition, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "太后激怒の面罵——『犬や豚すら、お前たちの残り物は食わぬわ！』",
+     "shot_en": "intense confrontation inside Changle Palace, elderly Empress Dowager Wang Zhengjun in ornate dark robe rising from her seat and pointing a trembling finger at Wang Shun in fury, her face flushed with tears of rage, Wang Shun in dark official robe and tall guan crown bowing his head in shame with tears, terrified palace maids pressing themselves against the pillars, scattered silk scrolls on the floor",
+     "scene_ja": "太后激怒の面罵——『犬や豚すら、お前たちの残り物は食わぬわ！』",
+     "prompt_en": "intense confrontation inside Changle Palace, elderly Empress Dowager Wang Zhengjun in ornate dark robe rising from her seat and pointing a trembling finger at Wang Shun in fury, her face flushed with tears of rage, Wang Shun in dark official robe and tall guan crown bowing his head in shame with tears, terrified palace maids pressing themselves against the pillars, scattered silk scrolls on the floor",
+     "characters": [
+      "wang_zhengjun",
+      "wang_shun"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "太后は激怒し、王莽一族の忘恩を面罵して涙を流した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "shout",
+       "text": "犬や豚すら、お前たちの残り物は食わぬわ！",
+       "max_chars": 9,
+       "font_size": 21,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes, intense confrontation inside Changle Palace, elderly Empress Dowager Wang Zhengjun in ornate dark robe rising from her seat and pointing a trembling finger at Wang Shun in fury, her face flushed with tears of rage, Wang Shun in dark official robe and tall guan crown bowing his head in shame with tears, terrified palace maids pressing themselves against the pillars, scattered silk scrolls on the floor, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "太后、伝国璽を床に投げつけ『お前たちの家もいつか滅びるであろう！』",
+     "shot_en": "climactic moment in Changle Palace, Empress Dowager Wang Zhengjun in ornate dark robe hurling a square jade imperial seal down onto the stone floor with all her strength, the seal bouncing in a burst of dust and chips, Wang Shun in dark official robe and tall guan crown lunging forward to catch it with a desperate expression, palace maids weeping, dramatic diagonal composition, raw emotion",
+     "scene_ja": "太后、伝国璽を床に投げつけ『お前たちの家もいつか滅びるであろう！』",
+     "prompt_en": "climactic moment in Changle Palace, Empress Dowager Wang Zhengjun in ornate dark robe hurling a square jade imperial seal down onto the stone floor with all her strength, the seal bouncing in a burst of dust and chips, Wang Shun in dark official robe and tall guan crown lunging forward to catch it with a desperate expression, palace maids weeping, dramatic diagonal composition, raw emotion",
+     "characters": [
+      "wang_zhengjun",
+      "wang_shun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "太后は伝国璽を床に投げつけ、王舜に渡して一族の滅亡を予言した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      },
+      {
+       "type": "shout",
+       "text": "お前たちの家も、いつか皆殺しになるであろう！",
+       "max_chars": 10,
+       "font_size": 21,
+       "pos": "bl",
+       "tail": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, prudent upright middle-aged Han minister Wang Shun with neat beard in dark official robe and tall guan crown, anxious loyal eyes, climactic moment in Changle Palace, Empress Dowager Wang Zhengjun in ornate dark robe hurling a square jade imperial seal down onto the stone floor with all her strength, the seal bouncing in a burst of dust and chips, Wang Shun in dark official robe and tall guan crown lunging forward to catch it with a desperate expression, palace maids weeping, dramatic diagonal composition, raw emotion, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、漸台で盛大な酒宴——漢の老いた太后は涙す。前漢二百年の終幕",
+     "shot_en": "haunting closing image at the high terrace of Jiantai in the Weiyang Palace at dusk, Wang Mang in resplendent yellow imperial robe and tall black tongtian crown standing above a grand banquet with musicians and rows of yellow banners, looking down over the vast palace complex, while in the foreground the fallen square jade imperial seal lies on the stone steps beside the lonely silhouette of old Empress Dowager Wang Zhengjun walking away into shadow, long sunset light, end of an era",
+     "scene_ja": "王莽、漸台で盛大な酒宴——漢の老いた太后は涙す。前漢二百年の終幕",
+     "prompt_en": "haunting closing image at the high terrace of Jiantai in the Weiyang Palace at dusk, Wang Mang in resplendent yellow imperial robe and tall black tongtian crown standing above a grand banquet with musicians and rows of yellow banners, looking down over the vast palace complex, while in the foreground the fallen square jade imperial seal lies on the stone steps beside the lonely silhouette of old Empress Dowager Wang Zhengjun walking away into shadow, long sunset light, end of an era",
+     "characters": [
+      "wang_mang",
+      "wang_zhengjun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は漸台で酒宴を開き、太后は漢の老いた未亡人として涙した。前漢二百年の幕が下りる。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed ambitious middle-aged Han regent Wang Mang with neat beard in dark official robe with red trim and tall guan crown, calm calculating eyes, venerable dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high hair bun with gold hairpins, stern proud eyes, haunting closing image at the high terrace of Jiantai in the Weiyang Palace at dusk, Wang Mang in resplendent yellow imperial robe and tall black tongtian crown standing above a grand banquet with musicians and rows of yellow banners, looking down over the vast palace complex, while in the foreground the fallen square jade imperial seal lies on the stone steps beside the lonely silhouette of old Empress Dowager Wang Zhengjun walking away into shadow, long sunset light, end of an era, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  }
+ ]
+}

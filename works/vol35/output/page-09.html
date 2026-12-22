@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 09 - 資治通鑑 第三十五巻 漢紀二十七</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p09_k01.png" alt="Page 9 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:533px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">王莽は太后を喜ばせ</span><span class="vcol">んと、単于に命じて</span><span class="vcol">王昭君の娘・須卜居</span><span class="vcol">次雲を京師に入侍さ</span><span class="vcol">せ、厚く賞賜した。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p09_k02.png" alt="Page 9 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:420px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">新道の負担を嫌った</span><span class="vcol">車師後王・姑句は、</span><span class="vcol">召喚を恐れ妻子と民</span><span class="vcol">衆を率い匈奴へ逃れ</span><span class="vcol">た。単于は受け入れ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p09_k03.png" alt="Page 9 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:252px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">王莽は「皇帝即位三</span><span class="vcol">年、いまだ皇后定ま</span><span class="vcol">らず。五経の義を考</span><span class="vcol">究し賢徳ある家より</span><span class="vcol">正后を迎うべし」と</span><span class="vcol">上奏した。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p09_k04.png" alt="Page 9 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">群臣は「安漢公の娘</span><span class="vcol">こそ皇后に相応し」</span><span class="vcol">と推挙。王莽は偽っ</span><span class="vcol">て辞退したが、官民</span><span class="vcol">の上書は日々数千に</span><span class="vcol">達した。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p09_k05.png" alt="Page 9 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">太后はついに王莽の</span><span class="vcol">娘を皇后に迎えるこ</span><span class="vcol">とを許可した。群臣</span><span class="vcol">の推挙も、官民の上</span><span class="vcol">書も、すべて王莽の</span><span class="vcol">意図通りであった。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p09_k06.png" alt="Page 9 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1139px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">九歳の平帝と若き王</span><span class="vcol">皇后。その背後に立</span><span class="vcol">つ安漢公・王莽の影</span><span class="vcol">は、日ごとに濃く宮</span><span class="vcol">殿を覆っていった。</span></div></div></div><div class="folio left">9</div><div class="folio-title">資治通鑑 第三十五巻 漢紀二十七 — 元始二年——匈奴の娘、車師の亡命、そして王莽の娘の立后（後2年）</div></div></body></html>

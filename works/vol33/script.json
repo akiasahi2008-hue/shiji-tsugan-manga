@@ -1,0 +1,1389 @@
+{
+ "work_id": "vol33",
+ "title": "資治通鑑 第三十三巻 漢紀二十五",
+ "subtitle": "成帝の急死と哀帝の即位・熒惑守心と翟方進の死・限田法の挫折・王莽の辞任・劉歆『七略』・治河三策・趙昭儀の皇子殺害発覚・傅太后の外戚専横と馮太后の冤罪・師丹の免官と孫宝の投獄（前7〜前6年）",
+ "author": "司馬光（編）",
+ "source_file": "和訳/巻33.txt",
+ "era_negative": "(katana, curved sword, samurai armor, kabuto)1.4, (standing collar, mandarin collar, high neck collar, qing queue, braided queue)1.4, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie, glasses)1.3, (tang dynasty, song dynasty, ming dynasty, qing dynasty, japanese kimono, japanese clothes, obi)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+ "cast": {
+  "liu_ao": {
+   "name": "劉驁（漢の成帝）",
+   "role": "漢の皇帝・成帝",
+   "appearance_en": "handsome middle-aged Han emperor Liu Ao with neat short beard in dark imperial robe with red trim and tall tongtian crown, refined indulgent eyes"
+  },
+  "ai_di": {
+   "name": "劉欣（漢の哀帝）",
+   "role": "成帝の後を継いだ新皇帝・哀帝",
+   "appearance_en": "young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes"
+  },
+  "wang_zhengjun": {
+   "name": "王政君（太皇太后）",
+   "role": "成帝の生母・のち太皇太后",
+   "appearance_en": "dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high grey hair bun with gold hairpins, stern weathered face"
+  },
+  "zhao_zhaoyi": {
+   "name": "趙昭儀（趙合徳）",
+   "role": "成帝の寵姫・趙飛燕の妹",
+   "appearance_en": "beautiful haughty young Han consort Zhao Zhaoyi with slender figure in flowing dark red-trimmed shenyi robe with wide sleeves and elaborate high hair bun with gold and jade hairpins, jealous sharp eyes"
+  },
+  "zhai_fangjin": {
+   "name": "翟方進",
+   "role": "成帝末期の丞相",
+   "appearance_en": "elderly worried Han chancellor Zhai Fangjin with grey beard in dark official robe and tall jinxian guan cap, tired anxious eyes"
+  },
+  "li_xun": {
+   "name": "李尋",
+   "role": "天文・災異を説く待詔",
+   "appearance_en": "thin sharp-eyed middle-aged Han astrologer-official Li Xun with short beard in dark scholar robe and tall cloth cap, earnest piercing gaze"
+  },
+  "kong_guang": {
+   "name": "孔光",
+   "role": "漢の丞相・博山侯",
+   "appearance_en": "elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes"
+  },
+  "he_wu": {
+   "name": "何武",
+   "role": "漢の大司空・のち免官",
+   "appearance_en": "sturdy middle-aged Han minister He Wu with short beard in dark official robe and tall jinxian guan cap, frank straightforward manner"
+  },
+  "fu_taihou": {
+   "name": "傅太后",
+   "role": "哀帝の祖母・恭皇太后",
+   "appearance_en": "formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes"
+  },
+  "wang_mang": {
+   "name": "王莽",
+   "role": "漢の大司馬・のち辞任",
+   "appearance_en": "composed middle-aged Han minister Wang Mang with neat beard in dark official robe and tall guan crown, courteous calculating eyes"
+  },
+  "fu_xi": {
+   "name": "傅喜",
+   "role": "傅太后の従弟・大司馬・高武侯",
+   "appearance_en": "upright middle-aged Han general Fu Xi with neat beard in dark official robe and tall guan crown, principled stern eyes"
+  },
+  "shi_dan": {
+   "name": "師丹",
+   "role": "当代の儒宗・大司空",
+   "appearance_en": "venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing"
+  },
+  "jia_zhang": {
+   "name": "賈譲",
+   "role": "治河三策を上奏した待詔",
+   "appearance_en": "earnest middle-aged Han water engineer-official Jia Rang with short beard in dark scholar robe and tall cloth cap, weathered practical face"
+  },
+  "liu_xin": {
+   "name": "劉歆（劉秀）",
+   "role": "劉向の子・『七略』を奏上した学者",
+   "appearance_en": "young brilliant Han scholar Liu Xin with clean-shaven face in dark scholar robe and tall cloth cap, keen intellectual eyes"
+  },
+  "chen_tang": {
+   "name": "陳湯",
+   "role": "郅支単于を斬った功臣",
+   "appearance_en": "brave weathered middle-aged Han officer Chen Tang with short beard in dark lamellar armor and military cap, scarred veteran face"
+  },
+  "feng_taihou": {
+   "name": "馮太后",
+   "role": "中山王の祖母・元帝の昭儀",
+   "appearance_en": "graceful dignified elderly Han dowager Feng Taihou with silver hair in dark formal robe with wide sleeves and high hair bun with jade hairpins, kind resolute eyes"
+  },
+  "jie_guang": {
+   "name": "解光",
+   "role": "漢の司隷校尉",
+   "appearance_en": "stern middle-aged Han censor Jie Guang with thin beard in dark official robe and tall jinxian guan cap, unyielding gaze"
+  },
+  "sun_bao": {
+   "name": "孫宝",
+   "role": "漢の司隷校尉・再審を求めた剛直の臣",
+   "appearance_en": "bold middle-aged Han censor Sun Bao with short beard in dark official robe and tall jinxian guan cap, fearless upright bearing"
+  }
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": "6_wide_top",
+   "subtitle": "綏和二年（前7年）——熒惑守心、丞相・翟方進の死と成帝の急死",
+   "panels": [
+    {
+     "shot_ja": "綏和二年正月、甘泉宮の泰畤で郊祀——夜空に熒惑が心宿にとどまる",
+     "shot_en": "wide night view of the Han dynasty Ganquan palace altar during the winter suburban sacrifice, rows of torch-bearing officials and a lone astronomer-official in dark scholar robe and tall cloth cap gazing up at the red planet Mars burning beside the stars of Scorpio's heart, cold mist over the mountains",
+     "scene_ja": "綏和二年正月、甘泉宮の泰畤で郊祀——夜空に熒惑が心宿にとどまる",
+     "prompt_en": "wide night view of the Han dynasty Ganquan palace altar during the winter suburban sacrifice, rows of torch-bearing officials and a lone astronomer-official in dark scholar robe and tall cloth cap gazing up at the red planet Mars burning beside the stars of Scorpio's heart, cold mist over the mountains",
+     "characters": [
+      "li_xun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "綏和二年（前7年）正月、成帝は甘泉で郊祀を行った。折しも火星が心宿にとどまる「熒惑守心」が現れた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, thin sharp-eyed middle-aged Han astrologer-official Li Xun with short beard in dark scholar robe and tall cloth cap, earnest piercing gaze, wide night view of the Han dynasty Ganquan palace altar during the winter suburban sacrifice, rows of torch-bearing officials and a lone astronomer-official in dark scholar robe and tall cloth cap gazing up at the red planet Mars burning beside the stars of Scorpio's heart, cold mist over the mountains, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "丞相府——李尋、翟方進に「災異切迫」と警告する",
+     "shot_en": "dim Han dynasty chancellor's study, thin sharp-eyed astrologer Li Xun in dark scholar robe and tall cloth cap holding out a written warning to elderly chancellor Zhai Fangjin in dark official robe and tall jinxian guan cap, whose face is pale with dread, bamboo slips and star charts scattered on the desk",
+     "scene_ja": "丞相府——李尋、翟方進に「災異切迫」と警告する",
+     "prompt_en": "dim Han dynasty chancellor's study, thin sharp-eyed astrologer Li Xun in dark scholar robe and tall cloth cap holding out a written warning to elderly chancellor Zhai Fangjin in dark official robe and tall jinxian guan cap, whose face is pale with dread, bamboo slips and star charts scattered on the desk",
+     "characters": [
+      "li_xun",
+      "zhai_fangjin"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "災異切迫、ただの追放では済みません！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "tl",
+       "tail": "br"
+      },
+      {
+       "type": "narration",
+       "text": "議曹・李尋は「天の譴責が迫り、丞相府の三百余人も禍を被る」と翟方進に警告した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, thin sharp-eyed middle-aged Han astrologer-official Li Xun with short beard in dark scholar robe and tall cloth cap, earnest piercing gaze, elderly worried Han chancellor Zhai Fangjin with grey beard in dark official robe and tall jinxian guan cap, tired anxious eyes, dim Han dynasty chancellor's study, thin sharp-eyed astrologer Li Xun in dark scholar robe and tall cloth cap holding out a written warning to elderly chancellor Zhai Fangjin in dark official robe and tall jinxian guan cap, whose face is pale with dread, bamboo slips and star charts scattered on the desk, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "未央宮——成帝、璽書を下して丞相・翟方進を激しく叱責",
+     "shot_en": "Han dynasty imperial palace hall, middle-aged Emperor Liu Ao in dark imperial robe with red trim and tall tongtian crown seated on the throne coldly pressing a sealed imperial edict into the hands of a kneeling envoy, bronze lamp flames and taut faces of attendants, shadowed columns",
+     "scene_ja": "未央宮——成帝、璽書を下して丞相・翟方進を激しく叱責",
+     "prompt_en": "Han dynasty imperial palace hall, middle-aged Emperor Liu Ao in dark imperial robe with red trim and tall tongtian crown seated on the throne coldly pressing a sealed imperial edict into the hands of a kneeling envoy, bronze lamp flames and taut faces of attendants, shadowed columns",
+     "characters": [
+      "liu_ao"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "成帝は災いを丞相に移して自らを守ろうと、璽書を下して翟方進を激しく叱責した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, handsome middle-aged Han emperor Liu Ao with neat short beard in dark imperial robe with red trim and tall tongtian crown, refined indulgent eyes, Han dynasty imperial palace hall, middle-aged Emperor Liu Ao in dark imperial robe with red trim and tall tongtian crown seated on the throne coldly pressing a sealed imperial edict into the hands of a kneeling envoy, bronze lamp flames and taut faces of attendants, shadowed columns, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "翟方進、一人きりの書斎で毒薬を仰ぐ",
+     "shot_en": "lonely dim Han dynasty study at dusk, elderly chancellor Zhai Fangjin in dark official robe and tall jinxian guan cap kneeling beside a low desk, raising a small poison cup with trembling hand, the opened imperial edict unrolled on the floor, tipped ink stone and scattered bamboo slips, cold blue shadow",
+     "scene_ja": "翟方進、一人きりの書斎で毒薬を仰ぐ",
+     "prompt_en": "lonely dim Han dynasty study at dusk, elderly chancellor Zhai Fangjin in dark official robe and tall jinxian guan cap kneeling beside a low desk, raising a small poison cup with trembling hand, the opened imperial edict unrolled on the floor, tipped ink stone and scattered bamboo slips, cold blue shadow",
+     "characters": [
+      "zhai_fangjin"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "翟方進はその日のうちに毒を飲んで自殺。成帝はその死を秘し、手厚く葬って恭光侯と諡した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, elderly worried Han chancellor Zhai Fangjin with grey beard in dark official robe and tall jinxian guan cap, tired anxious eyes, lonely dim Han dynasty study at dusk, elderly chancellor Zhai Fangjin in dark official robe and tall jinxian guan cap kneeling beside a low desk, raising a small poison cup with trembling hand, the opened imperial edict unrolled on the floor, tipped ink stone and scattered bamboo slips, cold blue shadow, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "白虎殿の宴——成帝、楚王・梁王を饗応し孔光の丞相策を用意す",
+     "shot_en": "lamplit Han dynasty banquet hall Baohu Hall, Emperor Liu Ao in dark imperial robe and tall tongtian crown feasting two princes in fine robes at a low table of bronze vessels and wine cups, elderly Kong Guang in dark official robe and tall guan crown seated humbly at the side, a rolled chancellor appointment edict resting on a lacquer tray nearby",
+     "scene_ja": "白虎殿の宴——成帝、楚王・梁王を饗応し孔光の丞相策を用意す",
+     "prompt_en": "lamplit Han dynasty banquet hall Baohu Hall, Emperor Liu Ao in dark imperial robe and tall tongtian crown feasting two princes in fine robes at a low table of bronze vessels and wine cups, elderly Kong Guang in dark official robe and tall guan crown seated humbly at the side, a rolled chancellor appointment edict resting on a lacquer tray nearby",
+     "characters": [
+      "liu_ao",
+      "kong_guang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "前夜、成帝は白虎殿で楚王・梁王を饗応し、孔光を丞相とする策書と印を用意させた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, handsome middle-aged Han emperor Liu Ao with neat short beard in dark imperial robe with red trim and tall tongtian crown, refined indulgent eyes, elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes, lamplit Han dynasty banquet hall Baohu Hall, Emperor Liu Ao in dark imperial robe and tall tongtian crown feasting two princes in fine robes at a low table of bronze vessels and wine cups, elderly Kong Guang in dark official robe and tall guan crown seated humbly at the side, a rolled chancellor appointment edict resting on a lacquer tray nearby, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "趙昭儀の宮殿——明け方、成帝が言葉を失い倒れる",
+     "shot_en": "dawn light through the lattice window of a luxurious Han dynasty bedchamber, Emperor Liu Ao in dark imperial robe and tall tongtian crown collapsed rigid on a brocade bed unable to speak, beautiful consort Zhao Zhaoyi in dark red-trimmed shenyi robe with gold hairpins recoiling in horror, dropped silk robe and overturned bronze lamp",
+     "scene_ja": "趙昭儀の宮殿——明け方、成帝が言葉を失い倒れる",
+     "prompt_en": "dawn light through the lattice window of a luxurious Han dynasty bedchamber, Emperor Liu Ao in dark imperial robe and tall tongtian crown collapsed rigid on a brocade bed unable to speak, beautiful consort Zhao Zhaoyi in dark red-trimmed shenyi robe with gold hairpins recoiling in horror, dropped silk robe and overturned bronze lamp",
+     "characters": [
+      "liu_ao",
+      "zhao_zhaoyi"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "その夜、趙昭儀の宮殿に宿った成帝は、翌朝にわかに言葉を失い身動きできず崩御した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, handsome middle-aged Han emperor Liu Ao with neat short beard in dark imperial robe with red trim and tall tongtian crown, refined indulgent eyes, beautiful haughty young Han consort Zhao Zhaoyi with slender figure in flowing dark red-trimmed shenyi robe with wide sleeves and elaborate high hair bun with gold and jade hairpins, jealous sharp eyes, dawn light through the lattice window of a luxurious Han dynasty bedchamber, Emperor Liu Ao in dark imperial robe and tall tongtian crown collapsed rigid on a brocade bed unable to speak, beautiful consort Zhao Zhaoyi in dark red-trimmed shenyi robe with gold hairpins recoiling in horror, dropped silk robe and overturned bronze lamp, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "layout": "6_classic",
+   "subtitle": "綏和二年 春〜夏——趙昭儀の自殺、孔光の丞相就任、哀帝即位（前7年）",
+   "panels": [
+    {
+     "shot_ja": "皇太后・王政君、趙昭儀を問い詰める——趙昭儀は自殺",
+     "shot_en": "stern Han dynasty empress dowager's chamber, dignified elderly Empress Dowager Wang Zhengjun in ornate dark robe with red trim and high hair bun with gold hairpins pointing accusingly at beautiful consort Zhao Zhaoyi kneeling pale beside an empty poison cup, frightened palace attendants frozen at the doors",
+     "scene_ja": "皇太后・王政君、趙昭儀を問い詰める——趙昭儀は自殺",
+     "prompt_en": "stern Han dynasty empress dowager's chamber, dignified elderly Empress Dowager Wang Zhengjun in ornate dark robe with red trim and high hair bun with gold hairpins pointing accusingly at beautiful consort Zhao Zhaoyi kneeling pale beside an empty poison cup, frightened palace attendants frozen at the doors",
+     "characters": [
+      "wang_zhengjun",
+      "zhao_zhaoyi"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "皇太后・王政君は「なぜ一夜で崩御したのか」と趙昭儀を問い詰め、彼女は自殺した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high grey hair bun with gold hairpins, stern weathered face, beautiful haughty young Han consort Zhao Zhaoyi with slender figure in flowing dark red-trimmed shenyi robe with wide sleeves and elaborate high hair bun with gold and jade hairpins, jealous sharp eyes, stern Han dynasty empress dowager's chamber, dignified elderly Empress Dowager Wang Zhengjun in ornate dark robe with red trim and high hair bun with gold hairpins pointing accusingly at beautiful consort Zhao Zhaoyi kneeling pale beside an empty poison cup, frightened palace attendants frozen at the doors, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "班彪の成帝評——威厳と才芸、されど酒色に溺れた帝",
+     "shot_en": "symbolic Han dynasty palace terrace, Emperor Liu Ao in dark imperial robe with red trim and tall tongtian crown standing tall and dignified beside a court carriage, scrolls and a zither at his side, while the soft silhouettes of wine cups and court ladies cast long shadows across the floor behind him",
+     "scene_ja": "班彪の成帝評——威厳と才芸、されど酒色に溺れた帝",
+     "prompt_en": "symbolic Han dynasty palace terrace, Emperor Liu Ao in dark imperial robe with red trim and tall tongtian crown standing tall and dignified beside a court carriage, scrolls and a zither at his side, while the soft silhouettes of wine cups and court ladies cast long shadows across the floor behind him",
+     "characters": [
+      "liu_ao"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "班彪は「成帝は威厳と才芸に富んだが、酒色に溺れ趙氏を偏愛し、嫡嗣を絶った」と評した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, handsome middle-aged Han emperor Liu Ao with neat short beard in dark imperial robe with red trim and tall tongtian crown, refined indulgent eyes, symbolic Han dynasty palace terrace, Emperor Liu Ao in dark imperial robe with red trim and tall tongtian crown standing tall and dignified beside a court carriage, scrolls and a zither at his side, while the soft silhouettes of wine cups and court ladies cast long shadows across the floor behind him, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "大行の前で孔光、丞相・博山侯の印綬を拝受",
+     "shot_en": "solemn mourning hall of Han dynasty Weiyang Palace, elderly Kong Guang in dark official robe and tall guan crown bowing deeply before the coffin of Emperor Cheng, receiving the chancellor's seal and purple ribbon from an imperial official, white mourning curtains and bronze incense burners, rows of weeping ministers",
+     "scene_ja": "大行の前で孔光、丞相・博山侯の印綬を拝受",
+     "prompt_en": "solemn mourning hall of Han dynasty Weiyang Palace, elderly Kong Guang in dark official robe and tall guan crown bowing deeply before the coffin of Emperor Cheng, receiving the chancellor's seal and purple ribbon from an imperial official, white mourning curtains and bronze incense burners, rows of weeping ministers",
+     "characters": [
+      "kong_guang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "孔光は成帝の棺の前で丞相・博山侯の印綬を拝受した。富平侯・張放も号泣のうちに世を去った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes, solemn mourning hall of Han dynasty Weiyang Palace, elderly Kong Guang in dark official robe and tall guan crown bowing deeply before the coffin of Emperor Cheng, receiving the chancellor's seal and purple ribbon from an imperial official, white mourning curtains and bronze incense burners, rows of weeping ministers, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "四月、劉欣（哀帝）即位——高祖廟に百官が平伏す",
+     "shot_en": "grand Han dynasty ancestral temple of Emperor Gaozu, young Emperor Ai Di Liu Xin in dark imperial robe with red trim and tall tongtian crown ascending the dais with a jade seal, Grand Empress Dowager Wang Zhengjun in ornate dark robe beside him, Kong Guang and rows of bowing officials, crimson banners and smoke of incense",
+     "scene_ja": "四月、劉欣（哀帝）即位——高祖廟に百官が平伏す",
+     "prompt_en": "grand Han dynasty ancestral temple of Emperor Gaozu, young Emperor Ai Di Liu Xin in dark imperial robe with red trim and tall tongtian crown ascending the dais with a jade seal, Grand Empress Dowager Wang Zhengjun in ornate dark robe beside him, Kong Guang and rows of bowing officials, crimson banners and smoke of incense",
+     "characters": [
+      "ai_di",
+      "wang_zhengjun",
+      "kong_guang"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "四月、皇太子・劉欣が高祖廟に謁して即位し哀帝となった。王政君は太皇太后、趙飛燕は皇太后となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high grey hair bun with gold hairpins, stern weathered face, elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes, grand Han dynasty ancestral temple of Emperor Gaozu, young Emperor Ai Di Liu Xin in dark imperial robe with red trim and tall tongtian crown ascending the dais with a jade seal, Grand Empress Dowager Wang Zhengjun in ornate dark robe beside him, Kong Guang and rows of bowing officials, crimson banners and smoke of incense, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "哀帝の節倹——宮廷費を削り、自ら政事を裁く",
+     "shot_en": "modest Han dynasty imperial study, young Emperor Ai Di Liu Xin in plain dark imperial robe and tall tongtian crown leaning over a low desk without ornaments, personally reading bamboo memorials by a single lamp, attendants carrying away excess silk and gold vessels, simple unadorned curtains",
+     "scene_ja": "哀帝の節倹——宮廷費を削り、自ら政事を裁く",
+     "prompt_en": "modest Han dynasty imperial study, young Emperor Ai Di Liu Xin in plain dark imperial robe and tall tongtian crown leaning over a low desk without ornaments, personally reading bamboo memorials by a single lamp, attendants carrying away excess silk and gold vessels, simple unadorned curtains",
+     "characters": [
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "哀帝は即位当初、節倹を自ら行い宮廷費を削り、政事を親裁して至治の世を期待された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, modest Han dynasty imperial study, young Emperor Ai Di Liu Xin in plain dark imperial robe and tall tongtian crown leaning over a low desk without ornaments, personally reading bamboo memorials by a single lamp, attendants carrying away excess silk and gold vessels, simple unadorned curtains, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "太皇太后、傅太后と丁姫に十日ごとの参内を命ず",
+     "shot_en": "Han dynasty palace gateway, Grand Empress Dowager Wang Zhengjun in ornate dark robe standing on the stone steps issuing an order to proud elderly Fu Taihou in ornate dark shenyi robe with gold hairpins arriving with her attendants, a quiet tension between the two dowagers, palace guards with halberds",
+     "scene_ja": "太皇太后、傅太后と丁姫に十日ごとの参内を命ず",
+     "prompt_en": "Han dynasty palace gateway, Grand Empress Dowager Wang Zhengjun in ornate dark robe standing on the stone steps issuing an order to proud elderly Fu Taihou in ornate dark shenyi robe with gold hairpins arriving with her attendants, a quiet tension between the two dowagers, palace guards with halberds",
+     "characters": [
+      "wang_zhengjun",
+      "fu_taihou"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "太皇太后は傅太后と丁姫に十日ごとに未央宮へ参内するよう命じ、傅太后の居所が議された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high grey hair bun with gold hairpins, stern weathered face, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, Han dynasty palace gateway, Grand Empress Dowager Wang Zhengjun in ornate dark robe standing on the stone steps issuing an order to proud elderly Fu Taihou in ornate dark shenyi robe with gold hairpins arriving with her attendants, a quiet tension between the two dowagers, palace guards with halberds, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "layout": "6_wide_bottom",
+   "subtitle": "綏和二年 夏——定陶太后の尊号、楽府の廃止と劉歆『七略』（前7年）",
+   "panels": [
+    {
+     "shot_ja": "未央宮の議——孔光「定陶へ帰すべし」、何武「近くに別館を」",
+     "shot_en": "Han dynasty court chamber, elderly Kong Guang in dark official robe and tall guan crown pointing firmly toward the east as he speaks, sturdy He Wu in dark official robe and tall jinxian guan cap answering with an open palm, young Emperor Ai Di listening from the throne with a thoughtful frown, bamboo memorials on low tables",
+     "scene_ja": "未央宮の議——孔光「定陶へ帰すべし」、何武「近くに別館を」",
+     "prompt_en": "Han dynasty court chamber, elderly Kong Guang in dark official robe and tall guan crown pointing firmly toward the east as he speaks, sturdy He Wu in dark official robe and tall jinxian guan cap answering with an open palm, young Emperor Ai Di listening from the throne with a thoughtful frown, bamboo memorials on low tables",
+     "characters": [
+      "ai_di",
+      "kong_guang",
+      "he_wu"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "孔光は「定陶太后は定陶へ帰すべし」とし、何武は「未央宮の近くに別館を」と勧め、帝は何武に従った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes, sturdy middle-aged Han minister He Wu with short beard in dark official robe and tall jinxian guan cap, frank straightforward manner, Han dynasty court chamber, elderly Kong Guang in dark official robe and tall guan crown pointing firmly toward the east as he speaks, sturdy He Wu in dark official robe and tall jinxian guan cap answering with an open palm, young Emperor Ai Di listening from the throne with a thoughtful frown, bamboo memorials on low tables, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "改修された定陶邸に入る傅太后——孔光、恨みを買う",
+     "shot_en": "newly renovated grand Han dynasty mansion near the palace, proud elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins sweeping through the gate with a cold backward glare, elderly Kong Guang in dark official robe standing at a distance with a troubled bowed head, servants carrying lacquer chests",
+     "scene_ja": "改修された定陶邸に入る傅太后——孔光、恨みを買う",
+     "prompt_en": "newly renovated grand Han dynasty mansion near the palace, proud elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins sweeping through the gate with a cold backward glare, elderly Kong Guang in dark official robe standing at a distance with a troubled bowed head, servants carrying lacquer chests",
+     "characters": [
+      "fu_taihou",
+      "kong_guang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "傅太后は改修された邸に移り、孔光は「定陶へ帰せ」と言ったことで深く怨まれた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes, newly renovated grand Han dynasty mansion near the palace, proud elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins sweeping through the gate with a cold backward glare, elderly Kong Guang in dark official robe standing at a distance with a troubled bowed head, servants carrying lacquer chests, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "五月、傅氏を皇后に——傅太后を恭皇太后と尊ぶ",
+     "shot_en": "opulent Han dynasty investiture ceremony, proudly smiling elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins receiving a jade seal, young Emperor Ai Di bowing respectfully before her, a young noblewoman in a richly embroidered red-trimmed shenyi robe standing ready as the new empress, red lacquer trays and golden light",
+     "scene_ja": "五月、傅氏を皇后に——傅太后を恭皇太后と尊ぶ",
+     "prompt_en": "opulent Han dynasty investiture ceremony, proudly smiling elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins receiving a jade seal, young Emperor Ai Di bowing respectfully before her, a young noblewoman in a richly embroidered red-trimmed shenyi robe standing ready as the new empress, red lacquer trays and golden light",
+     "characters": [
+      "fu_taihou",
+      "ai_di"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "五月、傅氏を皇后に立て、傅太后を恭皇太后、丁姫を恭皇后と尊んだ。傅太后の父も追尊された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, opulent Han dynasty investiture ceremony, proudly smiling elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins receiving a jade seal, young Emperor Ai Di bowing respectfully before her, a young noblewoman in a richly embroidered red-trimmed shenyi robe standing ready as the new empress, red lacquer trays and golden light, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "六月、楽府を廃止——楽人を解雇し帰農させる",
+     "shot_en": "courtyard of the Han dynasty Music Bureau, young Emperor Ai Di in dark imperial robe and tall tongtian crown standing with a stern decree, rows of musicians in dark robes bowing as they lay down bells, drums, flutes and stringed instruments onto wooden carts, officials sealing the hall doors with clay",
+     "scene_ja": "六月、楽府を廃止——楽人を解雇し帰農させる",
+     "prompt_en": "courtyard of the Han dynasty Music Bureau, young Emperor Ai Di in dark imperial robe and tall tongtian crown standing with a stern decree, rows of musicians in dark robes bowing as they lay down bells, drums, flutes and stringed instruments onto wooden carts, officials sealing the hall doors with clay",
+     "characters": [
+      "ai_di"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "六月、哀帝は淫楽を厭い、楽府を廃して楽人を解雇し、帰農させた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, courtyard of the Han dynasty Music Bureau, young Emperor Ai Di in dark imperial robe and tall tongtian crown standing with a stern decree, rows of musicians in dark robes bowing as they lay down bells, drums, flutes and stringed instruments onto wooden carts, officials sealing the hall doors with clay, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "劉歆、群書を校訂し『七略』を奏上す",
+     "shot_en": "vast Han dynasty imperial library, young scholar Liu Xin in dark scholar robe and tall cloth cap seated amid towering piles of bamboo scrolls and silk manuscripts, presenting seven bundled book lists to Emperor Ai Di, scholars copying texts and sorting scrolls in the background, shafts of dusty light",
+     "scene_ja": "劉歆、群書を校訂し『七略』を奏上す",
+     "prompt_en": "vast Han dynasty imperial library, young scholar Liu Xin in dark scholar robe and tall cloth cap seated amid towering piles of bamboo scrolls and silk manuscripts, presenting seven bundled book lists to Emperor Ai Di, scholars copying texts and sorting scrolls in the background, shafts of dusty light",
+     "characters": [
+      "liu_xin",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽が推挙した劉歆（劉秀）は五経を校訂し、書物を七類に分けた『七略』を奏上した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, young brilliant Han scholar Liu Xin with clean-shaven face in dark scholar robe and tall cloth cap, keen intellectual eyes, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, vast Han dynasty imperial library, young scholar Liu Xin in dark scholar robe and tall cloth cap seated amid towering piles of bamboo scrolls and silk manuscripts, presenting seven bundled book lists to Emperor Ai Di, scholars copying texts and sorting scrolls in the background, shafts of dusty light, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "河間恵王・劉良、母の喪に礼を尽くす",
+     "shot_en": "mourning Han dynasty princely residence, Prince Liu Liang of Hejian in plain white mourning robe kneeling reverently before his mother's spirit tablet with incense, servants in mourning sashes standing in a silent courtyard, bare autumn trees and pale sky, an imperial envoy arriving with a decree of reward",
+     "scene_ja": "河間恵王・劉良、母の喪に礼を尽くす",
+     "prompt_en": "mourning Han dynasty princely residence, Prince Liu Liang of Hejian in plain white mourning robe kneeling reverently before his mother's spirit tablet with incense, servants in mourning sashes standing in a silent courtyard, bare autumn trees and pale sky, an imperial envoy arriving with a decree of reward",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "河間恵王・劉良は母の喪に礼を尽くし、詔で領地一万戸を加えられ宗室の模範とされた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, mourning Han dynasty princely residence, Prince Liu Liang of Hejian in plain white mourning robe kneeling reverently before his mother's spirit tablet with incense, servants in mourning sashes standing in a silent courtyard, bare autumn trees and pale sky, an imperial envoy arriving with a decree of reward, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "layout": "6_classic",
+   "subtitle": "綏和二年 夏〜秋——限田法の挫折、王莽の辞任、大地震と李尋の直言（前7年）",
+   "panels": [
+    {
+     "shot_ja": "哀帝、限田・限奴の法を策定——田地三十頃の上限",
+     "shot_en": "Han dynasty court chamber, young Emperor Ai Di seated on the throne above elderly Shi Dan, Kong Guang and He Wu in dark official robes and tall caps bowing over a spread of bamboo land registers and field maps, scribes marking limits on bamboo slips, solemn reforming atmosphere",
+     "scene_ja": "哀帝、限田・限奴の法を策定——田地三十頃の上限",
+     "prompt_en": "Han dynasty court chamber, young Emperor Ai Di seated on the throne above elderly Shi Dan, Kong Guang and He Wu in dark official robes and tall caps bowing over a spread of bamboo land registers and field maps, scribes marking limits on bamboo slips, solemn reforming atmosphere",
+     "characters": [
+      "ai_di",
+      "shi_dan",
+      "kong_guang",
+      "he_wu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "哀帝は師丹らに限田・限奴の法を作らせ、田地三十頃、奴婢は身分に応じ百〜二百人を上限とした。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing, elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes, sturdy middle-aged Han minister He Wu with short beard in dark official robe and tall jinxian guan cap, frank straightforward manner, Han dynasty court chamber, young Emperor Ai Di seated on the throne above elderly Shi Dan, Kong Guang and He Wu in dark official robes and tall caps bowing over a spread of bamboo land registers and field maps, scribes marking limits on bamboo slips, solemn reforming atmosphere, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "貴戚の猛反対で地価暴落——限田法、三年延期のまま挫折",
+     "shot_en": "tense Han dynasty courtyard of a wealthy noble estate, arrogant noblemen in fine robes shouting and tossing bamboo land deeds into the air, frightened clerks watching price tallies topple, elderly Shi Dan in dark official robe and tall jinxian guan cap standing grim and powerless, scattered contracts on the ground",
+     "scene_ja": "貴戚の猛反対で地価暴落——限田法、三年延期のまま挫折",
+     "prompt_en": "tense Han dynasty courtyard of a wealthy noble estate, arrogant noblemen in fine robes shouting and tossing bamboo land deeds into the air, frightened clerks watching price tallies topple, elderly Shi Dan in dark official robe and tall jinxian guan cap standing grim and powerless, scattered contracts on the ground",
+     "characters": [
+      "shi_dan"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "貴戚・近臣の猛反対で田地と奴婢の価格が暴落し、法は三年延期ののち実行されなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing, tense Han dynasty courtyard of a wealthy noble estate, arrogant noblemen in fine robes shouting and tossing bamboo land deeds into the air, frightened clerks watching price tallies topple, elderly Shi Dan in dark official robe and tall jinxian guan cap standing grim and powerless, scattered contracts on the ground, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "未央宮の宴——王莽「定陶太后は藩国の妾」と座席を撤去",
+     "shot_en": "tense Han dynasty palace banquet, composed Wang Mang in dark official robe and tall guan crown with raised hand directing attendants to drag away a brocade seat beside the grand empress dowager's place, furious elderly Fu Taihou in ornate dark shenyi robe turning away in anger, Emperor Ai Di and Grand Empress Dowager Wang Zhengjun frozen on the dais",
+     "scene_ja": "未央宮の宴——王莽「定陶太后は藩国の妾」と座席を撤去",
+     "prompt_en": "tense Han dynasty palace banquet, composed Wang Mang in dark official robe and tall guan crown with raised hand directing attendants to drag away a brocade seat beside the grand empress dowager's place, furious elderly Fu Taihou in ornate dark shenyi robe turning away in anger, Emperor Ai Di and Grand Empress Dowager Wang Zhengjun frozen on the dais",
+     "characters": [
+      "wang_mang",
+      "fu_taihou",
+      "wang_zhengjun",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "藩国の妾、至尊と並ぶべからず！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "tl",
+       "tail": "br"
+      },
+      {
+       "type": "narration",
+       "text": "王莽は「定陶太后は藩国の妾」と席を撤去させ、激怒した傅太后は宴を立ち去った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, composed middle-aged Han minister Wang Mang with neat beard in dark official robe and tall guan crown, courteous calculating eyes, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, dignified elderly Han grand empress dowager Wang Zhengjun in ornate dark robe with red trim, wide sleeves and high grey hair bun with gold hairpins, stern weathered face, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, tense Han dynasty palace banquet, composed Wang Mang in dark official robe and tall guan crown with raised hand directing attendants to drag away a brocade seat beside the grand empress dowager's place, furious elderly Fu Taihou in ornate dark shenyi robe turning away in anger, Emperor Ai Di and Grand Empress Dowager Wang Zhengjun frozen on the dais, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "王莽、大司馬を辞任——傅喜も太后に疎まれ免官",
+     "shot_en": "Han dynasty official mansion courtyard, composed Wang Mang in plain dark robe handing back the grand marshal's seal to an imperial envoy, upright Fu Xi in dark official robe and tall guan crown bowing and leaving by the gate with a calm resigned face, autumn leaves drifting, servants closing the gate",
+     "scene_ja": "王莽、大司馬を辞任——傅喜も太后に疎まれ免官",
+     "prompt_en": "Han dynasty official mansion courtyard, composed Wang Mang in plain dark robe handing back the grand marshal's seal to an imperial envoy, upright Fu Xi in dark official robe and tall guan crown bowing and leaving by the gate with a calm resigned face, autumn leaves drifting, servants closing the gate",
+     "characters": [
+      "wang_mang",
+      "fu_xi"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "王莽は大司馬を辞し特進侯として退いた。期待された傅喜も太后を諫めたため免官となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, composed middle-aged Han minister Wang Mang with neat beard in dark official robe and tall guan crown, courteous calculating eyes, upright middle-aged Han general Fu Xi with neat beard in dark official robe and tall guan crown, principled stern eyes, Han dynasty official mansion courtyard, composed Wang Mang in plain dark robe handing back the grand marshal's seal to an imperial envoy, upright Fu Xi in dark official robe and tall guan crown bowing and leaving by the gate with a calm resigned face, autumn leaves drifting, servants closing the gate, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "九月の大地震——長安から北辺まで三十余箇所、四百余人圧死",
+     "shot_en": "wide catastrophic Han dynasty earthquake aftermath, collapsed earthen city walls and crushed timber houses across a dusty landscape, survivors in dark Han clothes digging through rubble and carrying the injured, cracked earth and toppled watchtower, grey sky over distant mountains",
+     "scene_ja": "九月の大地震——長安から北辺まで三十余箇所、四百余人圧死",
+     "prompt_en": "wide catastrophic Han dynasty earthquake aftermath, collapsed earthen city walls and crushed timber houses across a dusty landscape, survivors in dark Han clothes digging through rubble and carrying the injured, cracked earth and toppled watchtower, grey sky over distant mountains",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "九月、長安から北辺まで三十余箇所で大地震が起こり、城郭が倒壊して四百余人が圧死した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, wide catastrophic Han dynasty earthquake aftermath, collapsed earthen city walls and crushed timber houses across a dusty landscape, survivors in dark Han clothes digging through rubble and carrying the injured, cracked earth and toppled watchtower, grey sky over distant mountains, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "李尋、哀帝に答えて「外戚の専権こそ災異の咎」と直言",
+     "shot_en": "Han dynasty palace terrace, thin sharp-eyed Li Xun in dark scholar robe and tall cloth cap pointing at the sky while speaking boldly to young Emperor Ai Di in dark imperial robe and tall tongtian crown, ominous dark clouds and a dim sun behind them, attendants keeping their heads low",
+     "scene_ja": "李尋、哀帝に答えて「外戚の専権こそ災異の咎」と直言",
+     "prompt_en": "Han dynasty palace terrace, thin sharp-eyed Li Xun in dark scholar robe and tall cloth cap pointing at the sky while speaking boldly to young Emperor Ai Di in dark imperial robe and tall tongtian crown, ominous dark clouds and a dim sun behind them, attendants keeping their heads low",
+     "characters": [
+      "li_xun",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "外戚の専権こそ災異の咎なり！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "tl",
+       "tail": "br"
+      },
+      {
+       "type": "narration",
+       "text": "李尋は「日食は君権の衰え、地震は陰の専横、外戚の政権掌握が咎」と答えた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, thin sharp-eyed middle-aged Han astrologer-official Li Xun with short beard in dark scholar robe and tall cloth cap, earnest piercing gaze, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty palace terrace, thin sharp-eyed Li Xun in dark scholar robe and tall cloth cap pointing at the sky while speaking boldly to young Emperor Ai Di in dark imperial robe and tall tongtian crown, ominous dark clouds and a dim sun behind them, attendants keeping their heads low, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "layout": "6_wide_top",
+   "subtitle": "綏和二年 秋〜冬——治河三策、宗廟論争、師丹の諫言と傅遷の一件（前7年）",
+   "panels": [
+    {
+     "shot_ja": "黄河の堤を視察する平当——「塞ぐな、開いて導け」",
+     "shot_en": "wide Han dynasty Yellow River dike scene, grey-haired river official Ping Dang in dark official robe and tall cloth cap standing on a long earthen embankment pointing toward the broad muddy river, laborers with baskets of earth and wooden stakes, flooded fields and a distant village, overcast sky",
+     "scene_ja": "黄河の堤を視察する平当——「塞ぐな、開いて導け」",
+     "prompt_en": "wide Han dynasty Yellow River dike scene, grey-haired river official Ping Dang in dark official robe and tall cloth cap standing on a long earthen embankment pointing toward the broad muddy river, laborers with baskets of earth and wooden stakes, flooded fields and a distant village, overcast sky",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "騎都尉・平当は「九河は埋没し、治水は堤防で塞ぐのでなく川を開いて導くべし」と上奏した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, wide Han dynasty Yellow River dike scene, grey-haired river official Ping Dang in dark official robe and tall cloth cap standing on a long earthen embankment pointing toward the broad muddy river, laborers with baskets of earth and wooden stakes, flooded fields and a distant village, overcast sky, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "待詔・賈譲、治河三策を説く——上策は遊水地で水を逃がす",
+     "shot_en": "Han dynasty court hall, earnest middle-aged Jia Rang in dark scholar robe and tall cloth cap kneeling before a large silk map of the Yellow River with painted channels, gesturing toward a broad flood basin, young Emperor Ai Di on the throne leaning forward with interest, ministers exchanging doubtful glances",
+     "scene_ja": "待詔・賈譲、治河三策を説く——上策は遊水地で水を逃がす",
+     "prompt_en": "Han dynasty court hall, earnest middle-aged Jia Rang in dark scholar robe and tall cloth cap kneeling before a large silk map of the Yellow River with painted channels, gesturing toward a broad flood basin, young Emperor Ai Di on the throne leaning forward with interest, ministers exchanging doubtful glances",
+     "characters": [
+      "jia_zhang",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "水を逃がす上策こそ根本なり！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "tl",
+       "tail": "br"
+      },
+      {
+       "type": "narration",
+       "text": "賈譲は治河の上・中・下三策を説いた。上策は遊水地で水を逃がすことだが、費用を理由に用いられなかった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, earnest middle-aged Han water engineer-official Jia Rang with short beard in dark scholar robe and tall cloth cap, weathered practical face, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty court hall, earnest middle-aged Jia Rang in dark scholar robe and tall cloth cap kneeling before a large silk map of the Yellow River with painted channels, gesturing toward a broad flood basin, young Emperor Ai Di on the throne leaning forward with interest, ministers exchanging doubtful glances, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "宗廟論争——武帝の廟は「百世毀たず」と決す",
+     "shot_en": "solemn Han dynasty ancestral temple hall, elderly Kong Guang and sturdy He Wu in dark official robes presenting opposite memorials before the spirit tablet of Emperor Wu, young Emperor Ai Di raising his hand to decide, rows of ministers divided on both sides, bronze incense burners and ancestral tablets in shadow",
+     "scene_ja": "宗廟論争——武帝の廟は「百世毀たず」と決す",
+     "prompt_en": "solemn Han dynasty ancestral temple hall, elderly Kong Guang and sturdy He Wu in dark official robes presenting opposite memorials before the spirit tablet of Emperor Wu, young Emperor Ai Di raising his hand to decide, rows of ministers divided on both sides, bronze incense burners and ancestral tablets in shadow",
+     "characters": [
+      "kong_guang",
+      "he_wu",
+      "ai_di"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "宗廟の毀廃を討議し、王舜らの「武帝の廟は百世毀たず」に従って武帝廟を永く祀ることとした。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes, sturdy middle-aged Han minister He Wu with short beard in dark official robe and tall jinxian guan cap, frank straightforward manner, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, solemn Han dynasty ancestral temple hall, elderly Kong Guang and sturdy He Wu in dark official robes presenting opposite memorials before the spirit tablet of Emperor Wu, young Emperor Ai Di raising his hand to decide, rows of ministers divided on both sides, bronze incense burners and ancestral tablets in shadow, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "何武、免官——御史大夫・師丹が大司空となる",
+     "shot_en": "Han dynasty palace courtyard, sturdy He Wu in dark official robe and tall jinxian guan cap handing back his seal and ribbon with a dignified bow, venerable white-bearded Shi Dan in dark official robe and tall jinxian guan cap receiving the grand minister seal from an imperial envoy, attendants and bamboo documents",
+     "scene_ja": "何武、免官——御史大夫・師丹が大司空となる",
+     "prompt_en": "Han dynasty palace courtyard, sturdy He Wu in dark official robe and tall jinxian guan cap handing back his seal and ribbon with a dignified bow, venerable white-bearded Shi Dan in dark official robe and tall jinxian guan cap receiving the grand minister seal from an imperial envoy, attendants and bamboo documents",
+     "characters": [
+      "he_wu",
+      "shi_dan"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "何武は継母を迎えなかったと批判されて免官となり、御史大夫・師丹が大司空となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, sturdy middle-aged Han minister He Wu with short beard in dark official robe and tall jinxian guan cap, frank straightforward manner, venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing, Han dynasty palace courtyard, sturdy He Wu in dark official robe and tall jinxian guan cap handing back his seal and ribbon with a dignified bow, venerable white-bearded Shi Dan in dark official robe and tall jinxian guan cap receiving the grand minister seal from an imperial envoy, attendants and bamboo documents, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "師丹の諫言——「私親を抑え、先帝の恩を忘るるな」",
+     "shot_en": "tense Han dynasty audience chamber, venerable Shi Dan in dark official robe and tall jinxian guan cap kneeling with a bamboo memorial and speaking with fierce sincerity, young Emperor Ai Di frowning on the throne, furious elderly Fu Taihou in ornate dark shenyi robe glaring from behind a screen, shadows sharp across the floor",
+     "scene_ja": "師丹の諫言——「私親を抑え、先帝の恩を忘るるな」",
+     "prompt_en": "tense Han dynasty audience chamber, venerable Shi Dan in dark official robe and tall jinxian guan cap kneeling with a bamboo memorial and speaking with fierce sincerity, young Emperor Ai Di frowning on the throne, furious elderly Fu Taihou in ornate dark shenyi robe glaring from behind a screen, shadows sharp across the floor",
+     "characters": [
+      "shi_dan",
+      "ai_di",
+      "fu_taihou"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "私親を抑え、先帝の恩を忘るるな！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "tl",
+       "tail": "br"
+      },
+      {
+       "type": "narration",
+       "text": "師丹は「先帝が陛下を後継に立てたのに、定陶の私親ばかり尊ぶのは恩義を忘れるもの」と諫めた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, tense Han dynasty audience chamber, venerable Shi Dan in dark official robe and tall jinxian guan cap kneeling with a bamboo memorial and speaking with fierce sincerity, young Emperor Ai Di frowning on the throne, furious elderly Fu Taihou in ornate dark shenyi robe glaring from behind a screen, shadows sharp across the floor, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "傅遷の一件——傅太后、孔光と師丹に激しく怨みを抱く",
+     "shot_en": "Han dynasty palace corridor, domineering elderly Fu Taihou in ornate dark shenyi robe shielding a smirking young relative Fu Qian behind her, pointing an accusing finger at elderly Kong Guang and Shi Dan who stand with clenched fists holding memorials, young Emperor Ai Di standing between them looking away in helplessness",
+     "scene_ja": "傅遷の一件——傅太后、孔光と師丹に激しく怨みを抱く",
+     "prompt_en": "Han dynasty palace corridor, domineering elderly Fu Taihou in ornate dark shenyi robe shielding a smirking young relative Fu Qian behind her, pointing an accusing finger at elderly Kong Guang and Shi Dan who stand with clenched fists holding memorials, young Emperor Ai Di standing between them looking away in helplessness",
+     "characters": [
+      "fu_taihou",
+      "ai_di",
+      "shi_dan",
+      "kong_guang"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "傅太后は邪悪な傅遷を宮中に留めさせ、反対した孔光・師丹を激しく怨んだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing, elderly cautious Han chancellor Kong Guang with white beard in dark official robe and tall guan crown, reserved prudent eyes, Han dynasty palace corridor, domineering elderly Fu Taihou in ornate dark shenyi robe shielding a smirking young relative Fu Qian behind her, pointing an accusing finger at elderly Kong Guang and Shi Dan who stand with clenched fists holding memorials, young Emperor Ai Di standing between them looking away in helplessness, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "layout": "6_wide_bottom",
+   "subtitle": "綏和二年 冬〜建平元年 春——陳湯の召還、解光の告発と趙氏の流罪（前6年）",
+   "panels": [
+    {
+     "shot_ja": "功臣・陳湯、召還される——耿育の訴えが哀帝を動かす",
+     "shot_en": "Han dynasty palace courtyard, weathered veteran officer Chen Tang in dark lamellar armor and military cap kneeling with mixed relief and pride, young Emperor Ai Di in dark imperial robe and tall tongtian crown extending a hand of pardon from the palace steps, an official holding a memorial, long shadows of the gate",
+     "scene_ja": "功臣・陳湯、召還される——耿育の訴えが哀帝を動かす",
+     "prompt_en": "Han dynasty palace courtyard, weathered veteran officer Chen Tang in dark lamellar armor and military cap kneeling with mixed relief and pride, young Emperor Ai Di in dark imperial robe and tall tongtian crown extending a hand of pardon from the palace steps, an official holding a memorial, long shadows of the gate",
+     "characters": [
+      "chen_tang",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "耿育が「郅支単于を斬った大功を忘れ、些細な罪で功臣を棄てるべきでない」と訴え、陳湯は召還された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, brave weathered middle-aged Han officer Chen Tang with short beard in dark lamellar armor and military cap, scarred veteran face, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty palace courtyard, weathered veteran officer Chen Tang in dark lamellar armor and military cap kneeling with mixed relief and pride, young Emperor Ai Di in dark imperial robe and tall tongtian crown extending a hand of pardon from the palace steps, an official holding a memorial, long shadows of the gate, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "建平元年正月——北地に十六の隕石が降る",
+     "shot_en": "wide cold northern Han dynasty plain at night, sixteen fiery meteor streaks tearing across the dark sky and crashing into the barren hills of Beidi with smoking craters, tiny terrified villagers in dark Han clothes pointing upward, frozen river and distant watchtower",
+     "scene_ja": "建平元年正月——北地に十六の隕石が降る",
+     "prompt_en": "wide cold northern Han dynasty plain at night, sixteen fiery meteor streaks tearing across the dark sky and crashing into the barren hills of Beidi with smoking craters, tiny terrified villagers in dark Han clothes pointing upward, frozen river and distant watchtower",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "建平元年（前6年）正月、北地に十六の隕石が降り、天下に大赦があった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, wide cold northern Han dynasty plain at night, sixteen fiery meteor streaks tearing across the dark sky and crashing into the barren hills of Beidi with smoking craters, tiny terrified villagers in dark Han clothes pointing upward, frozen river and distant watchtower, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "司隷校尉・解光、趙昭儀の皇子殺害を告発",
+     "shot_en": "Han dynasty court hall, stern censor Jie Guang in dark official robe and tall jinxian guan cap kneeling with a long bamboo memorial, young Emperor Ai Di leaning forward on the throne in shock and disgust, courtiers murmuring behind, cold shafts of light through high windows",
+     "scene_ja": "司隷校尉・解光、趙昭儀の皇子殺害を告発",
+     "prompt_en": "Han dynasty court hall, stern censor Jie Guang in dark official robe and tall jinxian guan cap kneeling with a long bamboo memorial, young Emperor Ai Di leaning forward on the throne in shock and disgust, courtiers murmuring behind, cold shafts of light through high windows",
+     "characters": [
+      "jie_guang",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "司隷校尉・解光が、趙昭儀が曹宮と許美人の生んだ皇子を殺させたと告発した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, stern middle-aged Han censor Jie Guang with thin beard in dark official robe and tall jinxian guan cap, unyielding gaze, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty court hall, stern censor Jie Guang in dark official robe and tall jinxian guan cap kneeling with a long bamboo memorial, young Emperor Ai Di leaning forward on the throne in shock and disgust, courtiers murmuring behind, cold shafts of light through high windows, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "暗い後宮——趙昭儀、成帝を脅して皇子を奪わせる",
+     "shot_en": "dark Han dynasty back palace chamber, beautiful consort Zhao Zhaoyi in dark red-trimmed shenyi robe with gold hairpins glaring furiously as she pulls a swaddled infant from the arms of a weeping palace woman, Emperor Liu Ao in dark imperial robe turning his face away in anguish, overturned cradle and sputtering lamp",
+     "scene_ja": "暗い後宮——趙昭儀、成帝を脅して皇子を奪わせる",
+     "prompt_en": "dark Han dynasty back palace chamber, beautiful consort Zhao Zhaoyi in dark red-trimmed shenyi robe with gold hairpins glaring furiously as she pulls a swaddled infant from the arms of a weeping palace woman, Emperor Liu Ao in dark imperial robe turning his face away in anguish, overturned cradle and sputtering lamp",
+     "characters": [
+      "zhao_zhaoyi",
+      "liu_ao"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "趙昭儀は激怒して成帝を脅し、生まれたばかりの皇子を奪わせて殺させていた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, beautiful haughty young Han consort Zhao Zhaoyi with slender figure in flowing dark red-trimmed shenyi robe with wide sleeves and elaborate high hair bun with gold and jade hairpins, jealous sharp eyes, handsome middle-aged Han emperor Liu Ao with neat short beard in dark imperial robe with red trim and tall tongtian crown, refined indulgent eyes, dark Han dynasty back palace chamber, beautiful consort Zhao Zhaoyi in dark red-trimmed shenyi robe with gold hairpins glaring furiously as she pulls a swaddled infant from the arms of a weeping palace woman, Emperor Liu Ao in dark imperial robe turning his face away in anguish, overturned cradle and sputtering lamp, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "趙氏の一族、庶人として遼西へ流される",
+     "shot_en": "bleak frontier road toward Liaoxi, two dejected former marquises in plain coarse robes stumbling under the spears of Han guards, a wooden cart with a few bundled belongings, dry grass and distant mountains, cold wind and grey clouds",
+     "scene_ja": "趙氏の一族、庶人として遼西へ流される",
+     "prompt_en": "bleak frontier road toward Liaoxi, two dejected former marquises in plain coarse robes stumbling under the spears of Han guards, a wooden cart with a few bundled belongings, dry grass and distant mountains, cold wind and grey clouds",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "哀帝は太皇太后の意向に従い、趙欽・趙惇を免官・庶人として遼西へ流した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, bleak frontier road toward Liaoxi, two dejected former marquises in plain coarse robes stumbling under the spears of Han guards, a wooden cart with a few bundled belongings, dry grass and distant mountains, cold wind and grey clouds, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "丁酉の日、傅喜、大司馬・高武侯となる",
+     "shot_en": "Han dynasty palace hall, upright Fu Xi in dark official robe and tall guan crown receiving the grand marshal's seal and marquis ribbon from young Emperor Ai Di, proud elderly Fu Taihou watching from the side with a complicated expression, rows of officials offering congratulations, warm ceremonial light",
+     "scene_ja": "丁酉の日、傅喜、大司馬・高武侯となる",
+     "prompt_en": "Han dynasty palace hall, upright Fu Xi in dark official robe and tall guan crown receiving the grand marshal's seal and marquis ribbon from young Emperor Ai Di, proud elderly Fu Taihou watching from the side with a complicated expression, rows of officials offering congratulations, warm ceremonial light",
+     "characters": [
+      "fu_xi",
+      "ai_di",
+      "fu_taihou"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "丁酉の日、光禄大夫・傅喜が大司馬となり高武侯に封じられた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, upright middle-aged Han general Fu Xi with neat beard in dark official robe and tall guan crown, principled stern eyes, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, Han dynasty palace hall, upright Fu Xi in dark official robe and tall guan crown receiving the grand marshal's seal and marquis ribbon from young Emperor Ai Di, proud elderly Fu Taihou watching from the side with a complicated expression, rows of officials offering congratulations, warm ceremonial light, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "layout": "6_classic",
+   "subtitle": "建平元年 秋——師丹の免官と唐林の弁護、朱博大司空、馮太后の看病（前6年）",
+   "panels": [
+    {
+     "shot_ja": "秋九月、虞に二つの隕石——尊号から「定陶」を除けとの声",
+     "shot_en": "wide autumn Han dynasty landscape at dusk, two bright meteors falling over the low hills of Yu, burning streaks reflected in a winding river, frightened peasants in dark Han clothes looking up from harvested fields, distant walled town",
+     "scene_ja": "秋九月、虞に二つの隕石——尊号から「定陶」を除けとの声",
+     "prompt_en": "wide autumn Han dynasty landscape at dusk, two bright meteors falling over the low hills of Yu, burning streaks reflected in a winding river, frightened peasants in dark Han clothes looking up from harvested fields, distant walled town",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "九月、虞に二つの隕石が落ちた。郎中令・泠褒らは「尊号から定陶の名を除くべし」と上奏した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, wide autumn Han dynasty landscape at dusk, two bright meteors falling over the low hills of Yu, burning streaks reflected in a winding river, frightened peasants in dark Han clothes looking up from harvested fields, distant walled town, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "師丹、尊号問題で免官・庶人となる",
+     "shot_en": "tense Han dynasty court, venerable Shi Dan in dark official robe and tall jinxian guan cap removing his cap as guards take away his seal, triumphant elderly Fu Taihou in ornate dark shenyi robe standing with arms folded behind, young Emperor Ai Di looking down with a hard conflicted face, ministers silent",
+     "scene_ja": "師丹、尊号問題で免官・庶人となる",
+     "prompt_en": "tense Han dynasty court, venerable Shi Dan in dark official robe and tall jinxian guan cap removing his cap as guards take away his seal, triumphant elderly Fu Taihou in ornate dark shenyi robe standing with arms folded behind, young Emperor Ai Di looking down with a hard conflicted face, ministers silent",
+     "characters": [
+      "shi_dan",
+      "fu_taihou",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "大司空・師丹は「定陶の名を除くべし」に反対して非難され、免官されて庶人となった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, tense Han dynasty court, venerable Shi Dan in dark official robe and tall jinxian guan cap removing his cap as guards take away his seal, triumphant elderly Fu Taihou in ornate dark shenyi robe standing with arms folded behind, young Emperor Ai Di looking down with a hard conflicted face, ministers silent, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "貨幣改変論——師丹、意見を変えたと責められる",
+     "shot_en": "Han dynasty court chamber, Shi Dan now in a plain dark commoner robe standing alone before the throne holding a bronze coin, young Emperor Ai Di pointing at him in stern reproach, officials in dark robes and tall caps shaking their heads, piles of bronze coins and bamboo account slips on a table",
+     "scene_ja": "貨幣改変論——師丹、意見を変えたと責められる",
+     "prompt_en": "Han dynasty court chamber, Shi Dan now in a plain dark commoner robe standing alone before the throne holding a bronze coin, young Emperor Ai Di pointing at him in stern reproach, officials in dark robes and tall caps shaking their heads, piles of bronze coins and bamboo account slips on a table",
+     "characters": [
+      "shi_dan",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "貨幣改変を問われて賛成した師丹は、有司の反対後に意見を変えたと責められ、さらに厳しく弾劾された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty court chamber, Shi Dan now in a plain dark commoner robe standing alone before the throne holding a bronze coin, young Emperor Ai Di pointing at him in stern reproach, officials in dark robes and tall caps shaking their heads, piles of bronze coins and bamboo account slips on a table, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "尚書令・唐林、師丹を弁護——「当代の儒宗を辱めるな」",
+     "shot_en": "Han dynasty audience hall, upright official Tang Lin in dark official robe and tall jinxian guan cap kneeling with a raised bamboo memorial speaking boldly before Emperor Ai Di, the young emperor leaning back and listening with a softened expression, rows of ministers listening in silence, warm light on the pillars",
+     "scene_ja": "尚書令・唐林、師丹を弁護——「当代の儒宗を辱めるな」",
+     "prompt_en": "Han dynasty audience hall, upright official Tang Lin in dark official robe and tall jinxian guan cap kneeling with a raised bamboo memorial speaking boldly before Emperor Ai Di, the young emperor leaning back and listening with a softened expression, rows of ministers listening in silence, warm light on the pillars",
+     "characters": [
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "尚書令・唐林は「当代の儒宗たる師丹を些細なことで辱めるな」と弁護し、光禄大夫に抜擢された。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty audience hall, upright official Tang Lin in dark official robe and tall jinxian guan cap kneeling with a raised bamboo memorial speaking boldly before Emperor Ai Di, the young emperor leaning back and listening with a softened expression, rows of ministers listening in silence, warm light on the pillars, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "朱博、大司空に任ぜられ、師丹は庶人として退く",
+     "shot_en": "gate of Han dynasty palace at dusk, former minister Shi Dan in plain dark commoner robe walking out with a small bundle and a bamboo staff, head held high despite disgrace, inside the courtyard a new official Zhu Bo in dark official robe receives the grand minister seal, two guards closing the gate behind Shi Dan",
+     "scene_ja": "朱博、大司空に任ぜられ、師丹は庶人として退く",
+     "prompt_en": "gate of Han dynasty palace at dusk, former minister Shi Dan in plain dark commoner robe walking out with a small bundle and a bamboo staff, head held high despite disgrace, inside the courtyard a new official Zhu Bo in dark official robe receives the grand minister seal, two guards closing the gate behind Shi Dan",
+     "characters": [
+      "shi_dan"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "十月、朱博が大司空となり、師丹は庶人として退いた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, venerable elderly Han Confucian minister Shi Dan with white beard in dark official robe and tall jinxian guan cap, grave upright bearing, gate of Han dynasty palace at dusk, former minister Shi Dan in plain dark commoner robe walking out with a small bundle and a bamboo staff, head held high despite disgrace, inside the courtyard a new official Zhu Bo in dark official robe receives the grand minister seal, two guards closing the gate behind Shi Dan, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "中山王・劉箕子の看病——馮太后、香を焚いて孫の平癒を祈る",
+     "shot_en": "quiet Han dynasty bedchamber, graceful silver-haired dowager Feng Taihou in dark formal robe with wide sleeves and jade hairpins kneeling before a small incense burner with clasped hands, her young sick grandson Prince Liu Jizi of Zhongshan lying pale on a bed behind her, soft candlelight and hanging medicine sachets",
+     "scene_ja": "中山王・劉箕子の看病——馮太后、香を焚いて孫の平癒を祈る",
+     "prompt_en": "quiet Han dynasty bedchamber, graceful silver-haired dowager Feng Taihou in dark formal robe with wide sleeves and jade hairpins kneeling before a small incense burner with clasped hands, her young sick grandson Prince Liu Jizi of Zhongshan lying pale on a bed behind her, soft candlelight and hanging medicine sachets",
+     "characters": [
+      "feng_taihou"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "中山王・劉箕子（後の平帝）は幼くして病に臥し、祖母の馮太后が自ら看病し平癒を祈った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, graceful dignified elderly Han dowager Feng Taihou with silver hair in dark formal robe with wide sleeves and high hair bun with jade hairpins, kind resolute eyes, quiet Han dynasty bedchamber, graceful silver-haired dowager Feng Taihou in dark formal robe with wide sleeves and jade hairpins kneeling before a small incense burner with clasped hands, her young sick grandson Prince Liu Jizi of Zhongshan lying pale on a bed behind her, soft candlelight and hanging medicine sachets, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "layout": "6_wide_top",
+   "subtitle": "建平元年 冬——張由の誣告、傅太后の嫉妬と丁玄の拷問（前6年）",
+   "panels": [
+    {
+     "shot_ja": "哀帝、中郎謁者・張由に医者を率いさせ中山国へ派遣",
+     "shot_en": "Han dynasty palace courtyard in morning light, young Emperor Ai Di in dark imperial robe and tall tongtian crown giving orders from the steps to a nervous envoy official in dark robe and tall cloth cap, an imperial physician with a medicine chest bowing beside him, horses and carriage waiting at the gate",
+     "scene_ja": "哀帝、中郎謁者・張由に医者を率いさせ中山国へ派遣",
+     "prompt_en": "Han dynasty palace courtyard in morning light, young Emperor Ai Di in dark imperial robe and tall tongtian crown giving orders from the steps to a nervous envoy official in dark robe and tall cloth cap, an imperial physician with a medicine chest bowing beside him, horses and carriage waiting at the gate",
+     "characters": [
+      "ai_di"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "哀帝は中郎謁者・張由に医者を率いさせ、中山国へ派遣した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty palace courtyard in morning light, young Emperor Ai Di in dark imperial robe and tall tongtian crown giving orders from the steps to a nervous envoy official in dark robe and tall cloth cap, an imperial physician with a medicine chest bowing beside him, horses and carriage waiting at the gate, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "張由、狂疾の発作で激怒し中山を飛び出す",
+     "shot_en": "courtyard of the Zhongshan princely residence, frenzied envoy Zhang You in dark official robe clutching his head and roaring as he storms out through the gate, a frightened physician and servants backing away, elderly Feng Taihou in dark formal robe shielding her sick grandson at the doorway, medicine bowls overturned",
+     "scene_ja": "張由、狂疾の発作で激怒し中山を飛び出す",
+     "prompt_en": "courtyard of the Zhongshan princely residence, frenzied envoy Zhang You in dark official robe clutching his head and roaring as he storms out through the gate, a frightened physician and servants backing away, elderly Feng Taihou in dark formal robe shielding her sick grandson at the doorway, medicine bowls overturned",
+     "characters": [
+      "feng_taihou"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "張由はもともと狂疾があり、発作を起こして激怒のまま飛び出し、長安へ逃げ帰った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, graceful dignified elderly Han dowager Feng Taihou with silver hair in dark formal robe with wide sleeves and high hair bun with jade hairpins, kind resolute eyes, courtyard of the Zhongshan princely residence, frenzied envoy Zhang You in dark official robe clutching his head and roaring as he storms out through the gate, a frightened physician and servants backing away, elderly Feng Taihou in dark formal robe shielding her sick grandson at the doorway, medicine bowls overturned, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "尚書、張由を詰問——張由「馮太后が呪詛している」と誣告",
+     "shot_en": "Han dynasty government office, sweating pale Zhang You kneeling and pointing accusingly upward with a trembling finger, stern imperial secretaries in dark official robes and tall caps leaning over him with bamboo interrogation slips, a scribe recording beside them, harsh daylight",
+     "scene_ja": "尚書、張由を詰問——張由「馮太后が呪詛している」と誣告",
+     "prompt_en": "Han dynasty government office, sweating pale Zhang You kneeling and pointing accusingly upward with a trembling finger, stern imperial secretaries in dark official robes and tall caps leaning over him with bamboo interrogation slips, a scribe recording beside them, harsh daylight",
+     "characters": [],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "勝手な帰還を詰問された張由は、処罰を恐れ「馮太后が呪詛している」と誣告した。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, Han dynasty government office, sweating pale Zhang You kneeling and pointing accusingly upward with a trembling finger, stern imperial secretaries in dark official robes and tall caps leaning over him with bamboo interrogation slips, a scribe recording beside them, harsh daylight, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "傅太后、喜び「馮氏を根絶やしにせよ」——丁玄に調査を命ず",
+     "shot_en": "Han dynasty palace chamber, domineering elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins leaning forward with a cruel smile and pointing at an imperial censor receiving her order, young Emperor Ai Di seated beside her looking down uneasily, cold shadows on the walls",
+     "scene_ja": "傅太后、喜び「馮氏を根絶やしにせよ」——丁玄に調査を命ず",
+     "prompt_en": "Han dynasty palace chamber, domineering elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins leaning forward with a cruel smile and pointing at an imperial censor receiving her order, young Emperor Ai Di seated beside her looking down uneasily, cold shadows on the walls",
+     "characters": [
+      "fu_taihou",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "好機ぞ、馮氏を根絶やしにせよ！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "tl",
+       "tail": "br"
+      },
+      {
+       "type": "narration",
+       "text": "かねて馮太后を嫉妬していた傅太后は、御史中丞・丁玄に徹底的な取り調べを命じた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty palace chamber, domineering elderly Fu Taihou in ornate dark shenyi robe with elaborate gold hairpins leaning forward with a cruel smile and pointing at an imperial censor receiving her order, young Emperor Ai Di seated beside her looking down uneasily, cold shadows on the walls, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "馮氏の親族と宦官数十人、投獄され過酷な拷問を受く",
+     "shot_en": "grim Han dynasty prison courtyard, dozens of chained men and palace eunuchs in torn robes kneeling in rows, ruthless interrogators in dark official robes raising bamboo rods and whips, iron shackles and prison bars, flickering torches and smoke from a brazier",
+     "scene_ja": "馮氏の親族と宦官数十人、投獄され過酷な拷問を受く",
+     "prompt_en": "grim Han dynasty prison courtyard, dozens of chained men and palace eunuchs in torn robes kneeling in rows, ruthless interrogators in dark official robes raising bamboo rods and whips, iron shackles and prison bars, flickering torches and smoke from a brazier",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "馮太后の親族や宦官数十人が投獄され、過酷な拷問を受けた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, grim Han dynasty prison courtyard, dozens of chained men and palace eunuchs in torn robes kneeling in rows, ruthless interrogators in dark official robes raising bamboo rods and whips, iron shackles and prison bars, flickering torches and smoke from a brazier, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "獄吏「虎圈で熊から先帝を守った徳はどこへ」——馮太后、悟る",
+     "shot_en": "dark Han dynasty prison cell, graceful silver-haired Feng Taihou in dark formal robe with jade hairpins standing upright and pale with shock, a sneering prison official in dark robe pointing at her from beyond the bars, a faint shadow of a bear and a young emperor on the stone wall behind her, cold torchlight",
+     "scene_ja": "獄吏「虎圈で熊から先帝を守った徳はどこへ」——馮太后、悟る",
+     "prompt_en": "dark Han dynasty prison cell, graceful silver-haired Feng Taihou in dark formal robe with jade hairpins standing upright and pale with shock, a sneering prison official in dark robe pointing at her from beyond the bars, a faint shadow of a bear and a young emperor on the stone wall behind her, cold torchlight",
+     "characters": [
+      "feng_taihou"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "thought",
+       "text": "中央の宮廷が私を殺そうとしている！",
+       "max_chars": 9,
+       "font_size": 18,
+       "pos": "tl",
+       "tail": "br"
+      },
+      {
+       "type": "narration",
+       "text": "獄吏に「虎圈で熊から先帝を守った徳はどこへ」と問われ、馮太后は悟った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, graceful dignified elderly Han dowager Feng Taihou with silver hair in dark formal robe with wide sleeves and high hair bun with jade hairpins, kind resolute eyes, dark Han dynasty prison cell, graceful silver-haired Feng Taihou in dark formal robe with jade hairpins standing upright and pale with shock, a sneering prison official in dark robe pointing at her from beyond the bars, a faint shadow of a bear and a young emperor on the stone wall behind her, cold torchlight, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "layout": "6_wide_bottom",
+   "subtitle": "建平元年 冬——馮太后の死、孫宝の投獄、漢室に垂れ込む外戚の影（前6年）",
+   "panels": [
+    {
+     "shot_ja": "馮太后、獄中で毒薬を飲み自殺",
+     "shot_en": "somber Han dynasty prison cell at dusk, graceful silver-haired Feng Taihou in dark formal robe with jade hairpins sitting calmly and raising a small poison cup to her lips, a fallen hairpin and white handkerchief beside her, slender beam of sunset through the barred window, dignified tragic stillness",
+     "scene_ja": "馮太后、獄中で毒薬を飲み自殺",
+     "prompt_en": "somber Han dynasty prison cell at dusk, graceful silver-haired Feng Taihou in dark formal robe with jade hairpins sitting calmly and raising a small poison cup to her lips, a fallen hairpin and white handkerchief beside her, slender beam of sunset through the barred window, dignified tragic stillness",
+     "characters": [
+      "feng_taihou"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "馮太后は毒薬を飲んで自殺した。かつて宣帝を熊から守った賢女の最期は、あまりに無念であった。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "1boy, graceful dignified elderly Han dowager Feng Taihou with silver hair in dark formal robe with wide sleeves and high hair bun with jade hairpins, kind resolute eyes, somber Han dynasty prison cell at dusk, graceful silver-haired Feng Taihou in dark formal robe with jade hairpins sitting calmly and raising a small poison cup to her lips, a fallen hairpin and white handkerchief beside her, slender beam of sunset through the barred window, dignified tragic stillness, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "馮氏の無実の親族十余人、処刑され中山の邸は喪に沈む",
+     "shot_en": "wide somber Han dynasty execution ground outside the prison, white mourning banners fluttering over empty wooden stands and weeping servants, a lonely small coffin and scattered white paper money on the cold ground, bare trees and grey winter sky",
+     "scene_ja": "馮氏の無実の親族十余人、処刑され中山の邸は喪に沈む",
+     "prompt_en": "wide somber Han dynasty execution ground outside the prison, white mourning banners fluttering over empty wooden stands and weeping servants, a lonely small coffin and scattered white paper money on the cold ground, bare trees and grey winter sky",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "馮太后の無実の親族十余人が処刑され、中山の邸は深い喪に沈んだ。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "no humans, wide somber Han dynasty execution ground outside the prison, white mourning banners fluttering over empty wooden stands and weeping servants, a lonely small coffin and scattered white paper money on the cold ground, bare trees and grey winter sky, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "司隷校尉・孫宝、上奏して馮氏の獄の再審を求む",
+     "shot_en": "Han dynasty court hall, bold censor Sun Bao in dark official robe and tall jinxian guan cap kneeling firmly with a raised bamboo memorial, young Emperor Ai Di on the throne listening with a flicker of doubt, rows of silent ministers behind, light falling through tall lattice windows",
+     "scene_ja": "司隷校尉・孫宝、上奏して馮氏の獄の再審を求む",
+     "prompt_en": "Han dynasty court hall, bold censor Sun Bao in dark official robe and tall jinxian guan cap kneeling firmly with a raised bamboo memorial, young Emperor Ai Di on the throne listening with a flicker of doubt, rows of silent ministers behind, light falling through tall lattice windows",
+     "characters": [
+      "sun_bao",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "司隷校尉・孫宝は上奏し、馮氏の獄の再審を求めた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, bold middle-aged Han censor Sun Bao with short beard in dark official robe and tall jinxian guan cap, fearless upright bearing, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, Han dynasty court hall, bold censor Sun Bao in dark official robe and tall jinxian guan cap kneeling firmly with a raised bamboo memorial, young Emperor Ai Di on the throne listening with a flicker of doubt, rows of silent ministers behind, light falling through tall lattice windows, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "傅太后、激怒——「司隷校尉は私を監視させるものか！」",
+     "shot_en": "explosive Han dynasty palace scene, domineering elderly Fu Taihou in ornate dark shenyi robe rising and pointing a trembling finger in fury, bold Sun Bao standing his ground with a memorial, young Emperor Ai Di shrinking back on the throne with a pale face, startled attendants",
+     "scene_ja": "傅太后、激怒——「司隷校尉は私を監視させるものか！」",
+     "prompt_en": "explosive Han dynasty palace scene, domineering elderly Fu Taihou in ornate dark shenyi robe rising and pointing a trembling finger in fury, bold Sun Bao standing his ground with a memorial, young Emperor Ai Di shrinking back on the throne with a pale face, startled attendants",
+     "characters": [
+      "fu_taihou",
+      "sun_bao",
+      "ai_di"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "shout",
+       "text": "司隷校尉は私を監視させるものか！",
+       "max_chars": 9,
+       "font_size": 21,
+       "pos": "tl",
+       "tail": "br"
+      },
+      {
+       "type": "narration",
+       "text": "傅太后は激怒し「馮氏の反逆は明白、我こそ罪に服そう」と迫った。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, bold middle-aged Han censor Sun Bao with short beard in dark official robe and tall jinxian guan cap, fearless upright bearing, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, explosive Han dynasty palace scene, domineering elderly Fu Taihou in ornate dark shenyi robe rising and pointing a trembling finger in fury, bold Sun Bao standing his ground with a memorial, young Emperor Ai Di shrinking back on the throne with a pale face, startled attendants, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "哀帝、傅太后の意に従い孫宝を逮捕・投獄",
+     "shot_en": "cold Han dynasty palace hall, young Emperor Ai Di averting his eyes and raising a reluctant hand to order arrest, guards seizing bold Sun Bao in dark official robe and dragging him away, dominant Fu Taihou standing victorious with folded arms, fallen bamboo memorial on the floor",
+     "scene_ja": "哀帝、傅太后の意に従い孫宝を逮捕・投獄",
+     "prompt_en": "cold Han dynasty palace hall, young Emperor Ai Di averting his eyes and raising a reluctant hand to order arrest, guards seizing bold Sun Bao in dark official robe and dragging him away, dominant Fu Taihou standing victorious with folded arms, fallen bamboo memorial on the floor",
+     "characters": [
+      "ai_di",
+      "sun_bao",
+      "fu_taihou"
+     ],
+     "crop_pos": "center 20%",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "哀帝は傅太后の意に従い、孫宝を逮捕して投獄させた。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "multiple boys, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, bold middle-aged Han censor Sun Bao with short beard in dark official robe and tall jinxian guan cap, fearless upright bearing, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, cold Han dynasty palace hall, young Emperor Ai Di averting his eyes and raising a reluctant hand to order arrest, guards seizing bold Sun Bao in dark official robe and dragging him away, dominant Fu Taihou standing victorious with folded arms, fallen bamboo memorial on the floor, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "夕暮れの未央宮——傅氏の専横、漢室を覆う",
+     "shot_en": "haunting closing image at sunset over Han dynasty Weiyang Palace, huge dark silhouette of domineering Fu Taihou in ornate robe with towering hairpins looming above the palace roofs, tiny young Emperor Ai Di bowing beneath her shadow, white mourning banners drifting from the direction of Zhongshan, long ominous clouds",
+     "scene_ja": "夕暮れの未央宮——傅氏の専横、漢室を覆う",
+     "prompt_en": "haunting closing image at sunset over Han dynasty Weiyang Palace, huge dark silhouette of domineering Fu Taihou in ornate robe with towering hairpins looming above the palace roofs, tiny young Emperor Ai Di bowing beneath her shadow, white mourning banners drifting from the direction of Zhongshan, long ominous clouds",
+     "characters": [
+      "fu_taihou",
+      "ai_di"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "無実の賢母は死に、正論の臣は獄に落ちた。前6年、傅氏の専横はなお漢室を覆う。",
+       "max_chars": 9,
+       "font_size": 15,
+       "pos": "tr"
+      }
+     ],
+     "sdxl_tags": "2boys, formidable elderly Han dowager Fu Taihou with sharp proud features in ornate dark curved-hem shenyi robe with wide sleeves and elaborate high hair bun with heavy gold hairpins, domineering eyes, young resolute Han emperor Ai Di Liu Xin with clean-shaven youthful face in dark imperial robe with red trim and tall tongtian crown, earnest cautious eyes, haunting closing image at sunset over Han dynasty Weiyang Palace, huge dark silhouette of domineering Fu Taihou in ornate robe with towering hairpins looming above the palace roofs, tiny young Emperor Ai Di bowing beneath her shadow, white mourning banners drifting from the direction of Zhongshan, long ominous clouds, historical scene, Han dynasty",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  }
+ ]
+}

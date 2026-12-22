@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 03 - 資治通鑑 第四十巻 漢紀三十二</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p03_k01.png" alt="Page 3 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:554px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">長安では張卬らが更</span><span class="vcol">始帝の拉致を謀り、</span><span class="vcol">宮中で内紛。隗囂は</span><span class="vcol">天水へ逃れ帰った。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p03_k02.png" alt="Page 3 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:462px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">華陰で赤眉の巫術師</span><span class="vcol">が「城陽景王の神託」</span><span class="vcol">と叫び、軍中は動揺</span><span class="vcol">した。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p03_k03.png" alt="Page 3 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:294px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">鄭の北で劉氏の三人</span><span class="vcol">が木札を引き、最年</span><span class="vcol">少の盆子が「上将軍」</span><span class="vcol">の当たり札を引いた。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p03_k04.png" alt="Page 3 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">盆子は十五歳、髪は</span><span class="vcol">乱れ裸足で泣きそう</span><span class="vcol">になり、兄・劉茂に</span><span class="vcol">促されて札を噛み砕</span><span class="vcol">いた。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p03_k05.png" alt="Page 3 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:289px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">九月、赤眉が長安へ</span><span class="vcol">入城。更始帝は単騎</span><span class="vcol">で逃れ、丞相の曹竟</span><span class="vcol">は戦死した。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p03_k06.png" alt="Page 3 Panel 6" style="object-position:center center;"><div class="shout-box" style="left:1162px;top:12px;width:112px;height:277px;font-size:20px;"><svg class="shout-svg" viewBox="0 0 112 277" width="112" height="277" preserveAspectRatio="none" aria-hidden="true"><polygon points="110.0,138.5 101.2,158.9 106.7,185.2 95.8,197.2 97.4,226.2 85.5,228.4 83.0,256.7 71.7,248.8 65.4,272.9 56.0,255.9 46.6,272.9 40.3,248.8 29.0,256.7 26.5,228.4 14.6,226.2 16.2,197.2 5.3,185.2 10.8,158.9 2.0,138.5 10.8,118.1 5.3,91.8 16.2,79.8 14.6,50.8 26.5,48.6 29.0,20.3 40.3,28.2 46.6,4.1 56.0,21.1 65.4,4.1 71.7,28.2 83.0,20.3 85.5,48.6 97.4,50.8 95.8,79.8 106.7,91.8 101.2,118.1" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">臣に先に死なせよ！</span></div></div><div class="narration-box" style="left:12px;top:414px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">赤眉は更始帝を斬ろ</span><span class="vcol">うとしたが、劉恭の</span><span class="vcol">命乞いで長沙王に封</span><span class="vcol">じた。</span></div></div></div><div class="folio left">3</div><div class="folio-title">資治通鑑 第四十巻 漢紀三十二 — 長安の内紛と劉盆子——十五歳の牛飼いが赤眉の皇帝になる（25年秋）</div></div></body></html>

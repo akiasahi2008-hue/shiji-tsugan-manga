@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 01 - 資治通鑑 第三十七巻 漢紀二十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p01_k01.png" alt="Page 1 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">始建国元年（9年）</span><span class="vcol">正月、王莽は公侯卿</span><span class="vcol">士を率いて太皇太后・</span><span class="vcol">王政君に璽綬を奉り、</span><span class="vcol">漢の国号を廃して「</span><span class="vcol">新」を建てた。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p01_k02.png" alt="Page 1 Panel 2" style="object-position:center 20%;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">策命を読み終えると、</span><span class="vcol">王莽は孺子の手を取</span><span class="vcol">り涙を流して泣いた。</span><span class="vcol">孺子は北面して臣と</span><span class="vcol">称し、百官みな感動</span><span class="vcol">した。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:133px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">周公は成王に政を返</span><span class="vcol">せた。予一人だけが</span><span class="vcol">天命に迫られるとは！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p01_k03.png" alt="Page 1 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:432px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">孺子は定安公とされ、</span><span class="vcol">乳母との会話も禁じ</span><span class="vcol">られて壁の中に隔離</span><span class="vcol">された。成長しても</span><span class="vcol">六畜の区別すらつか</span><span class="vcol">なかった。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p01_k04.png" alt="Page 1 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:252px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">金匱の託宣に従い四</span><span class="vcol">輔・三公・四将の十</span><span class="vcol">一公を置く。王舜・</span><span class="vcol">劉歆・甄豊・王邑・</span><span class="vcol">孫建らが新たな権力</span><span class="vcol">の座に並んだ。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p01_k05.png" alt="Page 1 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">王莽は符命に合う同</span><span class="vcol">名の者を求め、城門</span><span class="vcol">番の王興と餅売りの</span><span class="vcol">王盛を布衣から公に</span><span class="vcol">抜擢した。</span></div></div><div class="balloon thought" style="left:12px;top:12px;width:83px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">この俺が、公に……？</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p01_k06.png" alt="Page 1 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">長安は常安、太守は</span><span class="vcol">大尹と、官名も地名</span><span class="vcol">も一斉に改められた。</span><span class="vcol">漢の諸侯王は公に降</span><span class="vcol">格され、やがて爵位</span><span class="vcol">も奪われた。</span></div></div></div><div class="folio left">1</div><div class="folio-title">資治通鑑 第三十七巻 漢紀二十九 — 始建国元年——漢を廃し「新」建国、孺子の涙と十一公（9年）</div></div></body></html>

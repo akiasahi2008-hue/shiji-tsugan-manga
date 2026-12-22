@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 08 - 資治通鑑 第四十巻 漢紀三十二</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p08_k01.png" alt="Page 8 Panel 1" style="object-position:center 20%;"><div class="balloon thought" style="left:600px;top:12px;width:108px;height:233px;font-size:18px;"><div class="vtext"><span class="vcol">我は王となるべきで</span><span class="vcol">あった…！</span></div></div><div class="narration-box" style="left:12px;top:414px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">漁陽は豊かで兵馬精</span><span class="vcol">鋭。恩賞に不満な彭</span><span class="vcol">寵は、朱浮と争い遂</span><span class="vcol">に背いた。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p08_k02.png" alt="Page 8 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:422px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">彭寵は二万余の兵で</span><span class="vcol">薊の朱浮を攻め、耿</span><span class="vcol">況を誘ったが斬って</span><span class="vcol">拒まれた。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p08_k03.png" alt="Page 8 Panel 3" style="object-position:center 20%;"><div class="shout-box" style="left:396px;top:12px;width:140px;height:319px;font-size:20px;"><svg class="shout-svg" viewBox="0 0 140 319" width="140" height="319" preserveAspectRatio="none" aria-hidden="true"><polygon points="138.0,159.5 126.9,183.0 133.9,213.4 120.1,227.2 122.1,260.7 107.2,263.3 104.0,295.9 89.8,286.8 81.8,314.6 70.0,294.9 58.2,314.6 50.2,286.8 36.0,295.9 32.8,263.3 17.9,260.7 19.9,227.2 6.1,213.4 13.1,183.0 2.0,159.5 13.1,136.0 6.1,105.6 19.9,91.8 17.9,58.3 32.8,55.7 36.0,23.1 50.2,32.2 58.2,4.4 70.0,24.1 81.8,4.4 89.8,32.2 104.0,23.1 107.2,55.7 122.1,58.3 120.1,91.8 133.9,105.6 126.9,136.0" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">両陣営百里離れて、どう</span><span class="vcol">して援け合えようか！</span></div></div><div class="narration-box" style="left:12px;top:434px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">遊撃将軍・鄧隆に朱</span><span class="vcol">浮を援けさせたが、</span><span class="vcol">両軍は百里も離れて</span><span class="vcol">いた。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p08_k04.png" alt="Page 8 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:594px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">案の定、彭寵の軽兵</span><span class="vcol">に鄧隆の陣営は壊滅。</span><span class="vcol">朱浮は遠く救援でき</span><span class="vcol">なかった。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p08_k05.png" alt="Page 8 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:521px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">賈復の部将を処刑し</span><span class="vcol">た寇恂は、道で一行</span><span class="vcol">を酒食でもてなし、</span><span class="vcol">酔わせて会見を避け</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p08_k06.png" alt="Page 8 Panel 6" style="object-position:center center;"><div class="balloon speech" style="left:455px;top:12px;width:133px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">天下未だ定まらぬに、</span><span class="vcol">二頭の虎どうして私闘</span><span class="vcol">せん！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div><div class="narration-box" style="left:12px;top:382px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">帝が仲裁し、賈復と</span><span class="vcol">寇恂は同席して笑い、</span><span class="vcol">同じ車に乗って退出</span><span class="vcol">した。</span></div></div></div><div class="folio right">8</div><div class="folio-title">資治通鑑 第四十巻 漢紀三十二 — 彭寵の反乱と二頭の虎——蓋延の劉永撃破、賈復と寇恂の和解（26年）</div></div></body></html>

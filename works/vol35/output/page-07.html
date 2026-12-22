@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 07 - 資治通鑑 第三十五巻 漢紀二十七</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:64px;top:64px;width:1286px;height:520px;"><img class="panel-art" src="../panels/p07_k01.png" alt="Page 7 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">元始元年春正月、王</span><span class="vcol">莽は益州を唆し、塞</span><span class="vcol">外の蛮夷に越裳氏と</span><span class="vcol">自称させて白雉一羽・</span><span class="vcol">黒雉二羽を献上させ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:682px;top:612px;width:668px;height:620px;"><img class="panel-art" src="../panels/p07_k02.png" alt="Page 7 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:500px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">白雉は宗廟に奉納さ</span><span class="vcol">れ、群臣は「周公旦</span><span class="vcol">が成王を補佐して白</span><span class="vcol">雉を致した功績に匹</span><span class="vcol">敵す」と盛んに称賛</span><span class="vcol">した。</span></div></div></div><div class="panel" style="left:64px;top:612px;width:600px;height:620px;"><img class="panel-art" src="../panels/p07_k03.png" alt="Page 7 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:474px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">かくて群臣の推挙に</span><span class="vcol">より、王莽は周公に</span><span class="vcol">なぞらえ「安漢公」</span><span class="vcol">と尊ばれた。</span></div></div></div><div class="panel" style="left:930px;top:1260px;width:420px;height:664px;"><img class="panel-art" src="../panels/p07_k04.png" alt="Page 7 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:252px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">王莽は媚びへつらい</span><span class="vcol">つつ専断を図り、地</span><span class="vcol">方官の推挙・昇進は</span><span class="vcol">すべて安漢公が審査</span><span class="vcol">して決すべしと太后</span><span class="vcol">に奏上させた。</span></div></div></div><div class="panel" style="left:497px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p07_k05.png" alt="Page 7 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">王莽は衛氏が権力を</span><span class="vcol">奪うのを恐れ、帝の</span><span class="vcol">生母・衛姫を中山孝</span><span class="vcol">王后とし中山国に留</span><span class="vcol">め、京師に入れなか</span><span class="vcol">った。</span></div></div></div><div class="panel" style="left:64px;top:1260px;width:415px;height:664px;"><img class="panel-art" src="../panels/p07_k06.png" alt="Page 7 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:247px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">扶風の功曹・申屠剛</span><span class="vcol">は「安漢公、権力を</span><span class="vcol">独占し至親を遠ざけ</span><span class="vcol">るは周公の道に背く」</span><span class="vcol">と諫めたが、罷免さ</span><span class="vcol">れ庶人となった。</span></div></div><div class="balloon speech" style="left:12px;top:12px;width:133px;height:233px;font-size:18px;"><div class="vtext"><span class="vcol">速やかに衛氏を召還</span><span class="vcol">し、母子の恩愛を全</span><span class="vcol">うせよ！</span></div><svg class="tail tail-br" viewBox="0 0 28 28"><path d="M6,0 Q14,16 26,26 Q10,18 1,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M8,0 L0,4 L4,-2 Z" fill="#fff"/></svg></div></div><div class="folio left">7</div><div class="folio-title">資治通鑑 第三十五巻 漢紀二十七 — 元始元年——白雉の瑞祥、「安漢公」の誕生と衛氏の排除（後1年）</div></div></body></html>

@@ -1,0 +1,1466 @@
+{
+ "work_id": "vol42",
+ "title": "資治通鑑 第四十二巻 漢紀三十四",
+ "subtitle": "東方平定と三十税一の復活・隗囂の反乱と隴西平定・来歙の略陽奇襲と壮絶な最期・聚米為山と二鮑の剛直・岑彭の荊門火攻めと暗殺・公孫述討伐と「隴を得て蜀を望む」（30〜35年）",
+ "author": "司馬光（編）",
+ "source_file": "和訳/巻42.txt",
+ "era_negative": "(katana, curved sword, samurai armor, kabuto)1.4, (standing collar, mandarin collar, high neck collar, qing queue, braided queue)1.4, (spiked crown, pointed crown, european crown, western crown, medieval armor, huge pauldrons, shoulder pads, epaulets, cape)1.35, (christian cross, crucifix, cross symbol)1.35, (modern clothes, necktie, glasses)1.3, (tang dynasty, song dynasty, ming dynasty, qing dynasty, japanese kimono, japanese clothes, obi)1.3, (open book)1.35, (newspaper)1.35, (magazine)1.35, (framed picture)1.3, (watermark)1.3, (signature)1.3",
+ "cast": {
+  "liu_xiu": {
+   "name": "光武帝（劉秀）",
+   "role": "後漢の初代皇帝・西方平定を指揮",
+   "appearance_en": "mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes"
+  },
+  "gongsun_shu": {
+   "name": "公孫述",
+   "role": "蜀の皇帝・成家の祖",
+   "appearance_en": "stern middle-aged Sichuan ruler Gongsun Shu with full beard in dark imperial robe with red trim and tall tongtian crown, ambitious narrow eyes"
+  },
+  "wei_xiao": {
+   "name": "隗囂",
+   "role": "隴西・天水の覇者・朔寧王",
+   "appearance_en": "proud middle-aged frontier commander Wei Xiao with short beard in dark lamellar armor and military cap, guarded ambitious eyes"
+  },
+  "lai_xie": {
+   "name": "来歙",
+   "role": "中郎将・光武帝の従兄・略陽を奇襲",
+   "appearance_en": "lean resolute middle-aged Han general Lai Xie with short beard in dark lamellar armor and military cap, sharp fearless eyes"
+  },
+  "ma_yuan": {
+   "name": "馬援",
+   "role": "太中大夫・のち隴西太守",
+   "appearance_en": "vigorous weathered middle-aged frontier strategist Ma Yuan with short beard in dark scholar robe and tall cloth cap, bold spirited eyes"
+  },
+  "feng_yi": {
+   "name": "馮異",
+   "role": "漢の大将軍・栒邑で勝利",
+   "appearance_en": "composed capable middle-aged Han general Feng Yi with neat beard in dark lamellar armor and military cap, steady thoughtful eyes"
+  },
+  "cen_peng": {
+   "name": "岑彭",
+   "role": "征南大将軍・荊門の火攻めを指揮",
+   "appearance_en": "earnest capable middle-aged Han commander Cen Peng with short beard in dark lamellar armor and military cap, sincere steady eyes"
+  },
+  "dou_rong": {
+   "name": "竇融",
+   "role": "河西五郡大将軍・安豊侯",
+   "appearance_en": "steady middle-aged western frontier governor Dou Rong with neat beard in dark official robe and tall jinxian guan cap, calm prudent eyes"
+  },
+  "wu_han": {
+   "name": "呉漢",
+   "role": "漢の大司馬・東方平定と蜀討伐",
+   "appearance_en": "burly plain-spoken middle-aged Han general Wu Han with short beard in dark lamellar armor and military cap, bold direct eyes"
+  },
+  "kou_xun": {
+   "name": "寇恂",
+   "role": "執金吾・潁川を平定",
+   "appearance_en": "upright capable middle-aged Han governor Kou Xun with short beard in dark official robe and tall jinxian guan cap, firm honest eyes"
+  },
+  "ji_zun": {
+   "name": "祭遵",
+   "role": "征虜将軍・清廉な名将",
+   "appearance_en": "stern upright middle-aged Han general Ji Zun with neat beard in dark lamellar armor and military cap, disciplined incorruptible eyes"
+  },
+  "wen_xu": {
+   "name": "温序",
+   "role": "漢の校尉・隴西で殉節",
+   "appearance_en": "brave middle-aged Han officer Wen Xu with short beard in dark lamellar armor and military cap, defiant loyal eyes"
+  },
+  "yin_xing": {
+   "name": "陰興",
+   "role": "侍中・陰貴人の弟・封爵を固辞",
+   "appearance_en": "modest refined middle-aged Han courtier Yin Xing with neat beard in dark official robe and tall jinxian guan cap, humble prudent eyes"
+  },
+  "bao_yong": {
+   "name": "鮑永",
+   "role": "司隷校尉・剛直な法吏",
+   "appearance_en": "austere upright middle-aged Han censor Bao Yong with thin beard in dark official robe and tall jinxian guan cap, stern unyielding eyes"
+  },
+  "guo_xian": {
+   "name": "郭憲",
+   "role": "光禄勲・直諫の臣",
+   "appearance_en": "elderly upright Han remonstrant official Guo Xian with grey beard in dark official robe and tall jinxian guan cap, fierce loyal eyes"
+  },
+  "guo_ji": {
+   "name": "郭伋",
+   "role": "漁陽太守・のち并州牧",
+   "appearance_en": "wise dignified middle-aged Han governor Guo Ji with neat beard in dark official robe and tall jinxian guan cap, clear honest eyes"
+  },
+  "zang_gong": {
+   "name": "臧宮",
+   "role": "輔威将軍・沈水で大勝",
+   "appearance_en": "capable sturdy middle-aged Han general Zang Gong with short beard in dark lamellar armor and military cap, resourceful firm eyes"
+  },
+  "yan_cen": {
+   "name": "延岑",
+   "role": "公孫述の将軍・沈水で敗れる",
+   "appearance_en": "weathered middle-aged Shu general Yan Cen with short beard in dark lamellar armor and military cap, wary ambitious eyes"
+  }
+ },
+ "pages": [
+  {
+   "page": 1,
+   "layout": "6_wide_top",
+   "subtitle": "建武六年（30年）——東方平定と西へのまなざし、来歙隗囂を詰る",
+   "panels": [
+    {
+     "shot_ja": "建武六年春、朐城の城門を破り、呉漢の軍が董憲と龐萌を討ち取る",
+     "shot_en": "dawn assault on Xu city in 30 AD, burly Han general Wu Han in dark lamellar armor and military cap leading soldiers storming a breached city gate with spears and banners, smoke rising from the walls, defeated rebel troops scattering",
+     "scene_ja": "建武六年春、朐城の城門を破り、呉漢の軍が董憲と龐萌を討ち取る",
+     "prompt_en": "dawn assault on Xu city in 30 AD, burly Han general Wu Han in dark lamellar armor and military cap leading soldiers storming a breached city gate with spears and banners, smoke rising from the walls, defeated rebel troops scattering",
+     "characters": [
+      "wu_han"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "建武六年（30年）春、呉漢らが朐を陥れ、董憲と龐萌を斬った。東方平定である。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, burly plain-spoken middle-aged Han general Wu Han with short beard in dark lamellar armor and military cap, bold direct eyes, dawn assault on Xu city in 30 AD, burly Han general Wu Han in dark lamellar armor and military cap leading soldiers storming a breached city gate with spears and banners, smoke rising from the walls, defeated rebel troops scattering, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の宮殿で光武帝、凱旋した諸将を労い、西方の二人はしばらく後回しにすると告げる",
+     "shot_en": "grand throne hall in Luoyang, mature Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown addressing returned generals including Wu Han, wine cups and silk rewards laid out, bronze lamps glowing",
+     "scene_ja": "洛陽の宮殿で光武帝、凱旋した諸将を労い、西方の二人はしばらく後回しにすると告げる",
+     "prompt_en": "grand throne hall in Luoyang, mature Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown addressing returned generals including Wu Han, wine cups and silk rewards laid out, bronze lamps glowing",
+     "characters": [
+      "liu_xiu",
+      "wu_han"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "隗囂と公孫述は、しばらく念頭から外そう。",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "長年の軍旅に疲れた帝は、将兵を休ませた。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, burly plain-spoken middle-aged Han general Wu Han with short beard in dark lamellar armor and military cap, bold direct eyes, grand throne hall in Luoyang, mature Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown addressing returned generals including Wu Han, wine cups and silk rewards laid out, bronze lamps glowing, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の書房で光武帝、公孫述へ「公孫皇帝」宛の手紙を認め、図讖の預言を説く",
+     "shot_en": "lamplit study in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown writing a letter with a brush at a low lacquer desk, bamboo scrolls and a blank silk map beside him, an envoy waiting quietly",
+     "scene_ja": "洛陽の書房で光武帝、公孫述へ「公孫皇帝」宛の手紙を認め、図讖の預言を説く",
+     "prompt_en": "lamplit study in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown writing a letter with a brush at a low lacquer desk, bamboo scrolls and a blank silk map beside him, an envoy waiting quietly",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "帝は公孫述に宛て「公孫皇帝」と記し、天命を争うなと説いた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, lamplit study in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown writing a letter with a brush at a low lacquer desk, bamboo scrolls and a blank silk map beside him, an envoy waiting quietly, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "成都の市場、公孫述が鉄銭を鋳造させ、流通せぬ貨幣に百姓が苦しむ",
+     "shot_en": "crowded market street in Chengdu, stern Gongsun Shu in dark imperial robe with red trim and tall tongtian crown inspecting newly cast iron coins, merchants and commoners looking distressed with piles of useless iron money, Sichuan hills behind",
+     "scene_ja": "成都の市場、公孫述が鉄銭を鋳造させ、流通せぬ貨幣に百姓が苦しむ",
+     "prompt_en": "crowded market street in Chengdu, stern Gongsun Shu in dark imperial robe with red trim and tall tongtian crown inspecting newly cast iron coins, merchants and commoners looking distressed with piles of useless iron money, Sichuan hills behind",
+     "characters": [
+      "gongsun_shu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "公孫述は銅銭を廃して鉄銭を鋳造したが、流通せず民は苦しんだ。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, stern middle-aged Sichuan ruler Gongsun Shu with full beard in dark imperial robe with red trim and tall tongtian crown, ambitious narrow eyes, crowded market street in Chengdu, stern Gongsun Shu in dark imperial robe with red trim and tall tongtian crown inspecting newly cast iron coins, merchants and commoners looking distressed with piles of useless iron money, Sichuan hills behind, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の宴、光武帝が馮異に「蕪蔞亭の豆粥、滹沱河の麦飯」の恩を忘れぬと述べる",
+     "shot_en": "warm palace banquet in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown raising a bowl of bean porridge toward Feng Yi in dark lamellar armor and military cap, steaming bowls of wheat rice and gifts of silk on the table",
+     "scene_ja": "洛陽の宴、光武帝が馮異に「蕪蔞亭の豆粥、滹沱河の麦飯」の恩を忘れぬと述べる",
+     "prompt_en": "warm palace banquet in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown raising a bowl of bean porridge toward Feng Yi in dark lamellar armor and military cap, steaming bowls of wheat rice and gifts of silk on the table",
+     "characters": [
+      "liu_xiu",
+      "feng_yi"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "蕪蔞亭の豆粥、滹沱河の麦飯、忘れはせぬ。",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "馮異は平伏し、河北の苦難を忘れぬと答えた。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, composed capable middle-aged Han general Feng Yi with neat beard in dark lamellar armor and military cap, steady thoughtful eyes, warm palace banquet in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown raising a bowl of bean porridge toward Feng Yi in dark lamellar armor and military cap, steaming bowls of wheat rice and gifts of silk on the table, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "隴西の館、来歙が隗囂を激しく詰問し、節杖を振り上げて刺そうとする",
+     "shot_en": "tense hall in Longxi, fearless Lai Xie in dark lamellar armor and military cap lunging with a raised imperial staff toward startled Wei Xiao in dark lamellar armor and military cap, guards frozen around them, overturned mats and scrolls",
+     "scene_ja": "隴西の館、来歙が隗囂を激しく詰問し、節杖を振り上げて刺そうとする",
+     "prompt_en": "tense hall in Longxi, fearless Lai Xie in dark lamellar armor and military cap lunging with a raised imperial staff toward startled Wei Xiao in dark lamellar armor and military cap, guards frozen around them, overturned mats and scrolls",
+     "characters": [
+      "lai_xie",
+      "wei_xiao"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "shout",
+       "text": "一族誅殺の策を企てるか！",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 21,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "来歙は隗囂を詰問し、節杖で刺そうとしたが静かに立ち去った。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, lean resolute middle-aged Han general Lai Xie with short beard in dark lamellar armor and military cap, sharp fearless eyes, proud middle-aged frontier commander Wei Xiao with short beard in dark lamellar armor and military cap, guarded ambitious eyes, tense hall in Longxi, fearless Lai Xie in dark lamellar armor and military cap lunging with a raised imperial staff toward startled Wei Xiao in dark lamellar armor and military cap, guards frozen around them, overturned mats and scrolls, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 2,
+   "layout": "6_classic",
+   "subtitle": "建武六年（30年）——隗囂反乱、栒邑の奇襲と三十税一の復活",
+   "panels": [
+    {
+     "shot_ja": "隴坻の山道、隗囂の兵が木を伐り道を塞ぎ、敗れた漢軍が隴山を下る",
+     "shot_en": "steep mountain pass of Longdi blocked by felled trees and wooden barricades, Wei Xiao in dark lamellar armor and military cap commanding archers above the gorge, routed Han soldiers and horses retreating down the mountain road",
+     "scene_ja": "隴坻の山道、隗囂の兵が木を伐り道を塞ぎ、敗れた漢軍が隴山を下る",
+     "prompt_en": "steep mountain pass of Longdi blocked by felled trees and wooden barricades, Wei Xiao in dark lamellar armor and military cap commanding archers above the gorge, routed Han soldiers and horses retreating down the mountain road",
+     "characters": [
+      "wei_xiao"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "隗囂はついに挙兵し、木を伐って隴坻の道を塞いだ。漢軍は大敗した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, proud middle-aged frontier commander Wei Xiao with short beard in dark lamellar armor and military cap, guarded ambitious eyes, steep mountain pass of Longdi blocked by felled trees and wooden barricades, Wei Xiao in dark lamellar armor and military cap commanding archers above the gorge, routed Han soldiers and horses retreating down the mountain road, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の官庁、官吏の定員を削減し四百余県を統合する詔が出され、印綬が返納される",
+     "shot_en": "busy government office in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown seated above rows of clerks stacking abolished county seals and bamboo registers while officials bow and depart, wall map marked with merging territories",
+     "scene_ja": "洛陽の官庁、官吏の定員を削減し四百余県を統合する詔が出され、印綬が返納される",
+     "prompt_en": "busy government office in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown seated above rows of clerks stacking abolished county seals and bamboo registers while officials bow and depart, wall map marked with merging territories",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "帝は四百余県を統廃合し、官吏を十の一に減らした。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, busy government office in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown seated above rows of clerks stacking abolished county seals and bamboo registers while officials bow and depart, wall map marked with merging territories, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "南陽の農村、農民が収穫した米を計り、田租が三十分の一に戻って喜ぶ",
+     "shot_en": "sunlit farm village in Nanyang, joyful Han peasants in simple hemp tunics bringing baskets of grain and measuring rice before a wooden tax office, a tax clerk marking a bamboo slip, golden fields and oxen behind",
+     "scene_ja": "南陽の農村、農民が収穫した米を計り、田租が三十分の一に戻って喜ぶ",
+     "prompt_en": "sunlit farm village in Nanyang, joyful Han peasants in simple hemp tunics bringing baskets of grain and measuring rice before a wooden tax office, a tax clerk marking a bamboo slip, golden fields and oxen behind",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "十二月、兵糧が満ちたとして田租を三十分の一に戻し、民は喜んだ。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "sunlit farm village in Nanyang, joyful Han peasants in simple hemp tunics bringing baskets of grain and measuring rice before a wooden tax office, a tax clerk marking a bamboo slip, golden fields and oxen behind, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "栒邑の城、馮異が旗と太鼓を伏せて待ち伏せし、行巡の軍を奇襲する",
+     "shot_en": "dawn at Xunyi castle gate, Feng Yi in dark lamellar armor and military cap bursting out with banners suddenly unfurled and war drums thundering, surprise Han cavalry smashing into the disordered ranks of approaching enemy soldiers",
+     "scene_ja": "栒邑の城、馮異が旗と太鼓を伏せて待ち伏せし、行巡の軍を奇襲する",
+     "prompt_en": "dawn at Xunyi castle gate, Feng Yi in dark lamellar armor and military cap bursting out with banners suddenly unfurled and war drums thundering, surprise Han cavalry smashing into the disordered ranks of approaching enemy soldiers",
+     "characters": [
+      "feng_yi"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "馮異は栒邑に先回りして旗鼓を伏せ、行巡の軍を不意打ちに破った。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, composed capable middle-aged Han general Feng Yi with neat beard in dark lamellar armor and military cap, steady thoughtful eyes, dawn at Xunyi castle gate, Feng Yi in dark lamellar armor and military cap bursting out with banners suddenly unfurled and war drums thundering, surprise Han cavalry smashing into the disordered ranks of approaching enemy soldiers, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "河西の館、竇融が五郡の太守を前に隗囂への忠告状を認め、漢への忠節を誓う",
+     "shot_en": "western frontier hall in Hexi, steady Dou Rong in dark official robe and tall jinxian guan cap holding a letter before five Han governors seated in dark robes and tall caps, a blank map of the western commanderies and a bronze brazier on the table",
+     "scene_ja": "河西の館、竇融が五郡の太守を前に隗囂への忠告状を認め、漢への忠節を誓う",
+     "prompt_en": "western frontier hall in Hexi, steady Dou Rong in dark official robe and tall jinxian guan cap holding a letter before five Han governors seated in dark robes and tall caps, a blank map of the western commanderies and a bronze brazier on the table",
+     "characters": [
+      "dou_rong"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "竇融は隗囂を手紙で諫め、五郡の兵を率いて漢に忠節を誓った。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, steady middle-aged western frontier governor Dou Rong with neat beard in dark official robe and tall jinxian guan cap, calm prudent eyes, western frontier hall in Hexi, steady Dou Rong in dark official robe and tall jinxian guan cap holding a letter before five Han governors seated in dark robes and tall caps, a blank map of the western commanderies and a bronze brazier on the table, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "隴西の平原、馬援が突騎五千を率い、隗囂の将帥や羌の豪族を説得して回る",
+     "shot_en": "open plain in Longxi, vigorous Ma Yuan in dark scholar robe and tall cloth cap riding a brown horse and holding up a sealed letter to a group of frontier generals and Qiang chieftains in fur-trimmed caftans and fur hats, five thousand Han cavalry behind",
+     "scene_ja": "隴西の平原、馬援が突騎五千を率い、隗囂の将帥や羌の豪族を説得して回る",
+     "prompt_en": "open plain in Longxi, vigorous Ma Yuan in dark scholar robe and tall cloth cap riding a brown horse and holding up a sealed letter to a group of frontier generals and Qiang chieftains in fur-trimmed caftans and fur hats, five thousand Han cavalry behind",
+     "characters": [
+      "ma_yuan"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "馬援は突騎五千を率い、隗囂の将帥や羌の豪族を離間した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, vigorous weathered middle-aged frontier strategist Ma Yuan with short beard in dark scholar robe and tall cloth cap, bold spirited eyes, open plain in Longxi, vigorous Ma Yuan in dark scholar robe and tall cloth cap riding a brown horse and holding up a sealed letter to a group of frontier generals and Qiang chieftains in fur-trimmed caftans and fur hats, five thousand Han cavalry behind, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 3,
+   "layout": "6_wide_bottom",
+   "subtitle": "建武七年（31年）——日食の諫言、杜詩の善政と図讖の問答",
+   "panels": [
+    {
+     "shot_ja": "日食の昼下がり、洛陽の宮殿で光武帝が空を見上げ、鄭興の上疏を聞く",
+     "shot_en": "eerie afternoon over Luoyang palace, the sun eclipsed to a dark ring in the sky, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown standing on the terrace gazing upward while officials in dark robes huddle anxiously below",
+     "scene_ja": "日食の昼下がり、洛陽の宮殿で光武帝が空を見上げ、鄭興の上疏を聞く",
+     "prompt_en": "eerie afternoon over Luoyang palace, the sun eclipsed to a dark ring in the sky, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown standing on the terrace gazing upward while officials in dark robes huddle anxiously below",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "癸亥の晦、日食。鄭興は君主苛烈ならず寛容であれと上疏した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, eerie afternoon over Luoyang palace, the sun eclipsed to a dark ring in the sky, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown standing on the terrace gazing upward while officials in dark robes huddle anxiously below, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の朝堂、陳元の「王莽は密告政治で滅んだ」との上疏により三公査察案を退ける",
+     "shot_en": "formal court in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown holding up a memorial scroll and setting aside a proposal, stern officials in dark official robes and tall guan crowns bowing, sunlight through latticed doors",
+     "scene_ja": "洛陽の朝堂、陳元の「王莽は密告政治で滅んだ」との上疏により三公査察案を退ける",
+     "prompt_en": "formal court in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown holding up a memorial scroll and setting aside a proposal, stern officials in dark official robes and tall guan crowns bowing, sunlight through latticed doors",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "陳元が王莽の密告政治を戒め、三公を査察させる案は退けられた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, formal court in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown holding up a memorial scroll and setting aside a proposal, stern officials in dark official robes and tall guan crowns bowing, sunlight through latticed doors, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "南陽の用水路、杜詩が堤防を修復し農地を開く。民が「召父・杜母」と讃える",
+     "shot_en": "wide irrigation canal in Nanyang, capable governor Du Shi in dark official robe and tall jinxian guan cap standing on an earthen dike directing workers with spades, lush green fields stretching to the hills, grateful peasants raising their hands in praise",
+     "scene_ja": "南陽の用水路、杜詩が堤防を修復し農地を開く。民が「召父・杜母」と讃える",
+     "prompt_en": "wide irrigation canal in Nanyang, capable governor Du Shi in dark official robe and tall jinxian guan cap standing on an earthen dike directing workers with spades, lush green fields stretching to the hills, grateful peasants raising their hands in praise",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "南陽の杜詩は治水開墾で郡を豊かにし「前の召父、後の杜母」と讃えられた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "wide irrigation canal in Nanyang, capable governor Du Shi in dark official robe and tall jinxian guan cap standing on an earthen dike directing workers with spades, lush green fields stretching to the hills, grateful peasants raising their hands in praise, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "陰槃の城塞、隗囂の三万が攻め寄せ、馮異が諸将を率いて防ぎ撃退する",
+     "shot_en": "fortified town of Yinpan under attack, Feng Yi in dark lamellar armor and military cap commanding Han archers and spearmen on the ramparts, Wei Xiao in dark lamellar armor and military cap directing troops from a hilltop banner, dust and arrows filling the air",
+     "scene_ja": "陰槃の城塞、隗囂の三万が攻め寄せ、馮異が諸将を率いて防ぎ撃退する",
+     "prompt_en": "fortified town of Yinpan under attack, Feng Yi in dark lamellar armor and military cap commanding Han archers and spearmen on the ramparts, Wei Xiao in dark lamellar armor and military cap directing troops from a hilltop banner, dust and arrows filling the air",
+     "characters": [
+      "feng_yi",
+      "wei_xiao"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "隗囂は歩騎三万で安定に侵入したが、馮異に陰槃で撃退された。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, composed capable middle-aged Han general Feng Yi with neat beard in dark lamellar armor and military cap, steady thoughtful eyes, proud middle-aged frontier commander Wei Xiao with short beard in dark lamellar armor and military cap, guarded ambitious eyes, fortified town of Yinpan under attack, Feng Yi in dark lamellar armor and military cap commanding Han archers and spearmen on the ramparts, Wei Xiao in dark lamellar armor and military cap directing troops from a hilltop banner, dust and arrows filling the air, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "汧の陣営、来歙の招降状を読んだ王遵が印綬を捧げて降伏する",
+     "shot_en": "military camp at Qian, resolute Lai Xie in dark lamellar armor and military cap standing with an open letter while a weary frontier general kneels and offers up his seal and sword, Han soldiers lowering their spears, dawn light over tents",
+     "scene_ja": "汧の陣営、来歙の招降状を読んだ王遵が印綬を捧げて降伏する",
+     "prompt_en": "military camp at Qian, resolute Lai Xie in dark lamellar armor and military cap standing with an open letter while a weary frontier general kneels and offers up his seal and sword, Han soldiers lowering their spears, dawn light over tents",
+     "characters": [
+      "lai_xie"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "来歙の手紙に応じ、隗囂の将・王遵が降伏して太中大夫となった。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, lean resolute middle-aged Han general Lai Xie with short beard in dark lamellar armor and military cap, sharp fearless eyes, military camp at Qian, resolute Lai Xie in dark lamellar armor and military cap standing with an open letter while a weary frontier general kneels and offers up his seal and sword, Han soldiers lowering their spears, dawn light over tents, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の宮殿、光武帝が「讖文を学ばぬとは非難か」と鄭興を叱り、鄭興は恐れて謝す",
+     "shot_en": "tense palace chamber in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown rising in anger from his throne and glaring down at a frightened scholar-official in dark scholar robe and tall cloth cap kneeling and bowing low",
+     "scene_ja": "洛陽の宮殿、光武帝が「讖文を学ばぬとは非難か」と鄭興を叱り、鄭興は恐れて謝す",
+     "prompt_en": "tense palace chamber in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown rising in anger from his throne and glaring down at a frightened scholar-official in dark scholar robe and tall cloth cap kneeling and bowing low",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "shout",
+       "text": "讖文を学ばぬとは、これを非難するのか！",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 21,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "鄭興は「まだ学ばぬ書物があるだけ」と謝し、帝の怒りは解けた。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, tense palace chamber in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown rising in anger from his throne and glaring down at a frightened scholar-official in dark scholar robe and tall cloth cap kneeling and bowing low, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 4,
+   "layout": "6_wide_top",
+   "subtitle": "建武八年（32年）——略陽奇襲と親征、聚米為山の名軍議",
+   "panels": [
+    {
+     "shot_ja": "番須・回中の山道、来歙が二千余の兵を率いて木を伐り道を開き、略陽を奇襲する",
+     "shot_en": "perilous mountain path at night, Lai Xie in dark lamellar armor and military cap leading two thousand Han soldiers cutting through dense timber with axes and torches, sudden assault on the gate of Lueyang castle, startled defenders on the wall",
+     "scene_ja": "番須・回中の山道、来歙が二千余の兵を率いて木を伐り道を開き、略陽を奇襲する",
+     "prompt_en": "perilous mountain path at night, Lai Xie in dark lamellar armor and military cap leading two thousand Han soldiers cutting through dense timber with axes and torches, sudden assault on the gate of Lueyang castle, startled defenders on the wall",
+     "characters": [
+      "lai_xie"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "来歙は山を切り開き間道から略陽を奇襲し、守将の金梁を斬った。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, lean resolute middle-aged Han general Lai Xie with short beard in dark lamellar armor and military cap, sharp fearless eyes, perilous mountain path at night, Lai Xie in dark lamellar armor and military cap leading two thousand Han soldiers cutting through dense timber with axes and torches, sudden assault on the gate of Lueyang castle, startled defenders on the wall, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "略陽の城、隗囂が数万の大軍で包囲し、山を削って堤を築き水を注ぎ込む",
+     "shot_en": "Lueyang castle surrounded by a vast besieging army, muddy floodwaters rising around the walls from a dammed river, Wei Xiao in dark lamellar armor and military cap directing soldiers from a siege tower, Lai Xie and tiny defenders shooting arrows from the flooded battlements",
+     "scene_ja": "略陽の城、隗囂が数万の大軍で包囲し、山を削って堤を築き水を注ぎ込む",
+     "prompt_en": "Lueyang castle surrounded by a vast besieging army, muddy floodwaters rising around the walls from a dammed river, Wei Xiao in dark lamellar armor and military cap directing soldiers from a siege tower, Lai Xie and tiny defenders shooting arrows from the flooded battlements",
+     "characters": [
+      "wei_xiao",
+      "lai_xie"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "隗囂は数万で略陽を包み、水を注いで攻めたが、来歙は数ヶ月守り抜いた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, proud middle-aged frontier commander Wei Xiao with short beard in dark lamellar armor and military cap, guarded ambitious eyes, lean resolute middle-aged Han general Lai Xie with short beard in dark lamellar armor and military cap, sharp fearless eyes, Lueyang castle surrounded by a vast besieging army, muddy floodwaters rising around the walls from a dammed river, Wei Xiao in dark lamellar armor and military cap directing soldiers from a siege tower, Lai Xie and tiny defenders shooting arrows from the flooded battlements, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "長安の宮門前、郭憲が帝の車の前に立ち塞がり、佩刀を抜いて引き綱を切り落とす",
+     "shot_en": "gate of Chang'an palace, elderly remonstrant Guo Xian in dark official robe and tall jinxian guan cap standing before the imperial carriage and slashing its leather reins with his sword, Emperor Liu Xiu leaning out from the carriage in dark imperial robe with red trim and tall tongtian crown, shocked guards around",
+     "scene_ja": "長安の宮門前、郭憲が帝の車の前に立ち塞がり、佩刀を抜いて引き綱を切り落とす",
+     "prompt_en": "gate of Chang'an palace, elderly remonstrant Guo Xian in dark official robe and tall jinxian guan cap standing before the imperial carriage and slashing its leather reins with his sword, Emperor Liu Xiu leaning out from the carriage in dark imperial robe with red trim and tall tongtian crown, shocked guards around",
+     "characters": [
+      "liu_xiu",
+      "guo_xian"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "shout",
+       "text": "東方定まり、車駕遠征すべからず！",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 21,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "郭憲は車の靷を切り諫めたが、帝は聞かず西へ進んだ。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, elderly upright Han remonstrant official Guo Xian with grey beard in dark official robe and tall jinxian guan cap, fierce loyal eyes, gate of Chang'an palace, elderly remonstrant Guo Xian in dark official robe and tall jinxian guan cap standing before the imperial carriage and slashing its leather reins with his sword, Emperor Liu Xiu leaning out from the carriage in dark imperial robe with red trim and tall tongtian crown, shocked guards around, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "高平の御営、馬援が御前で米を盛り上げて山谷の地形を作り、諸将に進路を示す",
+     "shot_en": "candlelit command tent, Ma Yuan in dark scholar robe and tall cloth cap kneeling before Emperor Liu Xiu and generals, shaping a miniature mountain range and valleys from piled white rice on a low table and pointing out routes, amazed officers leaning in",
+     "scene_ja": "高平の御営、馬援が御前で米を盛り上げて山谷の地形を作り、諸将に進路を示す",
+     "prompt_en": "candlelit command tent, Ma Yuan in dark scholar robe and tall cloth cap kneeling before Emperor Liu Xiu and generals, shaping a miniature mountain range and valleys from piled white rice on a low table and pointing out routes, amazed officers leaning in",
+     "characters": [
+      "liu_xiu",
+      "ma_yuan"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "馬援は米を盛りて山谷を作り、進路を指し示した。聚米為山である。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      },
+      {
+       "type": "speech",
+       "text": "敵はすでに我が目の中にあり！",
+       "pos": "bl",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      }
+     ],
+     "sdxl_tags": "2boys, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, vigorous weathered middle-aged frontier strategist Ma Yuan with short beard in dark scholar robe and tall cloth cap, bold spirited eyes, candlelit command tent, Ma Yuan in dark scholar robe and tall cloth cap kneeling before Emperor Liu Xiu and generals, shaping a miniature mountain range and valleys from piled white rice on a low table and pointing out routes, amazed officers leaning in, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "高平第一の陣営、竇融が五郡の太守と羌・小月氏の兵数万を率いて帝と合流する",
+     "shot_en": "grand military camp at Gaoping, steady Dou Rong in dark official robe and tall jinxian guan cap bowing with a jade tablet before Emperor Liu Xiu, endless ranks of western cavalry and supply wagons stretching across the loess plateau behind",
+     "scene_ja": "高平第一の陣営、竇融が五郡の太守と羌・小月氏の兵数万を率いて帝と合流する",
+     "prompt_en": "grand military camp at Gaoping, steady Dou Rong in dark official robe and tall jinxian guan cap bowing with a jade tablet before Emperor Liu Xiu, endless ranks of western cavalry and supply wagons stretching across the loess plateau behind",
+     "characters": [
+      "liu_xiu",
+      "dou_rong"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "竇融は五郡の兵数万、輜重車五千余両を率いて合流し、厚く礼遇された。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, steady middle-aged western frontier governor Dou Rong with neat beard in dark official robe and tall jinxian guan cap, calm prudent eyes, grand military camp at Gaoping, steady Dou Rong in dark official robe and tall jinxian guan cap bowing with a jade tablet before Emperor Liu Xiu, endless ranks of western cavalry and supply wagons stretching across the loess plateau behind, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "隴山の陣営、牛邯ら隗囂の大将十三人と十余万の兵が降伏し、隗囂は西城へ逃亡する",
+     "shot_en": "vast mountain camp in Longxi filled with surrendering soldiers laying down spears and banners before Han troops, while in the distance Wei Xiao in dark lamellar armor and military cap flees on horseback through a pass toward Xicheng with his family",
+     "scene_ja": "隴山の陣営、牛邯ら隗囂の大将十三人と十余万の兵が降伏し、隗囂は西城へ逃亡する",
+     "prompt_en": "vast mountain camp in Longxi filled with surrendering soldiers laying down spears and banners before Han troops, while in the distance Wei Xiao in dark lamellar armor and military cap flees on horseback through a pass toward Xicheng with his family",
+     "characters": [
+      "wei_xiao"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "牛邯らの降伏で隗囂の十余万が崩壊し、隗囂は西城へ逃れた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, proud middle-aged frontier commander Wei Xiao with short beard in dark lamellar armor and military cap, guarded ambitious eyes, vast mountain camp in Longxi filled with surrendering soldiers laying down spears and banners before Han troops, while in the distance Wei Xiao in dark lamellar armor and military cap flees on horseback through a pass toward Xicheng with his family, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 5,
+   "layout": "6_classic",
+   "subtitle": "建武八年〜九年（32〜33年）——隴を得て蜀を望む、潁川平定と祭遵の死",
+   "panels": [
+    {
+     "shot_ja": "東へ帰る道上の陣営、光武帝が馬を止め、岑彭への手紙に「隴を得て蜀を望む」と記す",
+     "shot_en": "wayside imperial tent on the road east from Shanggui, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown writing a letter at a camp table with a brush, armored cavalry waiting outside, dusty loess hills and setting sun beyond",
+     "scene_ja": "東へ帰る道上の陣営、光武帝が馬を止め、岑彭への手紙に「隴を得て蜀を望む」と記す",
+     "prompt_en": "wayside imperial tent on the road east from Shanggui, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown writing a letter at a camp table with a brush, armored cavalry waiting outside, dusty loess hills and setting sun beyond",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "隴を得て蜀を望むとは…人は満ち足らぬものなり。",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "帝は岑彭へ手紙を送り、二城を落とせば蜀へ進めと命じた。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, wayside imperial tent on the road east from Shanggui, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown writing a letter at a camp table with a brush, armored cavalry waiting outside, dusty loess hills and setting sun beyond, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の宮殿、潁川の反乱を聞いた光武帝が「郭憲の言を用いざりしを悔ゆ」と呟く",
+     "shot_en": "imperial study in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown holding an urgent report beside a burning lamp, frowning with regret, worried officials in dark robes and tall caps waiting in the shadows",
+     "scene_ja": "洛陽の宮殿、潁川の反乱を聞いた光武帝が「郭憲の言を用いざりしを悔ゆ」と呟く",
+     "prompt_en": "imperial study in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown holding an urgent report beside a burning lamp, frowning with regret, worried officials in dark robes and tall caps waiting in the shadows",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "thought",
+       "text": "郭子横の言を用いざりしを悔ゆ…",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18
+      },
+      {
+       "type": "narration",
+       "text": "留守中に潁川で盗賊が蜂起し、京師は動揺した。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, imperial study in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown holding an urgent report beside a burning lamp, frowning with regret, worried officials in dark robes and tall caps waiting in the shadows, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "潁川の道、冠恂が盗賊を降伏させ、百姓が道を遮り「再び寇君を一年お借りしたい」と願う",
+     "shot_en": "country road in Yingchuan, upright Kou Xun in dark official robe and tall jinxian guan cap astride a horse calming a crowd of grateful villagers who kneel and stretch their hands to block the road, former bandits laying down their weapons and farming tools nearby",
+     "scene_ja": "潁川の道、冠恂が盗賊を降伏させ、百姓が道を遮り「再び寇君を一年お借りしたい」と願う",
+     "prompt_en": "country road in Yingchuan, upright Kou Xun in dark official robe and tall jinxian guan cap astride a horse calming a crowd of grateful villagers who kneel and stretch their hands to block the road, former bandits laying down their weapons and farming tools nearby",
+     "characters": [
+      "kou_xun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "願はくは陛下より、再び寇君を一年お借りしたい！",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "寇恂は潁川を鎮め、民に請われて長社に留まり残党を慰撫した。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, upright capable middle-aged Han governor Kou Xun with short beard in dark official robe and tall jinxian guan cap, firm honest eyes, country road in Yingchuan, upright Kou Xun in dark official robe and tall jinxian guan cap astride a horse calming a crowd of grateful villagers who kneel and stretch their hands to block the road, former bandits laying down their weapons and farming tools nearby, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "隴西の牢、捕らわれた温序が節杖を振るって数人を刺し、髭を口に咥えて剣に伏す",
+     "shot_en": "dim frontier prison hall, brave Han officer Wen Xu in dark lamellar armor and military cap glaring defiantly with a broken staff in hand and several guards fallen around him, calmly biting his own beard and sinking onto a sword, flickering torchlight",
+     "scene_ja": "隴西の牢、捕らわれた温序が節杖を振るって数人を刺し、髭を口に咥えて剣に伏す",
+     "prompt_en": "dim frontier prison hall, brave Han officer Wen Xu in dark lamellar armor and military cap glaring defiantly with a broken staff in hand and several guards fallen around him, calmly biting his own beard and sinking onto a sword, flickering torchlight",
+     "characters": [
+      "wen_xu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "shout",
+       "text": "賊に殺されるも、髭を汚さじ！",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 21,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "温序は節杖を振るい数人を刺し、髭を咥えて自決した。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, brave middle-aged Han officer Wen Xu with short beard in dark lamellar armor and military cap, defiant loyal eyes, dim frontier prison hall, brave Han officer Wen Xu in dark lamellar armor and military cap glaring defiantly with a broken staff in hand and several guards fallen around him, calmly biting his own beard and sinking onto a sword, flickering torchlight, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "河南の城外、白い喪服の光武帝が祭遵の棺を迎えて号泣し、群臣も涙する",
+     "shot_en": "outside the walls of Henan, Emperor Liu Xiu in plain white mourning robe weeping bitterly with head bowed before a lacquered coffin carried by solemn soldiers, rows of grieving Han officials in dark robes bowing low, grey autumn sky",
+     "scene_ja": "河南の城外、白い喪服の光武帝が祭遵の棺を迎えて号泣し、群臣も涙する",
+     "prompt_en": "outside the walls of Henan, Emperor Liu Xiu in plain white mourning robe weeping bitterly with head bowed before a lacquered coffin carried by solemn soldiers, rows of grieving Han officials in dark robes bowing low, grey autumn sky",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "祭遵は軍中で病没。清廉な名将の棺を、帝は素服で迎えて号泣した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, outside the walls of Henan, Emperor Liu Xiu in plain white mourning robe weeping bitterly with head bowed before a lacquered coffin carried by solemn soldiers, rows of grieving Han officials in dark robes bowing low, grey autumn sky, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "西城の薄暗い部屋、隗囂が干し飯を口にしながら病と飢えと怒りに倒れる",
+     "shot_en": "dim room inside Xicheng fortress, gaunt Wei Xiao in dark lamellar armor and military cap slumped against a wall clutching a handful of dried rice, his face twisted with anger and despair, empty granary jars and cold hearth beside him",
+     "scene_ja": "西城の薄暗い部屋、隗囂が干し飯を口にしながら病と飢えと怒りに倒れる",
+     "prompt_en": "dim room inside Xicheng fortress, gaunt Wei Xiao in dark lamellar armor and military cap slumped against a wall clutching a handful of dried rice, his face twisted with anger and despair, empty granary jars and cold hearth beside him",
+     "characters": [
+      "wei_xiao"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "隗囂は病と飢えに苦しみ、干し飯を口にしたまま憤怒のうちに死んだ。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, proud middle-aged frontier commander Wei Xiao with short beard in dark lamellar armor and military cap, guarded ambitious eyes, dim room inside Xicheng fortress, gaunt Wei Xiao in dark lamellar armor and military cap slumped against a wall clutching a handful of dried rice, his face twisted with anger and despair, empty granary jars and cold hearth beside him, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 6,
+   "layout": "6_wide_bottom",
+   "subtitle": "建武九年〜十年（33〜34年）——隴西平定、落門の攻防と名将の訃報",
+   "panels": [
+    {
+     "shot_ja": "荊門・虎牙の長江、公孫述の軍が浮橋と関楼を築き、杭を並べて水路を遮断する",
+     "shot_en": "massive river fortress at Jingmen and Huya on the Yangtze, Gongsun Shu in dark imperial robe with red trim and tall tongtian crown standing on a high river tower overlooking a long floating bridge, fortified gate towers and rows of pointed stakes blocking the waterway, warships massed behind",
+     "scene_ja": "荊門・虎牙の長江、公孫述の軍が浮橋と関楼を築き、杭を並べて水路を遮断する",
+     "prompt_en": "massive river fortress at Jingmen and Huya on the Yangtze, Gongsun Shu in dark imperial robe with red trim and tall tongtian crown standing on a high river tower overlooking a long floating bridge, fortified gate towers and rows of pointed stakes blocking the waterway, warships massed behind",
+     "characters": [
+      "gongsun_shu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "公孫述は田戎らに荊門・虎牙を守らせ、浮橋と関楼で長江を塞いだ。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, stern middle-aged Sichuan ruler Gongsun Shu with full beard in dark imperial robe with red trim and tall tongtian crown, ambitious narrow eyes, massive river fortress at Jingmen and Huya on the Yangtze, Gongsun Shu in dark imperial robe with red trim and tall tongtian crown standing on a high river tower overlooking a long floating bridge, fortified gate towers and rows of pointed stakes blocking the waterway, warships massed behind, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の朝堂、班彪の建言で護羌校尉を復活させ、羌の反乱を防ぐ策を採る",
+     "shot_en": "court hall in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown listening as a scholar-official in dark scholar robe and tall cloth cap points to three frontier regions on a blank hanging map, ministers discussing",
+     "scene_ja": "洛陽の朝堂、班彪の建言で護羌校尉を復活させ、羌の反乱を防ぐ策を採る",
+     "prompt_en": "court hall in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown listening as a scholar-official in dark scholar robe and tall cloth cap points to three frontier regions on a blank hanging map, ministers discussing",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "班彪の建言により護羌校尉を復活させ、羌族の統括と保護を図った。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, court hall in Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown listening as a scholar-official in dark scholar robe and tall cloth cap points to three frontier regions on a blank hanging map, ministers discussing, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の宮殿、陰興が御前に置かれた印綬を押し返し、外戚の謙譲を説いて封爵を固辞する",
+     "shot_en": "palace chamber in Luoyang, modest Yin Xing in dark official robe and tall jinxian guan cap kneeling and firmly pushing back a noble seal and purple cord placed before him, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown watching with admiration",
+     "scene_ja": "洛陽の宮殿、陰興が御前に置かれた印綬を押し返し、外戚の謙譲を説いて封爵を固辞する",
+     "prompt_en": "palace chamber in Luoyang, modest Yin Xing in dark official robe and tall jinxian guan cap kneeling and firmly pushing back a noble seal and purple cord placed before him, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown watching with admiration",
+     "characters": [
+      "liu_xiu",
+      "yin_xing"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "功なき一族が爵禄を被れば、天下の不満を招きます。",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "陰興は封爵を固辞し、外戚は謙譲を知るべきだと説いた。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, modest refined middle-aged Han courtier Yin Xing with neat beard in dark official robe and tall jinxian guan cap, humble prudent eyes, palace chamber in Luoyang, modest Yin Xing in dark official robe and tall jinxian guan cap kneeling and firmly pushing back a noble seal and purple cord placed before him, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown watching with admiration, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "落門の軍営、病床の馮異が諸将に囲まれ、落門を攻めきれぬまま息を引き取る",
+     "shot_en": "somber military tent at Luomen, pale Feng Yi in dark lamellar armor and military cap lying on a camp bed surrounded by kneeling generals, a blank campaign map and unlit lantern beside him, autumn wind blowing the tent flap",
+     "scene_ja": "落門の軍営、病床の馮異が諸将に囲まれ、落門を攻めきれぬまま息を引き取る",
+     "prompt_en": "somber military tent at Luomen, pale Feng Yi in dark lamellar armor and military cap lying on a camp bed surrounded by kneeling generals, a blank campaign map and unlit lantern beside him, autumn wind blowing the tent flap",
+     "characters": [
+      "feng_yi"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "馮異は落門を攻めきれぬまま軍中で病没。隴西の諸将は嘆いた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, composed capable middle-aged Han general Feng Yi with neat beard in dark lamellar armor and military cap, steady thoughtful eyes, somber military tent at Luomen, pale Feng Yi in dark lamellar armor and military cap lying on a camp bed surrounded by kneeling generals, a blank campaign map and unlit lantern beside him, autumn wind blowing the tent flap, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "高平第一の城門前、寇恂が軍師・皇甫文の首を斬り、高峻が即日城門を開いて降伏する",
+     "shot_en": "gate of Gaoping fortress, upright Kou Xun in dark official robe and tall jinxian guan cap standing beside an executioner's sword and a fallen envoy, while a terrified general in dark lamellar armor and military cap hurries out of the opened gate to kneel in submission",
+     "scene_ja": "高平第一の城門前、寇恂が軍師・皇甫文の首を斬り、高峻が即日城門を開いて降伏する",
+     "prompt_en": "gate of Gaoping fortress, upright Kou Xun in dark official robe and tall jinxian guan cap standing beside an executioner's sword and a fallen envoy, while a terrified general in dark lamellar armor and military cap hurries out of the opened gate to kneel in submission",
+     "characters": [
+      "kou_xun"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "寇恂は無礼な使者・皇甫文を斬り、高峻を即日降伏させた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      },
+      {
+       "type": "speech",
+       "text": "降伏せば直ちに降伏せよ。せぬなら守れ！",
+       "pos": "bl",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      }
+     ],
+     "sdxl_tags": "1boy, upright capable middle-aged Han governor Kou Xun with short beard in dark official robe and tall jinxian guan cap, firm honest eyes, gate of Gaoping fortress, upright Kou Xun in dark official robe and tall jinxian guan cap standing beside an executioner's sword and a fallen envoy, while a terrified general in dark lamellar armor and military cap hurries out of the opened gate to kneel in submission, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "落門の城、来歙が諸将とともに攻め破り、周宗らが隗純を連れて降伏する",
+     "shot_en": "breached mountain fortress of Luomen, Lai Xie in dark lamellar armor and military cap standing victorious amid Han banners as a young frontier prince and his generals kneel in surrender, smoke rising from the broken gate, Longxi mountains behind",
+     "scene_ja": "落門の城、来歙が諸将とともに攻め破り、周宗らが隗純を連れて降伏する",
+     "prompt_en": "breached mountain fortress of Luomen, Lai Xie in dark lamellar armor and military cap standing victorious amid Han banners as a young frontier prince and his generals kneel in surrender, smoke rising from the broken gate, Longxi mountains behind",
+     "characters": [
+      "lai_xie"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "来歙は落門を攻め破り、隗純が降伏。隴西は平定された。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, lean resolute middle-aged Han general Lai Xie with short beard in dark lamellar armor and military cap, sharp fearless eyes, breached mountain fortress of Luomen, Lai Xie in dark lamellar armor and military cap standing victorious amid Han banners as a young frontier prince and his generals kneel in surrender, smoke rising from the broken gate, Longxi mountains behind, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 7,
+   "layout": "6_wide_top",
+   "subtitle": "建武十一年（35年）——荊門の火攻めと来歙の壮絶な最期",
+   "panels": [
+    {
+     "shot_ja": "荊門の漢軍水営、呉漢と岑彭が帝の手紙を読み、水戦は岑彭に一任される",
+     "shot_en": "Han river camp at Jingmen, burly Wu Han in dark lamellar armor and military cap arguing beside a table while earnest Cen Peng in dark lamellar armor and military cap reads an imperial letter, warships and thousands of soldiers along the Yangtze bank behind them",
+     "scene_ja": "荊門の漢軍水営、呉漢と岑彭が帝の手紙を読み、水戦は岑彭に一任される",
+     "prompt_en": "Han river camp at Jingmen, burly Wu Han in dark lamellar armor and military cap arguing beside a table while earnest Cen Peng in dark lamellar armor and military cap reads an imperial letter, warships and thousands of soldiers along the Yangtze bank behind them",
+     "characters": [
+      "wu_han",
+      "cen_peng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "帝は「水戦は征南公・岑彭に一任せよ」と呉漢に命じた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      },
+      {
+       "type": "speech",
+       "text": "荊門の水戦は、岑彭に任せよ。",
+       "pos": "bl",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      }
+     ],
+     "sdxl_tags": "2boys, burly plain-spoken middle-aged Han general Wu Han with short beard in dark lamellar armor and military cap, bold direct eyes, earnest capable middle-aged Han commander Cen Peng with short beard in dark lamellar armor and military cap, sincere steady eyes, Han river camp at Jingmen, burly Wu Han in dark lamellar armor and military cap arguing beside a table while earnest Cen Peng in dark lamellar armor and military cap reads an imperial letter, warships and thousands of soldiers along the Yangtze bank behind them, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "荊門の長江、魯奇の火船が東風に乗り浮橋へ突入し、火松明で浮橋と関楼を焼き払う",
+     "shot_en": "dramatic river battle at Jingmen, a Han fire ship driven by a strong east wind crashing into the floating bridge and throwing blazing torches, the wooden bridge and river gate towers erupting in flames, Cen Peng in dark lamellar armor and military cap commanding the fleet from a warship",
+     "scene_ja": "荊門の長江、魯奇の火船が東風に乗り浮橋へ突入し、火松明で浮橋と関楼を焼き払う",
+     "prompt_en": "dramatic river battle at Jingmen, a Han fire ship driven by a strong east wind crashing into the floating bridge and throwing blazing torches, the wooden bridge and river gate towers erupting in flames, Cen Peng in dark lamellar armor and military cap commanding the fleet from a warship",
+     "characters": [
+      "cen_peng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "東風強く、魯奇の船は浮橋に突入。火は楼閣を焼き崩した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, earnest capable middle-aged Han commander Cen Peng with short beard in dark lamellar armor and military cap, sincere steady eyes, dramatic river battle at Jingmen, a Han fire ship driven by a strong east wind crashing into the floating bridge and throwing blazing torches, the wooden bridge and river gate towers erupting in flames, Cen Peng in dark lamellar armor and military cap commanding the fleet from a warship, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "長江の川面、岑彭の艦隊が蜀軍を突破し、任満が斬られ田戎が江州へ逃げる",
+     "shot_en": "tumultuous Yangtze battle, Cen Peng in dark lamellar armor and military cap standing at the prow of a Han warship as his fleet breaks through burning enemy vessels, drowning soldiers swept by the current, a defeated general fleeing in a small boat toward Jiangzhou",
+     "scene_ja": "長江の川面、岑彭の艦隊が蜀軍を突破し、任満が斬られ田戎が江州へ逃げる",
+     "prompt_en": "tumultuous Yangtze battle, Cen Peng in dark lamellar armor and military cap standing at the prow of a Han warship as his fleet breaks through burning enemy vessels, drowning soldiers swept by the current, a defeated general fleeing in a small boat toward Jiangzhou",
+     "characters": [
+      "cen_peng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "岑彭は荊門を突破し任満を斬った。田戎は江州へ逃走した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, earnest capable middle-aged Han commander Cen Peng with short beard in dark lamellar armor and military cap, sincere steady eyes, tumultuous Yangtze battle, Cen Peng in dark lamellar armor and military cap standing at the prow of a Han warship as his fleet breaks through burning enemy vessels, drowning soldiers swept by the current, a defeated general fleeing in a small boat toward Jiangzhou, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "江関の農村、岑彭が略奪を禁じたため、百姓が牛と酒を捧げて出迎える",
+     "shot_en": "riverside village near Jiangguan, disciplined Han soldiers marching quietly past fields while grateful villagers offer cattle, jars of wine and baskets of grain to Cen Peng in dark lamellar armor and military cap, who raises a hand and politely declines",
+     "scene_ja": "江関の農村、岑彭が略奪を禁じたため、百姓が牛と酒を捧げて出迎える",
+     "prompt_en": "riverside village near Jiangguan, disciplined Han soldiers marching quietly past fields while grateful villagers offer cattle, jars of wine and baskets of grain to Cen Peng in dark lamellar armor and military cap, who raises a hand and politely declines",
+     "characters": [
+      "cen_peng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "岑彭は略奪を禁じ、民の捧げる牛と酒も辞退した。民は争って降伏した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, earnest capable middle-aged Han commander Cen Peng with short beard in dark lamellar armor and military cap, sincere steady eyes, riverside village near Jiangguan, disciplined Han soldiers marching quietly past fields while grateful villagers offer cattle, jars of wine and baskets of grain to Cen Peng in dark lamellar armor and military cap, who raises a hand and politely declines, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "下弁の山城、来歙が蓋延らと王元・環安を破り、蜀の地へ進撃する",
+     "shot_en": "fierce mountain battle at Xiabian, Lai Xie in dark lamellar armor and military cap leading Han soldiers up a rocky slope against fleeing Shu troops, broken enemy banners and a captured mountain gate, steep green peaks vanishing into mist",
+     "scene_ja": "下弁の山城、来歙が蓋延らと王元・環安を破り、蜀の地へ進撃する",
+     "prompt_en": "fierce mountain battle at Xiabian, Lai Xie in dark lamellar armor and military cap leading Han soldiers up a rocky slope against fleeing Shu troops, broken enemy banners and a captured mountain gate, steep green peaks vanishing into mist",
+     "characters": [
+      "lai_xie"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "来歙は王元・環安を大破し、下弁を落として蜀を震え上がらせた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, lean resolute middle-aged Han general Lai Xie with short beard in dark lamellar armor and military cap, sharp fearless eyes, fierce mountain battle at Xiabian, Lai Xie in dark lamellar armor and military cap leading Han soldiers up a rocky slope against fleeing Shu troops, broken enemy banners and a captured mountain gate, steep green peaks vanishing into mist, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "来歙の陣営、刺客に刺された来歙が蓋延を一喝し、自ら上奏文を書いて刃を抜いて絶命する",
+     "shot_en": "dim military tent at night, mortally wounded Lai Xie in dark lamellar armor and military cap sitting upright at a low desk writing a final memorial with blood soaking his robe, a weeping armored general kneeling before him, brush and unsheathed blade beside the scroll",
+     "scene_ja": "来歙の陣営、刺客に刺された来歙が蓋延を一喝し、自ら上奏文を書いて刃を抜いて絶命する",
+     "prompt_en": "dim military tent at night, mortally wounded Lai Xie in dark lamellar armor and military cap sitting upright at a low desk writing a final memorial with blood soaking his robe, a weeping armored general kneeling before him, brush and unsheathed blade beside the scroll",
+     "characters": [
+      "lai_xie"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "shout",
+       "text": "女子のように泣くな！ 刃が身にあっても公を斬れぬと思うか！",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 21,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "来歙は上奏文を書き終え、筆を投げ捨て刃を抜いて息絶えた。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, lean resolute middle-aged Han general Lai Xie with short beard in dark lamellar armor and military cap, sharp fearless eyes, dim military tent at night, mortally wounded Lai Xie in dark lamellar armor and military cap sitting upright at a low desk writing a final memorial with blood soaking his robe, a weeping armored general kneeling before him, brush and unsheathed blade beside the scroll, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 8,
+   "layout": "6_classic",
+   "subtitle": "建武十一年（35年）——成都電撃戦、沈水の大勝と岑彭暗殺",
+   "panels": [
+    {
+     "shot_ja": "洛陽の朝堂、鮑永が趙王劉良の無礼を弾劾し、帝は「貴戚は二鮑を避けよ」と語る",
+     "shot_en": "solemn court in Luoyang, austere censor Bao Yong in dark official robe and tall jinxian guan cap holding up an impeachment memorial before Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown, a proud imperial prince standing stiffly at the side, court officials silent",
+     "scene_ja": "洛陽の朝堂、鮑永が趙王劉良の無礼を弾劾し、帝は「貴戚は二鮑を避けよ」と語る",
+     "prompt_en": "solemn court in Luoyang, austere censor Bao Yong in dark official robe and tall jinxian guan cap holding up an impeachment memorial before Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown, a proud imperial prince standing stiffly at the side, court officials silent",
+     "characters": [
+      "bao_yong",
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "鮑永と鮑恢は皇族の趙王劉良を弾劾。帝は「貴戚は二鮑を避けよ」と言った。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, austere upright middle-aged Han censor Bao Yong with thin beard in dark official robe and tall jinxian guan cap, stern unyielding eyes, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, solemn court in Luoyang, austere censor Bao Yong in dark official robe and tall jinxian guan cap holding up an impeachment memorial before Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown, a proud imperial prince standing stiffly at the side, court officials silent, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "成都郊外、岑彭の精鋭が武陽から広都へ迫り、公孫述が杖で地を叩き「何と神がかりか」と叫ぶ",
+     "shot_en": "Chengdu palace terrace, alarmed Gongsun Shu in dark imperial robe with red trim and tall tongtian crown striking the ground with his cane and staring at dust and Han cavalry banners approaching from the distant hills, Cen Peng in dark lamellar armor and military cap leading the rapid march in the distance",
+     "scene_ja": "成都郊外、岑彭の精鋭が武陽から広都へ迫り、公孫述が杖で地を叩き「何と神がかりか」と叫ぶ",
+     "prompt_en": "Chengdu palace terrace, alarmed Gongsun Shu in dark imperial robe with red trim and tall tongtian crown striking the ground with his cane and staring at dust and Han cavalry banners approaching from the distant hills, Cen Peng in dark lamellar armor and military cap leading the rapid march in the distance",
+     "characters": [
+      "gongsun_shu",
+      "cen_peng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "shout",
+       "text": "何と神がかりなことか！",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 21,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "岑彭は武陽を落とし、昼夜倍速で成都数十里に迫った。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, stern middle-aged Sichuan ruler Gongsun Shu with full beard in dark imperial robe with red trim and tall tongtian crown, ambitious narrow eyes, earnest capable middle-aged Han commander Cen Peng with short beard in dark lamellar armor and military cap, sincere steady eyes, Chengdu palace terrace, alarmed Gongsun Shu in dark imperial robe with red trim and tall tongtian crown striking the ground with his cane and staring at dust and Han cavalry banners approaching from the distant hills, Cen Peng in dark lamellar armor and military cap leading the rapid march in the distance, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "沈水の河原、臧宮が偽の命令で得た七百頭の馬を押し立て、延岑の大軍を大破する",
+     "shot_en": "fierce battle along the Shen River, Zang Gong in dark lamellar armor and military cap commanding Han infantry and cavalry with many banners and thundering drums charging from the hills, Yan Cen in dark lamellar armor and military cap recoiling in shock as his army breaks and the river runs red",
+     "scene_ja": "沈水の河原、臧宮が偽の命令で得た七百頭の馬を押し立て、延岑の大軍を大破する",
+     "prompt_en": "fierce battle along the Shen River, Zang Gong in dark lamellar armor and military cap commanding Han infantry and cavalry with many banners and thundering drums charging from the hills, Yan Cen in dark lamellar armor and military cap recoiling in shock as his army breaks and the river runs red",
+     "characters": [
+      "zang_gong",
+      "yan_cen"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "臧宮は命令を偽り馬七百頭を得て延岑を破り、川の水は血に濁った。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, capable sturdy middle-aged Han general Zang Gong with short beard in dark lamellar armor and military cap, resourceful firm eyes, weathered middle-aged Shu general Yan Cen with short beard in dark lamellar armor and military cap, wary ambitious eyes, fierce battle along the Shen River, Zang Gong in dark lamellar armor and military cap commanding Han infantry and cavalry with many banners and thundering drums charging from the hills, Yan Cen in dark lamellar armor and military cap recoiling in shock as his army breaks and the river runs red, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "成都の宮殿、公孫述が漢の手紙を読み嘆き、臣下の降伏勧告を「降伏する天子などいようか」と退ける",
+     "shot_en": "palace hall in Chengdu, Gongsun Shu in dark imperial robe with red trim and tall tongtian crown holding an open letter and sighing, his loyal ministers kneeling with worried faces, a sword rack and crimson banners behind him",
+     "scene_ja": "成都の宮殿、公孫述が漢の手紙を読み嘆き、臣下の降伏勧告を「降伏する天子などいようか」と退ける",
+     "prompt_en": "palace hall in Chengdu, Gongsun Shu in dark imperial robe with red trim and tall tongtian crown holding an open letter and sighing, his loyal ministers kneeling with worried faces, a sword rack and crimson banners behind him",
+     "characters": [
+      "gongsun_shu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "興廃は天命なり。降伏する天子などいようか！",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "臣下の降伏勧告を退け、常少と張隆は憂悶のうちに死んだ。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, stern middle-aged Sichuan ruler Gongsun Shu with full beard in dark imperial robe with red trim and tall tongtian crown, ambitious narrow eyes, palace hall in Chengdu, Gongsun Shu in dark imperial robe with red trim and tall tongtian crown holding an open letter and sighing, his loyal ministers kneeling with worried faces, a sword rack and crimson banners behind him, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "夜の漢軍陣営、逃亡奴僕と偽った刺客が岑彭を刺し、岑彭は暗闇に倒れる",
+     "shot_en": "dark night inside the Han camp at Wuyang, a disguised assassin leaping from the shadows with a dagger and striking Cen Peng in dark lamellar armor and military cap, an overturned oil lamp, a falling campaign map and guards rushing in too late",
+     "scene_ja": "夜の漢軍陣営、逃亡奴僕と偽った刺客が岑彭を刺し、岑彭は暗闇に倒れる",
+     "prompt_en": "dark night inside the Han camp at Wuyang, a disguised assassin leaping from the shadows with a dagger and striking Cen Peng in dark lamellar armor and military cap, an overturned oil lamp, a falling campaign map and guards rushing in too late",
+     "characters": [
+      "cen_peng"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "十月、公孫述の刺客が偽の降伏者となり、夜陰に岑彭を刺殺した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, earnest capable middle-aged Han commander Cen Peng with short beard in dark lamellar armor and military cap, sincere steady eyes, dark night inside the Han camp at Wuyang, a disguised assassin leaping from the shadows with a dagger and striking Cen Peng in dark lamellar armor and military cap, an overturned oil lamp, a falling campaign map and guards rushing in too late, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の朝堂、馬援が破羌以西の放棄論に反対し「城郭堅固、田畑肥沃」と主張する",
+     "shot_en": "court debate in Luoyang, vigorous Ma Yuan in dark scholar robe and tall cloth cap pointing at a frontier map spread on the floor before Emperor Liu Xiu and officials, tracing the fertile river valley with his finger, determined eyes",
+     "scene_ja": "洛陽の朝堂、馬援が破羌以西の放棄論に反対し「城郭堅固、田畑肥沃」と主張する",
+     "prompt_en": "court debate in Luoyang, vigorous Ma Yuan in dark scholar robe and tall cloth cap pointing at a frontier map spread on the floor before Emperor Liu Xiu and officials, tracing the fertile river valley with his finger, determined eyes",
+     "characters": [
+      "liu_xiu",
+      "ma_yuan"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "破羌以西は城堅固、田肥沃。棄つべからず！",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "帝は馬援の言を採り、辺境の放棄論を退けた。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, vigorous weathered middle-aged frontier strategist Ma Yuan with short beard in dark scholar robe and tall cloth cap, bold spirited eyes, court debate in Luoyang, vigorous Ma Yuan in dark scholar robe and tall cloth cap pointing at a frontier map spread on the floor before Emperor Liu Xiu and officials, tracing the fertile river valley with his finger, determined eyes, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  },
+  {
+   "page": 9,
+   "layout": "6_wide_bottom",
+   "subtitle": "建武十一年（35年）——天下統一へ、呉漢三万の長江遡上",
+   "panels": [
+    {
+     "shot_ja": "蜀の地、百姓が岑彭を慕って廟を建て、線香を捧げて涙ぐみながら祭る",
+     "shot_en": "quiet hillside shrine in Sichuan, common people in simple Han clothes bowing and weeping before a small memorial hall built for Cen Peng, offerings of fruit and incense, green bamboo and misty mountains around, warm late afternoon light",
+     "scene_ja": "蜀の地、百姓が岑彭を慕って廟を建て、線香を捧げて涙ぐみながら祭る",
+     "prompt_en": "quiet hillside shrine in Sichuan, common people in simple Han clothes bowing and weeping before a small memorial hall built for Cen Peng, offerings of fruit and incense, green bamboo and misty mountains around, warm late afternoon light",
+     "characters": [],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "岑彭は秋霜のごとき軍律を保ち、蜀の人々は廟を建てて祭った。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "quiet hillside shrine in Sichuan, common people in simple Han clothes bowing and weeping before a small memorial hall built for Cen Peng, offerings of fruit and incense, green bamboo and misty mountains around, warm late afternoon light, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "洛陽の朝堂、并州牧の郭伋が帝に「天下の賢俊を選び、専ら南陽の人を用うるな」と諫める",
+     "shot_en": "court hall in Luoyang, upright Guo Ji in dark official robe and tall jinxian guan cap speaking earnestly with clasped hands before Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown, officials from Nanyang glancing uneasily at each other",
+     "scene_ja": "洛陽の朝堂、并州牧の郭伋が帝に「天下の賢俊を選び、専ら南陽の人を用うるな」と諫める",
+     "prompt_en": "court hall in Luoyang, upright Guo Ji in dark official robe and tall jinxian guan cap speaking earnestly with clasped hands before Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown, officials from Nanyang glancing uneasily at each other",
+     "characters": [
+      "guo_ji",
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "speech",
+       "text": "天下の賢俊を広く選び、専ら南陽の人を用うべからず。",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "朝廷に同郷の旧友が多かったため、郭伋はあえて苦言を呈した。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "2boys, wise dignified middle-aged Han governor Guo Ji with neat beard in dark official robe and tall jinxian guan cap, clear honest eyes, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, court hall in Luoyang, upright Guo Ji in dark official robe and tall jinxian guan cap speaking earnestly with clasped hands before Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown, officials from Nanyang glancing uneasily at each other, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "夕暮れの洛陽の城楼、光武帝が一人、西方の群山を望み、天下統一の日を思う",
+     "shot_en": "dusk on the high gate tower of Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown standing alone with hands behind his back gazing west across the darkening roofs toward distant mountains, a crimson sun sinking below the horizon",
+     "scene_ja": "夕暮れの洛陽の城楼、光武帝が一人、西方の群山を望み、天下統一の日を思う",
+     "prompt_en": "dusk on the high gate tower of Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown standing alone with hands behind his back gazing west across the darkening roofs toward distant mountains, a crimson sun sinking below the horizon",
+     "characters": [
+      "liu_xiu"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "thought",
+       "text": "隴を得て、なお蜀を望む…",
+       "pos": "tr",
+       "max_chars": 10,
+       "font_size": 18
+      },
+      {
+       "type": "narration",
+       "text": "建国より十余年、天下統一はついに最終局面を迎えていた。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, mature resolute Han emperor Liu Xiu in his late thirties with short beard in dark imperial robe with red trim and tall tongtian crown, calm commanding eyes, dusk on the high gate tower of Luoyang, Emperor Liu Xiu in dark imperial robe with red trim and tall tongtian crown standing alone with hands behind his back gazing west across the darkening roofs toward distant mountains, a crimson sun sinking below the horizon, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "武都の山道、馬援が羌族を率いて天水・隴西・扶風へ移住させ、荒れ地に水路を開く",
+     "shot_en": "mountain road in Wudu, Ma Yuan in dark scholar robe and tall cloth cap riding beside columns of Qiang families in fur-trimmed caftans and fur hats moving into new farmland, Han workers digging irrigation channels and repairing low fortress walls in the valley",
+     "scene_ja": "武都の山道、馬援が羌族を率いて天水・隴西・扶風へ移住させ、荒れ地に水路を開く",
+     "prompt_en": "mountain road in Wudu, Ma Yuan in dark scholar robe and tall cloth cap riding beside columns of Qiang families in fur-trimmed caftans and fur hats moving into new farmland, Han workers digging irrigation channels and repairing low fortress walls in the valley",
+     "characters": [
+      "ma_yuan"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "馬成らは武都を平定。馬援は降伏した羌を天水・隴西・扶風に移した。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, vigorous weathered middle-aged frontier strategist Ma Yuan with short beard in dark scholar robe and tall cloth cap, bold spirited eyes, mountain road in Wudu, Ma Yuan in dark scholar robe and tall cloth cap riding beside columns of Qiang families in fur-trimmed caftans and fur hats moving into new farmland, Han workers digging irrigation channels and repairing low fortress walls in the valley, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "夷陵の長江岸、呉漢が三万人の大軍を率い、戦船に乗り込んで長江を遡上する",
+     "shot_en": "grand Yangtze harbor at Yiling, burly Wu Han in dark lamellar armor and military cap standing on the deck of a great Han warship with one arm raised, countless warships and thirty thousand soldiers filling the river and bank, sails and crimson banners unfurling",
+     "scene_ja": "夷陵の長江岸、呉漢が三万人の大軍を率い、戦船に乗り込んで長江を遡上する",
+     "prompt_en": "grand Yangtze harbor at Yiling, burly Wu Han in dark lamellar armor and military cap standing on the deck of a great Han warship with one arm raised, countless warships and thirty thousand soldiers filling the river and bank, sails and crimson banners unfurling",
+     "characters": [
+      "wu_han"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "shout",
+       "text": "蜀へ進軍！ 長江を遡れ！",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 21,
+       "tail": "bl"
+      },
+      {
+       "type": "narration",
+       "text": "十二月、呉漢は夷陵から三万人を率い、公孫述討伐へ向かった。",
+       "pos": "bl",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, burly plain-spoken middle-aged Han general Wu Han with short beard in dark lamellar armor and military cap, bold direct eyes, grand Yangtze harbor at Yiling, burly Wu Han in dark lamellar armor and military cap standing on the deck of a great Han warship with one arm raised, countless warships and thirty thousand soldiers filling the river and bank, sails and crimson banners unfurling, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    },
+    {
+     "shot_ja": "夕陽に染まる長江の三峡、呉漢の大艦隊が蜀の群山へ向かう——天下統一へ最後の戦い",
+     "shot_en": "epic closing panorama of the Yangtze gorges at sunset, long columns of Han warships with tall sails and crimson banners advancing westward between towering cliffs toward distant Chengdu mountains, golden river reflections and gathering storm clouds, Wu Han's flagship leading at the front",
+     "scene_ja": "夕陽に染まる長江の三峡、呉漢の大艦隊が蜀の群山へ向かう——天下統一へ最後の戦い",
+     "prompt_en": "epic closing panorama of the Yangtze gorges at sunset, long columns of Han warships with tall sails and crimson banners advancing westward between towering cliffs toward distant Chengdu mountains, golden river reflections and gathering storm clouds, Wu Han's flagship leading at the front",
+     "characters": [
+      "wu_han"
+     ],
+     "crop_pos": "center center",
+     "dialogue": [
+      {
+       "type": "narration",
+       "text": "公孫述討滅へ——天下統一をかけた最後の戦いが、いま始まろうとしていた。",
+       "pos": "tr",
+       "max_chars": 9,
+       "font_size": 15
+      }
+     ],
+     "sdxl_tags": "1boy, burly plain-spoken middle-aged Han general Wu Han with short beard in dark lamellar armor and military cap, bold direct eyes, epic closing panorama of the Yangtze gorges at sunset, long columns of Han warships with tall sails and crimson banners advancing westward between towering cliffs toward distant Chengdu mountains, golden river reflections and gathering storm clouds, Wu Han's flagship leading at the front, Han dynasty historical manga illustration",
+     "neg_extra": "(speech bubble)1.55, (dialogue box)1.55, (text)1.55, (kanji)1.55, (japanese text)1.55, (lettering)1.45, (open book)1.5, (book)1.5, (paper)1.45, (split panel)1.6, (comic panels)1.6, (inset panel)1.6, (framed portrait)1.6, (horizontal divider)1.6, (border)1.45, (watermark)1.4, (signature)1.4"
+    }
+   ]
+  }
+ ]
+}

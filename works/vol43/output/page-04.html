@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 04 - 資治通鑑 第四十三巻 漢紀三十五</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p04_k01.png" alt="Page 4 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:594px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">梁統は軽刑の弊害を説</span><span class="vcol">いたが、杜林の反対で</span><span class="vcol">旧法は改められなかっ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p04_k02.png" alt="Page 4 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:422px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">大司徒韓歆は帝の前で</span><span class="vcol">飢饉を直言したが、罷</span><span class="vcol">免され、責められて自</span><span class="vcol">殺した。</span></div></div><div class="narration-box" style="left:12px;top:398px;width:93px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">司馬光もまた、これを</span><span class="vcol">光武帝の仁明の瑕瑾と</span><span class="vcol">惜しんだ。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p04_k03.png" alt="Page 4 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:443px;top:12px;width:93px;height:206px;font-size:15px;"><div class="vtext"><span class="vcol">建武十五年、皇子十人</span><span class="vcol">を公に封じ、十二歳の</span><span class="vcol">劉陽が東海公となった。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p04_k04.png" alt="Page 4 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:594px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">帝は全国に度田を命じ</span><span class="vcol">たが、官吏は豪族に手</span><span class="vcol">心を加え、貧民を苦し</span><span class="vcol">めた。</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p04_k05.png" alt="Page 4 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:563px;top:12px;width:93px;height:206px;font-size:15px;"><div class="vtext"><span class="vcol">陳留の文書に「河南・</span><span class="vcol">南陽は問うな」とあり、</span><span class="vcol">帝は役人を詰問した。</span></div></div><div class="balloon speech" style="left:12px;top:320px;width:133px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">河南は帝都、南陽は陛</span><span class="vcol">下の故郷。基準にでき</span><span class="vcol">ませぬ</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p04_k06.png" alt="Page 4 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:474px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">度田の不正で大司徒欧</span><span class="vcol">陽歙が獄死。門下生千</span><span class="vcol">余人が嘆願したが、赦</span><span class="vcol">されなかった。</span></div></div></div><div class="folio right">4</div><div class="folio-title">資治通鑑 第四十三巻 漢紀三十五 — 建武十四〜十五年——韓歆の直諫死と度田の混乱、十二歳の劉陽（38〜39年）</div></div></body></html>

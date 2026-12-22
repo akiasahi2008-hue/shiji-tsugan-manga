@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 03 - 資治通鑑 第五十巻 漢紀四十二</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p03_k01.png" alt="Page 3 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:533px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">冬、鮮卑が上谷と居</span><span class="vcol">庸関を攻め、漢は辺</span><span class="vcol">郡の兵と黎陽営など</span><span class="vcol">二万を要所に屯させ</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p03_k02.png" alt="Page 3 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:462px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">鄧遵は上郡の雕何を</span><span class="vcol">募って狼莫を刺殺し、</span><span class="vcol">十余年にわたる羌族</span><span class="vcol">の大反乱は終結した。</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p03_k03.png" alt="Page 3 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">十余年の戦費は二百</span><span class="vcol">四十余億銭に達し、</span><span class="vcol">国庫は空虚となり、</span><span class="vcol">并州・涼州は疲弊し</span><span class="vcol">尽くした。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p03_k04.png" alt="Page 3 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:289px;top:12px;width:114px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">鄧遵は太后の従弟ゆ</span><span class="vcol">え、武陽侯・食邑三</span><span class="vcol">千戸という破格の恩</span><span class="vcol">賞を受けた。</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p03_k05.png" alt="Page 3 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">功を争い斬首数を水</span><span class="vcol">増しし賄賂一千万銭</span><span class="vcol">を蓄えた任尚は、檻</span><span class="vcol">車で召還され棄市に</span><span class="vcol">処された。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p03_k06.png" alt="Page 3 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1118px;top:12px;width:156px;height:206px;font-size:15px;"><div class="vtext"><span class="vcol">元初六年（119年）、</span><span class="vcol">太后は皇族と鄧氏の</span><span class="vcol">子弟を集めて経書を</span><span class="vcol">試し、学問を怠る貴</span><span class="vcol">戚は必ず滅ぶと戒め</span><span class="vcol">た。</span></div></div></div><div class="folio left">3</div><div class="folio-title">資治通鑑 第五十巻 漢紀四十二 — 元初五年〜六年——二百四十億銭の戦費、任尚の公開処刑と鄧太后の戒め（118〜119年）</div></div></body></html>

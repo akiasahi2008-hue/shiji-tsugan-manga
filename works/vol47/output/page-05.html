@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 05 - 資治通鑑 第四十七巻 漢紀三十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p05_k01.png" alt="Page 5 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">章和二年（88年）</span><span class="vcol">二月、章帝は章徳前</span><span class="vcol">殿で崩御。享年三十</span><span class="vcol">一、十歳の太子・和</span><span class="vcol">帝が即位した。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p05_k02.png" alt="Page 5 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:401px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">竇太后が臨朝称制し、</span><span class="vcol">竇憲は侍中として機</span><span class="vcol">密を掌握。弟の篤・</span><span class="vcol">景・瓌も近衛の要職</span><span class="vcol">を占めた。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p05_k03.png" alt="Page 5 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:401px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">章帝を敬陵に葬り、</span><span class="vcol">遺詔で塩と鉄の専売</span><span class="vcol">を廃止。民は自由に</span><span class="vcol">煮塩・鋳鉄を許され</span><span class="vcol">た。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p05_k04.png" alt="Page 5 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">南単于・屯屠何が北</span><span class="vcol">匈奴討伐を願い出て、</span><span class="vcol">耿秉は「夷をもって</span><span class="vcol">夷を伐つは国の利」</span><span class="vcol">と賛成した。</span></div></div><div class="balloon speech" style="left:12px;top:356px;width:108px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">今こそ天与の好機、北</span><span class="vcol">匈奴を討つべし！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p05_k05.png" alt="Page 5 Panel 5" style="object-position:center 20%;"><div class="narration-box" style="left:521px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">尚書・宋意は「北匈</span><span class="vcol">奴を滅ぼせば鮮卑が</span><span class="vcol">辺境の患いとなる」</span><span class="vcol">と反対したが、太后</span><span class="vcol">は聞き入れなかった。</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p05_k06.png" alt="Page 5 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:453px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">国喪を弔いに来た都</span><span class="vcol">郷侯・劉暢を太后が</span><span class="vcol">重用。竇憲は刺客を</span><span class="vcol">放ち、宿直所で劉暢</span><span class="vcol">を刺殺した。</span></div></div><div class="shout-box" style="left:12px;top:352px;width:114px;height:220px;font-size:21px;"><svg class="shout-svg" viewBox="0 0 114 220" width="114" height="220" preserveAspectRatio="none" aria-hidden="true"><polygon points="112.0,110.0 103.0,126.1 108.7,146.9 97.5,156.4 99.1,179.4 87.1,181.2 84.5,203.5 73.0,197.3 66.6,216.4 57.0,202.9 47.4,216.4 41.0,197.3 29.5,203.5 26.9,181.2 14.9,179.4 16.5,156.4 5.3,146.9 11.0,126.1 2.0,110.0 11.0,93.9 5.3,73.1 16.5,63.6 14.9,40.6 26.9,38.8 29.5,16.5 41.0,22.7 47.4,3.6 57.0,17.1 66.6,3.6 73.0,22.7 84.5,16.5 87.1,38.8 99.1,40.6 97.5,63.6 108.7,73.1 103.0,93.9" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">何者だ……！</span></div></div></div><div class="folio left">5</div><div class="folio-title">資治通鑑 第四十七巻 漢紀三十九 — 章和二年――章帝崩御、十歳の和帝と竇太后の臨朝（88年）</div></div></body></html>

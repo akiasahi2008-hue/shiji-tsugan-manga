@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 02 - 資治通鑑 第四十七巻 漢紀三十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p02_k01.png" alt="Page 2 Panel 1" style="object-position:center 20%;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">東平王の墓に詣でた</span><span class="vcol">章帝は声を上げて泣</span><span class="vcol">き、仕え続けた老吏・</span><span class="vcol">丁牧と周栩を議郎に</span><span class="vcol">抜擢した。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p02_k02.png" alt="Page 2 Panel 2" style="object-position:center center;"><div class="shout-box" style="left:392px;top:12px;width:144px;height:330px;font-size:21px;"><svg class="shout-svg" viewBox="0 0 144 330" width="144" height="330" preserveAspectRatio="none" aria-hidden="true"><polygon points="142.0,165.0 130.6,189.3 137.8,220.7 123.5,235.1 125.6,269.8 110.2,272.4 107.0,306.2 92.4,296.7 84.2,325.5 72.0,305.2 59.8,325.5 51.6,296.7 37.0,306.2 33.8,272.4 18.4,269.8 20.5,235.1 6.2,220.7 13.4,189.3 2.0,165.0 13.4,140.7 6.2,109.3 20.5,94.9 18.4,60.2 33.8,57.6 37.0,23.8 51.6,33.3 59.8,4.5 72.0,24.8 84.2,4.5 92.4,33.3 107.0,23.8 110.2,57.6 125.6,60.2 123.5,94.9 137.8,109.3 130.6,140.7" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">返還を唱える者は不忠の</span><span class="vcol">臣だ！</span></div></div><div class="narration-box" style="left:12px;top:414px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">南匈奴が得た捕虜を</span><span class="vcol">北匈奴へ返すかで朝</span><span class="vcol">議は激論、鄭弘が桓</span><span class="vcol">虞を叱責し、司隷校</span><span class="vcol">尉が弾劾した。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p02_k03.png" alt="Page 2 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:422px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">章帝は龐奮に命じ、</span><span class="vcol">南匈奴が得た捕虜を</span><span class="vcol">倍の代償で買い戻し</span><span class="vcol">て北匈奴へ返させた。</span></div></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p02_k04.png" alt="Page 2 Panel 4" style="object-position:center 20%;"><div class="narration-box" style="left:594px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">疏勒王・忠が偽って</span><span class="vcol">降伏し、班超は計略</span><span class="vcol">を見抜いて斬首。西</span><span class="vcol">域の南道が開通した。</span></div></div><div class="shout-box" style="left:12px;top:278px;width:144px;height:330px;font-size:21px;"><svg class="shout-svg" viewBox="0 0 144 330" width="144" height="330" preserveAspectRatio="none" aria-hidden="true"><polygon points="142.0,165.0 130.6,189.3 137.8,220.7 123.5,235.1 125.6,269.8 110.2,272.4 107.0,306.2 92.4,296.7 84.2,325.5 72.0,305.2 59.8,325.5 51.6,296.7 37.0,306.2 33.8,272.4 18.4,269.8 20.5,235.1 6.2,220.7 13.4,189.3 2.0,165.0 13.4,140.7 6.2,109.3 20.5,94.9 18.4,60.2 33.8,57.6 37.0,23.8 51.6,33.3 59.8,4.5 72.0,24.8 84.2,4.5 92.4,33.3 107.0,23.8 110.2,57.6 125.6,60.2 123.5,94.9 137.8,109.3 130.6,140.7" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">偽りの降伏、見抜いてお</span><span class="vcol">るわ！</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p02_k05.png" alt="Page 2 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:521px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">太尉・鄭弘は竇憲の</span><span class="vcol">権勢過大を痛烈に弾</span><span class="vcol">劾したが、逆に機密</span><span class="vcol">漏洩を奏され、印綬</span><span class="vcol">を奪われた。</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p02_k06.png" alt="Page 2 Panel 6" style="object-position:center 20%;"><div class="narration-box" style="left:453px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">鄭弘は死の間際、「</span><span class="vcol">竇憲は王莽の再来」</span><span class="vcol">と遺書を奉ったが、</span><span class="vcol">帝の医師が着いた時</span><span class="vcol">には息絶えていた。</span></div></div><div class="balloon speech" style="left:12px;top:320px;width:108px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">王莽の禍、再び目前に</span><span class="vcol">迫れり！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="folio right">2</div><div class="folio-title">資治通鑑 第四十七巻 漢紀三十九 — 元和二年〜三年――辺境の激論と鄭弘の死、疏勒王斬殺（85〜86年）</div></div></body></html>

@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 08 - 資治通鑑 第四十七巻 漢紀三十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:630px;top:64px;width:720px;height:600px;"><img class="panel-art" src="../panels/p08_k01.png" alt="Page 8 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:573px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">九月、竇憲は大将軍</span><span class="vcol">となり、位は三公の</span><span class="vcol">上。武陽侯二万戸を</span><span class="vcol">辞すも、権勢は朝廷</span><span class="vcol">を圧した。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:548px;height:600px;"><img class="panel-art" src="../panels/p08_k02.png" alt="Page 8 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:401px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">竇景の奴僕らは財貨</span><span class="vcol">と婦女を奪い、商人</span><span class="vcol">は店を閉ざした。袁</span><span class="vcol">安が弾劾しても沙汰</span><span class="vcol">止みとなった。</span></div></div></div><div class="panel" style="left:802px;top:692px;width:548px;height:620px;"><img class="panel-art" src="../panels/p08_k03.png" alt="Page 8 Panel 3" style="object-position:center center;"><div class="narration-box" style="left:401px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">永元二年（90年）、</span><span class="vcol">月氏副王・謝が七万</span><span class="vcol">を率いて疏勒を攻め</span><span class="vcol">た。班超は穀物を蔵</span><span class="vcol">して籠城した。</span></div></div><div class="balloon speech" style="left:12px;top:356px;width:108px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">敵は糧なし。堅守すれ</span><span class="vcol">ば自ずと降る！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="panel" style="left:64px;top:692px;width:720px;height:620px;"><img class="panel-art" src="../panels/p08_k04.png" alt="Page 8 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:594px;top:12px;width:114px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">月氏の食糧が尽き、</span><span class="vcol">謝は亀茲へ贈賄の使</span><span class="vcol">者を送ったが、班超</span><span class="vcol">の伏兵が悉く斬った。</span></div></div><div class="shout-box" style="left:12px;top:278px;width:114px;height:330px;font-size:21px;"><svg class="shout-svg" viewBox="0 0 114 330" width="114" height="330" preserveAspectRatio="none" aria-hidden="true"><polygon points="112.0,165.0 103.0,189.3 108.7,220.7 97.5,235.1 99.1,269.8 87.1,272.4 84.5,306.2 73.0,296.7 66.6,325.5 57.0,305.2 47.4,325.5 41.0,296.7 29.5,306.2 26.9,272.4 14.9,269.8 16.5,235.1 5.3,220.7 11.0,189.3 2.0,165.0 11.0,140.7 5.3,109.3 16.5,94.9 14.9,60.2 26.9,57.6 29.5,23.8 41.0,33.3 47.4,4.5 57.0,24.8 66.6,4.5 73.0,33.3 84.5,23.8 87.1,57.6 99.1,60.2 97.5,94.9 108.7,109.3 103.0,140.7" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">使者の首、謝に届けよ！</span></div></div></div><div class="panel" style="left:682px;top:1340px;width:668px;height:584px;"><img class="panel-art" src="../panels/p08_k05.png" alt="Page 8 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:521px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">謝は大いに驚き、使</span><span class="vcol">者を送って謝罪し、</span><span class="vcol">生還を請うた。班超</span><span class="vcol">はこれを許し、月氏</span><span class="vcol">は毎年貢献した。</span></div></div></div><div class="panel" style="left:64px;top:1340px;width:600px;height:584px;"><img class="panel-art" src="../panels/p08_k06.png" alt="Page 8 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:453px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">南単于は八千騎で北</span><span class="vcol">単于を夜襲し、閼氏</span><span class="vcol">らを捕らえた。班固</span><span class="vcol">は私渠海に至り、引</span><span class="vcol">き返した。</span></div></div></div><div class="folio right">8</div><div class="folio-title">資治通鑑 第四十七巻 漢紀三十九 — 永元元年〜二年――大将軍竇憲の専横と班超、月氏七万を退く（89〜90年）</div></div></body></html>

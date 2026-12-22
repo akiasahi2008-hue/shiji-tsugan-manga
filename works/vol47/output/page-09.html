@@ -1,0 +1,197 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>Page 09 - 資治通鑑 第四十七巻 漢紀三十九</title><style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  width: 1414px;
+  height: 2000px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #111111;
+  font-family: "BIZ UDMincho", "Yu Mincho", "MS PMincho", "Noto Serif JP", serif;
+}
+.page {
+  position: relative;
+  width: 1414px;
+  height: 2000px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel {
+  position: absolute;
+  border: 3.5px solid #111111;
+  background: #ffffff;
+  overflow: hidden;
+}
+.panel-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.16);
+}
+.panel-placeholder {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to right, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    linear-gradient(to bottom, rgba(0,0,0,0.035) 1px, transparent 1px) 0 0 / 32px 32px,
+    #faf8f2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.ph-badge {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #888;
+  background: rgba(255,255,255,0.92);
+  color: #555;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.ph-meta {
+  background: rgba(255,255,255,0.9);
+  border: 1px dashed #b9b2a0;
+  border-radius: 4px;
+  padding: 8px 10px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  color: #444;
+  font-size: 11.5px;
+  line-height: 1.45;
+  max-width: 74%;
+  text-align: left;
+}
+.ph-meta .ph-shot {
+  font-weight: bold;
+  color: #6b5320;
+  font-size: 12px;
+  margin-bottom: 2px;
+}
+.ph-meta .ph-res {
+  color: #888;
+  font-size: 11px;
+  margin-top: 2px;
+}
+.balloon {
+  position: absolute;
+  background: #ffffff;
+  border: 2.2px solid #111111;
+  border-radius: 44% / 38%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.75);
+}
+.balloon.thought {
+  border-style: dashed;
+  border-width: 2.2px;
+  border-radius: 42% / 38%;
+}
+.narration-box {
+  position: absolute;
+  background: #ffffff;
+  border: 2.5px solid #111111;
+  outline: 2px solid #ffffff;
+  box-shadow: 3px 3px 0 #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.shout-box {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 11;
+  font-family: "BIZ UDGothic", "Yu Gothic", "MS PGothic", sans-serif;
+  font-weight: 800;
+}
+.shout-svg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.vtext {
+  position: relative;
+  z-index: 2;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  line-height: 1.42;
+  letter-spacing: 0.04em;
+  color: #111111;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+.vcol {
+  display: block;
+  white-space: nowrap;
+}
+.tcy {
+  text-combine-upright: all;
+  -webkit-text-combine: horizontal;
+}
+.sfx-box {
+  position: absolute;
+  z-index: 12;
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-weight: 900;
+  color: #111111;
+  line-height: 1.1;
+  letter-spacing: 0.06em;
+  text-shadow:
+    -3px -3px 0 #fff, 0 -3px 0 #fff, 3px -3px 0 #fff,
+    -3px  0   0 #fff,                3px  0   0 #fff,
+    -3px  3px 0 #fff, 0  3px 0 #fff, 3px  3px 0 #fff;
+  pointer-events: none;
+}
+.tail {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  pointer-events: none;
+  z-index: 3;
+}
+.tail-b  { bottom: -19px; left: 50%; transform: translateX(-50%); }
+.tail-bl { bottom: -14px; left: 26%; }
+.tail-br { bottom: -14px; right: 26%; }
+.tail-l  { left: -21px; top: 52%; transform: translateY(-50%); }
+.tail-r  { right: -21px; top: 52%; transform: translateY(-50%); }
+.folio {
+  position: absolute;
+  bottom: 24px;
+  font-family: "BIZ UDGothic", "Yu Gothic", sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 0.08em;
+}
+.folio.left { left: 64px; }
+.folio.right { right: 64px; }
+.folio-title {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "BIZ UDMincho", "Yu Mincho", serif;
+  font-size: 16px;
+  color: #666666;
+}
+</style></head><body><div class="page"><div class="panel" style="left:670px;top:64px;width:680px;height:580px;"><img class="panel-art" src="../panels/p09_k01.png" alt="Page 9 Panel 1" style="object-position:center center;"><div class="narration-box" style="left:533px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">永元三年（91年）</span><span class="vcol">正月、和帝は曹褒の</span><span class="vcol">新礼で元服の礼を行</span><span class="vcol">い、曹褒を羽林左騎</span><span class="vcol">に抜擢した。</span></div></div></div><div class="panel" style="left:64px;top:64px;width:588px;height:580px;"><img class="panel-art" src="../panels/p09_k02.png" alt="Page 9 Panel 2" style="object-position:center center;"><div class="narration-box" style="left:420px;top:12px;width:156px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">二月、耿夔と任尚は</span><span class="vcol">居延塞から五千余里、</span><span class="vcol">金微山で北単于を大</span><span class="vcol">破。母閼氏を捕らえ、</span><span class="vcol">北単于は行方知れず</span><span class="vcol">となった。</span></div></div><div class="shout-box" style="left:12px;top:273px;width:115px;height:295px;font-size:22px;"><svg class="shout-svg" viewBox="0 0 115 295" width="115" height="295" preserveAspectRatio="none" aria-hidden="true"><polygon points="113.0,147.5 104.0,169.2 109.7,197.3 98.4,210.1 100.0,241.0 87.8,243.4 85.2,273.5 73.6,265.1 67.1,290.8 57.5,272.6 47.9,290.8 41.4,265.1 29.8,273.5 27.2,243.4 15.0,241.0 16.6,210.1 5.3,197.3 11.0,169.2 2.0,147.5 11.0,125.8 5.3,97.7 16.6,84.9 15.0,54.0 27.2,51.6 29.7,21.5 41.4,29.9 47.9,4.2 57.5,22.4 67.1,4.2 73.6,29.9 85.2,21.5 87.8,51.6 100.0,54.0 98.4,84.9 109.7,97.7 104.0,125.8" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">北単于を逃がすな！</span></div></div></div><div class="panel" style="left:930px;top:672px;width:420px;height:624px;"><img class="panel-art" src="../panels/p09_k03.png" alt="Page 9 Panel 3" style="object-position:center 20%;"><div class="narration-box" style="left:273px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">尚書僕射・楽恢は竇</span><span class="vcol">氏を弾劾し、長陵へ</span><span class="vcol">退いた後も脅されて</span><span class="vcol">毒を飲み、自ら命を</span><span class="vcol">絶った。</span></div></div><div class="balloon thought" style="left:12px;top:341px;width:83px;height:271px;font-size:18px;"><div class="vtext"><span class="vcol">これにて忠を尽くさん。</span></div></div></div><div class="panel" style="left:497px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p09_k04.png" alt="Page 9 Panel 4" style="object-position:center center;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">十月、長安で尚書ら</span><span class="vcol">が竇憲を「万歳」と</span><span class="vcol">称しようとしたが、</span><span class="vcol">韓稜が「礼にない」</span><span class="vcol">と一喝した。</span></div></div><div class="shout-box" style="left:12px;top:248px;width:115px;height:364px;font-size:22px;"><svg class="shout-svg" viewBox="0 0 115 364" width="115" height="364" preserveAspectRatio="none" aria-hidden="true"><polygon points="113.0,182.0 104.0,208.9 109.7,243.6 98.4,259.4 100.0,297.7 87.8,300.6 85.2,337.9 73.6,327.5 67.1,359.3 57.5,336.8 47.9,359.3 41.4,327.5 29.8,337.9 27.2,300.6 15.0,297.7 16.6,259.4 5.3,243.6 11.0,208.9 2.0,182.0 11.0,155.1 5.3,120.4 16.6,104.6 15.0,66.3 27.2,63.4 29.7,26.1 41.4,36.5 47.9,4.7 57.5,27.2 67.1,4.7 73.6,36.5 85.2,26.1 87.8,63.4 100.0,66.3 98.4,104.6 109.7,120.4 104.0,155.1" fill="#ffffff" stroke="#111111" stroke-width="2.6" stroke-linejoin="miter"/></svg><div class="vtext"><span class="vcol">臣下に万歳の礼などない！</span></div></div></div><div class="panel" style="left:64px;top:672px;width:415px;height:624px;"><img class="panel-art" src="../panels/p09_k05.png" alt="Page 9 Panel 5" style="object-position:center center;"><div class="narration-box" style="left:268px;top:12px;width:135px;height:174px;font-size:15px;"><div class="vtext"><span class="vcol">亀茲・姑墨・温宿が</span><span class="vcol">降り、西域都護が再</span><span class="vcol">置。班超は都護とな</span><span class="vcol">り、白覇を亀茲王に</span><span class="vcol">立てた。</span></div></div></div><div class="panel" style="left:64px;top:1324px;width:1286px;height:600px;"><img class="panel-art" src="../panels/p09_k06.png" alt="Page 9 Panel 6" style="object-position:center center;"><div class="narration-box" style="left:1139px;top:12px;width:135px;height:190px;font-size:15px;"><div class="vtext"><span class="vcol">北単于の弟・於除鞬</span><span class="vcol">を新単于に立てる竇</span><span class="vcol">憲の策が通り、袁安</span><span class="vcol">は幼帝と国を憂え、</span><span class="vcol">朝会のたびに涙した。</span></div></div><div class="balloon speech" style="left:12px;top:336px;width:108px;height:252px;font-size:18px;"><div class="vtext"><span class="vcol">三代の信義を捨てるお</span><span class="vcol">つもりか！</span></div><svg class="tail tail-bl" viewBox="0 0 28 28"><path d="M22,0 Q14,16 2,26 Q18,18 27,4 Z" fill="#fff" stroke="#111" stroke-width="2.2"/><path d="M20,0 L28,4 L24,-2 Z" fill="#fff"/></svg></div></div><div class="folio left">9</div><div class="folio-title">資治通鑑 第四十七巻 漢紀三十九 — 永元三年――金微山に北匈奴滅ぶ、西域都護再置と袁安の涙（91年）</div></div></body></html>
